@@ -1,0 +1,1957 @@
+{
+  "meta": {
+    "avertissement": "Structures, praticiens, adresses et numéros entièrement fictifs. Téléphones pris dans la plage de numéros réservée par l’ARCEP aux œuvres de fiction (04 65 71 xx xx, à vérifier) ; courriels en « .example » (domaine réservé). Les procédures et consignes de préparation sont des consignes internes inventées pour l’entraînement : en situation réelle, suivre celles de ta structure."
+  },
+  "structures": [
+    {
+      "id": "msp-tilleuls",
+      "nom": "Maison de santé pluriprofessionnelle des Tilleuls",
+      "type": "msp",
+      "description": "Maison de santé fictive de la métropole de Lyon : 2 médecins généralistes, 1 pédiatre, 1 cardiologue, 1 dermatologue, 1 masseur-kinésithérapeute, 1 infirmière et 1 sage-femme. Un secrétariat commun assure l’accueil physique et téléphonique.",
+      "adresse": {
+        "ligne": "12 allée des Tilleuls",
+        "codePostal": "69500",
+        "ville": "Bron"
+      },
+      "telephone": "04 65 71 10 00",
+      "email": "secretariat@msp-tilleuls.example",
+      "horairesAccueil": [
+        {
+          "jour": 1,
+          "debut": "08:00",
+          "fin": "12:30"
+        },
+        {
+          "jour": 1,
+          "debut": "13:30",
+          "fin": "19:30"
+        },
+        {
+          "jour": 2,
+          "debut": "08:00",
+          "fin": "12:30"
+        },
+        {
+          "jour": 2,
+          "debut": "13:30",
+          "fin": "19:30"
+        },
+        {
+          "jour": 3,
+          "debut": "08:00",
+          "fin": "12:30"
+        },
+        {
+          "jour": 3,
+          "debut": "13:30",
+          "fin": "19:30"
+        },
+        {
+          "jour": 4,
+          "debut": "08:00",
+          "fin": "12:30"
+        },
+        {
+          "jour": 4,
+          "debut": "13:30",
+          "fin": "19:30"
+        },
+        {
+          "jour": 5,
+          "debut": "08:00",
+          "fin": "12:30"
+        },
+        {
+          "jour": 5,
+          "debut": "13:30",
+          "fin": "19:30"
+        },
+        {
+          "jour": 6,
+          "debut": "08:30",
+          "fin": "12:00"
+        }
+      ],
+      "logiciels": {
+        "agenda": "AgendaSanté",
+        "dpi": "DPI Horizon",
+        "facturation": "FactuVital",
+        "messagerie": "MessSanté Pro"
+      },
+      "salles": [
+        {
+          "id": "cab-1",
+          "libelle": "Cabinet 1",
+          "type": "consultation"
+        },
+        {
+          "id": "cab-2",
+          "libelle": "Cabinet 2",
+          "type": "consultation"
+        },
+        {
+          "id": "cab-3",
+          "libelle": "Cabinet 3 (pédiatrie)",
+          "type": "consultation",
+          "equipements": [
+            "table à langer",
+            "pèse-bébé"
+          ]
+        },
+        {
+          "id": "cab-4",
+          "libelle": "Cabinet 4 (cardiologie)",
+          "type": "examen",
+          "equipements": [
+            "électrocardiographe",
+            "échographe cardiaque"
+          ]
+        },
+        {
+          "id": "cab-5",
+          "libelle": "Cabinet 5 (dermatologie)",
+          "type": "consultation",
+          "equipements": [
+            "dermatoscope",
+            "matériel de petite chirurgie"
+          ]
+        },
+        {
+          "id": "salle-kine",
+          "libelle": "Salle de kinésithérapie",
+          "type": "soins"
+        },
+        {
+          "id": "salle-soins",
+          "libelle": "Salle de soins infirmiers",
+          "type": "soins",
+          "equipements": [
+            "matériel de prélèvement"
+          ]
+        },
+        {
+          "id": "cab-sf",
+          "libelle": "Cabinet de la sage-femme",
+          "type": "consultation"
+        },
+        {
+          "id": "box-teleconsultation",
+          "libelle": "Box de téléconsultation",
+          "type": "teleconsultation"
+        },
+        {
+          "id": "salle-reunion",
+          "libelle": "Salle de réunion",
+          "type": "reunion"
+        },
+        {
+          "id": "accueil",
+          "libelle": "Accueil et salle d’attente",
+          "type": "accueil"
+        }
+      ],
+      "typesRdv": [
+        {
+          "id": "mg-consultation",
+          "libelle": "Consultation de médecine générale (suivi)",
+          "dureeMin": 15,
+          "couleur": "#2563eb",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "mg-premiere",
+          "libelle": "Première consultation (nouveau patient)",
+          "dureeMin": 30,
+          "couleur": "#1d4ed8",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter la carte Vitale (ou l’appli carte Vitale), une pièce d’identité, la carte de complémentaire santé et les derniers comptes rendus ou ordonnances."
+          ]
+        },
+        {
+          "id": "mg-urgence-jour",
+          "libelle": "Urgence du jour (créneau réservé)",
+          "dureeMin": 15,
+          "couleur": "#dc2626",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "mg-teleconsultation",
+          "libelle": "Téléconsultation",
+          "dureeMin": 15,
+          "couleur": "#7c3aed",
+          "lieu": "teleconsultation",
+          "consignes": [
+            "Se connecter 5 minutes avant via le lien reçu par SMS, dans un endroit calme, avec la carte Vitale à portée de main."
+          ]
+        },
+        {
+          "id": "mg-visite-domicile",
+          "libelle": "Visite à domicile",
+          "dureeMin": 30,
+          "couleur": "#ea580c",
+          "lieu": "domicile"
+        },
+        {
+          "id": "ped-consultation",
+          "libelle": "Consultation de pédiatrie",
+          "dureeMin": 20,
+          "couleur": "#0891b2",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter le carnet de santé de l’enfant."
+          ]
+        },
+        {
+          "id": "ped-premiere",
+          "libelle": "Première consultation de pédiatrie",
+          "dureeMin": 30,
+          "couleur": "#0e7490",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter le carnet de santé et le livret de famille ou un justificatif de l’autorité parentale si l’accompagnant n’est pas un parent."
+          ]
+        },
+        {
+          "id": "cardio-consultation",
+          "libelle": "Consultation de cardiologie (suivi)",
+          "dureeMin": 30,
+          "couleur": "#be123c",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "cardio-premiere",
+          "libelle": "Première consultation de cardiologie",
+          "dureeMin": 45,
+          "couleur": "#9f1239",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter le courrier du médecin traitant, les ordonnances en cours et les examens antérieurs."
+          ]
+        },
+        {
+          "id": "cardio-ecg",
+          "libelle": "Électrocardiogramme (acte technique)",
+          "dureeMin": 20,
+          "couleur": "#f43f5e",
+          "lieu": "salle-examen",
+          "materiel": [
+            "électrocardiographe"
+          ]
+        },
+        {
+          "id": "cardio-echo",
+          "libelle": "Échocardiographie (acte technique)",
+          "dureeMin": 30,
+          "couleur": "#e11d48",
+          "lieu": "salle-examen",
+          "materiel": [
+            "échographe cardiaque"
+          ]
+        },
+        {
+          "id": "derm-consultation",
+          "libelle": "Consultation de dermatologie",
+          "dureeMin": 20,
+          "couleur": "#65a30d",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "derm-acte",
+          "libelle": "Petit acte de dermatologie (acte technique)",
+          "dureeMin": 30,
+          "couleur": "#4d7c0f",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Venir accompagné si le dermatologue l’a indiqué ; prévoir un pansement le jour même."
+          ],
+          "materiel": [
+            "matériel de petite chirurgie"
+          ]
+        },
+        {
+          "id": "kine-seance",
+          "libelle": "Séance de kinésithérapie",
+          "dureeMin": 30,
+          "couleur": "#0d9488",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter l’ordonnance et une serviette ; prévoir une tenue adaptée."
+          ]
+        },
+        {
+          "id": "ide-soin",
+          "libelle": "Soin infirmier",
+          "dureeMin": 15,
+          "couleur": "#ca8a04",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "ide-prelevement",
+          "libelle": "Prélèvement sanguin",
+          "dureeMin": 10,
+          "couleur": "#a16207",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter l’ordonnance. Venir à jeun uniquement si l’ordonnance ou le laboratoire le précise."
+          ]
+        },
+        {
+          "id": "ide-domicile",
+          "libelle": "Soin infirmier à domicile",
+          "dureeMin": 30,
+          "couleur": "#b45309",
+          "lieu": "domicile"
+        },
+        {
+          "id": "sf-consultation",
+          "libelle": "Consultation de sage-femme",
+          "dureeMin": 30,
+          "couleur": "#db2777",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "sf-preparation-naissance",
+          "libelle": "Séance de préparation à la naissance",
+          "dureeMin": 60,
+          "couleur": "#be185d",
+          "lieu": "salle-reunion"
+        },
+        {
+          "id": "reunion-equipe",
+          "libelle": "Réunion de coordination pluriprofessionnelle",
+          "dureeMin": 60,
+          "couleur": "#64748b",
+          "lieu": "salle-reunion"
+        }
+      ],
+      "praticiens": [
+        {
+          "id": "morel",
+          "civilite": "Dr",
+          "prenom": "Claire",
+          "nom": "Morel",
+          "profession": "Médecin généraliste",
+          "secteur": 1,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 1,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 2,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 4,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 4,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 5,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 5,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-1"
+            },
+            {
+              "jour": 6,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-1"
+            }
+          ],
+          "typesRdv": [
+            "mg-consultation",
+            "mg-premiere",
+            "mg-urgence-jour",
+            "mg-teleconsultation",
+            "mg-visite-domicile"
+          ],
+          "pasAgendaMin": 15,
+          "conges": [
+            {
+              "du": "2027-02-15",
+              "au": "2027-02-19",
+              "motif": "Congés"
+            }
+          ],
+          "notes": [
+            "Pas de consultation le mercredi.",
+            "Visites à domicile entre 12 h et 14 h uniquement."
+          ]
+        },
+        {
+          "id": "benali",
+          "civilite": "Dr",
+          "prenom": "Karim",
+          "nom": "Benali",
+          "profession": "Médecin généraliste",
+          "secteur": 1,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 1,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 2,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 3,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 3,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 5,
+              "debut": "08:30",
+              "fin": "12:00",
+              "salle": "cab-2"
+            },
+            {
+              "jour": 5,
+              "debut": "14:00",
+              "fin": "19:00",
+              "salle": "cab-2"
+            }
+          ],
+          "typesRdv": [
+            "mg-consultation",
+            "mg-premiere",
+            "mg-urgence-jour",
+            "mg-teleconsultation",
+            "mg-visite-domicile"
+          ],
+          "pasAgendaMin": 15,
+          "notes": [
+            "Le jeudi : téléconsultations de 14 h à 17 h depuis le box de téléconsultation."
+          ]
+        },
+        {
+          "id": "lambert",
+          "civilite": "Dr",
+          "prenom": "Sophie",
+          "nom": "Lambert",
+          "profession": "Médecin",
+          "secteur": 1,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 1,
+              "debut": "14:00",
+              "fin": "18:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 2,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "18:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 3,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 3,
+              "debut": "14:00",
+              "fin": "18:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 4,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-3"
+            },
+            {
+              "jour": 4,
+              "debut": "14:00",
+              "fin": "18:30",
+              "salle": "cab-3"
+            }
+          ],
+          "typesRdv": [
+            "ped-consultation",
+            "ped-premiere",
+            "mg-teleconsultation"
+          ],
+          "pasAgendaMin": 10,
+          "specialite": "Pédiatrie",
+          "conges": [
+            {
+              "du": "2026-12-24",
+              "au": "2027-01-02",
+              "motif": "Congés"
+            }
+          ]
+        },
+        {
+          "id": "girard",
+          "civilite": "Dr",
+          "prenom": "Antoine",
+          "nom": "Girard",
+          "profession": "Médecin",
+          "secteur": 2,
+          "optam": true,
+          "plages": [
+            {
+              "jour": 2,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-4"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "18:00",
+              "salle": "cab-4"
+            },
+            {
+              "jour": 4,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-4"
+            },
+            {
+              "jour": 4,
+              "debut": "14:00",
+              "fin": "18:00",
+              "salle": "cab-4"
+            }
+          ],
+          "typesRdv": [
+            "cardio-consultation",
+            "cardio-premiere",
+            "cardio-ecg",
+            "cardio-echo"
+          ],
+          "pasAgendaMin": 15,
+          "specialite": "Cardiologie",
+          "notes": [
+            "Consultations sur adressage du médecin traitant (parcours de soins)."
+          ]
+        },
+        {
+          "id": "fontaine",
+          "civilite": "Dr",
+          "prenom": "Léa",
+          "nom": "Fontaine",
+          "profession": "Médecin",
+          "secteur": 2,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "09:00",
+              "fin": "13:00",
+              "salle": "cab-5"
+            },
+            {
+              "jour": 1,
+              "debut": "14:30",
+              "fin": "18:30",
+              "salle": "cab-5"
+            },
+            {
+              "jour": 3,
+              "debut": "09:00",
+              "fin": "13:00",
+              "salle": "cab-5"
+            },
+            {
+              "jour": 3,
+              "debut": "14:30",
+              "fin": "18:30",
+              "salle": "cab-5"
+            },
+            {
+              "jour": 5,
+              "debut": "09:00",
+              "fin": "13:00",
+              "salle": "cab-5"
+            },
+            {
+              "jour": 5,
+              "debut": "14:30",
+              "fin": "18:30",
+              "salle": "cab-5"
+            }
+          ],
+          "typesRdv": [
+            "derm-consultation",
+            "derm-acte"
+          ],
+          "pasAgendaMin": 10,
+          "specialite": "Dermatologie",
+          "notes": [
+            "Les petits actes sont programmés le vendredi après-midi uniquement."
+          ]
+        },
+        {
+          "id": "perrin",
+          "civilite": "M.",
+          "prenom": "Julien",
+          "nom": "Perrin",
+          "profession": "Masseur-kinésithérapeute",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 1,
+              "debut": "14:00",
+              "fin": "19:30",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 2,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "19:30",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 3,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 3,
+              "debut": "14:00",
+              "fin": "19:30",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 4,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 4,
+              "debut": "14:00",
+              "fin": "19:30",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 5,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "salle-kine"
+            },
+            {
+              "jour": 5,
+              "debut": "14:00",
+              "fin": "19:30",
+              "salle": "salle-kine"
+            }
+          ],
+          "typesRdv": [
+            "kine-seance"
+          ],
+          "pasAgendaMin": 15
+        },
+        {
+          "id": "haddad",
+          "civilite": "Mme",
+          "prenom": "Nadia",
+          "nom": "Haddad",
+          "profession": "Infirmière diplômée d’État",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "07:30",
+              "fin": "09:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 2,
+              "debut": "07:30",
+              "fin": "09:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 3,
+              "debut": "07:30",
+              "fin": "09:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 4,
+              "debut": "07:30",
+              "fin": "09:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 5,
+              "debut": "07:30",
+              "fin": "09:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 6,
+              "debut": "07:30",
+              "fin": "09:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 1,
+              "debut": "17:00",
+              "fin": "18:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 2,
+              "debut": "17:00",
+              "fin": "18:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 3,
+              "debut": "17:00",
+              "fin": "18:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 4,
+              "debut": "17:00",
+              "fin": "18:30",
+              "salle": "salle-soins"
+            },
+            {
+              "jour": 5,
+              "debut": "17:00",
+              "fin": "18:30",
+              "salle": "salle-soins"
+            }
+          ],
+          "typesRdv": [
+            "ide-soin",
+            "ide-prelevement",
+            "ide-domicile"
+          ],
+          "pasAgendaMin": 5,
+          "notes": [
+            "Tournée à domicile de 9 h 30 à 12 h et de 14 h à 17 h."
+          ]
+        },
+        {
+          "id": "roux",
+          "civilite": "Mme",
+          "prenom": "Camille",
+          "nom": "Roux",
+          "profession": "Sage-femme",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 2,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-sf"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "18:00",
+              "salle": "cab-sf"
+            },
+            {
+              "jour": 3,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-sf"
+            },
+            {
+              "jour": 3,
+              "debut": "14:00",
+              "fin": "18:00",
+              "salle": "cab-sf"
+            },
+            {
+              "jour": 5,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "cab-sf"
+            },
+            {
+              "jour": 5,
+              "debut": "14:00",
+              "fin": "18:00",
+              "salle": "cab-sf"
+            }
+          ],
+          "typesRdv": [
+            "sf-consultation",
+            "sf-preparation-naissance"
+          ],
+          "pasAgendaMin": 15
+        }
+      ],
+      "procedures": [
+        {
+          "id": "planification",
+          "titre": "Consignes de planification (AgendaSanté)",
+          "regles": [
+            "Chaque rendez-vous respecte la durée du type de rendez-vous choisi ; on ne raccourcit pas un créneau sans l’accord du praticien.",
+            "Un nouveau patient est toujours programmé en « première consultation ».",
+            "Chaque médecin généraliste garde deux créneaux « urgence du jour » (11 h 30 et 17 h 30), libérés seulement le jour même.",
+            "Un enfant de moins de 16 ans est orienté vers la pédiatre ou vers son médecin traitant.",
+            "La cardiologie et la dermatologie reçoivent sur adressage du médecin traitant (parcours de soins coordonnés), sauf consigne contraire du praticien.",
+            "Toute création, modification, annulation ou tout report est tracé dans AgendaSanté (date, heure, motif, auteur).",
+            "Le praticien est informé de toute modification de son agenda du jour par message interne MessSanté Pro.",
+            "Une confirmation est envoyée au patient (SMS ou courriel) avec les consignes de préparation éventuelles."
+          ]
+        },
+        {
+          "id": "accueil",
+          "titre": "Procédure d’accueil",
+          "regles": [
+            "Saluer, se présenter, écouter la demande, reformuler.",
+            "Identitovigilance : faire décliner l’identité par le patient (nom de naissance, premier prénom de naissance, date de naissance) avec des questions ouvertes ; contrôler une pièce d’identité à la première venue.",
+            "Ne jamais communiquer de résultat ni d’information médicale au téléphone ; proposer un rappel par le praticien.",
+            "Situation d’urgence vitale : appeler le 15 et prévenir immédiatement un médecin présent.",
+            "Proposer un interprète (service d’interprétariat par téléphone de la MSP) aux patients non francophones."
+          ]
+        },
+        {
+          "id": "documents",
+          "titre": "Classement et nommage",
+          "regles": [
+            "Nommage : AAAA-MM-JJ_NOMNAISSANCE_Prenom_TypeDocument (ex. 2027-01-12_MARTIN_Lucie_CR-cardiologie).",
+            "Tout document reçu est rattaché au bon dossier après contrôle de l’identité (traits stricts)."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ch-quatre-vents",
+      "nom": "Centre hospitalier des Quatre-Vents",
+      "type": "centre-hospitalier",
+      "description": "Centre hospitalier fictif. Le secrétariat médical du service de chirurgie orthopédique gère les consultations externes, les programmations opératoires et le lien avec le bureau des admissions et les archives. Une RCP se tient chaque semaine.",
+      "adresse": {
+        "ligne": "1 avenue des Quatre-Vents",
+        "codePostal": "69300",
+        "ville": "Caluire-et-Cuire"
+      },
+      "telephone": "04 65 71 20 00",
+      "email": "secretariat.orthopedie@ch-quatre-vents.example",
+      "horairesAccueil": [
+        {
+          "jour": 1,
+          "debut": "08:00",
+          "fin": "17:30"
+        },
+        {
+          "jour": 2,
+          "debut": "08:00",
+          "fin": "17:30"
+        },
+        {
+          "jour": 3,
+          "debut": "08:00",
+          "fin": "17:30"
+        },
+        {
+          "jour": 4,
+          "debut": "08:00",
+          "fin": "17:30"
+        },
+        {
+          "jour": 5,
+          "debut": "08:00",
+          "fin": "17:30"
+        }
+      ],
+      "logiciels": {
+        "agenda": "AgendaSanté",
+        "dpi": "DPI Horizon",
+        "facturation": "FactuVital",
+        "messagerie": "MessSanté Pro"
+      },
+      "services": [
+        {
+          "id": "ortho",
+          "nom": "Chirurgie orthopédique et traumatologique",
+          "description": "Consultations externes, hospitalisation complète et chirurgie ambulatoire.",
+          "telephone": "04 65 71 20 10"
+        },
+        {
+          "id": "admissions",
+          "nom": "Bureau des admissions",
+          "description": "Pré-admissions, admissions, frais de séjour, chambre particulière, devis.",
+          "telephone": "04 65 71 20 20"
+        },
+        {
+          "id": "archives",
+          "nom": "Archives médicales",
+          "description": "Conservation des dossiers et préparation des demandes d’accès au dossier médical, en lien avec la direction.",
+          "telephone": "04 65 71 20 30"
+        },
+        {
+          "id": "anesthesie",
+          "nom": "Anesthésie",
+          "description": "Consultations pré-anesthésiques.",
+          "telephone": "04 65 71 20 40"
+        },
+        {
+          "id": "imagerie-ch",
+          "nom": "Imagerie du CH",
+          "description": "Radiographies de contrôle pour les patients du service.",
+          "telephone": "04 65 71 20 50"
+        },
+        {
+          "id": "usagers",
+          "nom": "Relations avec les usagers",
+          "description": "Réclamations, Commission des usagers, demandes d’accès au dossier médical.",
+          "telephone": "04 65 71 20 60"
+        }
+      ],
+      "salles": [
+        {
+          "id": "box-1",
+          "libelle": "Box de consultation 1",
+          "type": "consultation"
+        },
+        {
+          "id": "box-2",
+          "libelle": "Box de consultation 2",
+          "type": "consultation"
+        },
+        {
+          "id": "salle-platre",
+          "libelle": "Salle de plâtre",
+          "type": "soins"
+        },
+        {
+          "id": "box-anesth",
+          "libelle": "Box de consultation d’anesthésie",
+          "type": "consultation"
+        },
+        {
+          "id": "bloc-3",
+          "libelle": "Bloc opératoire, salle 3",
+          "type": "bloc"
+        },
+        {
+          "id": "bloc-4",
+          "libelle": "Bloc opératoire, salle 4",
+          "type": "bloc"
+        },
+        {
+          "id": "radio-ch",
+          "libelle": "Salle de radiologie du CH",
+          "type": "examen"
+        },
+        {
+          "id": "salle-staff",
+          "libelle": "Salle de staff",
+          "type": "reunion",
+          "equipements": [
+            "visioconférence",
+            "écran partagé"
+          ]
+        },
+        {
+          "id": "archives",
+          "libelle": "Local des archives",
+          "type": "archives"
+        }
+      ],
+      "typesRdv": [
+        {
+          "id": "ortho-premiere",
+          "libelle": "Première consultation d’orthopédie",
+          "dureeMin": 30,
+          "couleur": "#2563eb",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter le courrier du médecin adresseur, les imageries (clichés et comptes rendus), la carte Vitale, la carte de complémentaire santé et une pièce d’identité."
+          ]
+        },
+        {
+          "id": "ortho-consultation",
+          "libelle": "Consultation d’orthopédie (suivi)",
+          "dureeMin": 20,
+          "couleur": "#1d4ed8",
+          "lieu": "cabinet"
+        },
+        {
+          "id": "ortho-post-op",
+          "libelle": "Consultation de contrôle post-opératoire",
+          "dureeMin": 15,
+          "couleur": "#0ea5e9",
+          "lieu": "cabinet",
+          "consignes": [
+            "Faire la radiographie de contrôle prescrite avant la consultation, le même jour."
+          ]
+        },
+        {
+          "id": "platre",
+          "libelle": "Pose ou retrait de plâtre",
+          "dureeMin": 20,
+          "couleur": "#14b8a6",
+          "lieu": "salle-examen"
+        },
+        {
+          "id": "radio-controle",
+          "libelle": "Radiographie de contrôle",
+          "dureeMin": 15,
+          "couleur": "#0f766e",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Se présenter 15 minutes avant au secrétariat d’imagerie avec la prescription."
+          ]
+        },
+        {
+          "id": "anesthesie",
+          "libelle": "Consultation pré-anesthésique",
+          "dureeMin": 30,
+          "couleur": "#7c3aed",
+          "lieu": "cabinet",
+          "consignes": [
+            "Apporter le questionnaire d’anesthésie rempli, les ordonnances en cours et les résultats d’examens demandés."
+          ]
+        },
+        {
+          "id": "bloc-ambulatoire",
+          "libelle": "Intervention en chirurgie ambulatoire",
+          "dureeMin": 60,
+          "couleur": "#dc2626",
+          "lieu": "bloc",
+          "consignes": [
+            "Consignes de préparation remises par le chirurgien et l’anesthésiste ; prévoir un accompagnant pour le retour à domicile."
+          ]
+        },
+        {
+          "id": "bloc-intervention",
+          "libelle": "Intervention avec hospitalisation complète",
+          "dureeMin": 120,
+          "couleur": "#b91c1c",
+          "lieu": "bloc"
+        },
+        {
+          "id": "rcp",
+          "libelle": "Réunion de concertation pluridisciplinaire",
+          "dureeMin": 90,
+          "couleur": "#64748b",
+          "lieu": "salle-reunion"
+        }
+      ],
+      "praticiens": [
+        {
+          "id": "dupuis",
+          "civilite": "Dr",
+          "prenom": "Marc",
+          "nom": "Dupuis",
+          "profession": "Chirurgien",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "box-1"
+            },
+            {
+              "jour": 1,
+              "debut": "14:00",
+              "fin": "17:00",
+              "salle": "box-1"
+            },
+            {
+              "jour": 3,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "box-1"
+            },
+            {
+              "jour": 3,
+              "debut": "14:00",
+              "fin": "17:00",
+              "salle": "box-1"
+            },
+            {
+              "jour": 2,
+              "debut": "08:00",
+              "fin": "16:00",
+              "salle": "bloc-3"
+            },
+            {
+              "jour": 4,
+              "debut": "08:00",
+              "fin": "16:00",
+              "salle": "bloc-3"
+            }
+          ],
+          "typesRdv": [
+            "ortho-premiere",
+            "ortho-consultation",
+            "ortho-post-op",
+            "bloc-ambulatoire",
+            "bloc-intervention"
+          ],
+          "pasAgendaMin": 10,
+          "specialite": "Chirurgie orthopédique et traumatologique",
+          "service": "ortho",
+          "notes": [
+            "Bloc opératoire le mardi et le jeudi (salle 3)."
+          ]
+        },
+        {
+          "id": "ferreira",
+          "civilite": "Dr",
+          "prenom": "Inès",
+          "nom": "Ferreira",
+          "profession": "Chirurgienne",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 2,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "box-2"
+            },
+            {
+              "jour": 2,
+              "debut": "14:00",
+              "fin": "17:00",
+              "salle": "box-2"
+            },
+            {
+              "jour": 5,
+              "debut": "09:00",
+              "fin": "12:30",
+              "salle": "box-2"
+            },
+            {
+              "jour": 5,
+              "debut": "14:00",
+              "fin": "17:00",
+              "salle": "box-2"
+            },
+            {
+              "jour": 1,
+              "debut": "08:00",
+              "fin": "16:00",
+              "salle": "bloc-4"
+            },
+            {
+              "jour": 3,
+              "debut": "08:00",
+              "fin": "16:00",
+              "salle": "bloc-4"
+            }
+          ],
+          "typesRdv": [
+            "ortho-premiere",
+            "ortho-consultation",
+            "ortho-post-op",
+            "bloc-ambulatoire",
+            "bloc-intervention"
+          ],
+          "pasAgendaMin": 10,
+          "specialite": "Chirurgie orthopédique et traumatologique",
+          "conges": [
+            {
+              "du": "2027-03-01",
+              "au": "2027-03-12",
+              "motif": "Congrès puis congés"
+            }
+          ],
+          "service": "ortho",
+          "notes": [
+            "Bloc opératoire le lundi et le mercredi (salle 4)."
+          ]
+        },
+        {
+          "id": "lemaire",
+          "civilite": "Dr",
+          "prenom": "Paul",
+          "nom": "Lemaire",
+          "profession": "Médecin",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "09:00",
+              "fin": "12:00",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 1,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 2,
+              "debut": "09:00",
+              "fin": "12:00",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 2,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 3,
+              "debut": "09:00",
+              "fin": "12:00",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 3,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 4,
+              "debut": "09:00",
+              "fin": "12:00",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 4,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 5,
+              "debut": "09:00",
+              "fin": "12:00",
+              "salle": "box-anesth"
+            },
+            {
+              "jour": 5,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "box-anesth"
+            }
+          ],
+          "typesRdv": [
+            "anesthesie"
+          ],
+          "pasAgendaMin": 15,
+          "specialite": "Anesthésie-réanimation",
+          "service": "anesthesie"
+        },
+        {
+          "id": "vidal",
+          "civilite": "Dr",
+          "prenom": "Hélène",
+          "nom": "Vidal",
+          "profession": "Médecin",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 4,
+              "debut": "14:00",
+              "fin": "15:30",
+              "salle": "salle-staff"
+            }
+          ],
+          "typesRdv": [
+            "rcp"
+          ],
+          "pasAgendaMin": 15,
+          "specialite": "Rhumatologie",
+          "notes": [
+            "Participe à la RCP hebdomadaire."
+          ]
+        },
+        {
+          "id": "nguyen",
+          "civilite": "Dr",
+          "prenom": "Thomas",
+          "nom": "Nguyen",
+          "profession": "Médecin",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 1,
+              "debut": "13:30",
+              "fin": "17:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 2,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 2,
+              "debut": "13:30",
+              "fin": "17:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 3,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 3,
+              "debut": "13:30",
+              "fin": "17:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 4,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 4,
+              "debut": "13:30",
+              "fin": "17:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 5,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "radio-ch"
+            },
+            {
+              "jour": 5,
+              "debut": "13:30",
+              "fin": "17:30",
+              "salle": "radio-ch"
+            }
+          ],
+          "typesRdv": [
+            "radio-controle"
+          ],
+          "pasAgendaMin": 5,
+          "specialite": "Radiologie",
+          "service": "imagerie-ch"
+        },
+        {
+          "id": "equipe-platre",
+          "civilite": "M.",
+          "prenom": "Équipe",
+          "nom": "Salle de plâtre",
+          "profession": "Infirmier(ère)s de la salle de plâtre",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 1,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 2,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 2,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 3,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 3,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 4,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 4,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 5,
+              "debut": "08:30",
+              "fin": "12:30",
+              "salle": "salle-platre"
+            },
+            {
+              "jour": 5,
+              "debut": "13:30",
+              "fin": "16:30",
+              "salle": "salle-platre"
+            }
+          ],
+          "typesRdv": [
+            "platre"
+          ],
+          "pasAgendaMin": 10,
+          "service": "ortho"
+        }
+      ],
+      "procedures": [
+        {
+          "id": "programmation-operatoire",
+          "titre": "Programmation opératoire (consignes internes fictives)",
+          "regles": [
+            "Ordre des rendez-vous : consultation du chirurgien → consultation pré-anesthésique (au moins 3 jours ouvrés avant l’intervention) → pré-admission → intervention → consultation post-opératoire.",
+            "La pré-admission est faite au bureau des admissions au plus tard 8 jours avant l’intervention programmée.",
+            "Un créneau de bloc n’est réservé qu’après validation du chirurgien ; toute modification est signalée au cadre de bloc et au chirurgien.",
+            "La radiographie de contrôle précède toujours la consultation post-opératoire, le même jour."
+          ]
+        },
+        {
+          "id": "admission",
+          "titre": "Dossier d’admission",
+          "regles": [
+            "Pièces : pièce d’identité, carte Vitale ou attestation de droits, carte de complémentaire santé, formulaire de désignation de la personne de confiance, coordonnées de la personne à prévenir.",
+            "L’identité est vérifiée sur pièce d’identité avant toute création ou modification dans DPI Horizon.",
+            "Chambre particulière : demande écrite du patient, information sur le tarif journalier et sa prise en charge éventuelle par la complémentaire."
+          ]
+        },
+        {
+          "id": "rcp",
+          "titre": "Organisation de la RCP",
+          "regles": [
+            "Inscription d’un dossier par le médecin référent ; le secrétariat complète la fiche RCP et rassemble les pièces (comptes rendus, imageries, résultats).",
+            "Le dossier complet est transmis au secrétariat de la RCP au plus tard le mardi à 12 h.",
+            "Après la réunion, la synthèse validée est versée dans le DPI et adressée au médecin traitant par messagerie sécurisée."
+          ]
+        },
+        {
+          "id": "acces-dossier",
+          "titre": "Demandes d’accès au dossier médical",
+          "regles": [
+            "Toute demande écrite est enregistrée à réception (date) et transmise au service des relations avec les usagers.",
+            "Le secrétariat informe le demandeur de la procédure, des délais et des pièces à fournir ; il ne communique aucune information médicale lui-même."
+          ]
+        }
+      ],
+      "rcp": {
+        "jour": 4,
+        "heure": "14:00",
+        "dureeMin": 90,
+        "salle": "salle-staff",
+        "specialites": [
+          "Chirurgie orthopédique",
+          "Rhumatologie",
+          "Radiologie",
+          "Oncologie (avis externe en visioconférence)"
+        ],
+        "delaiInscription": "Dossier complet au secrétariat de la RCP au plus tard le mardi 12 h"
+      }
+    },
+    {
+      "id": "imagerie-rhone-horizon",
+      "nom": "Imagerie Rhône Horizon",
+      "type": "centre-imagerie",
+      "description": "Centre d’imagerie médicale fictif : radiologie conventionnelle, échographie, mammographie, scanner et IRM. Le secrétariat programme les examens, transmet les consignes de préparation et gère les comptes rendus.",
+      "adresse": {
+        "ligne": "48 quai Horizon",
+        "codePostal": "69007",
+        "ville": "Lyon"
+      },
+      "telephone": "04 65 71 30 00",
+      "email": "rdv@imagerie-rhone-horizon.example",
+      "horairesAccueil": [
+        {
+          "jour": 1,
+          "debut": "07:45",
+          "fin": "19:00"
+        },
+        {
+          "jour": 2,
+          "debut": "07:45",
+          "fin": "19:00"
+        },
+        {
+          "jour": 3,
+          "debut": "07:45",
+          "fin": "19:00"
+        },
+        {
+          "jour": 4,
+          "debut": "07:45",
+          "fin": "19:00"
+        },
+        {
+          "jour": 5,
+          "debut": "07:45",
+          "fin": "19:00"
+        },
+        {
+          "jour": 6,
+          "debut": "08:00",
+          "fin": "12:00"
+        }
+      ],
+      "logiciels": {
+        "agenda": "AgendaSanté",
+        "dpi": "DPI Horizon",
+        "facturation": "FactuVital",
+        "messagerie": "MessSanté Pro"
+      },
+      "salles": [
+        {
+          "id": "radio-1",
+          "libelle": "Salle de radiologie 1",
+          "type": "examen"
+        },
+        {
+          "id": "radio-2",
+          "libelle": "Salle de radiologie 2",
+          "type": "examen"
+        },
+        {
+          "id": "mammo",
+          "libelle": "Salle de mammographie",
+          "type": "examen"
+        },
+        {
+          "id": "echo-1",
+          "libelle": "Salle d’échographie 1",
+          "type": "examen"
+        },
+        {
+          "id": "echo-2",
+          "libelle": "Salle d’échographie 2",
+          "type": "examen"
+        },
+        {
+          "id": "scanner",
+          "libelle": "Scanner",
+          "type": "examen"
+        },
+        {
+          "id": "irm",
+          "libelle": "IRM",
+          "type": "examen"
+        }
+      ],
+      "typesRdv": [
+        {
+          "id": "radio-standard",
+          "libelle": "Radiographie standard",
+          "dureeMin": 10,
+          "couleur": "#475569",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Sans rendez-vous possible aux heures d’ouverture ; apporter l’ordonnance et les clichés antérieurs."
+          ]
+        },
+        {
+          "id": "echo-abdominale",
+          "libelle": "Échographie abdominale",
+          "dureeMin": 20,
+          "couleur": "#0284c7",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Consigne interne : venir à jeun depuis 6 heures (ni manger, ni boire, ni fumer), sauf avis contraire du médecin."
+          ]
+        },
+        {
+          "id": "echo-pelvienne",
+          "libelle": "Échographie pelvienne",
+          "dureeMin": 20,
+          "couleur": "#0369a1",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Consigne interne : vessie pleine (boire environ 1 litre d’eau 1 heure avant l’examen, ne pas uriner)."
+          ]
+        },
+        {
+          "id": "echo-autre",
+          "libelle": "Échographie (autres indications)",
+          "dureeMin": 20,
+          "couleur": "#0ea5e9",
+          "lieu": "salle-examen"
+        },
+        {
+          "id": "mammographie",
+          "libelle": "Mammographie",
+          "dureeMin": 20,
+          "couleur": "#db2777",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Apporter les clichés et comptes rendus précédents ; ne pas appliquer de déodorant, de crème ou de talc le jour de l’examen."
+          ]
+        },
+        {
+          "id": "scanner",
+          "libelle": "Scanner sans injection",
+          "dureeMin": 15,
+          "couleur": "#7c3aed",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Apporter l’ordonnance et les examens antérieurs."
+          ]
+        },
+        {
+          "id": "scanner-injection",
+          "libelle": "Scanner avec injection de produit de contraste",
+          "dureeMin": 20,
+          "couleur": "#6d28d9",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Apporter l’ordonnance, les examens antérieurs et les résultats demandés par le médecin prescripteur.",
+            "Signaler au secrétariat, dès la prise de rendez-vous, toute allergie connue et tout traitement en cours : le radiologue décidera de la conduite à tenir."
+          ]
+        },
+        {
+          "id": "irm",
+          "libelle": "IRM",
+          "dureeMin": 30,
+          "couleur": "#9333ea",
+          "lieu": "salle-examen",
+          "consignes": [
+            "Remplir le questionnaire de sécurité IRM (stimulateur cardiaque, implants, éclats métalliques…) avant le rendez-vous.",
+            "Retirer bijoux, piercings et objets métalliques ; prévoir 15 minutes d’avance."
+          ]
+        }
+      ],
+      "praticiens": [
+        {
+          "id": "marchand",
+          "civilite": "Dr",
+          "prenom": "Olivier",
+          "nom": "Marchand",
+          "profession": "Médecin",
+          "secteur": 1,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 1,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 2,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 2,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 3,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 3,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 4,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 4,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 5,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-1"
+            },
+            {
+              "jour": 5,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-1"
+            }
+          ],
+          "typesRdv": [
+            "echo-abdominale",
+            "echo-pelvienne",
+            "echo-autre",
+            "mammographie",
+            "scanner",
+            "scanner-injection",
+            "irm"
+          ],
+          "pasAgendaMin": 5,
+          "specialite": "Radiologie"
+        },
+        {
+          "id": "cohen",
+          "civilite": "Dr",
+          "prenom": "Sarah",
+          "nom": "Cohen",
+          "profession": "Médecin",
+          "secteur": 1,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 1,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 2,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 2,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 4,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 4,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 5,
+              "debut": "08:00",
+              "fin": "12:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 5,
+              "debut": "13:30",
+              "fin": "18:30",
+              "salle": "echo-2"
+            },
+            {
+              "jour": 6,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "echo-2"
+            }
+          ],
+          "typesRdv": [
+            "echo-abdominale",
+            "echo-pelvienne",
+            "echo-autre",
+            "mammographie",
+            "irm"
+          ],
+          "pasAgendaMin": 5,
+          "specialite": "Radiologie",
+          "conges": [
+            {
+              "du": "2027-01-25",
+              "au": "2027-01-29",
+              "motif": "Formation"
+            }
+          ]
+        },
+        {
+          "id": "manip-radio",
+          "civilite": "M.",
+          "prenom": "Équipe",
+          "nom": "Manipulateurs radio",
+          "profession": "Manipulateurs en électroradiologie médicale",
+          "secteur": null,
+          "optam": false,
+          "plages": [
+            {
+              "jour": 1,
+              "debut": "07:45",
+              "fin": "19:00",
+              "salle": "radio-1"
+            },
+            {
+              "jour": 2,
+              "debut": "07:45",
+              "fin": "19:00",
+              "salle": "radio-1"
+            },
+            {
+              "jour": 3,
+              "debut": "07:45",
+              "fin": "19:00",
+              "salle": "radio-1"
+            },
+            {
+              "jour": 4,
+              "debut": "07:45",
+              "fin": "19:00",
+              "salle": "radio-1"
+            },
+            {
+              "jour": 5,
+              "debut": "07:45",
+              "fin": "19:00",
+              "salle": "radio-1"
+            },
+            {
+              "jour": 6,
+              "debut": "08:00",
+              "fin": "12:00",
+              "salle": "radio-1"
+            }
+          ],
+          "typesRdv": [
+            "radio-standard"
+          ],
+          "pasAgendaMin": 5
+        }
+      ],
+      "procedures": [
+        {
+          "id": "programmation-imagerie",
+          "titre": "Programmation des examens (consignes internes fictives)",
+          "regles": [
+            "Toujours demander l’ordonnance : type d’examen, région, prescripteur, caractère urgent.",
+            "Transmettre au patient les consignes de préparation du type d’examen (SMS de confirmation + rappel la veille).",
+            "Scanner avec injection et IRM : vérifier que le questionnaire a été rempli ; toute réponse « oui » est signalée au radiologue avant l’examen.",
+            "Si plusieurs examens sont prescrits le même jour, programmer d’abord ceux qui demandent d’être à jeun.",
+            "Les comptes rendus sont mis à disposition du prescripteur par messagerie sécurisée et versés dans Mon espace santé selon la procédure du centre."
+          ]
+        }
+      ]
+    }
+  ]
+}

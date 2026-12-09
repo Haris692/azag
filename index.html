@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="description"
+      content="SAMA Trainer : révisions et mises en situation pour le titre professionnel Secrétaire assistant médico-administratif (REAC TP-00057)."
+    />
+    <meta name="theme-color" content="#0f766e" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>SAMA Trainer</title>
+    <script>
+      // Applique le thème avant le premier rendu (évite le flash blanc en mode sombre).
+      ;(function () {
+        try {
+          var t = localStorage.getItem('sama.theme') || 'systeme'
+          var sombre =
+            t === 'sombre' ||
+            (t === 'systeme' && matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.classList.toggle('dark', sombre)
+        } catch (e) {}
+      })()
+    </script>
+  </head>
+  <body>
+    <noscript>SAMA Trainer a besoin de JavaScript pour fonctionner.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

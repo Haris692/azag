@@ -1,0 +1,95 @@
+@import 'tailwindcss';
+
+/* Mode sombre piloté par la classe .dark sur <html> (thème clair / sombre / système). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-sans:
+    'Inter', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  /* Couleur de marque : sarcelle (contraste AA sur blanc pour le texte en 700). */
+  --color-marque-50: #f0fdfa;
+  --color-marque-100: #ccfbf1;
+  --color-marque-200: #99f6e4;
+  --color-marque-300: #5eead4;
+  --color-marque-400: #2dd4bf;
+  --color-marque-500: #14b8a6;
+  --color-marque-600: #0d9488;
+  --color-marque-700: #0f766e;
+  --color-marque-800: #115e59;
+  --color-marque-900: #134e4a;
+  --color-marque-950: #042f2e;
+
+  /* Statuts des critères de performance */
+  --color-atteint: #15803d;
+  --color-partiel: #b45309;
+  --color-non-atteint: #b91c1c;
+}
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --surface: #f8fafc;
+    --surface-carte: #ffffff;
+    --surface-relief: #f1f5f9;
+    --texte: #0f172a;
+    --texte-doux: #475569;
+    --bordure: #e2e8f0;
+    --focus: #0f766e;
+  }
+  :root.dark {
+    color-scheme: dark;
+    --surface: #0b1220;
+    --surface-carte: #111a2c;
+    --surface-relief: #182338;
+    --texte: #e2e8f0;
+    --texte-doux: #94a3b8;
+    --bordure: #24314a;
+    --focus: #5eead4;
+  }
+  html {
+    background: var(--surface);
+    color: var(--texte);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    min-height: 100dvh;
+    font-family: var(--font-sans);
+  }
+  :focus-visible {
+    outline: 3px solid var(--focus);
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+@utility surface {
+  background-color: var(--surface);
+}
+@utility carte {
+  background-color: var(--surface-carte);
+  border: 1px solid var(--bordure);
+  border-radius: 0.875rem;
+}
+@utility relief {
+  background-color: var(--surface-relief);
+}
+@utility texte-doux {
+  color: var(--texte-doux);
+}
+@utility bordure {
+  border-color: var(--bordure);
+}

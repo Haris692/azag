@@ -1,0 +1,471 @@
+{
+  "meta": {
+    "description": "Montants, taux, délais et seuils réglementaires utilisés par SAMA Trainer. Chaque valeur cite sa source officielle et sa date de vérification ; « aVerifier: true » affiche un badge « à vérifier » dans l’app et la place dans CONTENU_A_VERIFIER.md.",
+    "miseAJour": "2026-12-09"
+  },
+  "valeurs": [
+    {
+      "id": "tarifs.consultation-generaliste-secteur1",
+      "categorie": "tarifs",
+      "libelle": "Consultation de médecin généraliste en secteur 1 (tarif conventionnel, base de remboursement)",
+      "valeur": 30,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "note": "Tarif « G » applicable depuis le 22/12/2024 (exemple de calcul de la fiche F165)."
+    },
+    {
+      "id": "tarifs.consultation-specialiste-secteur1",
+      "categorie": "tarifs",
+      "libelle": "Consultation de médecin spécialiste en secteur 1, hors spécialités à tarif particulier (avec médecin traitant déclaré)",
+      "valeur": 26.5,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069, vérifié le 22/12/2024)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Fiche vérifiée le 22/12/2024 : à confirmer sur ameli.fr (accès automatique bloqué)."
+    },
+    {
+      "id": "tarifs.consultation-complexe",
+      "categorie": "tarifs",
+      "libelle": "Consultation complexe (secteur 1)",
+      "valeur": 47.5,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069, vérifié le 22/12/2024)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Fiche vérifiée le 22/12/2024 : à confirmer."
+    },
+    {
+      "id": "tarifs.consultation-tres-complexe",
+      "categorie": "tarifs",
+      "libelle": "Consultation très complexe (secteur 1)",
+      "valeur": 60,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069, vérifié le 22/12/2024)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Fiche vérifiée le 22/12/2024 : à confirmer."
+    },
+    {
+      "id": "tarifs.base-remboursement-secteur2-non-optam",
+      "categorie": "tarifs",
+      "libelle": "Base de remboursement d’une consultation de généraliste ou spécialiste en secteur 2 non adhérent à l’OPTAM",
+      "valeur": 23,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069, vérifié le 22/12/2024)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Fiche vérifiée le 22/12/2024 : à confirmer."
+    },
+    {
+      "id": "remboursement.taux-amo-consultation",
+      "categorie": "remboursement",
+      "libelle": "Taux de prise en charge par l’Assurance maladie d’une consultation dans le parcours de soins coordonnés",
+      "valeur": 70,
+      "unite": "pourcentage",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "remboursement.taux-amo-hors-parcours",
+      "categorie": "remboursement",
+      "libelle": "Taux de prise en charge d’une consultation de généraliste hors parcours de soins coordonnés",
+      "valeur": 30,
+      "unite": "pourcentage",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "note": "Le ticket modérateur majoré n’est pas remboursé par une complémentaire dans le cadre d’un contrat responsable."
+    },
+    {
+      "id": "remboursement.taux-amo-ald",
+      "categorie": "remboursement",
+      "libelle": "Prise en charge des soins en rapport avec une affection de longue durée (ALD), dans la limite des tarifs conventionnels",
+      "valeur": 100,
+      "unite": "pourcentage",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "remboursement.taux-amo-hospitalisation",
+      "categorie": "remboursement",
+      "libelle": "Prise en charge des frais d’hospitalisation (hôpital public ou clinique conventionnée), sauf cas particuliers",
+      "valeur": 80,
+      "unite": "pourcentage",
+      "source": {
+        "libelle": "Service-Public.fr — Déroulement d’une hospitalisation et prise en charge (F200, vérifié le 01/03/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "remboursement.taux-amo-auxiliaires-medicaux",
+      "categorie": "remboursement",
+      "libelle": "Taux de prise en charge des actes d’auxiliaires médicaux (infirmier, kinésithérapeute…)",
+      "valeur": 60,
+      "unite": "pourcentage",
+      "source": {
+        "libelle": "ameli.fr — Taux de remboursement",
+        "url": "https://www.ameli.fr/assure/remboursements"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Non vérifié : ameli.fr bloque la lecture automatique."
+    },
+    {
+      "id": "remboursement.taux-amo-alsace-moselle-consultation",
+      "categorie": "remboursement",
+      "libelle": "Taux de prise en charge d’une consultation pour un assuré du régime local d’Alsace-Moselle",
+      "valeur": 90,
+      "unite": "pourcentage",
+      "source": {
+        "libelle": "ameli.fr — Taux de remboursement",
+        "url": "https://www.ameli.fr/assure/remboursements"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Non vérifié sur une source officielle."
+    },
+    {
+      "id": "reste-a-charge.participation-forfaitaire.montant",
+      "categorie": "reste-a-charge",
+      "libelle": "Participation forfaitaire par consultation, acte médical, acte de radiologie ou de biologie",
+      "valeur": 2,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "note": "Non applicable : mineurs, femmes enceintes (du 1er jour du 6e mois au 12e jour après l’accouchement), bénéficiaires de la C2S et de l’AME. Non due pendant une hospitalisation complète."
+    },
+    {
+      "id": "reste-a-charge.participation-forfaitaire.plafond-journalier",
+      "categorie": "reste-a-charge",
+      "libelle": "Plafond journalier de la participation forfaitaire pour un même professionnel (4 participations)",
+      "valeur": 8,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.participation-forfaitaire.plafond-annuel",
+      "categorie": "reste-a-charge",
+      "libelle": "Plafond annuel de la participation forfaitaire (35 participations)",
+      "valeur": 70,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Plafonds annuels des franchises et participations forfaitaires au 1er octobre 2026 (A17166) ; décret n° 2026-858 du 11/09/2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17166"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "applicableDepuis": "2026-10-01",
+      "historique": [
+        {
+          "valeur": 50,
+          "jusquAu": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "id": "reste-a-charge.franchise.boite-medicament",
+      "categorie": "reste-a-charge",
+      "libelle": "Franchise médicale par boîte de médicaments (ou autre unité de conditionnement)",
+      "valeur": 1,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.franchise.acte-paramedical",
+      "categorie": "reste-a-charge",
+      "libelle": "Franchise médicale par acte paramédical",
+      "valeur": 1,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.franchise.acte-paramedical-plafond-journalier",
+      "categorie": "reste-a-charge",
+      "libelle": "Plafond journalier de la franchise sur les actes paramédicaux",
+      "valeur": 4,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.franchise.transport",
+      "categorie": "reste-a-charge",
+      "libelle": "Franchise médicale par transport sanitaire",
+      "valeur": 4,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.franchise.transport-plafond-journalier",
+      "categorie": "reste-a-charge",
+      "libelle": "Plafond journalier de la franchise sur les transports sanitaires",
+      "valeur": 8,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.franchise.plafond-annuel",
+      "categorie": "reste-a-charge",
+      "libelle": "Plafond annuel des franchises médicales par personne",
+      "valeur": 70,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Plafonds annuels des franchises et participations forfaitaires au 1er octobre 2026 (A17166) ; décret n° 2026-858 du 11/09/2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17166"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "applicableDepuis": "2026-10-01",
+      "note": "Non applicable : mineurs, femmes enceintes (à partir du 6e mois), bénéficiaires de la C2S et de l’AME, mineures pour la contraception, victimes de terrorisme.",
+      "historique": [
+        {
+          "valeur": 50,
+          "jusquAu": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "id": "reste-a-charge.forfait-actes-lourds.montant",
+      "categorie": "reste-a-charge",
+      "libelle": "Forfait remplaçant le ticket modérateur pour un acte lourd",
+      "valeur": 32,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.forfait-actes-lourds.seuil",
+      "categorie": "reste-a-charge",
+      "libelle": "Tarif à partir duquel un acte est un « acte lourd »",
+      "valeur": 120,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "reste-a-charge.forfait-patient-urgences",
+      "categorie": "reste-a-charge",
+      "libelle": "Forfait patient urgences (passage aux urgences non suivi d’hospitalisation)",
+      "valeur": 23,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Hausse du forfait hospitalier et du forfait patient urgences au 1er mars 2026 (A18830) ; arrêté du 27/02/2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18830"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "applicableDepuis": "2026-03-01",
+      "historique": [
+        {
+          "valeur": 19.61,
+          "jusquAu": "2026-02-28"
+        }
+      ]
+    },
+    {
+      "id": "reste-a-charge.forfait-patient-urgences-minore",
+      "categorie": "reste-a-charge",
+      "libelle": "Forfait patient urgences minoré (ALD, AT-MP avec incapacité inférieure aux 2/3…)",
+      "valeur": 9.96,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165, vérifié le 01/10/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "hospitalisation.forfait-journalier",
+      "categorie": "hospitalisation",
+      "libelle": "Forfait journalier hospitalier en hôpital ou en clinique (dû chaque jour, y compris le jour de sortie)",
+      "valeur": 23,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Hausse du forfait hospitalier et du forfait patient urgences au 1er mars 2026 (A18830) ; arrêté du 27/02/2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18830"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "applicableDepuis": "2026-03-01",
+      "note": "Non remboursé par l’Assurance maladie ; exonérations : C2S, AME, 4 derniers mois de grossesse et 12 jours après l’accouchement, nouveau-né dans les 30 jours, accident du travail ou maladie professionnelle, HAD…",
+      "historique": [
+        {
+          "valeur": 20,
+          "jusquAu": "2026-02-28"
+        }
+      ]
+    },
+    {
+      "id": "hospitalisation.forfait-journalier-psychiatrie",
+      "categorie": "hospitalisation",
+      "libelle": "Forfait journalier en service psychiatrique",
+      "valeur": 17,
+      "unite": "EUR",
+      "source": {
+        "libelle": "Service-Public.fr — Hausse du forfait hospitalier et du forfait patient urgences au 1er mars 2026 (A18830) ; arrêté du 27/02/2026",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18830"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false,
+      "applicableDepuis": "2026-03-01",
+      "historique": [
+        {
+          "valeur": 15,
+          "jusquAu": "2026-02-28"
+        }
+      ]
+    },
+    {
+      "id": "hospitalisation.prise-en-charge-integrale-jour",
+      "categorie": "hospitalisation",
+      "libelle": "Jour d’hospitalisation consécutive à partir duquel la prise en charge passe à 100 %",
+      "valeur": 31,
+      "unite": "nombre",
+      "source": {
+        "libelle": "Service-Public.fr — Déroulement d’une hospitalisation et prise en charge (F200, vérifié le 01/03/2026)",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "acces-dossier.delai-max",
+      "categorie": "acces-dossier",
+      "libelle": "Délai maximal de communication du dossier médical (informations de moins de 5 ans)",
+      "valeur": 8,
+      "unite": "jours",
+      "source": {
+        "libelle": "Service-Public.fr — Dossier médical (F12210, vérifié le 30/10/2026) ; Code de la santé publique, art. L1111-7",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "acces-dossier.delai-reflexion",
+      "categorie": "acces-dossier",
+      "libelle": "Délai de réflexion minimal avant communication du dossier médical",
+      "valeur": 48,
+      "unite": "heures",
+      "source": {
+        "libelle": "Service-Public.fr — Dossier médical (F12210, vérifié le 30/10/2026) ; Code de la santé publique, art. L1111-7",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "acces-dossier.delai-max-ancien",
+      "categorie": "acces-dossier",
+      "libelle": "Délai maximal lorsque les informations datent de plus de 5 ans (ou saisine de la commission départementale des soins psychiatriques)",
+      "valeur": 2,
+      "unite": "mois",
+      "source": {
+        "libelle": "Service-Public.fr — Dossier médical (F12210, vérifié le 30/10/2026) ; Code de la santé publique, art. L1111-7",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "acces-dossier.seuil-anciennete",
+      "categorie": "acces-dossier",
+      "libelle": "Ancienneté des informations au-delà de laquelle le délai passe à 2 mois",
+      "valeur": 5,
+      "unite": "ans",
+      "source": {
+        "libelle": "Service-Public.fr — Dossier médical (F12210, vérifié le 30/10/2026) ; Code de la santé publique, art. L1111-7",
+        "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": false
+    },
+    {
+      "id": "conservation.dossier-medical-etablissement",
+      "categorie": "conservation",
+      "libelle": "Durée de conservation du dossier médical en établissement de santé, à compter du dernier séjour ou de la dernière consultation externe",
+      "valeur": 20,
+      "unite": "ans",
+      "source": {
+        "libelle": "Code de la santé publique, art. R1112-7 (conservation du dossier médical en établissement de santé)",
+        "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665"
+      },
+      "verifieLe": "2026-12-09",
+      "aVerifier": true,
+      "note": "Légifrance bloque la lecture automatique. Règles particulières (mineurs, décès) à préciser avec la formatrice."
+    }
+  ]
+}

@@ -1,0 +1,2359 @@
+{
+  "meta": {
+    "titre": "Secrétaire assistant médico-administratif",
+    "sigle": "SAMA",
+    "codeTitre": "TP-00057",
+    "millesime": "09",
+    "niveau": 4,
+    "rncp": "RNCP40800",
+    "rome": "M1609",
+    "nsf": "324 - Secrétariat, bureautique",
+    "arrete": "2025-06-02",
+    "parutionJO": "2025-06-06",
+    "dateEffet": "2025-09-01",
+    "reac": {
+      "version": "09",
+      "dateValidation": "2025-06-10",
+      "sha256": "d18b43f18a322a21367afb6f63238878c5abf2487a230b23f6bdcccea9c83388"
+    },
+    "re": {
+      "version": "09",
+      "dateValidation": "2025-06-06"
+    },
+    "sources": [
+      {
+        "libelle": "Ministère du Travail — titres professionnels",
+        "url": "https://travail-emploi.gouv.fr/"
+      },
+      {
+        "libelle": "Fiche RNCP 40800 (France Compétences)",
+        "url": "https://www.francecompetences.fr/recherche/rncp/40800/"
+      },
+      {
+        "libelle": "Copie du REAC v09",
+        "url": "https://www.archi-med.fr/wp-content/uploads/2025/07/REAC_SAMA_V09_10062025-1.pdf"
+      },
+      {
+        "libelle": "Copie du REAC et du RE v09",
+        "url": "https://www.afbb-paris.com/formations/secretaire-medicale/referentiel.pdf"
+      }
+    ],
+    "extraitLe": "2026-12-09",
+    "remarques": [
+      "CP5.SAV : doublon retiré dans le REAC (« Connaissance des lois relatives au secret professionnel et au secret médical »)."
+    ]
+  },
+  "emploi": {
+    "definition": "Le Secrétaire assistant médico-administratif est le premier interlocuteur du patient et travaille en étroite collaboration avec les professionnels de santé d’une structure médicale. Conformément aux procédures de la structure médicale, il assure l’accueil, la prise en charge administrative et financière du patient, la planification des activités des professionnels de santé ou d’un service, la transcription d’écrits médicaux ou encore le suivi médico-administratif du dossier patient. Il prend en compte d’éventuelles situations de handicap dans son exercice professionnel quotidien. Le Secrétaire assistant médico-administratif exerce ses activités professionnelles dans le respect du secret professionnel, du secret médical, des règles de confidentialité et d’identitovigilance. Il intervient dans un cadre éthique et dans le respect des droits des patients. Il applique les procédures en vigueur dans la structure médicale et suit les consignes transmises par les professionnels de santé ou la hiérarchie. Il joue un rôle central dans la transmission des informations. En interne, il communique avec les professionnels de santé, différents services tels que le bureau des entrées, les secrétariats des autres spécialités… En externe, il peut être amené à communiquer avec des secrétariats médicaux, les organismes d’assurance maladie, les organismes de complémentaire santé… Il adapte sa communication écrite et orale à ses différents destinataires en utilisant un vocabulaire adapté. Il assure l’accueil physique et téléphonique du patient, le cas échéant de son entourage, dans le respect des procédures internes de la structure médicale. Dans le cadre de cette mission, il peut être amené à gérer des situations difficiles d’accueil, dans la limite de ses responsabilités. Il collecte les documents nécessaires à la prise en charge administrative et financière du patient, s’assure de leur validité et les enregistre dans un logiciel métier (type ERP - Enterprise resource planning). Il assure le suivi et l’actualisation du dossier patient lors du suivi médico-administratif et assiste les professionnels de santé dans la coordination du parcours du patient. Sous la supervision du professionnel de santé, il transcrit et met en page les écrits médicaux et vérifie l'orthographe de la terminologie. Il participe au traitement des demandes d’accès au dossier médical en préparant les informations communicables. Le Secrétaire assistant médico-administratif utilise quotidiennement des logiciels bureautiques, des outils numériques et collaboratifs ainsi que des logiciels métier. Il assure une veille sur les évolutions technologiques. Dans son exercice professionnel, il adopte les principes éco-responsables de sobriété énergétique et numérique (exemples : penser à éteindre ou mettre en veille son ordinateur…). En fonction du contexte d’exercice, il peut être amené à utiliser l’anglais pour accueillir, gérer des rendez-vous et réaliser la prise en charge de patients non-francophones. Les activités professionnelles du Secrétaire assistant médico-administratif requiert notamment une agilité numérique, une aptitude à la communication, des capacités d’écoute, d’adaptation, d’organisation, de rigueur et de discrétion. Ses activités professionnelles impliquent une station assise prolongée et un travail régulier face à un écran d’ordinateur, dans un rythme soutenu et des délais à respecter. Le Secrétaire assistant médico-administratif travaille seul, en équipe pluridisciplinaire ou en interservices et sous la responsabilité d’un professionnel de santé ou d’un responsable hiérarchique. Il peut travailler en horaire de journée, parfois en horaire décalé ou selon un système de rotation dans plusieurs services.",
+    "secteurs": [
+      "Les établissements de santé publics et privés : hôpitaux, centres hospitaliers spécialisés, cliniques…",
+      "Les structures de ville : cabinets médicaux, maisons de santé, centres de santé, centres d’imagerie médicale, laboratoires d’analyses médicales…"
+    ],
+    "typesEmplois": [
+      "Secrétaire médical",
+      "Secrétaire assistant médical",
+      "Secrétaire administratif et médical",
+      "Assistant médico administratif"
+    ]
+  },
+  "activites": [
+    {
+      "id": "AT1",
+      "ccp": "CCP1",
+      "numero": 1,
+      "intitule": "Assurer l’accueil du patient et les activités administratives courantes d’une structure médicale",
+      "description": "Cette activité représente la prise en charge du patient de l'accueil jusqu'à la gestion administrative et financière, en passant par une organisation efficace des soins et une transmission fiable des informations, afin d'assurer un parcours de soins fluide et coordonné. Le Secrétaire assistant médico-administratif assure l’accueil physique et téléphonique d’un patient, le cas échéant de son entourage, en appliquant les procédures en vigueur dans la structure médicale. Lors de l’accueil, il respecte le secret professionnel, le secret médical, les droits des patients, les règles de confidentialité et d’identitovigilance. Il analyse la demande, renseigne et oriente le patient, le cas échéant son entourage, vers le professionnel de santé ou le service concerné. Le Secrétaire assistant médico-administratif peut rencontrer des situations difficiles d’accueil (personnes angoissées, impatientes, mécontentes…) qu’il gère dans la limite de ses responsabilités. Il veille à adapter sa posture aux différentes situations d’accueil. Le Secrétaire assistant médico-administratif adapte son niveau de vocabulaire et de langage. Il prend en compte les situations de handicap et s’assure de l’accessibilité de sa communication. Selon le contexte d’exercice, il peut être amené à utiliser l’anglais pour accueillir, orienter ou apporter des réponses simples à des interlocuteurs non-francophones. Dans sa communication écrite et orale, en interne et en externe, il respecte le secret professionnel, le secret médical, les règles de confidentialité et les droits des patients. Selon les consignes transmises et les procédures internes, le Secrétaire assistant médico-administratif gère des plannings de la structure médicale et les agendas des professionnels de santé. Il planifie les activités en optimisant la gestion des lieux et des rendez-vous, prend en compte la chronologie des actes médicaux et la disponibilité des professionnels. Le Secrétaire assistant médico-administratif collecte les documents et les pièces nécessaires à la constitution du dossier pour la prise en charge administrative et financière du patient. Il vérifie les documents et la validité des pièces. Il enregistre les informations sur un logiciel métier (type ERP - Enterprise resource planning) en tenant compte des obligations en matière de protection des données personnelles. A partir d’un système de facturation et d’un lecteur SESAM Vitale ou d’un lecteur « appli carte Vitale », il se connecte aux organismes d’assurance maladie pour établir les feuilles de soins électroniques. Le Secrétaire assistant médico-administratif transmet par écrit différentes informations administratives et médicales. Il veille au respect des règles orthographiques, grammaticales, à la syntaxe et applique les chartes graphiques de la structure médicale. Il communique en interne et en externe dans le respect du secret professionnel, du secret médical, des règles de confidentialité et des droits des patients. Dans le respect des règles et des procédures internes de la structure médicale, le Secrétaire assistant médico-administratif utilise différents logiciels pour assurer la gestion des plannings, du dossier patient ou encore pour la prise en charge financière. Il s’adapte constamment aux évolutions des logiciels métiers des outils numériques et collaboratifs. Dans sa pratique professionnelle quotidienne, le Secrétaire assistant médico-administratif veille à optimiser les ressources énergétiques et matérielles dans son environnement de travail (exemples : utilisation raisonnée des énergies, tri sélectif, ...). Le Secrétaire assistant médico-administratif travaille seul, en équipe pluridisciplinaire ou en interservices, sous la responsabilité d’un professionnel de santé ou d’un responsable hiérarchique. L’exercice de son activité professionnelle implique une station assise prolongée et un travail régulier face à un écran d’ordinateur, dans un rythme soutenu. En fonction du contexte d’exercice, il peut être amené à travailler en horaire de journée, parfois en horaire décalé ou selon un système de rotation dans plusieurs services.",
+      "competences": [
+        "CP1",
+        "CP2",
+        "CP3",
+        "CP4"
+      ],
+      "transversales": [
+        "CT1",
+        "CT2",
+        "CT3"
+      ]
+    },
+    {
+      "id": "AT2",
+      "ccp": "CCP2",
+      "numero": 2,
+      "intitule": "Assister les professionnels de santé d’une structure médicale dans le suivi et la coordination du parcours du patient",
+      "description": "Cette activité est constituée par le suivi médico-administratif du dossier patient intégrant la transcription des écrits médicaux, la coordination du parcours de soins et l'information concernant l'accès au dossier médical. Le secrétaire assistant médico-administratif assiste les professionnels de santé dans la prise en charge du patient et la coordination de son parcours de soins. Conformément aux procédures internes de la structure médicale, il assure le suivi médico-administratif du dossier patient. Il recueille les données administratives et médicales nécessaires à la constitution et l’actualisation du dossier en tenant compte du secret professionnel, du secret médical, des règles de confidentialité et d’identitovigilance. Il vérifie les documents, procède à leur enregistrement dans le dossier patient et organise le classement et l’archivage. Dans la limite de ses responsabilités, il participe au suivi et à la coordination du parcours du patient par la transmission d’informations et de documents au patient, le cas échéant à son entourage, ou à des professionnels de santé. Le Secrétaire assistant médico-administratif adapte son niveau de vocabulaire et de langage. Il prend en compte les situations de handicap et s’assure de l’accessibilité de sa communication. Selon le contexte d’exercice, il peut être amené à utiliser l’anglais pour recueillir des informations et apporter des réponses simples à des interlocuteurs non-francophones. Dans sa communication écrite et orale, en interne ou en externe, il respecte le secret professionnel, le secret médical, les règles de confidentialité et les droits des patients. Le Secrétaire assistant médico-administratif réalise la relecture et la mise en page des écrits médicaux sous la responsabilité du professionnel de santé ou de la hiérarchie. Il assure la transcription des documents médicaux à partir de fichiers audios ou traite un texte transcrit via la dictée vocale et vérifie l'orthographe de la terminologie médicale. Conformément au cadre règlementaire, le Secrétaire assistant médico-administratif contribue à apporter une réponse à une demande de communication d’accès au dossier médical. Sous la responsabilité du professionnel de santé ou de la hiérarchie et dans la limite de ses responsabilités, il prépare le dossier médical. Il collecte les informations communicables, les photocopie, les organise. Il vérifie la complétude du dossier médical et le transmet au professionnel de santé ou à la hiérarchie ou au service dédié à sa communication. Le Secrétaire assistant médico-administratif utilise les outils numériques et collaboratifs. Il peut être amené à utiliser plusieurs équipements simultanément lors de la gestion du dossier patient et de la transcription de documents médicaux. Il s’adapte constamment aux évolutions des logiciels métiers, aux outils numériques et collaboratifs. Dans sa pratique professionnelle quotidienne, le Secrétaire assistant médico-administratif veille à optimiser les ressources énergétiques et matérielles dans son environnement de travail (exemples : utilisation raisonnée des énergies, tri sélectif...). Le Secrétaire assistant médico-administratif travaille seul, en équipe pluridisciplinaire ou en interservices et sous la responsabilité d’un professionnel de santé ou d’un responsable hiérarchique. L’exercice de son activité professionnelle implique une station assise prolongée et un travail régulier face à un écran d’ordinateur, dans un rythme soutenu. En fonction du contexte d’exercice, il peut être amené à travailler en horaire de journée, parfois en horaire décalé ou selon un système de rotation dans plusieurs services.",
+      "competences": [
+        "CP5",
+        "CP6",
+        "CP7"
+      ],
+      "transversales": [
+        "CT1",
+        "CT2",
+        "CT3"
+      ]
+    }
+  ],
+  "competences": [
+    {
+      "id": "CP1",
+      "numero": 1,
+      "type": "professionnelle",
+      "activite": "AT1",
+      "intitule": "Accueillir, renseigner et orienter un patient",
+      "description": "Conformément aux procédures de la structure médicale et dans le respect des droits des patients, accueillir physiquement ou par téléphone le patient, le cas échéant son entourage, en tenant compte du secret professionnel, du secret médical, des règles de confidentialité et d’identitovigilance. Renseigner le patient, le cas échéant son entourage, et orienter vers le professionnel de santé ou le service concerné. Adapter sa posture aux différentes situations d’accueil. Ecouter avec attention, recueillir les informations, si besoin questionner le patient, le cas échéant son entourage. Reformuler, utiliser un langage clair et simple et s’assurer de la compréhension mutuelle. Prendre en compte les besoins spécifiques liés aux personnes en situation de handicap et tenir compte de l’accessibilité des locaux. Gérer une situation d’urgence ou une situation difficile à l’accueil dans la limite de ses responsabilités.",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale, sous la responsabilité du professionnel de santé ou de la hiérarchie. Elle se caractérise par la gestion simultanée de l’accueil physique et téléphonique. Selon l’équipement d’accueil, le port d’un casque téléphonique professionnel peut être requis. Dans la mise en œuvre de la compétence, l’anglais peut être utilisé pour accueillir, orienter ou apporter des réponses simples à des interlocuteurs non-francophones.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": false
+      },
+      "criteres": [
+        {
+          "id": "CP1.CR1",
+          "libelle": "Les procédures d’accueil, le secret professionnel et médical, les règles de confidentialité et d’identitovigilance sont respectées",
+          "re": {
+            "grille": true,
+            "libelle": "Les procédures d’accueil et les règles d’identitovigilance sont respectées",
+            "remarque": "Le RE ne cite pas le secret professionnel et médical ni la confidentialité dans ce critère ; ils restent exigés par le REAC et par les compétences transversales."
+          }
+        },
+        {
+          "id": "CP1.CR2",
+          "libelle": "Des techniques de reformulation et de questionnement sont mises en œuvre",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP1.CR3",
+          "libelle": "La posture et la communication sont adaptées aux situations d’accueil",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP1.CR4",
+          "libelle": "Les informations communiquées sont adaptées à la demande",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP1.SFT1",
+          "libelle": "Appliquer la procédure d’accueil en vigueur",
+          "cle": "appliquer-la-procedure-d-accueil-en-vigueur"
+        },
+        {
+          "id": "CP1.SFT2",
+          "libelle": "Utiliser les techniques d’accueil",
+          "cle": "utiliser-les-techniques-d-accueil"
+        },
+        {
+          "id": "CP1.SFT3",
+          "libelle": "Analyser la demande",
+          "cle": "analyser-la-demande"
+        },
+        {
+          "id": "CP1.SFT4",
+          "libelle": "Evaluer le degré d’urgence d’une situation",
+          "cle": "evaluer-le-degre-d-urgence-d-une-situation"
+        },
+        {
+          "id": "CP1.SFT5",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP1.SFT6",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP1.SFT7",
+          "libelle": "Utiliser les outils de communication : téléphone, messagerie vocale, messagerie instantanée",
+          "cle": "utiliser-les-outils-de-communication-telephone-messagerie-vocale-messagerie-instantanee"
+        },
+        {
+          "id": "CP1.SFT8",
+          "libelle": "Utiliser les techniques de communication appropriées à la situation (écoute active, questionnement, reformulation, …)",
+          "cle": "utiliser-les-techniques-de-communication-appropriees-a-la-situation"
+        },
+        {
+          "id": "CP1.SFT9",
+          "libelle": "Utiliser le vocabulaire de base de l’anglais d'accueil",
+          "cle": "utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil"
+        },
+        {
+          "id": "CP1.SFT10",
+          "libelle": "Demander et épeler en anglais, puis transcrire, les informations nécessaires à l’identification du patient",
+          "cle": "demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+        },
+        {
+          "id": "CP1.SFT11",
+          "libelle": "Retranscrire des noms, des adresses mail et des numéros de téléphone énoncés en anglais",
+          "cle": "retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+        },
+        {
+          "id": "CP1.SFT12",
+          "libelle": "Traiter les appels téléphoniques entrants et sortants",
+          "cle": "traiter-les-appels-telephoniques-entrants-et-sortants"
+        },
+        {
+          "id": "CP1.SFT13",
+          "libelle": "Prendre des notes",
+          "cle": "prendre-des-notes"
+        },
+        {
+          "id": "CP1.SFT14",
+          "libelle": "Rechercher une information",
+          "cle": "rechercher-une-information"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP1.SFO1",
+          "libelle": "Organiser son travail en fonction des priorités",
+          "cle": "organiser-son-travail-en-fonction-des-priorites"
+        },
+        {
+          "id": "CP1.SFO2",
+          "libelle": "Gérer une situation d’urgence dans la limite de ses responsabilités",
+          "cle": "gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites"
+        },
+        {
+          "id": "CP1.SFO3",
+          "libelle": "Gérer une situation difficile d’accueil dans la limite de ses responsabilités",
+          "cle": "gerer-une-situation-difficile-d-accueil-dans-la-limite-de-ses-responsabilites"
+        },
+        {
+          "id": "CP1.SFO4",
+          "libelle": "Gérer les priorités et la multiplicité des demandes",
+          "cle": "gerer-les-priorites-et-la-multiplicite-des-demandes"
+        },
+        {
+          "id": "CP1.SFO5",
+          "libelle": "Gérer les situations imprévues",
+          "cle": "gerer-les-situations-imprevues"
+        },
+        {
+          "id": "CP1.SFO6",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP1.SFR1",
+          "libelle": "Adapter sa posture (bienveillance, empathie, courtoisie, amabilité, politesse, neutralité, réserve…)",
+          "cle": "adapter-sa-posture"
+        },
+        {
+          "id": "CP1.SFR2",
+          "libelle": "Adapter sa communication",
+          "cle": "adapter-sa-communication"
+        },
+        {
+          "id": "CP1.SFR3",
+          "libelle": "S’exprimer clairement en utilisant un vocabulaire adapté",
+          "cle": "s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+        },
+        {
+          "id": "CP1.SFR4",
+          "libelle": "Instaurer un climat de confiance",
+          "cle": "instaurer-un-climat-de-confiance"
+        },
+        {
+          "id": "CP1.SFR5",
+          "libelle": "Respecter les droits des patients",
+          "cle": "respecter-les-droits-des-patients"
+        },
+        {
+          "id": "CP1.SFR6",
+          "libelle": "Respecter le secret professionnel",
+          "cle": "respecter-le-secret-professionnel"
+        },
+        {
+          "id": "CP1.SFR7",
+          "libelle": "Respecter les règles de confidentialité",
+          "cle": "respecter-les-regles-de-confidentialite"
+        },
+        {
+          "id": "CP1.SFR8",
+          "libelle": "Respecter le secret médical",
+          "cle": "respecter-le-secret-medical"
+        },
+        {
+          "id": "CP1.SFR9",
+          "libelle": "Faciliter l’accueil des personnes en situation de handicap en prenant en compte l’accessibilité des lieux",
+          "cle": "faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP1.SAV1",
+          "libelle": "Connaissance de l’organisation et du fonctionnement interne de la structure médicale",
+          "cle": "connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+        },
+        {
+          "id": "CP1.SAV2",
+          "libelle": "Connaissance de l’environnement de la structure médicale",
+          "cle": "connaissance-de-l-environnement-de-la-structure-medicale"
+        },
+        {
+          "id": "CP1.SAV3",
+          "libelle": "Connaissance des Permanences d'Accès aux Soins de Santé",
+          "cle": "connaissance-des-permanences-d-acces-aux-soins-de-sante"
+        },
+        {
+          "id": "CP1.SAV4",
+          "libelle": "Connaissance de base du vocabulaire médical",
+          "cle": "connaissance-de-base-du-vocabulaire-medical"
+        },
+        {
+          "id": "CP1.SAV5",
+          "libelle": "Connaissance de base de la terminologie liée aux pathologies courantes",
+          "cle": "connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes"
+        },
+        {
+          "id": "CP1.SAV6",
+          "libelle": "Connaissance des lois en vigueur régissant le système de santé et la prise en charge du patient",
+          "cle": "connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+        },
+        {
+          "id": "CP1.SAV7",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP1.SAV8",
+          "libelle": "Connaissance des règles en matière de confidentialité",
+          "cle": "connaissance-des-regles-en-matiere-de-confidentialite"
+        },
+        {
+          "id": "CP1.SAV9",
+          "libelle": "Connaissance des droits des patients",
+          "cle": "connaissance-des-droits-des-patients"
+        },
+        {
+          "id": "CP1.SAV10",
+          "libelle": "Connaissance de la charte de la personne hospitalisée",
+          "cle": "connaissance-de-la-charte-de-la-personne-hospitalisee"
+        },
+        {
+          "id": "CP1.SAV11",
+          "libelle": "Connaissance de la charte Marianne",
+          "cle": "connaissance-de-la-charte-marianne"
+        },
+        {
+          "id": "CP1.SAV12",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP1.SAV13",
+          "libelle": "Connaissance des règles d’identitovigilance (Référentiel national d’identitovigilance)",
+          "cle": "connaissance-des-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP1.SAV14",
+          "libelle": "Connaissance des techniques de communication (écoute active, reformulation, synchronisation, …)",
+          "cle": "connaissance-des-techniques-de-communication"
+        },
+        {
+          "id": "CP1.SAV15",
+          "libelle": "Connaissance des techniques de gestion de conflit",
+          "cle": "connaissance-des-techniques-de-gestion-de-conflit"
+        },
+        {
+          "id": "CP1.SAV16",
+          "libelle": "Connaissance des techniques de gestion du stress",
+          "cle": "connaissance-des-techniques-de-gestion-du-stress"
+        },
+        {
+          "id": "CP1.SAV17",
+          "libelle": "Connaissance des différents types de handicap",
+          "cle": "connaissance-des-differents-types-de-handicap"
+        },
+        {
+          "id": "CP1.SAV18",
+          "libelle": "Connaissance de l’accessibilité universelle pour tous",
+          "cle": "connaissance-de-l-accessibilite-universelle-pour-tous"
+        },
+        {
+          "id": "CP1.SAV19",
+          "libelle": "Connaissance de la définition de l’illectronisme et des conséquences pour la personne",
+          "cle": "connaissance-de-la-definition-de-l-illectronisme-et-des-consequences-pour-la-personne"
+        },
+        {
+          "id": "CP1.SAV20",
+          "libelle": "Connaissance de la définition de l’illettrisme et de l’analphabétisme et des conséquences pour la personne",
+          "cle": "connaissance-de-la-definition-de-l-illettrisme-et-de-l-analphabetisme-et-des-consequences-pour-la-personne"
+        },
+        {
+          "id": "CP1.SAV21",
+          "libelle": "Connaissance de la notion d'interculturalité",
+          "cle": "connaissance-de-la-notion-d-interculturalite"
+        },
+        {
+          "id": "CP1.SAV22",
+          "libelle": "Connaissance de base du vocabulaire anglais de l’accueil",
+          "cle": "connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+        },
+        {
+          "id": "CP1.SAV23",
+          "libelle": "Connaissance des outils numériques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CP2",
+      "numero": 2,
+      "type": "professionnelle",
+      "activite": "AT1",
+      "intitule": "Gérer les plannings et les agendas des professionnels de santé",
+      "description": "Conformément aux procédures ou aux consignes de planification de la structure médicale, planifier les activités quotidiennes et les agendas en tenant compte de la disponibilité des professionnels de santé et de l’utilisation des locaux (salles de consultation ou téléconsultation, blocs opératoires, …). Utiliser une application bureautique, un logiciel de gestion des activités ou un logiciel métier. Optimiser la prise des rendez-vous à l’aide d’un logiciel de planification. Tracer les confirmations, les annulations et les reports de rendez-vous (consultation, admission, examen, …). Informer les professionnels de santé des modifications portées sur les agendas selon la procédure interne. En face à face, par téléphone, par mail ou par message sur répondeur, planifier les rendez-vous en tenant compte des contraintes d’organisation interne. Respecter les règles d’identitovigilance, la chronologie des actes médicaux et mesurer l’urgence des situations.",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale, sous la responsabilité d’un professionnel de santé ou de la hiérarchie. Dans la mise en œuvre de la compétence, un logiciel de gestion de type ERP (Enterprise resource planning) pour les rendez-vous et pour les plannings peut être utilisé. Pour les rendez-vous pris par téléphone, le port d’un casque téléphonique professionnel peut être requis. Selon l’organisation de la structure médicale la gestion des agendas des professionnels de santé peut se réaliser à distance.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CP2.CR1",
+          "libelle": "Les procédures internes de planification sont respectées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP2.CR2",
+          "libelle": "Les consignes de planification sont appliquées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP2.CR3",
+          "libelle": "Les disponibilités des professionnels sont respectées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP2.CR4",
+          "libelle": "La traçabilité des rendez-vous est réalisée",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP2.SFT1",
+          "libelle": "Appliquer les procédures de prise de rendez-vous",
+          "cle": "appliquer-les-procedures-de-prise-de-rendez-vous"
+        },
+        {
+          "id": "CP2.SFT2",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP2.SFT3",
+          "libelle": "Utiliser les techniques d’accueil",
+          "cle": "utiliser-les-techniques-d-accueil"
+        },
+        {
+          "id": "CP2.SFT4",
+          "libelle": "Utiliser des outils numériques, bureautiques et collaboratifs",
+          "cle": "utiliser-des-outils-numeriques-bureautiques-et-collaboratifs"
+        },
+        {
+          "id": "CP2.SFT5",
+          "libelle": "Utiliser un logiciel de gestion de rendez-vous",
+          "cle": "utiliser-un-logiciel-de-gestion-de-rendez-vous"
+        },
+        {
+          "id": "CP2.SFT6",
+          "libelle": "Appliquer les règles élémentaires de sécurité informatique et de protection des données numériques",
+          "cle": "appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP2.SFT7",
+          "libelle": "Créer, modifier ou adapter un planning selon les règles de planification",
+          "cle": "creer-modifier-ou-adapter-un-planning-selon-les-regles-de-planification"
+        },
+        {
+          "id": "CP2.SFT8",
+          "libelle": "Utiliser les outils de communication : téléphone, messagerie vocale, messagerie instantanée",
+          "cle": "utiliser-les-outils-de-communication-telephone-messagerie-vocale-messagerie-instantanee"
+        },
+        {
+          "id": "CP2.SFT9",
+          "libelle": "Utiliser les techniques de communication appropriées à la situation (écoute active, questionnement, reformulation, …)",
+          "cle": "utiliser-les-techniques-de-communication-appropriees-a-la-situation"
+        },
+        {
+          "id": "CP2.SFT10",
+          "libelle": "Analyser une demande",
+          "cle": "analyser-une-demande"
+        },
+        {
+          "id": "CP2.SFT11",
+          "libelle": "Evaluer le degré d’urgence d’une situation",
+          "cle": "evaluer-le-degre-d-urgence-d-une-situation"
+        },
+        {
+          "id": "CP2.SFT12",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP2.SFT13",
+          "libelle": "Demander et épeler en anglais, puis transcrire, les informations nécessaires à l’identification du patient",
+          "cle": "demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+        },
+        {
+          "id": "CP2.SFT14",
+          "libelle": "Retranscrire des noms, des adresses mail et des numéros de téléphone énoncés en anglais",
+          "cle": "retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+        },
+        {
+          "id": "CP2.SFT15",
+          "libelle": "Mettre en pratique des gestes éco-responsables",
+          "cle": "mettre-en-pratique-des-gestes-eco-responsables"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP2.SFO1",
+          "libelle": "Repérer les priorités",
+          "cle": "reperer-les-priorites"
+        },
+        {
+          "id": "CP2.SFO2",
+          "libelle": "Gérer une situation d’urgence dans la limite de ses responsabilités",
+          "cle": "gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites"
+        },
+        {
+          "id": "CP2.SFO3",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP2.SFR1",
+          "libelle": "Adapter sa posture (bienveillance, empathie, courtoisie, amabilité, politesse, neutralité, réserve…)",
+          "cle": "adapter-sa-posture"
+        },
+        {
+          "id": "CP2.SFR2",
+          "libelle": "Adapter sa communication",
+          "cle": "adapter-sa-communication"
+        },
+        {
+          "id": "CP2.SFR3",
+          "libelle": "Communiquer avec les professionnels de santé",
+          "cle": "communiquer-avec-les-professionnels-de-sante"
+        },
+        {
+          "id": "CP2.SFR4",
+          "libelle": "Communiquer avec la hiérarchie",
+          "cle": "communiquer-avec-la-hierarchie"
+        },
+        {
+          "id": "CP2.SFR5",
+          "libelle": "S’exprimer clairement en utilisant un vocabulaire adapté",
+          "cle": "s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+        },
+        {
+          "id": "CP2.SFR6",
+          "libelle": "Respecter le secret professionnel",
+          "cle": "respecter-le-secret-professionnel"
+        },
+        {
+          "id": "CP2.SFR7",
+          "libelle": "Respecter les règles de confidentialité",
+          "cle": "respecter-les-regles-de-confidentialite"
+        },
+        {
+          "id": "CP2.SFR8",
+          "libelle": "Respecter le secret médical",
+          "cle": "respecter-le-secret-medical"
+        },
+        {
+          "id": "CP2.SFR9",
+          "libelle": "S’adapter aux évolutions des outils de gestion des activités et de planification",
+          "cle": "s-adapter-aux-evolutions-des-outils-de-gestion-des-activites-et-de-planification"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP2.SAV1",
+          "libelle": "Connaissance de l’organisation et du fonctionnement interne de la structure médicale",
+          "cle": "connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+        },
+        {
+          "id": "CP2.SAV2",
+          "libelle": "Connaissance de l'environnement de la structure médicale",
+          "cle": "connaissance-de-l-environnement-de-la-structure-medicale"
+        },
+        {
+          "id": "CP2.SAV3",
+          "libelle": "Connaissance de base du vocabulaire médical",
+          "cle": "connaissance-de-base-du-vocabulaire-medical"
+        },
+        {
+          "id": "CP2.SAV4",
+          "libelle": "Connaissance de base de la terminologie liée aux pathologies courantes",
+          "cle": "connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes"
+        },
+        {
+          "id": "CP2.SAV5",
+          "libelle": "Connaissance d’un logiciel métier (type ERP - Enterprise resource planning)",
+          "cle": "connaissance-d-un-logiciel-metier"
+        },
+        {
+          "id": "CP2.SAV6",
+          "libelle": "Connaissance d’un logiciel de gestion de rendez-vous",
+          "cle": "connaissance-d-un-logiciel-de-gestion-de-rendez-vous"
+        },
+        {
+          "id": "CP2.SAV7",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP2.SAV8",
+          "libelle": "Connaissance des règles en matière de confidentialité",
+          "cle": "connaissance-des-regles-en-matiere-de-confidentialite"
+        },
+        {
+          "id": "CP2.SAV9",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP2.SAV10",
+          "libelle": "Connaissance des règles d’identitovigilance (Référentiel national d’identitovigilance)",
+          "cle": "connaissance-des-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP2.SAV11",
+          "libelle": "Connaissance des règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP2.SAV12",
+          "libelle": "Connaissance de base du vocabulaire anglais de l’accueil",
+          "cle": "connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+        },
+        {
+          "id": "CP2.SAV13",
+          "libelle": "Connaissance des différents types de handicap",
+          "cle": "connaissance-des-differents-types-de-handicap"
+        },
+        {
+          "id": "CP2.SAV14",
+          "libelle": "Connaissance de l’accessibilité universelle pour tous",
+          "cle": "connaissance-de-l-accessibilite-universelle-pour-tous"
+        },
+        {
+          "id": "CP2.SAV15",
+          "libelle": "Connaissance des gestes éco-responsables dans son environnement de travail",
+          "cle": "connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail"
+        },
+        {
+          "id": "CP2.SAV16",
+          "libelle": "Connaissance des outils numériques, bureautiques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-bureautiques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CP3",
+      "numero": 3,
+      "type": "professionnelle",
+      "activite": "AT1",
+      "intitule": "Réaliser la prise en charge administrative et financière du patient",
+      "description": "Lors d’un rendez-vous programmé, collecter les informations et les documents nécessaires auprès du patient pour assurer la constitution de son dossier administratif. Vérifier la conformité du dossier tout en tenant compte du secret professionnel, du secret médical, des règles de confidentialité et d’identitovigilance. Enregistrer les informations et numériser les documents administratifs dans le logiciel métier. Utiliser le système de facturation et le lecteur de carte SESAM-Vitale ou « l’appli carte Vitale » pour se connecter aux organismes d’assurance maladie. Conformément aux consignes, établir la feuille de soins électronique (FSE). Au terme du rendez-vous, procéder aux encaissements des actes médicaux. Réaliser la télétransmission aux organismes d’assurance maladie ou aux organismes de complémentaire santé. Traiter les retours d'informations électroniques (retours NOEMIE).",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale, sous la responsabilité d’un professionnel de santé ou de la hiérarchie. Des outils numériques internes et spécifiques notamment pour la connexion avec les systèmes d’informations des organismes d’assurance maladie ou des organismes de complémentaire santé sont requis. Dans la mise en œuvre de la compétence, l’anglais peut être utilisé avec des interlocuteurs non-francophones.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CP3.CR1",
+          "libelle": "Les procédures internes sont respectées",
+          "re": {
+            "grille": true,
+            "libelle": "Les procédures internes et les règles d’identitovigilance sont respectées",
+            "remarque": "Le RE fusionne les deux premiers critères du REAC (CP3.CR1 et CP3.CR2)."
+          }
+        },
+        {
+          "id": "CP3.CR2",
+          "libelle": "Les règles d’identitovigilance sont respectées",
+          "re": {
+            "grille": true,
+            "libelle": "Les procédures internes et les règles d’identitovigilance sont respectées",
+            "remarque": "Le RE fusionne les deux premiers critères du REAC (CP3.CR1 et CP3.CR2)."
+          }
+        },
+        {
+          "id": "CP3.CR3",
+          "libelle": "Les éléments collectés pour la prise en charge administrative et financière sont fiables",
+          "re": {
+            "grille": true,
+            "libelle": "Les éléments collectés sont fiables"
+          }
+        },
+        {
+          "id": "CP3.CR4",
+          "libelle": "Les opérations d’encaissement des actes médicaux sont réalisées",
+          "re": {
+            "grille": false,
+            "remarque": "Absent de la grille du RE. L’entretien technique porte notamment sur « des aspects non évalués de la compétence Réaliser la prise en charge administrative et financière du patient »."
+          }
+        },
+        {
+          "id": "CP3.CR5",
+          "libelle": "La télétransmission est assurée auprès des organismes d’assurance maladie",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP3.CR6",
+          "libelle": "Les retours d'informations électroniques sont traités",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP3.SFT1",
+          "libelle": "Utiliser les techniques d’accueil",
+          "cle": "utiliser-les-techniques-d-accueil"
+        },
+        {
+          "id": "CP3.SFT2",
+          "libelle": "Utiliser des outils numériques et collaboratifs",
+          "cle": "utiliser-des-outils-numeriques-et-collaboratifs"
+        },
+        {
+          "id": "CP3.SFT3",
+          "libelle": "Utiliser les outils de communication : téléphone, messagerie vocale, messagerie instantanée",
+          "cle": "utiliser-les-outils-de-communication-telephone-messagerie-vocale-messagerie-instantanee"
+        },
+        {
+          "id": "CP3.SFT4",
+          "libelle": "Utiliser les techniques de communication appropriées à la situation (écoute active, questionnement, reformulation, …)",
+          "cle": "utiliser-les-techniques-de-communication-appropriees-a-la-situation"
+        },
+        {
+          "id": "CP3.SFT5",
+          "libelle": "Utiliser les logiciels métiers (type ERP - Enterprise resource planning)",
+          "cle": "utiliser-les-logiciels-metiers"
+        },
+        {
+          "id": "CP3.SFT6",
+          "libelle": "Utiliser les lecteurs de carte (SESAM-Vitale, carte Vitale, CPS « Carte de Professionnels de Santé »)",
+          "cle": "utiliser-les-lecteurs-de-carte"
+        },
+        {
+          "id": "CP3.SFT7",
+          "libelle": "Utiliser un système de facturation SESAM-Vitale (création et télétransmission des feuilles de soins électronique)",
+          "cle": "utiliser-un-systeme-de-facturation-sesam-vitale"
+        },
+        {
+          "id": "CP3.SFT8",
+          "libelle": "Utiliser un terminal de paiement",
+          "cle": "utiliser-un-terminal-de-paiement"
+        },
+        {
+          "id": "CP3.SFT9",
+          "libelle": "Utiliser le vocabulaire technique professionnel et la terminologie spécialisée",
+          "cle": "utiliser-le-vocabulaire-technique-professionnel-et-la-terminologie-specialisee"
+        },
+        {
+          "id": "CP3.SFT10",
+          "libelle": "Appliquer les règles élémentaires de sécurité informatique et de protection des données numériques",
+          "cle": "appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP3.SFT11",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP3.SFT12",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP3.SFT13",
+          "libelle": "Demander et épeler en anglais, puis transcrire, les informations nécessaires à l’identification du patient",
+          "cle": "demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+        },
+        {
+          "id": "CP3.SFT14",
+          "libelle": "Numériser des documents",
+          "cle": "numeriser-des-documents"
+        },
+        {
+          "id": "CP3.SFT15",
+          "libelle": "Rechercher une information",
+          "cle": "rechercher-une-information"
+        },
+        {
+          "id": "CP3.SFT16",
+          "libelle": "Vérifier la validité des documents administratifs",
+          "cle": "verifier-la-validite-des-documents-administratifs"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP3.SFO1",
+          "libelle": "Gérer les opérations d’encaissements des actes médicaux",
+          "cle": "gerer-les-operations-d-encaissements-des-actes-medicaux"
+        },
+        {
+          "id": "CP3.SFO2",
+          "libelle": "Classer des documents",
+          "cle": "classer-des-documents"
+        },
+        {
+          "id": "CP3.SFO3",
+          "libelle": "Transmettre des documents dans les délais impartis",
+          "cle": "transmettre-des-documents-dans-les-delais-impartis"
+        },
+        {
+          "id": "CP3.SFO4",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP3.SFR1",
+          "libelle": "Adapter sa posture (bienveillance, empathie, courtoisie, amabilité, politesse, neutralité, réserve…)",
+          "cle": "adapter-sa-posture"
+        },
+        {
+          "id": "CP3.SFR2",
+          "libelle": "Adapter sa communication",
+          "cle": "adapter-sa-communication"
+        },
+        {
+          "id": "CP3.SFR3",
+          "libelle": "Communiquer avec les professionnels de santé",
+          "cle": "communiquer-avec-les-professionnels-de-sante"
+        },
+        {
+          "id": "CP3.SFR4",
+          "libelle": "Communiquer avec la hiérarchie",
+          "cle": "communiquer-avec-la-hierarchie"
+        },
+        {
+          "id": "CP3.SFR5",
+          "libelle": "Communiquer avec les organismes d’assurance maladie ou de complémentaire santé",
+          "cle": "communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante"
+        },
+        {
+          "id": "CP3.SFR6",
+          "libelle": "S’exprimer clairement en utilisant un vocabulaire adapté",
+          "cle": "s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+        },
+        {
+          "id": "CP3.SFR7",
+          "libelle": "Instaurer un climat de confiance",
+          "cle": "instaurer-un-climat-de-confiance"
+        },
+        {
+          "id": "CP3.SFR8",
+          "libelle": "Respecter les droits des patients",
+          "cle": "respecter-les-droits-des-patients"
+        },
+        {
+          "id": "CP3.SFR9",
+          "libelle": "Respecter le secret professionnel",
+          "cle": "respecter-le-secret-professionnel"
+        },
+        {
+          "id": "CP3.SFR10",
+          "libelle": "Respecter les règles de confidentialité",
+          "cle": "respecter-les-regles-de-confidentialite"
+        },
+        {
+          "id": "CP3.SFR11",
+          "libelle": "Respecter le secret médical",
+          "cle": "respecter-le-secret-medical"
+        },
+        {
+          "id": "CP3.SFR12",
+          "libelle": "S’adapter aux évolutions des logiciels de télétransmission médicale",
+          "cle": "s-adapter-aux-evolutions-des-logiciels-de-teletransmission-medicale"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP3.SAV1",
+          "libelle": "Connaissance de l'organisation et du fonctionnement interne de la structure médicale",
+          "cle": "connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+        },
+        {
+          "id": "CP3.SAV2",
+          "libelle": "Connaissance de l'environnement de la structure médicale",
+          "cle": "connaissance-de-l-environnement-de-la-structure-medicale"
+        },
+        {
+          "id": "CP3.SAV3",
+          "libelle": "Connaissance des Permanences d'Accès aux Soins de Santé",
+          "cle": "connaissance-des-permanences-d-acces-aux-soins-de-sante"
+        },
+        {
+          "id": "CP3.SAV4",
+          "libelle": "Connaissance de base du vocabulaire médical",
+          "cle": "connaissance-de-base-du-vocabulaire-medical"
+        },
+        {
+          "id": "CP3.SAV5",
+          "libelle": "Connaissance de base de la terminologie liée aux pathologies courantes",
+          "cle": "connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes"
+        },
+        {
+          "id": "CP3.SAV6",
+          "libelle": "Connaissance des sigles et des abréviations utilisés en médical",
+          "cle": "connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+        },
+        {
+          "id": "CP3.SAV7",
+          "libelle": "Connaissance de base de la nomenclature générale des actes professionnels (NGAP) et du codage des actes médicaux (CCAM)",
+          "cle": "connaissance-de-base-de-la-nomenclature-generale-des-actes-professionnels-et-du-codage-des-actes-medicaux"
+        },
+        {
+          "id": "CP3.SAV8",
+          "libelle": "Connaissance de base du Programme de Médicalisation des Systèmes d'Information (PMSI)",
+          "cle": "connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information"
+        },
+        {
+          "id": "CP3.SAV9",
+          "libelle": "Connaissance de base de la tarification à l'activité (T2A)",
+          "cle": "connaissance-de-base-de-la-tarification-a-l-activite"
+        },
+        {
+          "id": "CP3.SAV10",
+          "libelle": "Connaissance des régimes principaux et des régimes spéciaux de prise en charge",
+          "cle": "connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+        },
+        {
+          "id": "CP3.SAV11",
+          "libelle": "Connaissance des modalités d’utilisation des lecteurs de cartes (SESAM-Vitale, appli carte Vitale, CPS)",
+          "cle": "connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes"
+        },
+        {
+          "id": "CP3.SAV12",
+          "libelle": "Connaissance des calculs arithmétiques de base (les 4 opérations)",
+          "cle": "connaissance-des-calculs-arithmetiques-de-base"
+        },
+        {
+          "id": "CP3.SAV13",
+          "libelle": "Connaissance des moyens de paiement",
+          "cle": "connaissance-des-moyens-de-paiement"
+        },
+        {
+          "id": "CP3.SAV14",
+          "libelle": "Connaissance des lois régissant le système de santé et la prise en charge du patient",
+          "cle": "connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+        },
+        {
+          "id": "CP3.SAV15",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP3.SAV16",
+          "libelle": "Connaissance des règles en matière de confidentialité",
+          "cle": "connaissance-des-regles-en-matiere-de-confidentialite"
+        },
+        {
+          "id": "CP3.SAV17",
+          "libelle": "Connaissance des droits des patients",
+          "cle": "connaissance-des-droits-des-patients"
+        },
+        {
+          "id": "CP3.SAV18",
+          "libelle": "Connaissance de la charte de la personne hospitalisée",
+          "cle": "connaissance-de-la-charte-de-la-personne-hospitalisee"
+        },
+        {
+          "id": "CP3.SAV19",
+          "libelle": "Connaissance de la charte Marianne",
+          "cle": "connaissance-de-la-charte-marianne"
+        },
+        {
+          "id": "CP3.SAV20",
+          "libelle": "Connaissance des règles d’identitovigilance (Référentiel national d’identitovigilance)",
+          "cle": "connaissance-des-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP3.SAV21",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP3.SAV22",
+          "libelle": "Connaissance des règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP3.SAV23",
+          "libelle": "Connaissance d’un logiciel métier (type ERP - Enterprise resource planning)",
+          "cle": "connaissance-d-un-logiciel-metier"
+        },
+        {
+          "id": "CP3.SAV24",
+          "libelle": "Connaissance des techniques de communication (écoute active, reformulation, synchronisation, …)",
+          "cle": "connaissance-des-techniques-de-communication"
+        },
+        {
+          "id": "CP3.SAV25",
+          "libelle": "Connaissance des techniques de gestion de conflit",
+          "cle": "connaissance-des-techniques-de-gestion-de-conflit"
+        },
+        {
+          "id": "CP3.SAV26",
+          "libelle": "Connaissance des techniques de gestion du stress",
+          "cle": "connaissance-des-techniques-de-gestion-du-stress"
+        },
+        {
+          "id": "CP3.SAV27",
+          "libelle": "Connaissance de base du vocabulaire anglais de l’accueil",
+          "cle": "connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+        },
+        {
+          "id": "CP3.SAV28",
+          "libelle": "Connaissance de base de la terminologie médicale en anglais (pathologies courantes et services/spécialités)",
+          "cle": "connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+        },
+        {
+          "id": "CP3.SAV29",
+          "libelle": "Connaissance des différents types de handicap",
+          "cle": "connaissance-des-differents-types-de-handicap"
+        },
+        {
+          "id": "CP3.SAV30",
+          "libelle": "Connaissance de l’accessibilité universelle pour tous",
+          "cle": "connaissance-de-l-accessibilite-universelle-pour-tous"
+        },
+        {
+          "id": "CP3.SAV31",
+          "libelle": "Connaissance des outils numériques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CP4",
+      "numero": 4,
+      "type": "professionnelle",
+      "activite": "AT1",
+      "intitule": "Transmettre par écrit des informations administratives et médicales à l’interne et à l’externe",
+      "description": "Conformément aux procédures de la structure médicale et aux consignes, transmettre les informations administratives et médicales aux interlocuteurs internes (secrétariats d'autres services, professionnels de santé, hiérarchie…) et externes (organismes d'assurance maladie, secrétariats d'autres structures médicales…). Utiliser le canal de communication adéquat en fonction du type d'informations afin de respecter le secret professionnel, le secret médical, ainsi que les règles de confidentialité et d'identitovigilance. Assurer la traçabilité des informations transmises.",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale, sous la responsabilité d’un professionnel de santé ou de la hiérarchie. Dans la mise en œuvre de la compétence, l’utilisation d’outils numériques en local ou en ligne est requise.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CP4.CR1",
+          "libelle": "Les procédures internes et les consignes sont respectées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP4.CR2",
+          "libelle": "Les informations transmises par écrit sont fiables",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP4.CR3",
+          "libelle": "La charte graphique et les normes de présentation sont respectées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP4.CR4",
+          "libelle": "Le canal de communication est adapté selon le type d’informations",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP4.SFT1",
+          "libelle": "Utiliser des outils numériques, bureautiques et collaboratifs",
+          "cle": "utiliser-des-outils-numeriques-bureautiques-et-collaboratifs"
+        },
+        {
+          "id": "CP4.SFT2",
+          "libelle": "Utiliser le courriel sécurisé pour informer, demander et transmettre",
+          "cle": "utiliser-le-courriel-securise-pour-informer-demander-et-transmettre"
+        },
+        {
+          "id": "CP4.SFT3",
+          "libelle": "Utiliser le vocabulaire technique professionnel et la terminologie spécialisée",
+          "cle": "utiliser-le-vocabulaire-technique-professionnel-et-la-terminologie-specialisee"
+        },
+        {
+          "id": "CP4.SFT4",
+          "libelle": "Appliquer les règles de confidentialité des informations",
+          "cle": "appliquer-les-regles-de-confidentialite-des-informations"
+        },
+        {
+          "id": "CP4.SFT5",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP4.SFT6",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP4.SFT7",
+          "libelle": "Appliquer les procédures de classement et les règles de nommage de documents",
+          "cle": "appliquer-les-procedures-de-classement-et-les-regles-de-nommage-de-documents"
+        },
+        {
+          "id": "CP4.SFT8",
+          "libelle": "Présenter des documents selon les normes professionnelles",
+          "cle": "presenter-des-documents-selon-les-normes-professionnelles"
+        },
+        {
+          "id": "CP4.SFT9",
+          "libelle": "Appliquer les règles typographiques, orthographiques, grammaticales et syntaxiques",
+          "cle": "appliquer-les-regles-typographiques-orthographiques-grammaticales-et-syntaxiques"
+        },
+        {
+          "id": "CP4.SFT10",
+          "libelle": "Saisir avec efficience sur un clavier",
+          "cle": "saisir-avec-efficience-sur-un-clavier"
+        },
+        {
+          "id": "CP4.SFT11",
+          "libelle": "Mettre en pratique des gestes éco-responsables",
+          "cle": "mettre-en-pratique-des-gestes-eco-responsables"
+        },
+        {
+          "id": "CP4.SFT12",
+          "libelle": "Sélectionner l’information adéquate et la vérifier",
+          "cle": "selectionner-l-information-adequate-et-la-verifier"
+        },
+        {
+          "id": "CP4.SFT13",
+          "libelle": "Synthétiser les informations",
+          "cle": "synthetiser-les-informations"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP4.SFO1",
+          "libelle": "Transmettre des informations dans les délais impartis",
+          "cle": "transmettre-des-informations-dans-les-delais-impartis"
+        },
+        {
+          "id": "CP4.SFO2",
+          "libelle": "Gérer les priorités et la multiplicité des demandes",
+          "cle": "gerer-les-priorites-et-la-multiplicite-des-demandes"
+        },
+        {
+          "id": "CP4.SFO3",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP4.SFR1",
+          "libelle": "Adapter sa communication",
+          "cle": "adapter-sa-communication"
+        },
+        {
+          "id": "CP4.SFR2",
+          "libelle": "Communiquer avec les professionnels de santé",
+          "cle": "communiquer-avec-les-professionnels-de-sante"
+        },
+        {
+          "id": "CP4.SFR3",
+          "libelle": "Communiquer avec la hiérarchie",
+          "cle": "communiquer-avec-la-hierarchie"
+        },
+        {
+          "id": "CP4.SFR4",
+          "libelle": "Communiquer avec des interlocuteurs externes",
+          "cle": "communiquer-avec-des-interlocuteurs-externes"
+        },
+        {
+          "id": "CP4.SFR5",
+          "libelle": "Respecter les droits des patients",
+          "cle": "respecter-les-droits-des-patients"
+        },
+        {
+          "id": "CP4.SFR6",
+          "libelle": "Respecter le secret professionnel",
+          "cle": "respecter-le-secret-professionnel"
+        },
+        {
+          "id": "CP4.SFR7",
+          "libelle": "Respecter les règles de confidentialité",
+          "cle": "respecter-les-regles-de-confidentialite"
+        },
+        {
+          "id": "CP4.SFR8",
+          "libelle": "Respecter le secret médical",
+          "cle": "respecter-le-secret-medical"
+        },
+        {
+          "id": "CP4.SFR9",
+          "libelle": "Respecter les règles élémentaires de sécurité informatique et de protection des données numériques",
+          "cle": "respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP4.SFR10",
+          "libelle": "S’adapter aux évolutions des outils numériques",
+          "cle": "s-adapter-aux-evolutions-des-outils-numeriques"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP4.SAV1",
+          "libelle": "Connaissance des règles orthographiques, grammaticales et syntaxiques",
+          "cle": "connaissance-des-regles-orthographiques-grammaticales-et-syntaxiques"
+        },
+        {
+          "id": "CP4.SAV2",
+          "libelle": "Connaissance de base du vocabulaire médical",
+          "cle": "connaissance-de-base-du-vocabulaire-medical"
+        },
+        {
+          "id": "CP4.SAV3",
+          "libelle": "Connaissance de base de la terminologie liée aux pathologies courantes",
+          "cle": "connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes"
+        },
+        {
+          "id": "CP4.SAV4",
+          "libelle": "Connaissance des sigles et des abréviations utilisés en médical",
+          "cle": "connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+        },
+        {
+          "id": "CP4.SAV5",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP4.SAV6",
+          "libelle": "Connaissance des règles liées à la confidentialité",
+          "cle": "connaissance-des-regles-liees-a-la-confidentialite"
+        },
+        {
+          "id": "CP4.SAV7",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP4.SAV8",
+          "libelle": "Connaissance des règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP4.SAV9",
+          "libelle": "Connaissance des gestes éco-responsables dans l’environnement de travail",
+          "cle": "connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail"
+        },
+        {
+          "id": "CP4.SAV10",
+          "libelle": "Connaissance des outils numériques, bureautiques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-bureautiques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CP5",
+      "numero": 5,
+      "type": "professionnelle",
+      "activite": "AT2",
+      "intitule": "Assurer le suivi médico-administratif du dossier patient",
+      "description": "En amont et en aval d’une consultation, d’une hospitalisation, d’un acte technique ou biologique, recueillir et enregistrer les documents requis pour la constitution et la mise à jour du dossier médical du patient. Réceptionner et trier les documents médicaux transmis par les professionnels de santé. A chaque visite ou changement de situation d’un patient, vérifier l’exactitude des données administratives du patient. Numériser, nommer et enregistrer les documents médicaux et les informations administratives dans le logiciel métier puis vérifier l’exactitude des informations saisies. Pour la continuité des soins et conformément aux procédures de la structure médicale, prendre les rendez-vous internes ou externes et transmettre les informations et documents aux interlocuteurs adéquats, en tenant compte du secret professionnel, du secret médical, des règles de confidentialité et d’identitovigilance.",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale, sous la responsabilité d’un professionnel de santé ou de la hiérarchie. Le traitement du dossier patient s’effectue sous format matérialisé ou dématérialisé (Dossier patient informatisé) ou les deux. Dans la mise en œuvre de la compétence, l’anglais peut être utilisé avec des interlocuteurs non-francophones.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CP5.CR1",
+          "libelle": "Les procédures internes sont respectées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP5.CR2",
+          "libelle": "Les règles d’identitovigilance sont respectées",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP5.CR3",
+          "libelle": "Les documents transmis sont vérifiés",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP5.CR4",
+          "libelle": "Les informations saisies sont fiables",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP5.CR5",
+          "libelle": "Les dossiers constitués sont à jour",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP5.SFT1",
+          "libelle": "Utiliser les techniques d’accueil",
+          "cle": "utiliser-les-techniques-d-accueil"
+        },
+        {
+          "id": "CP5.SFT2",
+          "libelle": "Utiliser des outils numériques et collaboratifs",
+          "cle": "utiliser-des-outils-numeriques-et-collaboratifs"
+        },
+        {
+          "id": "CP5.SFT3",
+          "libelle": "Utiliser les outils de communication : téléphone, messagerie vocale, messagerie instantanée",
+          "cle": "utiliser-les-outils-de-communication-telephone-messagerie-vocale-messagerie-instantanee"
+        },
+        {
+          "id": "CP5.SFT4",
+          "libelle": "Utiliser les techniques de communication appropriées à la situation (écoute active, questionnement, reformulation, …)",
+          "cle": "utiliser-les-techniques-de-communication-appropriees-a-la-situation"
+        },
+        {
+          "id": "CP5.SFT5",
+          "libelle": "Utiliser les logiciels métiers (type ERP - Enterprise ressource planning)",
+          "cle": "utiliser-les-logiciels-metiers"
+        },
+        {
+          "id": "CP5.SFT6",
+          "libelle": "Utiliser le vocabulaire technique professionnel et la terminologie spécialisée",
+          "cle": "utiliser-le-vocabulaire-technique-professionnel-et-la-terminologie-specialisee"
+        },
+        {
+          "id": "CP5.SFT7",
+          "libelle": "Appliquer les règles élémentaires de sécurité informatique et de protection des données numériques",
+          "cle": "appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP5.SFT8",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP5.SFT9",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP5.SFT10",
+          "libelle": "Demander et épeler en anglais, puis transcrire, les informations nécessaires à l’identification du patient",
+          "cle": "demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+        },
+        {
+          "id": "CP5.SFT11",
+          "libelle": "Retranscrire des noms, des adresses mail et des numéros de téléphone énoncés en anglais",
+          "cle": "retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+        },
+        {
+          "id": "CP5.SFT12",
+          "libelle": "Numériser des documents",
+          "cle": "numeriser-des-documents"
+        },
+        {
+          "id": "CP5.SFT13",
+          "libelle": "Rechercher une information",
+          "cle": "rechercher-une-information"
+        },
+        {
+          "id": "CP5.SFT14",
+          "libelle": "Vérifier la validité des documents administratifs",
+          "cle": "verifier-la-validite-des-documents-administratifs"
+        },
+        {
+          "id": "CP5.SFT15",
+          "libelle": "Compléter la partie administrative d’un formulaire Cerfa (prescription médicale de transport…)",
+          "cle": "completer-la-partie-administrative-d-un-formulaire-cerfa"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP5.SFO1",
+          "libelle": "Classer et archiver des documents",
+          "cle": "classer-et-archiver-des-documents"
+        },
+        {
+          "id": "CP5.SFO2",
+          "libelle": "Transmettre des documents dans les délais impartis",
+          "cle": "transmettre-des-documents-dans-les-delais-impartis"
+        },
+        {
+          "id": "CP5.SFO3",
+          "libelle": "Gérer les priorités et la multiplicité des demandes",
+          "cle": "gerer-les-priorites-et-la-multiplicite-des-demandes"
+        },
+        {
+          "id": "CP5.SFO4",
+          "libelle": "Gérer une situation d’urgence dans la limite de ses responsabilités",
+          "cle": "gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites"
+        },
+        {
+          "id": "CP5.SFO5",
+          "libelle": "Gérer les situations imprévues",
+          "cle": "gerer-les-situations-imprevues"
+        },
+        {
+          "id": "CP5.SFO6",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        },
+        {
+          "id": "CP5.SFO7",
+          "libelle": "Vérifier les documents",
+          "cle": "verifier-les-documents"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP5.SFR1",
+          "libelle": "Adapter sa posture (bienveillance, empathie, courtoisie, amabilité, politesse, neutralité, réserve…)",
+          "cle": "adapter-sa-posture"
+        },
+        {
+          "id": "CP5.SFR2",
+          "libelle": "Adapter sa communication",
+          "cle": "adapter-sa-communication"
+        },
+        {
+          "id": "CP5.SFR3",
+          "libelle": "Communiquer avec les professionnels de santé",
+          "cle": "communiquer-avec-les-professionnels-de-sante"
+        },
+        {
+          "id": "CP5.SFR4",
+          "libelle": "Communiquer avec la hiérarchie",
+          "cle": "communiquer-avec-la-hierarchie"
+        },
+        {
+          "id": "CP5.SFR5",
+          "libelle": "S’exprimer clairement en utilisant un vocabulaire adapté",
+          "cle": "s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+        },
+        {
+          "id": "CP5.SFR6",
+          "libelle": "Instaurer un climat de confiance",
+          "cle": "instaurer-un-climat-de-confiance"
+        },
+        {
+          "id": "CP5.SFR7",
+          "libelle": "Respecter les droits des patients",
+          "cle": "respecter-les-droits-des-patients"
+        },
+        {
+          "id": "CP5.SFR8",
+          "libelle": "Respecter le secret professionnel",
+          "cle": "respecter-le-secret-professionnel"
+        },
+        {
+          "id": "CP5.SFR9",
+          "libelle": "Respecter les règles de confidentialité",
+          "cle": "respecter-les-regles-de-confidentialite"
+        },
+        {
+          "id": "CP5.SFR10",
+          "libelle": "Respecter le secret médical",
+          "cle": "respecter-le-secret-medical"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP5.SAV1",
+          "libelle": "Connaissance de l'organisation et du fonctionnement interne de la structure médicale",
+          "cle": "connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+        },
+        {
+          "id": "CP5.SAV2",
+          "libelle": "Connaissance de l'environnement de la structure médicale",
+          "cle": "connaissance-de-l-environnement-de-la-structure-medicale"
+        },
+        {
+          "id": "CP5.SAV3",
+          "libelle": "Connaissance de base du vocabulaire médical",
+          "cle": "connaissance-de-base-du-vocabulaire-medical"
+        },
+        {
+          "id": "CP5.SAV4",
+          "libelle": "Connaissance de base de la terminologie liée aux pathologies courantes",
+          "cle": "connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes"
+        },
+        {
+          "id": "CP5.SAV5",
+          "libelle": "Connaissance des sigles et des abréviations utilisés en médical",
+          "cle": "connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+        },
+        {
+          "id": "CP5.SAV6",
+          "libelle": "Connaissance de l'organisation des Réunions de concertation pluridisciplinaire",
+          "cle": "connaissance-de-l-organisation-des-reunions-de-concertation-pluridisciplinaire"
+        },
+        {
+          "id": "CP5.SAV7",
+          "libelle": "Connaissance des lois régissant le système de santé et la prise en charge du patient",
+          "cle": "connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+        },
+        {
+          "id": "CP5.SAV8",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP5.SAV9",
+          "libelle": "Connaissance des droits des patients",
+          "cle": "connaissance-des-droits-des-patients"
+        },
+        {
+          "id": "CP5.SAV10",
+          "libelle": "Connaissance de la charte de la personne hospitalisée",
+          "cle": "connaissance-de-la-charte-de-la-personne-hospitalisee"
+        },
+        {
+          "id": "CP5.SAV11",
+          "libelle": "Connaissance de la charte Marianne",
+          "cle": "connaissance-de-la-charte-marianne"
+        },
+        {
+          "id": "CP5.SAV12",
+          "libelle": "Connaissance des règles liées à la confidentialité",
+          "cle": "connaissance-des-regles-liees-a-la-confidentialite"
+        },
+        {
+          "id": "CP5.SAV13",
+          "libelle": "Connaissance des règles d’identitovigilance (Référentiel national d’identitovigilance)",
+          "cle": "connaissance-des-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP5.SAV14",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP5.SAV15",
+          "libelle": "Connaissance des règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP5.SAV16",
+          "libelle": "Connaissance d’un logiciel métier (type ERP - Enterprise resource planning)",
+          "cle": "connaissance-d-un-logiciel-metier"
+        },
+        {
+          "id": "CP5.SAV17",
+          "libelle": "Connaissance de la définition de la matériovigilance et des dispositifs médicaux",
+          "cle": "connaissance-de-la-definition-de-la-materiovigilance-et-des-dispositifs-medicaux"
+        },
+        {
+          "id": "CP5.SAV18",
+          "libelle": "Connaissance des règles juridiques de conservation des documents et des données",
+          "cle": "connaissance-des-regles-juridiques-de-conservation-des-documents-et-des-donnees"
+        },
+        {
+          "id": "CP5.SAV19",
+          "libelle": "Connaissance des techniques de communication (écoute active, reformulation, synchronisation, …)",
+          "cle": "connaissance-des-techniques-de-communication"
+        },
+        {
+          "id": "CP5.SAV20",
+          "libelle": "Connaissance des techniques de gestion de conflit",
+          "cle": "connaissance-des-techniques-de-gestion-de-conflit"
+        },
+        {
+          "id": "CP5.SAV21",
+          "libelle": "Connaissance des techniques de gestion du stress",
+          "cle": "connaissance-des-techniques-de-gestion-du-stress"
+        },
+        {
+          "id": "CP5.SAV22",
+          "libelle": "Connaissance de base du vocabulaire anglais de l’accueil",
+          "cle": "connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+        },
+        {
+          "id": "CP5.SAV23",
+          "libelle": "Connaissance de base de la terminologie médicale en anglais (pathologies courantes et services/spécialités)",
+          "cle": "connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+        },
+        {
+          "id": "CP5.SAV24",
+          "libelle": "Connaissance des différents types de handicap",
+          "cle": "connaissance-des-differents-types-de-handicap"
+        },
+        {
+          "id": "CP5.SAV25",
+          "libelle": "Connaissance de l’accessibilité universelle pour tous",
+          "cle": "connaissance-de-l-accessibilite-universelle-pour-tous"
+        },
+        {
+          "id": "CP5.SAV26",
+          "libelle": "Connaissance des outils numériques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CP6",
+      "numero": 6,
+      "type": "professionnelle",
+      "activite": "AT2",
+      "intitule": "Transcrire, vérifier et mettre en forme des documents médicaux",
+      "description": "Dans le cas d’une transcription d’un enregistrement audio, utiliser les logiciels et les supports appropriés pour produire un document écrit à caractère médical (courrier, lettres de liaison, observations de comptes-rendus médicaux…), correspondant à l’enregistrement. Mettre en forme selon les normes professionnelles, dans le respect des procédures et des délais impartis. Dans le cas d’un texte transcrit par reconnaissance vocale, relire et mettre en page le document, corriger les fautes d’orthographe et de grammaire, vérifier l'orthographe de la terminologie et compléter les parties concernant l’identité du patient. Prévenir le professionnel de santé en cas d’erreur détectée. Dans le respect du secret professionnel, du secret médical, des règles de confidentialité et d’identitovigilance, et après validation par le professionnel de santé ou la hiérarchie, transmettre les informations au patient, au professionnel de santé ou autre correspondant concerné, sous la forme requise, matérialisée ou dématérialisée, en tenant compte des délais légaux.",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale sous la responsabilité d’un professionnel de santé ou de la hiérarchie. La compétence est mise en œuvre sur site ou à distance. Lors d’une transcription d’un enregistrement audio, elle requiert l’utilisation de logiciels spécialisés, des outils bureautiques et un kit de transcription incluant un casque audio et un pédalier.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CP6.CR1",
+          "libelle": "La transcription correspond à l’enregistrement",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP6.CR2",
+          "libelle": "La terminologie spécialisée est exacte",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP6.CR3",
+          "libelle": "Les informations concernant l’identité du patient sont exactes",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP6.CR4",
+          "libelle": "La mise en page répond aux normes professionnelles",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP6.CR5",
+          "libelle": "Les procédures et les délais sont respectés",
+          "re": {
+            "grille": true,
+            "libelle": "Les procédures sont respectées",
+            "remarque": "Le RE ne mentionne pas les délais dans ce critère."
+          }
+        },
+        {
+          "id": "CP6.CR6",
+          "libelle": "Le professionnel de santé est alerté en cas d’erreur constatée",
+          "re": {
+            "grille": false,
+            "remarque": "Absent de la grille du RE, mais exigé par le REAC (description de CP6 : « Prévenir le professionnel de santé en cas d’erreur détectée »)."
+          }
+        },
+        {
+          "id": "CP6.CR7",
+          "libelle": "Les règles d'orthographe et de grammaire sont respectées",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP6.SFT1",
+          "libelle": "Utiliser des outils numériques et collaboratifs",
+          "cle": "utiliser-des-outils-numeriques-et-collaboratifs"
+        },
+        {
+          "id": "CP6.SFT2",
+          "libelle": "Utiliser les logiciels métiers (type ERP - Enterprise resource planning)",
+          "cle": "utiliser-les-logiciels-metiers"
+        },
+        {
+          "id": "CP6.SFT3",
+          "libelle": "Utiliser un kit de transcription médicale",
+          "cle": "utiliser-un-kit-de-transcription-medicale"
+        },
+        {
+          "id": "CP6.SFT4",
+          "libelle": "Utiliser le vocabulaire technique professionnel et la terminologie spécialisée",
+          "cle": "utiliser-le-vocabulaire-technique-professionnel-et-la-terminologie-specialisee"
+        },
+        {
+          "id": "CP6.SFT5",
+          "libelle": "Présenter les documents selon les normes professionnelles",
+          "cle": "presenter-les-documents-selon-les-normes-professionnelles"
+        },
+        {
+          "id": "CP6.SFT6",
+          "libelle": "Saisir avec efficience sur un clavier",
+          "cle": "saisir-avec-efficience-sur-un-clavier"
+        },
+        {
+          "id": "CP6.SFT7",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP6.SFT8",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP6.SFT9",
+          "libelle": "Appliquer les règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP6.SFT10",
+          "libelle": "Mettre en pratique des gestes éco-responsables",
+          "cle": "mettre-en-pratique-des-gestes-eco-responsables"
+        },
+        {
+          "id": "CP6.SFT11",
+          "libelle": "Appliquer les procédures de classement et les règles de nommage de documents",
+          "cle": "appliquer-les-procedures-de-classement-et-les-regles-de-nommage-de-documents"
+        },
+        {
+          "id": "CP6.SFT12",
+          "libelle": "Rechercher une information",
+          "cle": "rechercher-une-information"
+        },
+        {
+          "id": "CP6.SFT13",
+          "libelle": "Vérifier sa production",
+          "cle": "verifier-sa-production"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP6.SFO1",
+          "libelle": "Transmettre des documents médicaux dans les délais impartis",
+          "cle": "transmettre-des-documents-medicaux-dans-les-delais-impartis"
+        },
+        {
+          "id": "CP6.SFO2",
+          "libelle": "Classer des documents",
+          "cle": "classer-des-documents"
+        },
+        {
+          "id": "CP6.SFO3",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP6.SFR1",
+          "libelle": "Communiquer avec les professionnels de santé",
+          "cle": "communiquer-avec-les-professionnels-de-sante"
+        },
+        {
+          "id": "CP6.SFR2",
+          "libelle": "Communiquer avec la hiérarchie",
+          "cle": "communiquer-avec-la-hierarchie"
+        },
+        {
+          "id": "CP6.SFR3",
+          "libelle": "Communiquer avec des interlocuteurs externes",
+          "cle": "communiquer-avec-des-interlocuteurs-externes"
+        },
+        {
+          "id": "CP6.SFR4",
+          "libelle": "Respecter les droits des patients",
+          "cle": "respecter-les-droits-des-patients"
+        },
+        {
+          "id": "CP6.SFR5",
+          "libelle": "Respecter le secret professionnel",
+          "cle": "respecter-le-secret-professionnel"
+        },
+        {
+          "id": "CP6.SFR6",
+          "libelle": "Respecter les règles de confidentialité",
+          "cle": "respecter-les-regles-de-confidentialite"
+        },
+        {
+          "id": "CP6.SFR7",
+          "libelle": "Respecter le secret médical",
+          "cle": "respecter-le-secret-medical"
+        },
+        {
+          "id": "CP6.SFR8",
+          "libelle": "S’adapter aux évolutions des outils numériques",
+          "cle": "s-adapter-aux-evolutions-des-outils-numeriques"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP6.SAV1",
+          "libelle": "Connaissance de l'organisation et du fonctionnement interne de la structure médicale",
+          "cle": "connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+        },
+        {
+          "id": "CP6.SAV2",
+          "libelle": "Connaissance d’un logiciel de transcription numérique",
+          "cle": "connaissance-d-un-logiciel-de-transcription-numerique"
+        },
+        {
+          "id": "CP6.SAV3",
+          "libelle": "Connaissance des règles orthographiques, grammaticales et syntaxiques",
+          "cle": "connaissance-des-regles-orthographiques-grammaticales-et-syntaxiques"
+        },
+        {
+          "id": "CP6.SAV4",
+          "libelle": "Connaissance de base du vocabulaire médical (anatomie, examens et traitements)",
+          "cle": "connaissance-de-base-du-vocabulaire-medical"
+        },
+        {
+          "id": "CP6.SAV5",
+          "libelle": "Connaissance de base de la terminologie liée aux pathologies courantes",
+          "cle": "connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes"
+        },
+        {
+          "id": "CP6.SAV6",
+          "libelle": "Connaissance des sigles et des abréviations utilisés en médical",
+          "cle": "connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+        },
+        {
+          "id": "CP6.SAV7",
+          "libelle": "Connaissance des règles typographiques, des normes de présentation et de communication professionnelle",
+          "cle": "connaissance-des-regles-typographiques-des-normes-de-presentation-et-de-communication-professionnelle"
+        },
+        {
+          "id": "CP6.SAV8",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP6.SAV9",
+          "libelle": "Connaissance des règles de confidentialité",
+          "cle": "connaissance-des-regles-de-confidentialite"
+        },
+        {
+          "id": "CP6.SAV10",
+          "libelle": "Connaissance d’un logiciel métier (type ERP - Enterprise resource planning)",
+          "cle": "connaissance-d-un-logiciel-metier"
+        },
+        {
+          "id": "CP6.SAV11",
+          "libelle": "Connaissance des règles d’identitovigilance (Référentiel national d’identitovigilance)",
+          "cle": "connaissance-des-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP6.SAV12",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP6.SAV13",
+          "libelle": "Connaissance des règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP6.SAV14",
+          "libelle": "Connaissance des gestes éco-responsables dans son environnement de travail",
+          "cle": "connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail"
+        },
+        {
+          "id": "CP6.SAV15",
+          "libelle": "Connaissance des outils numériques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CP7",
+      "numero": 7,
+      "type": "professionnelle",
+      "activite": "AT2",
+      "intitule": "Renseigner sur l’accès au dossier médical du patient ou préparer les éléments",
+      "description": "Sous la responsabilité du professionnel de santé ou de la hiérarchie, informer sur la procédure d’accès au dossier médical ou orienter le demandeur vers le service compétent. A la demande du professionnel de santé ou de la hiérarchie, préparer les informations communicables du dossier médical. Prendre contact, si nécessaire avec d’autres professionnels de santé ou d’autres services pour récupérer les informations. Respecter le secret professionnel, le secret médical, les règles de confidentialité et d’identitovigilance.",
+      "contexte": "La compétence s’exerce au quotidien en structure médicale sous la responsabilité d’un professionnel de santé ou de la hiérarchie. Dans la mise en œuvre de la compétence, d’autres services (service des archives, de communication…) peuvent être saisis pour communiquer le dossier médical.",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CP7.CR1",
+          "libelle": "Les délais et les modalités du traitement de la demande d’accès au dossier médical sont transmis au demandeur",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP7.CR2",
+          "libelle": "La procédure règlementaire d’accès au dossier médical est transmise",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP7.CR3",
+          "libelle": "La protection des données personnelles est respectée",
+          "re": {
+            "grille": true
+          }
+        },
+        {
+          "id": "CP7.CR4",
+          "libelle": "Le secret professionnel est appliqué",
+          "re": {
+            "grille": true
+          }
+        }
+      ],
+      "sfTechniques": [
+        {
+          "id": "CP7.SFT1",
+          "libelle": "Utiliser des outils numériques, bureautiques et collaboratifs",
+          "cle": "utiliser-des-outils-numeriques-bureautiques-et-collaboratifs"
+        },
+        {
+          "id": "CP7.SFT2",
+          "libelle": "Utiliser les logiciels métiers (type ERP - Enterprise resource planning)",
+          "cle": "utiliser-les-logiciels-metiers"
+        },
+        {
+          "id": "CP7.SFT3",
+          "libelle": "Utiliser les outils de communication : téléphone, messagerie vocale, messagerie instantanée",
+          "cle": "utiliser-les-outils-de-communication-telephone-messagerie-vocale-messagerie-instantanee"
+        },
+        {
+          "id": "CP7.SFT4",
+          "libelle": "Utiliser le courriel sécurisé pour informer, demander et transmettre",
+          "cle": "utiliser-le-courriel-securise-pour-informer-demander-et-transmettre"
+        },
+        {
+          "id": "CP7.SFT5",
+          "libelle": "Utiliser le vocabulaire technique professionnel et la terminologie spécialisée",
+          "cle": "utiliser-le-vocabulaire-technique-professionnel-et-la-terminologie-specialisee"
+        },
+        {
+          "id": "CP7.SFT6",
+          "libelle": "Appliquer les règles d’identitovigilance (référentiel national d'identitovigilance)",
+          "cle": "appliquer-les-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP7.SFT7",
+          "libelle": "Appliquer les obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP7.SFT8",
+          "libelle": "Appliquer les règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP7.SFT9",
+          "libelle": "Mettre en pratique des gestes éco-responsables",
+          "cle": "mettre-en-pratique-des-gestes-eco-responsables"
+        },
+        {
+          "id": "CP7.SFT10",
+          "libelle": "Identifier les sources d'informations fiables",
+          "cle": "identifier-les-sources-d-informations-fiables"
+        },
+        {
+          "id": "CP7.SFT11",
+          "libelle": "Sélectionner une information",
+          "cle": "selectionner-une-information"
+        },
+        {
+          "id": "CP7.SFT12",
+          "libelle": "Rechercher une information",
+          "cle": "rechercher-une-information"
+        },
+        {
+          "id": "CP7.SFT13",
+          "libelle": "Vérifier la conformité des éléments du dossier médical",
+          "cle": "verifier-la-conformite-des-elements-du-dossier-medical"
+        }
+      ],
+      "sfOrganisationnels": [
+        {
+          "id": "CP7.SFO1",
+          "libelle": "Transmettre le dossier médical dans les délais impartis",
+          "cle": "transmettre-le-dossier-medical-dans-les-delais-impartis"
+        },
+        {
+          "id": "CP7.SFO2",
+          "libelle": "Classer et archiver des documents",
+          "cle": "classer-et-archiver-des-documents"
+        },
+        {
+          "id": "CP7.SFO3",
+          "libelle": "Tracer pour faciliter l’accès à l’information",
+          "cle": "tracer-pour-faciliter-l-acces-a-l-information"
+        }
+      ],
+      "sfRelationnels": [
+        {
+          "id": "CP7.SFR1",
+          "libelle": "Adapter sa posture (bienveillance, empathie, courtoisie, amabilité, politesse, neutralité, réserve…)",
+          "cle": "adapter-sa-posture"
+        },
+        {
+          "id": "CP7.SFR2",
+          "libelle": "Adapter sa communication",
+          "cle": "adapter-sa-communication"
+        },
+        {
+          "id": "CP7.SFR3",
+          "libelle": "Communiquer avec les professionnels de santé",
+          "cle": "communiquer-avec-les-professionnels-de-sante"
+        },
+        {
+          "id": "CP7.SFR4",
+          "libelle": "Communiquer avec la hiérarchie",
+          "cle": "communiquer-avec-la-hierarchie"
+        },
+        {
+          "id": "CP7.SFR5",
+          "libelle": "S’exprimer clairement en utilisant un vocabulaire adapté",
+          "cle": "s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+        },
+        {
+          "id": "CP7.SFR6",
+          "libelle": "Respecter les droits des patients",
+          "cle": "respecter-les-droits-des-patients"
+        },
+        {
+          "id": "CP7.SFR7",
+          "libelle": "Respecter le secret professionnel et le secret médical",
+          "cle": "respecter-le-secret-professionnel-et-le-secret-medical"
+        }
+      ],
+      "savoirs": [
+        {
+          "id": "CP7.SAV1",
+          "libelle": "Connaissance de l'organisation et du fonctionnement interne de la structure médicale",
+          "cle": "connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+        },
+        {
+          "id": "CP7.SAV2",
+          "libelle": "Connaissance de la procédure de demande d’accès au dossier médical (Code de la santé publique)",
+          "cle": "connaissance-de-la-procedure-de-demande-d-acces-au-dossier-medical"
+        },
+        {
+          "id": "CP7.SAV3",
+          "libelle": "Connaissance des mesures de sécurité et de confidentialité pour l’accès au dossier patient informatisé (CNIL - Commission nationale de l'informatique et des libertés)",
+          "cle": "connaissance-des-mesures-de-securite-et-de-confidentialite-pour-l-acces-au-dossier-patient-informatise"
+        },
+        {
+          "id": "CP7.SAV4",
+          "libelle": "Connaissance de la loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé",
+          "cle": "connaissance-de-la-loi-du-4-mars-2002-relative-aux-droits-des-malades-et-a-la-qualite-du-systeme-de-sante"
+        },
+        {
+          "id": "CP7.SAV5",
+          "libelle": "Connaissance du Décret n°2021-1048 du 4 août relatif à la mise en œuvre de l’espace numérique de santé",
+          "cle": "connaissance-du-decret-n-2021-1048-du-4-aout-relatif-a-la-mise-en-uvre-de-l-espace-numerique-de-sante"
+        },
+        {
+          "id": "CP7.SAV6",
+          "libelle": "Connaissance du Décret n°2024-468 du 24 mai 2024 relatif à la mise en œuvre de l’espace numérique de santé",
+          "cle": "connaissance-du-decret-n-2024-468-du-24-mai-2024-relatif-a-la-mise-en-uvre-de-l-espace-numerique-de-sante"
+        },
+        {
+          "id": "CP7.SAV7",
+          "libelle": "Connaissance des délais légaux de transmission du dossier médical",
+          "cle": "connaissance-des-delais-legaux-de-transmission-du-dossier-medical"
+        },
+        {
+          "id": "CP7.SAV8",
+          "libelle": "Connaissance des règles d’identitovigilance (Référentiel national d’identitovigilance)",
+          "cle": "connaissance-des-regles-d-identitovigilance"
+        },
+        {
+          "id": "CP7.SAV9",
+          "libelle": "Connaissance des obligations en matière de protection des données personnelles (RGPD)",
+          "cle": "connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles"
+        },
+        {
+          "id": "CP7.SAV10",
+          "libelle": "Connaissance des règles élémentaires de sécurité informatique et de protection des données numériques (mot de passe, sauvegarde, …)",
+          "cle": "connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+        },
+        {
+          "id": "CP7.SAV11",
+          "libelle": "Connaissance d’un logiciel métier (type ERP - Enterprise resource planning)",
+          "cle": "connaissance-d-un-logiciel-metier"
+        },
+        {
+          "id": "CP7.SAV12",
+          "libelle": "Connaissance des règles de conservation et d'archivage",
+          "cle": "connaissance-des-regles-de-conservation-et-d-archivage"
+        },
+        {
+          "id": "CP7.SAV13",
+          "libelle": "Connaissance des lois relatives au secret professionnel et au secret médical",
+          "cle": "connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+        },
+        {
+          "id": "CP7.SAV14",
+          "libelle": "Connaissance des règles de confidentialité",
+          "cle": "connaissance-des-regles-de-confidentialite"
+        },
+        {
+          "id": "CP7.SAV15",
+          "libelle": "Connaissance des différents types de handicap",
+          "cle": "connaissance-des-differents-types-de-handicap"
+        },
+        {
+          "id": "CP7.SAV16",
+          "libelle": "Connaissance de l’accessibilité universelle pour tous",
+          "cle": "connaissance-de-l-accessibilite-universelle-pour-tous"
+        },
+        {
+          "id": "CP7.SAV17",
+          "libelle": "Connaissance des gestes éco-responsables dans son environnement de travail",
+          "cle": "connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail"
+        },
+        {
+          "id": "CP7.SAV18",
+          "libelle": "Connaissance des outils numériques, bureautiques et collaboratifs",
+          "cle": "connaissance-des-outils-numeriques-bureautiques-et-collaboratifs"
+        }
+      ]
+    },
+    {
+      "id": "CT1",
+      "numero": 1,
+      "type": "transversale",
+      "activite": null,
+      "intitule": "Communiquer",
+      "description": "Adapter sa communication écrite et orale aux destinataires et tenir compte des situations de handicap. Adapter son niveau de langage, son vocabulaire et s’assurer de la compréhension des destinataires. Partager ou transmettre des informations ou des documents dans le respect du secret professionnel et du secret médical.",
+      "contexte": "",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CT1.CR1",
+          "libelle": "La communication est adaptée aux destinataires",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT1.CR2",
+          "libelle": "Les informations ou les documents transmis sont fiables",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT1.CR3",
+          "libelle": "Le secret professionnel est respecté",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT1.CR4",
+          "libelle": "Le secret médical est respecté",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        }
+      ],
+      "sfTechniques": [],
+      "sfOrganisationnels": [],
+      "sfRelationnels": [],
+      "savoirs": []
+    },
+    {
+      "id": "CT2",
+      "numero": 2,
+      "type": "transversale",
+      "activite": null,
+      "intitule": "Respecter des règles et des procédures",
+      "description": "Appliquer les procédures en vigueur de la structure médicale et les consignes transmises par le professionnel de santé ou la hiérarchie. Respecter les règles de confidentialité et les règles d’identitovigilance.",
+      "contexte": "",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CT2.CR1",
+          "libelle": "Les consignes internes sont appliquées",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT2.CR2",
+          "libelle": "Les procédures en vigueur sont appliquées",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT2.CR3",
+          "libelle": "Les règles d’identitovigilance sont respectées",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT2.CR4",
+          "libelle": "Les règles de confidentialité sont respectées",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        }
+      ],
+      "sfTechniques": [],
+      "sfOrganisationnels": [],
+      "sfRelationnels": [],
+      "savoirs": []
+    },
+    {
+      "id": "CT3",
+      "numero": 3,
+      "type": "transversale",
+      "activite": null,
+      "intitule": "Mobiliser les environnements numériques",
+      "description": "S’adapter en continu aux environnements numériques et ses usages, en exploiter les outils pour s’informer, communiquer, collaborer, produire du contenu. Prendre en compte la sécurité (identité numérique, sécurisation des accès, qualité et fiabilité de l’information, etc.).",
+      "contexte": "",
+      "evaluationRE": {
+        "msp": true,
+        "entretienTechnique": true
+      },
+      "criteres": [
+        {
+          "id": "CT3.CR1",
+          "libelle": "Les outils numériques sont exploités de manière adaptée",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        },
+        {
+          "id": "CT3.CR2",
+          "libelle": "Les règles de sécurité numérique sont respectées",
+          "re": {
+            "grille": false,
+            "remarque": "Compétence transversale évaluée au travers des compétences professionnelles (RE § 3.3)."
+          }
+        }
+      ],
+      "sfTechniques": [],
+      "sfOrganisationnels": [],
+      "sfRelationnels": [],
+      "savoirs": []
+    }
+  ],
+  "glossaireREAC": [
+    {
+      "terme": "CCAM",
+      "definition": "La CCAM est la Classification Commune des Actes Médicaux qui est pris en compte par la Sécurité sociale pour la rémunération des médecins et les remboursements aux assurés sociaux."
+    },
+    {
+      "terme": "DPI",
+      "definition": "Dossier Patient Informatisé est défini comme la fonction d'un SIH qui a vocation à stocker l'ensemble des documents liés au parcours de soins du patient au sein de la structure médicale. Il contient les différents documents permettant d’alimenter le DMP (Dossier Médical Patient) de « Mon Espace Santé » via une transmission sécurisée."
+    },
+    {
+      "terme": "Entourage",
+      "definition": "Ce terme englobe famille, ami et proche."
+    },
+    {
+      "terme": "ERP Santé",
+      "definition": "Enterprise Resource Planning - progiciels de gestion intégré : dans le secteur de la santé, un système ERP supprime les silos de données, ce qui permet d’améliorer l’accessibilité et la qualité des soins, de rationaliser les opérations et de diminuer le coût global."
+    },
+    {
+      "terme": "Etablissements de santé",
+      "definition": "Les établissements de santé (hôpitaux, cliniques) ont diverses missions, définies par le code de la santé publique."
+    },
+    {
+      "terme": "NGAP",
+      "definition": "La nomenclature générale des actes professionnels (NGAP) comprend les dispositions générales et la liste des actes pris en charge par l'Assurance Maladie. La NGAP sert pour coter les actes cliniques médicaux, ainsi que tous les actes des chirurgiens-dentistes, sage-femmes et auxiliaires médicaux."
+    },
+    {
+      "terme": "PMSI",
+      "definition": "Le Programme de Médicalisation des Systèmes d'Information dont l'objectif est de quantifier et de standardiser l'activité et les ressources des établissements de santé afin de diminuer les inégalités budgétaires, il permet, depuis 2005, la mise en place d'un système de rémunération des hôpitaux en fonction de leur activité, c'est ce que l'on appelle la tarification à l'activité (T2A)."
+    },
+    {
+      "terme": "Retours NOEMIE",
+      "definition": "Le retour NOEMIE contient l'ensemble des informations relatives aux paiements et / ou rejets des factures et autres prestations en provenance de l'Assurance Maladie."
+    },
+    {
+      "terme": "RGPD",
+      "definition": "Le règlement général de protection des données (RGPD) est un texte réglementaire européen qui encadre le traitement des données de manière égalitaire sur tout le territoire de l’Union européenne (UE)."
+    },
+    {
+      "terme": "SESAM Vitale",
+      "definition": "Le système comporte différents éléments permettant la connexion aux organismes d’assurance maladie (lecteur de carte vitale ou « appli carte vitale »), la création et la télétransmission des feuilles de soins électroniques (FSE) via le logiciel de facturation. La télétransmission consiste, pour le professionnel de santé, à envoyer les Feuilles de Soins sous format électronique à l’assurance maladie."
+    },
+    {
+      "terme": "Structures de ville",
+      "definition": "Dites aussi ambulatoires – au sein desquelles des professionnels libéraux et salariés exercent à titre individuel en cabinet, en groupe ou de manière coordonnée en maison ou centre de santé."
+    },
+    {
+      "terme": "Structures médicales",
+      "definition": "Cette appellation est utilisée dans ce référentiel pour regrouper les établissements de santé (hôpitaux et cliniques) et les structures de ville (maisons de santé, centres de santé, cabinets médicaux, centres d’imagerie médicale, laboratoires d’analyses médicales, …)."
+    },
+    {
+      "terme": "T2A (ou TAA)",
+      "definition": "Tarification à l’activité. Mode de financement des établissements de santé publics et privés"
+    }
+  ]
+}

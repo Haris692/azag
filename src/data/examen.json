@@ -1,0 +1,138 @@
+{
+  "meta": {
+    "description": "Organisation des épreuves du titre professionnel SAMA, d'après le Référentiel d'évaluation (RE) v09 du 06/06/2025 et la fiche RNCP 40800. Modifie les durées ici si ton centre organise l'épreuve autrement : l'app les lit sans changement de code.",
+    "miseAJour": "2026-12-09"
+  },
+  "mention": "Format basé sur le REAC TP-00057 v09 et la fiche RNCP 40800. Vérifie les modalités exactes avec ton centre de formation.",
+  "seuils": { "atteint": 0.8, "partiel": 0.5 },
+  "formats": [
+    {
+      "id": "session-titre",
+      "libelle": "Session du titre complet",
+      "description": "Parcours continu de formation ou VAE : une mise en situation professionnelle unique (écrit puis oral), un entretien technique et un entretien final, le même jour.",
+      "dureeTotaleMin": 260,
+      "source": { "libelle": "RE v09, § 3.1 « Modalités d'évaluation des compétences et organisation de l'épreuve »", "page": "4-5/30" },
+      "epreuves": [
+        {
+          "id": "msp-ecrit",
+          "type": "ecrit",
+          "libelle": "Mise en situation professionnelle — partie écrite",
+          "dureeMin": 180,
+          "description": "Étude de cas dans le contexte fictif d'une structure médicale. À partir d'informations et de consignes, le candidat analyse des situations professionnelles, traite des dossiers et produit les documents associés. Sous le contrôle d'un surveillant.",
+          "competencesEvaluees": ["CP1", "CP2", "CP3", "CP4", "CP5", "CP6", "CP7"]
+        },
+        {
+          "id": "msp-oral",
+          "type": "oral",
+          "libelle": "Mise en situation professionnelle — partie orale",
+          "dureeMin": 45,
+          "description": "À partir de scénarios préétablis choisis par le jury : deux accueils, puis rédaction, transmission des documents et mise à jour d'un agenda. Un membre du jury joue l'interlocuteur, l'autre observe.",
+          "competencesEvaluees": ["CP1", "CP2", "CP3"],
+          "sousParties": [
+            { "id": "preparation", "libelle": "Préparation", "dureeMin": 15 },
+            { "id": "accueil-physique", "libelle": "Situation d'accueil physique", "dureeMin": 10, "description": "« Accueillir, renseigner et orienter un patient » et « Réaliser la prise en charge administrative et financière du patient »." },
+            { "id": "accueil-telephonique", "libelle": "Situation d'accueil téléphonique", "dureeMin": 5, "description": "« Accueillir, renseigner et orienter un patient » et « Gérer les plannings et les agendas des professionnels de santé »." },
+            { "id": "traitement", "libelle": "Rédaction, transmission et mise à jour de l'agenda", "dureeMin": 15, "description": "Rédiger, transmettre les documents nécessaires aux interlocuteurs concernés et mettre à jour un agenda selon les scénarios choisis par le jury." }
+          ]
+        },
+        {
+          "id": "entretien-technique",
+          "type": "entretien-technique",
+          "libelle": "Entretien technique",
+          "dureeMin": 20,
+          "description": "Le jury questionne le candidat sur les travaux de la mise en situation écrite et sur des aspects non évalués de la compétence « Réaliser la prise en charge administrative et financière du patient ».",
+          "competencesEvaluees": ["CP2", "CP3", "CP4", "CP5", "CP6", "CP7"]
+        },
+        {
+          "id": "entretien-final",
+          "type": "entretien-final",
+          "libelle": "Entretien final",
+          "dureeMin": 15,
+          "description": "Y compris l'échange sur le dossier professionnel (DP). Le jury vérifie la compréhension et la vision globale du métier, ainsi que l'appropriation de la culture professionnelle.",
+          "competencesEvaluees": []
+        }
+      ]
+    },
+    {
+      "id": "ccp1",
+      "libelle": "CCP 1 — Assurer l'accueil du patient et les activités administratives courantes d'une structure médicale",
+      "description": "Passage du certificat de compétences professionnelles n° 1 seul (capitalisation).",
+      "dureeTotaleMin": 125,
+      "source": { "libelle": "RE v09, CCP « Assurer l'accueil du patient… »", "page": "11-13/30" },
+      "epreuves": [
+        {
+          "id": "msp-ecrit",
+          "type": "ecrit",
+          "libelle": "Mise en situation professionnelle — partie écrite",
+          "dureeMin": 60,
+          "description": "Étude de cas dans le contexte fictif d'une structure médicale : analyse de situations, traitement de dossiers et production des documents associés.",
+          "competencesEvaluees": ["CP1", "CP2", "CP3", "CP4"]
+        },
+        {
+          "id": "msp-oral",
+          "type": "oral",
+          "libelle": "Mise en situation professionnelle — partie orale",
+          "dureeMin": 45,
+          "description": "Deux accueils à partir de scénarios préétablis, puis rédaction, transmission et mise à jour d'un agenda.",
+          "competencesEvaluees": ["CP1", "CP2", "CP3"],
+          "sousParties": [
+            { "id": "preparation", "libelle": "Préparation", "dureeMin": 15 },
+            { "id": "accueil-physique", "libelle": "Situation d'accueil physique", "dureeMin": 10 },
+            { "id": "accueil-telephonique", "libelle": "Situation d'accueil téléphonique", "dureeMin": 5 },
+            { "id": "traitement", "libelle": "Rédaction, transmission et mise à jour de l'agenda", "dureeMin": 15 }
+          ]
+        },
+        {
+          "id": "entretien-technique",
+          "type": "entretien-technique",
+          "libelle": "Entretien technique",
+          "dureeMin": 20,
+          "description": "Questions sur les travaux de la mise en situation et sur des aspects non évalués de la compétence « Réaliser la prise en charge administrative et financière du patient ».",
+          "competencesEvaluees": ["CP2", "CP3", "CP4"]
+        }
+      ]
+    },
+    {
+      "id": "ccp2",
+      "libelle": "CCP 2 — Assister les professionnels de santé dans le suivi et la coordination du parcours du patient",
+      "description": "Passage du certificat de compétences professionnelles n° 2 seul (capitalisation).",
+      "dureeTotaleMin": 105,
+      "source": { "libelle": "RE v09, CCP « Assister les professionnels de santé… »", "page": "15-17/30" },
+      "epreuves": [
+        {
+          "id": "msp-ecrit",
+          "type": "ecrit",
+          "libelle": "Mise en situation professionnelle écrite",
+          "dureeMin": 95,
+          "description": "Étude de cas dans le contexte fictif d'une structure médicale : analyse de situations, traitement de dossiers et production des documents associés.",
+          "competencesEvaluees": ["CP5", "CP6", "CP7"]
+        },
+        {
+          "id": "entretien-technique",
+          "type": "entretien-technique",
+          "libelle": "Entretien technique",
+          "dureeMin": 10,
+          "description": "Le jury questionne le candidat sur les travaux de la mise en situation.",
+          "competencesEvaluees": ["CP5", "CP6", "CP7"]
+        }
+      ]
+    },
+    {
+      "id": "entretien-final",
+      "libelle": "Entretien final (parcours par capitalisation de CCP)",
+      "description": "Pour l'accès au titre par capitalisation, l'entretien se déroule en fin de session du dernier CCP, au vu du livret de certification.",
+      "dureeTotaleMin": 15,
+      "source": { "libelle": "RE v09, § 3 et § 3.1", "page": "3-5/30" },
+      "epreuves": [
+        {
+          "id": "entretien-final",
+          "type": "entretien-final",
+          "libelle": "Entretien final",
+          "dureeMin": 15,
+          "description": "Échange avec le jury, y compris sur le dossier professionnel.",
+          "competencesEvaluees": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+# dépendances et builds
+node_modules
+dist
+dist-ssr
+dev-dist
+*.tsbuildinfo
+
+# référentiel officiel : PDF non versionnés (« Reproduction interdite »), cf. docs/referentiel/README.md
+docs/referentiel/*.pdf
+docs/referentiel/*.html
+docs/referentiel/*.txt
+
+# tests
+playwright-report
+test-results
+coverage
+
+# env, logs, éditeurs
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+Thumbs.db
+.idea
+.vscode/*
+!.vscode/extensions.json
