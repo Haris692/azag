@@ -1,8 +1,8 @@
 # dépendances et builds
 node_modules
-dist
-dist-ssr
-dev-dist
+/dist
+/dist-ssr
+/dev-dist
 *.tsbuildinfo
 
 # référentiel officiel : PDF non versionnés (« Reproduction interdite »), cf. docs/referentiel/README.md
@@ -10,10 +10,10 @@ docs/referentiel/*.pdf
 docs/referentiel/*.html
 docs/referentiel/*.txt
 
-# tests
-playwright-report
-test-results
-coverage
+# tests (ancrés à la racine : « coverage » seul excluait aussi src/engine/coverage/)
+/playwright-report
+/test-results
+/coverage
 
 # env, logs, éditeurs
 .env
