@@ -22,9 +22,9 @@
   --color-marque-900: #134e4a;
   --color-marque-950: #042f2e;
 
-  /* Statuts des critères de performance */
+  /* Statuts des critères de performance (toujours accompagnés d'une icône et d'un libellé) */
   --color-atteint: #15803d;
-  --color-partiel: #b45309;
+  --color-partiel: #d97706;
   --color-non-atteint: #b91c1c;
 }
 
@@ -48,6 +48,10 @@
     --texte-doux: #94a3b8;
     --bordure: #24314a;
     --focus: #5eead4;
+    /* statuts relevés pour le fond sombre (contraste ≥ 3:1, séparation daltonisme vérifiée) */
+    --color-atteint: #1f9d55;
+    --color-partiel: #d4a106;
+    --color-non-atteint: #e5484d;
   }
   html {
     background: var(--surface);

@@ -1,0 +1,808 @@
+[
+  {
+    "id": "gloss-traitement-de-texte",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs",
+      "cle:presenter-des-documents-selon-les-normes-professionnelles",
+      "cle:presenter-les-documents-selon-les-normes-professionnelles",
+      "cle:saisir-avec-efficience-sur-un-clavier"
+    ],
+    "niveau": 1,
+    "tags": [
+      "bureautique",
+      "courrier",
+      "mise en forme"
+    ],
+    "terme": "Traitement de texte",
+    "categorie": "bureautique",
+    "definitionSimple": "Logiciel qui sert à écrire, mettre en forme et imprimer des documents (courriers, comptes rendus).",
+    "definitionExamen": "Logiciel bureautique de saisie et de mise en forme de textes : polices, styles, paragraphes, tableaux, en-têtes et pieds de page, numérotation, correcteur orthographique, modèles, publipostage, export en PDF. Il permet de produire des documents conformes aux normes de présentation professionnelle.",
+    "decomposition": [],
+    "exemple": "Tu tapes le compte rendu dicté par le Dr Vidal dans le traitement de texte, à partir du modèle du service de rhumatologie, puis tu lances le correcteur et tu relis avant de le soumettre à sa validation.",
+    "synonymes": [],
+    "pieges": [
+      "Le correcteur orthographique ne repère pas tout : les homophones et les termes médicaux mal orthographiés passent souvent inaperçus."
+    ],
+    "lies": [
+      "gloss-modele-de-document",
+      "gloss-publipostage",
+      "gloss-format-pdf"
+    ]
+  },
+  {
+    "id": "gloss-tableur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "bureautique",
+      "tableau",
+      "calcul"
+    ],
+    "terme": "Tableur",
+    "categorie": "bureautique",
+    "definitionSimple": "Logiciel qui organise des données dans un tableau de cellules et permet de faire des calculs, des tris et des graphiques.",
+    "definitionExamen": "Logiciel bureautique composé de feuilles de calcul (lignes, colonnes, cellules) : saisie de données, formules et fonctions (somme, moyenne, conditions), tri, filtres, mise en forme conditionnelle et graphiques. Il sert à tenir des tableaux de suivi, des statistiques d’activité ou des listes, par exemple comme source de données d’un publipostage.",
+    "decomposition": [],
+    "exemple": "Tu tiens dans le tableur le suivi des demandes d’accès au dossier médical : date de réception, date de transmission, statut, avec un filtre pour repérer les demandes en retard.",
+    "synonymes": [],
+    "pieges": [
+      "Un fichier de tableur contenant des noms de patients contient des données personnelles : il est stocké dans un espace sécurisé de la structure, jamais sur une clé USB personnelle."
+    ],
+    "lies": [
+      "gloss-publipostage",
+      "gloss-sauvegarde"
+    ]
+  },
+  {
+    "id": "gloss-publipostage",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs",
+      "cle:presenter-des-documents-selon-les-normes-professionnelles"
+    ],
+    "niveau": 2,
+    "tags": [
+      "bureautique",
+      "courrier",
+      "fusion"
+    ],
+    "terme": "Publipostage",
+    "categorie": "bureautique",
+    "definitionSimple": "Fonction qui crée automatiquement des courriers personnalisés en fusionnant une lettre type avec une liste de destinataires.",
+    "definitionExamen": "Fonction du traitement de texte qui fusionne un document principal (lettre type contenant des champs de fusion : civilité, nom, date de rendez-vous…) avec une source de données (tableur, carnet d’adresses) pour produire autant de documents personnalisés qu’il y a de destinataires : lettres, étiquettes, enveloppes, courriels.",
+    "decomposition": [],
+    "exemple": "Le Dr Girard sera absent la semaine prochaine : tu prépares par publipostage une lettre qui informe chaque patient concerné du report de son rendez-vous, à partir de la liste exportée d’AgendaSanté.",
+    "synonymes": [
+      "fusion et publipostage",
+      "mailing"
+    ],
+    "pieges": [
+      "Vérifie la source de données avant la fusion : une erreur de colonne peut envoyer à un patient le nom ou la date d’un autre (atteinte à la confidentialité)."
+    ],
+    "lies": [
+      "gloss-traitement-de-texte",
+      "gloss-tableur",
+      "gloss-modele-de-document"
+    ]
+  },
+  {
+    "id": "gloss-modele-de-document",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:presenter-des-documents-selon-les-normes-professionnelles",
+      "cle:presenter-les-documents-selon-les-normes-professionnelles",
+      "cle:connaissance-des-regles-typographiques-des-normes-de-presentation-et-de-communication-professionnelle"
+    ],
+    "niveau": 1,
+    "tags": [
+      "bureautique",
+      "modèle",
+      "présentation"
+    ],
+    "terme": "Modèle de document",
+    "categorie": "bureautique",
+    "definitionSimple": "Document de base déjà mis en forme, qu’on réutilise pour créer rapidement des documents identiques (courriers, comptes rendus).",
+    "definitionExamen": "Fichier préformaté contenant la mise en page, les styles, l’en-tête, le pied de page et les textes fixes d’un type de document (courrier, compte rendu opératoire, convocation). Chaque nouveau document est créé à partir du modèle, ce qui garantit l’homogénéité, le respect de la charte graphique et un gain de temps.",
+    "decomposition": [],
+    "exemple": "Pour chaque compte rendu de cardiologie, tu ouvres le modèle du Dr Girard : l’en-tête de la MSP, les rubriques et la signature sont déjà en place, tu n’as plus qu’à saisir la dictée.",
+    "synonymes": [
+      "gabarit",
+      "document type"
+    ],
+    "pieges": [
+      "On crée un nouveau document à partir du modèle : enregistrer par-dessus le modèle lui-même l’abîme pour tout le monde."
+    ],
+    "lies": [
+      "gloss-charte-graphique",
+      "gloss-traitement-de-texte",
+      "gloss-publipostage"
+    ]
+  },
+  {
+    "id": "gloss-charte-graphique",
+    "competences": [
+      "CP4",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:presenter-des-documents-selon-les-normes-professionnelles",
+      "cle:presenter-les-documents-selon-les-normes-professionnelles",
+      "cle:connaissance-des-regles-typographiques-des-normes-de-presentation-et-de-communication-professionnelle"
+    ],
+    "niveau": 2,
+    "tags": [
+      "présentation",
+      "identité visuelle"
+    ],
+    "terme": "Charte graphique",
+    "categorie": "bureautique",
+    "definitionSimple": "Ensemble des règles visuelles d’une structure (logo, couleurs, polices, mise en page) à respecter dans tous ses documents.",
+    "definitionExamen": "Document de référence qui fixe l’identité visuelle d’une organisation : logo et position du logo, couleurs, polices et tailles de caractères, marges, présentation des en-têtes et des signatures. Son respect donne une image professionnelle et cohérente des courriers, des affiches et des documents remis aux patients.",
+    "decomposition": [],
+    "exemple": "Tu crées une affiche sur les horaires d’ouverture du secrétariat : tu utilises le logo, la police et les couleurs prévus par la charte graphique de la MSP plutôt qu’une mise en forme de ton choix.",
+    "synonymes": [],
+    "pieges": [
+      "Charte graphique (règles visuelles) ≠ charte informatique (règles d’usage des outils numériques) ≠ charte de la personne hospitalisée (droits des patients)."
+    ],
+    "lies": [
+      "gloss-modele-de-document",
+      "gloss-charte-personne-hospitalisee"
+    ]
+  },
+  {
+    "id": "gloss-format-pdf",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs",
+      "cle:numeriser-des-documents"
+    ],
+    "niveau": 1,
+    "tags": [
+      "bureautique",
+      "format de fichier"
+    ],
+    "terme": "Portable Document Format",
+    "categorie": "bureautique",
+    "definitionSimple": "Format de fichier qui garde la mise en page d’un document à l’identique, quel que soit l’appareil qui l’ouvre.",
+    "definitionExamen": "Format de document qui conserve la mise en forme (polices, images, mise en page) à l’identique sur tous les appareils et qui est difficile à modifier. On l’utilise pour diffuser un document finalisé : compte rendu validé, courrier, document numérisé. Un PDF peut être protégé par un mot de passe et signé électroniquement.",
+    "decomposition": [],
+    "exemple": "Une fois le compte rendu validé par le médecin, tu l’enregistres au format PDF, avec le nom prévu par la procédure, avant de l’envoyer par la messagerie sécurisée.",
+    "abreviation": "PDF",
+    "synonymes": [
+      "format PDF"
+    ],
+    "pieges": [
+      "Un document au format du traitement de texte peut être modifié par le destinataire : pour un document validé, on envoie un PDF."
+    ],
+    "lies": [
+      "gloss-nommage-de-fichiers",
+      "gloss-numerisation"
+    ]
+  },
+  {
+    "id": "gloss-mot-de-passe-robuste",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:connaissance-des-mesures-de-securite-et-de-confidentialite-pour-l-acces-au-dossier-patient-informatise"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sécurité informatique",
+      "mot de passe"
+    ],
+    "terme": "Mot de passe robuste",
+    "categorie": "bureautique",
+    "definitionSimple": "Mot de passe long et difficile à deviner, propre à chaque compte et gardé secret.",
+    "definitionExamen": "Mot de passe assez long et complexe pour résister aux attaques : mélange de majuscules, de minuscules, de chiffres et de caractères spéciaux, ou longue phrase de passe ; sans lien avec soi (prénom, date de naissance) ; différent pour chaque compte ; jamais partagé ni noté à la vue de tous. Un gestionnaire de mots de passe validé par la structure aide à les retenir.",
+    "decomposition": [],
+    "exemple": "Ta collègue te demande ton mot de passe de DPI Horizon parce qu’elle a oublié le sien : tu refuses et tu l’invites à contacter le service informatique, car chaque accès est personnel et tracé.",
+    "synonymes": [],
+    "pieges": [
+      "Un post-it sous le clavier ou collé sur l’écran annule l’intérêt d’un mot de passe robuste.",
+      "« Tilleuls2026! » n’est pas robuste : il reprend le nom de la structure et une année."
+    ],
+    "lies": [
+      "gloss-authentification-deux-facteurs",
+      "gloss-verrouillage-session",
+      "gloss-hameconnage"
+    ],
+    "source": {
+      "libelle": "CNIL — Recommandations sur les mots de passe",
+      "url": "https://www.cnil.fr"
+    }
+  },
+  {
+    "id": "gloss-verrouillage-session",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-de-confidentialite",
+      "cle:connaissance-des-mesures-de-securite-et-de-confidentialite-pour-l-acces-au-dossier-patient-informatise"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sécurité informatique",
+      "confidentialité",
+      "poste de travail"
+    ],
+    "terme": "Verrouillage de session",
+    "categorie": "bureautique",
+    "definitionSimple": "Action de bloquer l’accès à son ordinateur quand on s’absente, pour que personne ne puisse voir ou utiliser sa session.",
+    "definitionExamen": "Mesure de sécurité qui masque l’écran et bloque la session ouverte jusqu’à ce que l’utilisateur saisisse son mot de passe (ou insère sa carte). Elle s’impose à chaque absence, même courte, souvent grâce à un raccourci clavier, en complément d’un verrouillage automatique après une période d’inactivité.",
+    "decomposition": [],
+    "exemple": "Un patient t’appelle à l’autre bout du couloir : avant de quitter l’accueil, tu verrouilles ta session pour que le dossier ouvert à l’écran ne soit pas visible depuis la salle d’attente.",
+    "synonymes": [],
+    "pieges": [
+      "Éteindre l’écran ne verrouille pas la session : il suffit de le rallumer pour voir le dossier ouvert."
+    ],
+    "lies": [
+      "gloss-mot-de-passe-robuste",
+      "gloss-mise-en-veille",
+      "gloss-confidentialite"
+    ]
+  },
+  {
+    "id": "gloss-hameconnage",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 2,
+    "tags": [
+      "cybersécurité",
+      "arnaque",
+      "messagerie"
+    ],
+    "terme": "Hameçonnage",
+    "categorie": "bureautique",
+    "definitionSimple": "Arnaque par message (courriel, SMS, appel) qui imite un organisme connu pour voler des mots de passe ou des données.",
+    "definitionExamen": "Technique de fraude qui consiste à envoyer un message en se faisant passer pour un tiers de confiance (Assurance maladie, banque, service informatique, fournisseur) afin d’inciter le destinataire à cliquer sur un lien, ouvrir une pièce jointe ou communiquer des identifiants ou des données. Indices : urgence, menace, adresse d’expéditeur inhabituelle, fautes, lien qui ne mène pas au site officiel.",
+    "decomposition": [],
+    "exemple": "Tu reçois un courriel « Assurance maladie : votre compte professionnel sera suspendu, cliquez ici sous 24 h ». Tu ne cliques pas, tu vérifies l’adresse de l’expéditeur et tu signales le message au service informatique.",
+    "anglais": {
+      "terme": "phishing"
+    },
+    "synonymes": [
+      "phishing",
+      "filoutage"
+    ],
+    "pieges": [
+      "Un organisme officiel ne te demandera jamais ton mot de passe par courriel ou par téléphone.",
+      "Le hameçonnage arrive aussi par SMS ou par téléphone, pas seulement par courriel."
+    ],
+    "lies": [
+      "gloss-piece-jointe-suspecte",
+      "gloss-logiciel-malveillant",
+      "gloss-mot-de-passe-robuste"
+    ],
+    "source": {
+      "libelle": "Cybermalveillance.gouv.fr — dispositif national d’assistance aux victimes",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-piece-jointe-suspecte",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 2,
+    "tags": [
+      "cybersécurité",
+      "messagerie"
+    ],
+    "terme": "Pièce jointe suspecte",
+    "categorie": "bureautique",
+    "definitionSimple": "Fichier joint à un message qui peut contenir un virus, surtout s’il est inattendu ou envoyé par un inconnu.",
+    "definitionExamen": "Fichier attaché à un courriel qui présente des signes de risque : expéditeur inconnu ou usurpé, message inattendu ou pressant, extension inhabituelle ou exécutable (.exe, .js, .scr), double extension (« facture.pdf.exe »), fichier compressé protégé par mot de passe, demande d’activer les macros. L’ouvrir peut installer un logiciel malveillant.",
+    "decomposition": [],
+    "exemple": "Un courriel d’un « patient » inconnu contient un fichier « resultats_analyse.zip » : tu ne l’ouvres pas, tu ne le transfères pas à tes collègues et tu préviens le service informatique.",
+    "synonymes": [],
+    "pieges": [
+      "Même un message venant d’un contact connu peut être piégé si sa messagerie a été piratée : en cas de doute, vérifie par un autre moyen (téléphone)."
+    ],
+    "lies": [
+      "gloss-hameconnage",
+      "gloss-logiciel-malveillant"
+    ],
+    "source": {
+      "libelle": "Cybermalveillance.gouv.fr — dispositif national d’assistance aux victimes",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-logiciel-malveillant",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 2,
+    "tags": [
+      "cybersécurité",
+      "virus"
+    ],
+    "terme": "Logiciel malveillant",
+    "categorie": "bureautique",
+    "definitionSimple": "Programme conçu pour nuire : voler des données, espionner, bloquer ou endommager un ordinateur.",
+    "definitionExamen": "Programme informatique installé à l’insu de l’utilisateur pour porter atteinte au système : virus, ver, cheval de Troie, logiciel espion, rançongiciel… Il s’introduit souvent par une pièce jointe, un lien piégé, une clé USB ou un logiciel non autorisé. La prévention repose sur les mises à jour, l’antivirus, la prudence et le signalement rapide.",
+    "decomposition": [],
+    "exemple": "Ton ordinateur devient très lent et des fenêtres inconnues s’ouvrent : tu appliques la consigne de ta structure (souvent débrancher le poste du réseau sans l’éteindre) et tu appelles immédiatement le service informatique.",
+    "anglais": {
+      "terme": "malware"
+    },
+    "synonymes": [
+      "maliciel",
+      "malware",
+      "virus informatique"
+    ],
+    "pieges": [
+      "Ne branche jamais sur un poste de la structure une clé USB trouvée ou d’origine inconnue."
+    ],
+    "lies": [
+      "gloss-rancongiciel",
+      "gloss-piece-jointe-suspecte"
+    ],
+    "source": {
+      "libelle": "Cybermalveillance.gouv.fr — dispositif national d’assistance aux victimes",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-rancongiciel",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 2,
+    "tags": [
+      "cybersécurité",
+      "rançon"
+    ],
+    "terme": "Rançongiciel",
+    "categorie": "bureautique",
+    "definitionSimple": "Logiciel malveillant qui bloque ou chiffre les fichiers et exige une rançon pour les rendre.",
+    "definitionExamen": "Type de logiciel malveillant qui chiffre les données d’un ordinateur ou de tout un réseau et réclame le paiement d’une rançon. Plusieurs établissements de santé en ont été victimes, avec des services contraints de fonctionner en mode dégradé, sur papier. Les autorités recommandent de ne pas payer, d’isoler les postes touchés, de prévenir le service informatique et de porter plainte.",
+    "decomposition": [],
+    "exemple": "Un message s’affiche : « Vos fichiers sont chiffrés, payez pour les récupérer ». Tu ne touches à rien d’autre, tu débranches le poste du réseau si c’est la consigne, tu préviens immédiatement le service informatique et tu passes aux procédures dégradées sur papier.",
+    "anglais": {
+      "terme": "ransomware"
+    },
+    "synonymes": [
+      "ransomware"
+    ],
+    "pieges": [
+      "Des sauvegardes régulières, déconnectées du réseau, sont la meilleure protection contre la perte définitive des données."
+    ],
+    "lies": [
+      "gloss-logiciel-malveillant",
+      "gloss-sauvegarde"
+    ],
+    "source": {
+      "libelle": "Cybermalveillance.gouv.fr — dispositif national d’assistance aux victimes",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-sauvegarde",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:classer-et-archiver-des-documents"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sécurité informatique",
+      "sauvegarde"
+    ],
+    "terme": "Sauvegarde",
+    "categorie": "bureautique",
+    "definitionSimple": "Copie de sécurité des fichiers, conservée ailleurs, qui permet de les récupérer en cas de panne, d’erreur ou de piratage.",
+    "definitionExamen": "Copie régulière des données sur un autre support ou dans un autre lieu (serveur, stockage externe, hébergement certifié) pour pouvoir les restaurer après une perte. Une bonne pratique consiste à garder plusieurs copies, dont une hors ligne ou hors site, et à vérifier régulièrement qu’on peut les restaurer. Dans une structure, les sauvegardes sont organisées par le service informatique : on enregistre donc ses fichiers dans les espaces prévus, pas sur le bureau de son poste.",
+    "decomposition": [],
+    "exemple": "Tu enregistres le tableau de suivi des demandes de dossiers sur le serveur partagé du secrétariat, sauvegardé chaque nuit, et non sur le bureau de ton ordinateur ou sur une clé USB.",
+    "anglais": {
+      "terme": "backup"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Sauvegarde ≠ synchronisation : si un fichier synchronisé est supprimé ou chiffré par un rançongiciel, la modification est recopiée partout."
+    ],
+    "lies": [
+      "gloss-rancongiciel",
+      "gloss-arborescence"
+    ],
+    "source": {
+      "libelle": "Cybermalveillance.gouv.fr — dispositif national d’assistance aux victimes",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-authentification-deux-facteurs",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:respecter-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:connaissance-des-mesures-de-securite-et-de-confidentialite-pour-l-acces-au-dossier-patient-informatise"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sécurité informatique",
+      "authentification"
+    ],
+    "terme": "Authentification à deux facteurs",
+    "categorie": "bureautique",
+    "definitionSimple": "Connexion qui demande deux preuves différentes, par exemple un mot de passe et un code reçu sur son téléphone.",
+    "definitionExamen": "Méthode d’authentification qui combine deux facteurs de nature différente : ce que l’on sait (mot de passe, code), ce que l’on possède (carte CPS, téléphone, clé de sécurité) ou ce que l’on est (empreinte). Même si le mot de passe est volé, l’accès reste protégé ; elle est exigée pour de nombreux services numériques de santé.",
+    "decomposition": [],
+    "exemple": "Pour te connecter à distance à DPI Horizon, tu saisis ton mot de passe puis le code temporaire affiché par l’application d’authentification de ton téléphone professionnel.",
+    "anglais": {
+      "terme": "two-factor authentication (2FA)"
+    },
+    "synonymes": [
+      "double authentification",
+      "authentification forte",
+      "authentification multifacteur"
+    ],
+    "pieges": [
+      "Ne communique jamais un code de validation reçu par SMS : aucune personne légitime ne te le demandera."
+    ],
+    "lies": [
+      "gloss-mot-de-passe-robuste",
+      "gloss-pro-sante-connect"
+    ],
+    "source": {
+      "libelle": "Cybermalveillance.gouv.fr — dispositif national d’assistance aux victimes",
+      "url": "https://www.cybermalveillance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-nommage-de-fichiers",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:appliquer-les-procedures-de-classement-et-les-regles-de-nommage-de-documents",
+      "cle:classer-des-documents",
+      "cle:classer-et-archiver-des-documents"
+    ],
+    "niveau": 1,
+    "tags": [
+      "classement",
+      "nommage",
+      "fichiers"
+    ],
+    "terme": "Nommage de fichiers",
+    "categorie": "bureautique",
+    "definitionSimple": "Règle commune pour nommer les fichiers de la même façon, afin de les retrouver facilement.",
+    "definitionExamen": "Convention écrite qui fixe la structure du nom des fichiers : ordre des éléments (date au format AAAA-MM-JJ pour un tri chronologique, nom, prénom, type de document), séparateurs, absence d’accents, d’espaces et de caractères spéciaux, gestion des versions. Elle facilite la recherche, le classement et le partage.",
+    "decomposition": [],
+    "exemple": "Selon la procédure de la MSP, le compte rendu de cardiologie de Lucie Martin du 12 janvier 2027 s’enregistre « 2027-01-12_MARTIN_Lucie_CR-cardiologie ».",
+    "synonymes": [
+      "règle de nommage"
+    ],
+    "pieges": [
+      "Une date écrite JJ-MM-AAAA ne se trie pas dans l’ordre chronologique : on écrit AAAA-MM-JJ.",
+      "Les noms vagues (« document1 », « scan final ») rendent un fichier introuvable."
+    ],
+    "lies": [
+      "gloss-arborescence",
+      "gloss-format-pdf"
+    ]
+  },
+  {
+    "id": "gloss-arborescence",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:appliquer-les-procedures-de-classement-et-les-regles-de-nommage-de-documents",
+      "cle:classer-des-documents",
+      "cle:classer-et-archiver-des-documents",
+      "cle:utiliser-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "classement",
+      "dossiers",
+      "fichiers"
+    ],
+    "terme": "Arborescence",
+    "categorie": "bureautique",
+    "definitionSimple": "Organisation des dossiers et sous-dossiers d’un ordinateur ou d’un serveur, comme les branches d’un arbre.",
+    "definitionExamen": "Structure hiérarchique de dossiers et de sous-dossiers qui organise le classement des fichiers numériques, du général au particulier (par exemple : Secrétariat > Accès au dossier > 2027 > Demandes reçues). Une arborescence partagée, logique et peu profonde, définie en équipe, permet à chacun de retrouver un document.",
+    "decomposition": [],
+    "exemple": "Tu ranges les courriers de la MSP dans l’arborescence commune « Courriers > Sortants > 2027 > 01-janvier », pour que tes collègues les retrouvent pendant tes congés.",
+    "synonymes": [
+      "plan de classement"
+    ],
+    "pieges": [
+      "Trop de niveaux de sous-dossiers rend le classement presque aussi difficile qu’une absence de classement."
+    ],
+    "lies": [
+      "gloss-nommage-de-fichiers",
+      "gloss-sauvegarde"
+    ]
+  },
+  {
+    "id": "gloss-numerisation",
+    "competences": [
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:numeriser-des-documents",
+      "cle:classer-des-documents",
+      "cle:classer-et-archiver-des-documents",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "numérisation",
+      "scanner",
+      "dossier"
+    ],
+    "terme": "Numérisation",
+    "categorie": "bureautique",
+    "definitionSimple": "Transformation d’un document papier en fichier numérique, à l’aide d’un scanner.",
+    "definitionExamen": "Opération qui convertit un document papier en fichier image ou PDF grâce à un scanner ou à un copieur multifonction. Elle demande de choisir une résolution lisible, de vérifier que toutes les pages sont présentes et dans l’ordre, de nommer le fichier selon la règle et de le rattacher au bon dossier après contrôle de l’identité du patient. La reconnaissance optique de caractères (OCR) permet ensuite de rechercher du texte dans le fichier.",
+    "decomposition": [],
+    "exemple": "Une patiente apporte un ancien compte rendu opératoire : tu le numérises, tu vérifies que les pages sont lisibles et complètes, tu le nommes selon la procédure et tu l’intègres à son dossier dans DPI Horizon avant de lui rendre l’original.",
+    "synonymes": [
+      "scan",
+      "scannérisation"
+    ],
+    "pieges": [
+      "Numériser un document dans le mauvais dossier est une erreur d’identitovigilance : vérifie toujours les traits d’identité avant l’intégration."
+    ],
+    "lies": [
+      "gloss-format-pdf",
+      "gloss-nommage-de-fichiers",
+      "gloss-dematerialisation"
+    ]
+  },
+  {
+    "id": "gloss-copie-cachee",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:respecter-les-regles-de-confidentialite"
+    ],
+    "niveau": 2,
+    "tags": [
+      "messagerie",
+      "confidentialité",
+      "RGPD"
+    ],
+    "terme": "Copie carbone invisible",
+    "categorie": "bureautique",
+    "definitionSimple": "Champ d’un courriel qui permet d’envoyer un message à plusieurs personnes sans que chacune voie l’adresse des autres.",
+    "definitionExamen": "Champ « Cci » d’une messagerie : les destinataires qui y figurent reçoivent le message sans que leur adresse soit visible des autres destinataires. Il est indispensable pour un envoi groupé à des patients, afin de ne divulguer ni leurs adresses (données personnelles) ni le fait qu’ils sont suivis par la structure. Le champ « Cc » (copie carbone), lui, rend les adresses visibles de tous.",
+    "decomposition": [],
+    "exemple": "Tu dois informer une vingtaine de patients de la fermeture exceptionnelle du cabinet : tu mets l’adresse du secrétariat dans « À » et celles des patients dans « Cci ».",
+    "abreviation": "Cci",
+    "anglais": {
+      "terme": "Bcc (blind carbon copy)"
+    },
+    "synonymes": [
+      "copie cachée"
+    ],
+    "pieges": [
+      "« Cc » montre les adresses à tout le monde : un envoi groupé à des patients en « Cc » est une violation de données personnelles.",
+      "En anglais, Cci se dit Bcc (blind carbon copy)."
+    ],
+    "lies": [
+      "gloss-confidentialite",
+      "gloss-rgpd"
+    ]
+  },
+  {
+    "id": "gloss-outil-collaboratif",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-bureautiques-et-collaboratifs",
+      "cle:utiliser-des-outils-numeriques-et-collaboratifs",
+      "cle:utiliser-les-outils-de-communication-telephone-messagerie-vocale-messagerie-instantanee"
+    ],
+    "niveau": 1,
+    "tags": [
+      "outils numériques",
+      "travail en équipe"
+    ],
+    "terme": "Outil collaboratif",
+    "categorie": "bureautique",
+    "definitionSimple": "Outil numérique qui permet de travailler à plusieurs : agenda partagé, espace de fichiers commun, messagerie instantanée, visioconférence.",
+    "definitionExamen": "Application qui facilite le travail en équipe : agendas partagés, espaces de stockage et de coédition de documents, messagerie instantanée, visioconférence, gestion des tâches. Dans une structure de santé, seuls les outils validés et sécurisés par la structure peuvent servir à échanger des informations sur les patients.",
+    "decomposition": [],
+    "exemple": "Pour préparer la réunion de coordination de la MSP, tu déposes la liste des dossiers à discuter dans l’espace partagé de l’équipe et tu envoies le lien par la messagerie interne, plutôt qu’une pièce jointe à chacun.",
+    "synonymes": [],
+    "pieges": [
+      "Une messagerie instantanée grand public n’est pas un outil autorisé pour échanger des informations sur un patient."
+    ],
+    "lies": [
+      "gloss-arborescence",
+      "gloss-sauvegarde"
+    ]
+  }
+]

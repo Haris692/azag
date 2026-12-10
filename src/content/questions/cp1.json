@@ -1,0 +1,2995 @@
+[
+  {
+    "id": "q-cp1-001",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT1",
+      "CP1.SFT2",
+      "CP1.SFT12",
+      "CP1.SFR3"
+    ],
+    "niveau": 1,
+    "tags": [
+      "téléphone",
+      "formule d’accueil",
+      "MSP"
+    ],
+    "type": "choix-unique",
+    "enonce": "Le téléphone sonne au secrétariat de la MSP des Tilleuls. Quelle formule utilises-tu en décrochant ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Allô ? Oui, j’écoute. »"
+      },
+      {
+        "id": "b",
+        "texte": "« Maison de santé des Tilleuls, bonjour, Julie à l’accueil. Que puis-je faire pour vous ? »"
+      },
+      {
+        "id": "c",
+        "texte": "« MSP, ne quittez pas… » puis mise en attente immédiate"
+      },
+      {
+        "id": "d",
+        "texte": "« Bonjour, c’est pour quoi ? »"
+      }
+    ],
+    "reponse": "b",
+    "explication": "Une formule d’accueil téléphonique professionnelle contient le nom de la structure (l’appelant sait qu’il ne s’est pas trompé de numéro), une salutation, ton prénom ou ta fonction, puis une invitation à exposer la demande. « Allô ? » et « C’est pour quoi ? » sont trop familiers et ne situent pas l’appelant. Mettre en attente avant même d’avoir salué est impoli et peut faire passer à côté d’une urgence. Réflexe : souris en décrochant, cela s’entend dans la voix.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-002",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT1",
+      "CP1.SFT2",
+      "CP1.SFT3",
+      "CP1.SFT5",
+      "CP1.SFT8"
+    ],
+    "niveau": 1,
+    "tags": [
+      "accueil physique",
+      "procédure d’accueil",
+      "MSP"
+    ],
+    "type": "ordre",
+    "enonce": "M. Rachid Amrani arrive à l’accueil de la MSP des Tilleuls pour son rendez-vous avec le Dr Benali. Remets dans l’ordre les étapes de l’accueil physique prévues par la procédure de la maison de santé.",
+    "elements": [
+      "Saluer M. Amrani en le regardant, sourire et te présenter",
+      "Écouter sa demande sans l’interrompre",
+      "Reformuler sa demande pour vérifier que tu l’as bien comprise",
+      "Lui faire décliner son identité (nom de naissance, premier prénom de naissance, date de naissance) et la comparer au dossier",
+      "Lui indiquer où patienter et le délai d’attente prévu"
+    ],
+    "explication": "La procédure d’accueil de la MSP commence par le contact (saluer, se présenter), puis l’écoute et la reformulation de la demande. Vient ensuite l’identitovigilance : c’est le patient qui décline son identité, que tu compares au dossier avant toute action dans l’agenda ou le DPI. Tu termines en l’orientant clairement (où attendre, combien de temps). Oublier la reformulation expose à une erreur d’orientation ; oublier l’identification expose à une erreur de dossier.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-003",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT12",
+      "CP1.SFT13",
+      "CP1.SFT7",
+      "CP1.SFO6",
+      "CP1.SFT2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "téléphone",
+      "appel entrant",
+      "traçabilité"
+    ],
+    "type": "ordre",
+    "enonce": "Remets dans l’ordre les étapes du traitement d’un appel entrant au secrétariat de la MSP des Tilleuls.",
+    "elements": [
+      "Décrocher rapidement, annoncer le nom de la structure, saluer et te présenter",
+      "Identifier ton interlocuteur (patient, proche, professionnel) et, s’il s’agit d’un patient, son identité",
+      "Écouter la demande en prenant des notes",
+      "Reformuler la demande pour la faire valider",
+      "Répondre, transférer l’appel ou prendre un message",
+      "Récapituler ce qui a été convenu et prendre congé",
+      "Tracer l’appel (agenda, dossier ou message au praticien)"
+    ],
+    "explication": "Un appel bien traité suit toujours la même trame : accueil, identification, écoute avec prise de notes, reformulation, réponse (ou transfert, ou message), conclusion, traçabilité. Identifier l’interlocuteur tôt conditionne ce que tu as le droit de dire (secret professionnel). La reformulation évite de répondre à côté. Le récapitulatif final (« Je note donc rendez-vous mardi à 10 h avec le Dr Morel ») sécurise l’information, et la trace permet à tes collègues et aux praticiens de retrouver ce qui a été fait.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-004",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV14",
+      "CP1.SFT8",
+      "CP1.SFT2",
+      "CP1.SFR1",
+      "CP1.SFR4"
+    ],
+    "niveau": 1,
+    "tags": [
+      "écoute active",
+      "posture",
+      "communication"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Mme Sandrine Pellegrin t’explique au comptoir un problème compliqué de rendez-vous. Quels comportements relèvent de l’écoute active ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La regarder et montrer que tu suis (hochement de tête, « d’accord », « je vois »)"
+      },
+      {
+        "id": "b",
+        "texte": "Continuer ta saisie dans AgendaSanté pendant qu’elle parle, pour gagner du temps"
+      },
+      {
+        "id": "c",
+        "texte": "La laisser terminer avant de répondre"
+      },
+      {
+        "id": "d",
+        "texte": "Finir ses phrases à sa place dès que tu as compris où elle veut en venir"
+      },
+      {
+        "id": "e",
+        "texte": "Reformuler ce qu’elle a dit avant de proposer une solution"
+      },
+      {
+        "id": "f",
+        "texte": "Poser des questions pour préciser les points flous"
+      }
+    ],
+    "reponses": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "explication": "L’écoute active consiste à montrer à l’interlocuteur qu’il est entendu et à vérifier qu’on l’a bien compris : attitude tournée vers lui (regard, signes d’attention), silence pendant qu’il parle, questions de précision, reformulation. Continuer une saisie donne l’impression que la personne dérange. Finir ses phrases, c’est supposer à sa place, avec un risque de contresens. Cette posture instaure un climat de confiance et évite les erreurs de rendez-vous.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR2",
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-005",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT8",
+      "CP1.SAV14",
+      "CP1.SFO3"
+    ],
+    "niveau": 1,
+    "tags": [
+      "reformulation",
+      "téléphone",
+      "patient mécontent"
+    ],
+    "type": "choix-unique",
+    "enonce": "Au téléphone, M. Gérard Perrot s’emporte : « Ça fait trois fois que j’appelle pour mon arrêt de travail et personne ne me rappelle ! » Quelle réponse est une reformulation ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Calmez-vous, monsieur, je ne peux rien faire si vous criez. »"
+      },
+      {
+        "id": "b",
+        "texte": "« Si je comprends bien, vous avez déjà appelé plusieurs fois au sujet de votre arrêt de travail et vous attendez toujours qu’on vous rappelle, c’est bien cela ? »"
+      },
+      {
+        "id": "c",
+        "texte": "« Ce n’est pas moi qui m’occupe des arrêts de travail. »"
+      },
+      {
+        "id": "d",
+        "texte": "« Pourquoi n’avez-vous pas laissé de message ? »"
+      }
+    ],
+    "reponse": "b",
+    "explication": "Reformuler, c’est redire avec tes mots ce que la personne vient d’exprimer et le lui faire valider. Elle se sent entendue, ce qui fait souvent baisser la tension, et tu vérifies que tu as compris la vraie demande avant d’agir. « Calmez-vous » produit souvent l’effet inverse, « ce n’est pas moi » renvoie le patient sans solution et « pourquoi » sonne comme un reproche. Après la reformulation, tu cherches la cause du retard et tu proposes une suite concrète.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR2",
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-006",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV14",
+      "CP1.SFT8",
+      "CP1.SFT3"
+    ],
+    "niveau": 2,
+    "tags": [
+      "questionnement",
+      "question ouverte",
+      "reformulation"
+    ],
+    "type": "texte-a-trous",
+    "enonce": "Complète le texte sur les techniques de questionnement.",
+    "texte": "Pour analyser la demande d’un patient, tu commences souvent par une question [[t1]] (« Qu’est-ce qui vous amène ? »), qui le laisse s’exprimer librement. Une question [[t2]] (« Avez-vous votre ordonnance ? ») appelle une réponse courte, souvent oui ou non. Partir de questions larges pour aller vers des questions précises, c’est la technique de l’[[t3]]. Enfin, redire avec tes mots ce que le patient a dit pour vérifier ta compréhension, c’est la [[t4]].",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": [
+          "ouverte"
+        ],
+        "choix": [
+          "ouverte",
+          "fermée",
+          "alternative",
+          "orientée"
+        ]
+      },
+      {
+        "id": "t2",
+        "reponses": [
+          "fermée"
+        ],
+        "choix": [
+          "ouverte",
+          "fermée",
+          "alternative",
+          "orientée"
+        ]
+      },
+      {
+        "id": "t3",
+        "reponses": [
+          "entonnoir"
+        ],
+        "choix": [
+          "entonnoir",
+          "escalier",
+          "miroir"
+        ]
+      },
+      {
+        "id": "t4",
+        "reponses": [
+          "reformulation"
+        ],
+        "choix": [
+          "reformulation",
+          "synchronisation",
+          "digression"
+        ]
+      }
+    ],
+    "explication": "La question ouverte (qui, quoi, comment…) recueille un maximum d’informations ; la question fermée permet de confirmer un point précis. L’entonnoir enchaîne les deux : on ouvre, puis on resserre jusqu’à obtenir l’information utile (praticien, motif administratif, délai souhaité). La reformulation conclut l’analyse et évite de prendre un rendez-vous sur une demande mal comprise. La synchronisation, elle, consiste à s’accorder au rythme et au ton de l’interlocuteur.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-007",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR2",
+      "CP1.SFR3",
+      "CP1.SFT8",
+      "CP1.SAV14"
+    ],
+    "niveau": 2,
+    "tags": [
+      "compréhension",
+      "personne âgée",
+      "communication"
+    ],
+    "type": "choix-unique",
+    "enonce": "Tu viens d’indiquer à Mme Odette Vasseur, 82 ans, la date et l’heure de son électrocardiogramme avec le Dr Girard. Comment t’assurer qu’elle a bien compris, sans la mettre mal à l’aise ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Vous avez bien compris ? »"
+      },
+      {
+        "id": "b",
+        "texte": "« Pour éviter toute erreur de ma part, pouvez-vous me redire le jour et l’heure ? Je vous les note aussi sur un carton. »"
+      },
+      {
+        "id": "c",
+        "texte": "Tu répètes les mêmes informations plus fort, deux fois de suite."
+      },
+      {
+        "id": "d",
+        "texte": "« C’est simple, vous ne pouvez pas vous tromper. »"
+      }
+    ],
+    "reponse": "b",
+    "explication": "« Vous avez bien compris ? » est une question fermée : par gêne, la plupart des gens répondent oui, même quand ils n’ont pas compris. Lui demander de redire l’information, en prenant sur toi une éventuelle mauvaise explication, vérifie réellement la compréhension sans l’infantiliser ; le support écrit sécurise l’information. Parler plus fort suppose un problème d’audition qui n’existe peut-être pas, et « vous ne pouvez pas vous tromper » est condescendant.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR2",
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-008",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT13",
+      "CP1.SFO6",
+      "CP1.SFT7",
+      "CP1.SAV23"
+    ],
+    "niveau": 2,
+    "tags": [
+      "prise de notes",
+      "message",
+      "MessSanté Pro"
+    ],
+    "type": "choix-unique",
+    "enonce": "Le Dr Benali est en consultation et ne prend pas d’appel. Sa patiente, Mme Fatou Diallo, téléphone pour qu’il la rappelle. Quel message lui laisses-tu dans MessSanté Pro ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Une patiente a appelé, elle veut que vous la rappeliez. »"
+      },
+      {
+        "id": "b",
+        "texte": "« Mme Fatou DIALLO (née le 12/05/1971) a appelé le 14/01 à 10 h 20 au sujet de son traitement. Elle souhaite être rappelée aujourd’hui au 04 65 71 48 22, joignable jusqu’à 18 h. »"
+      },
+      {
+        "id": "c",
+        "texte": "« Mme Diallo a rappelé, elle a l’air d’aller très mal, à mon avis c’est sa tension. »"
+      },
+      {
+        "id": "d",
+        "texte": "« Rappeler Mme Diallo. »"
+      }
+    ],
+    "reponse": "b",
+    "explication": "Un message utile au praticien répond à quatre questions : qui (identité complète, avec la date de naissance pour éviter toute erreur d’homonymie), quand (date et heure de l’appel), quoi (objet), quelle suite (rappel souhaité, numéro, disponibilités). Les messages a et d obligent le médecin à rechercher l’information, avec un risque d’erreur de patient. Le message c contient une interprétation médicale : ce n’est pas ton rôle. Tu transmets des faits, de façon fiable et complète.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4",
+      "CT1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-009",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT14",
+      "CP1.SFT3",
+      "CP1.SAV1",
+      "CP1.SAV23"
+    ],
+    "niveau": 1,
+    "tags": [
+      "recherche d’information",
+      "consignes",
+      "dermatologie"
+    ],
+    "type": "choix-unique",
+    "enonce": "Un patient te demande au téléphone comment se préparer à son petit acte de dermatologie avec le Dr Fontaine. Tu ne connais pas la réponse. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu lui donnes la réponse qui te paraît la plus logique, pour ne pas le faire attendre."
+      },
+      {
+        "id": "b",
+        "texte": "Tu consultes les consignes enregistrées pour ce type de rendez-vous dans AgendaSanté ; si un doute persiste, tu interroges le Dr Fontaine et tu rappelles le patient."
+      },
+      {
+        "id": "c",
+        "texte": "Tu lui conseilles de chercher sur internet."
+      },
+      {
+        "id": "d",
+        "texte": "Tu lui dis que tu ne sais pas et tu mets fin à l’appel."
+      }
+    ],
+    "reponse": "b",
+    "explication": "Une information donnée au patient doit être exacte et vérifiée : tu la recherches dans les sources de la structure (consignes associées au type de rendez-vous, procédures) ou auprès du praticien. Ici, la consigne existe : venir accompagné si le dermatologue l’a indiqué et prévoir un pansement le jour même. S’il te manque une information, tu t’engages à rappeler et tu le fais. Improviser ou renvoyer vers internet expose le patient à une information fausse ; raccrocher sans solution n’est pas une réponse professionnelle.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4",
+      "CT1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-010",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT12",
+      "CP1.SFT7",
+      "CP1.SFT2"
+    ],
+    "niveau": 1,
+    "tags": [
+      "téléphone",
+      "mise en attente"
+    ],
+    "type": "vrai-faux",
+    "enonce": "Si l’attente doit être courte, tu peux mettre un correspondant en attente sans le prévenir : il entendra la musique d’attente et comprendra.",
+    "reponse": false,
+    "explication": "Avant toute mise en attente, tu demandes l’accord du correspondant et tu lui dis pourquoi (« Puis-je vous mettre en attente un instant, le temps de consulter l’agenda ? »). Si l’attente se prolonge, tu reviens vers lui pour lui proposer de patienter encore ou d’être rappelé. Une mise en attente sans prévenir donne l’impression d’avoir été coupé : l’appelant peut raccrocher alors qu’il avait peut-être une urgence.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-011",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFO1",
+      "CP1.SFO4",
+      "CP1.SFT12",
+      "CP1.SFT2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "priorités",
+      "accueil simultané",
+      "téléphone"
+    ],
+    "type": "choix-unique",
+    "enonce": "Tu renseignes Mme Anaïs Brunet au comptoir quand le téléphone sonne. Personne d’autre n’est à l’accueil. Quelle est la conduite la plus adaptée ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu laisses sonner : la personne présente est prioritaire, l’appelant rappellera."
+      },
+      {
+        "id": "b",
+        "texte": "Tu t’excuses auprès de Mme Brunet, tu décroches, tu identifies l’appelant et l’éventuelle urgence ; si l’appel n’est pas urgent, tu proposes de le rappeler ou de patienter, puis tu reviens à Mme Brunet."
+      },
+      {
+        "id": "c",
+        "texte": "Tu décroches et tu traites entièrement l’appel : Mme Brunet patientera."
+      },
+      {
+        "id": "d",
+        "texte": "Tu décroches et tu mets aussitôt l’appel en attente, sans un mot, pour finir avec Mme Brunet."
+      }
+    ],
+    "reponse": "b",
+    "explication": "L’accueil physique et l’accueil téléphonique sont simultanés : tu ne peux ignorer ni l’un ni l’autre. Le téléphone peut cacher une urgence ; il faut donc décrocher et l’évaluer en quelques secondes. Sauf urgence, la personne présente garde la priorité : tu proposes à l’appelant de patienter (avec son accord) ou d’être rappelé, en notant ses coordonnées. Tu t’excuses auprès de Mme Brunet avant de décrocher et tu veilles à ne pas énoncer d’informations confidentielles devant elle.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-012",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFO5",
+      "CP1.SFT1",
+      "CP1.SFR1",
+      "CP1.SAV1"
+    ],
+    "niveau": 2,
+    "tags": [
+      "patient en retard",
+      "imprévu",
+      "MSP"
+    ],
+    "type": "choix-unique",
+    "enonce": "M. Kevin Dumas arrive avec 20 minutes de retard pour une consultation de suivi de 15 minutes avec le Dr Morel. Les patients suivants sont déjà en salle d’attente. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu lui dis sèchement qu’il a manqué son rendez-vous et qu’il doit en reprendre un."
+      },
+      {
+        "id": "b",
+        "texte": "Tu l’accueilles sans reproche, tu informes le Dr Morel par message interne et tu appliques sa décision : le recevoir plus tard dans la plage ou lui proposer un nouveau rendez-vous."
+      },
+      {
+        "id": "c",
+        "texte": "Tu le fais passer en premier, puisque son rendez-vous était prévu avant celui des autres."
+      },
+      {
+        "id": "d",
+        "texte": "Tu le laisses attendre sans prévenir le médecin : il passera bien à un moment."
+      }
+    ],
+    "reponse": "b",
+    "explication": "Un retard est une situation imprévue qui touche l’organisation de toute la plage : ce n’est pas à toi de trancher, mais au praticien, selon les règles de la structure. Tu gardes une attitude courtoise et neutre, tu préviens le médecin par la messagerie interne, puis tu expliques clairement sa décision au patient. Le faire passer devant pénalise les patients arrivés à l’heure ; le laisser attendre sans prévenir le médecin crée un retard en cascade et peut-être une attente inutile.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-013",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT7",
+      "CP1.SAV23",
+      "CP1.SFO6",
+      "CP1.SFO5"
+    ],
+    "niveau": 1,
+    "tags": [
+      "canal",
+      "message interne",
+      "annulation"
+    ],
+    "type": "canal",
+    "enonce": "Quel canal utilises-tu pour prévenir le praticien ?",
+    "information": "Le Dr Benali est en consultation. M. Yannick Le Goff vient d’appeler pour annuler son rendez-vous de 16 h aujourd’hui. Le médecin doit être prévenu de ce changement dans son agenda du jour.",
+    "canauxProposes": [
+      "telephone",
+      "note-interne",
+      "email",
+      "courrier"
+    ],
+    "reponses": [
+      "note-interne"
+    ],
+    "explication": "La procédure de la MSP prévoit que le praticien est informé de toute modification de son agenda du jour par message interne (MessSanté Pro). Ce message lui parvient vite sans interrompre la consultation, contrairement à un appel. Un courriel classique ou un courrier sont inadaptés pour une information du jour. N’oublie pas de tracer l’annulation dans AgendaSanté (date, heure, motif, auteur).",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-014",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT5",
+      "CP1.SAV13"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "traits stricts",
+      "RNIV"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Selon le référentiel national d’identitovigilance, quelles informations font partie des traits stricts de l’identité d’un patient ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Nom de naissance"
+      },
+      {
+        "id": "b",
+        "texte": "Premier prénom de naissance"
+      },
+      {
+        "id": "c",
+        "texte": "Date de naissance"
+      },
+      {
+        "id": "d",
+        "texte": "Nom utilisé (par exemple le nom d’épouse)"
+      },
+      {
+        "id": "e",
+        "texte": "Lieu de naissance"
+      },
+      {
+        "id": "f",
+        "texte": "Numéro de téléphone"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c",
+      "e"
+    ],
+    "explication": "Les traits stricts viennent de l’état civil et ne changent pas au cours de la vie : nom de naissance, prénom(s) de naissance, date de naissance, sexe et lieu de naissance. Ce sont eux qui identifient le patient de façon fiable. Le nom utilisé, l’adresse ou le téléphone sont des traits complémentaires : utiles, mais ils peuvent changer et ne suffisent pas à identifier quelqu’un. Piège classique : rechercher une patiente mariée par son nom d’épouse au lieu de son nom de naissance.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-015",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT5",
+      "CP1.SAV13",
+      "CP1.SFT8"
+    ],
+    "niveau": 2,
+    "tags": [
+      "identitovigilance",
+      "question ouverte",
+      "accueil physique"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Une patiente se présente à l’accueil pour son rendez-vous. Quelle question respecte les règles d’identitovigilance ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Vous êtes bien Mme Nathalie Faure, née le 3 mars 1968 ? »"
+      },
+      {
+        "id": "b",
+        "texte": "« Pouvez-vous me donner votre nom de naissance, votre premier prénom et votre date de naissance ? »"
+      },
+      {
+        "id": "c",
+        "texte": "« C’est vous, Mme Faure, pour 9 h 30 ? »"
+      },
+      {
+        "id": "d",
+        "texte": "« Vous avez votre carte Vitale ? Je vais vous retrouver avec. »"
+      }
+    ],
+    "reponse": "b",
+    "explication": "Le patient doit décliner lui-même son identité, en réponse à des questions ouvertes. Une question fermée (« Vous êtes bien… ? ») pousse à répondre oui, par distraction, gêne ou difficulté à comprendre : une autre patiente pourrait alors se retrouver avec le dossier de Mme Faure. La carte Vitale n’est pas une pièce d’identité : elle ne permet pas de vérifier qui est la personne devant toi. Tu compares ensuite les réponses aux traits enregistrés dans le dossier.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-016",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT5",
+      "CP1.SAV13",
+      "CP1.SFT1"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "pièce d’identité",
+      "première venue"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Un nouveau patient vient pour sa première consultation à la MSP des Tilleuls. Quel document te permet de contrôler son identité ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Sa carte Vitale"
+      },
+      {
+        "id": "b",
+        "texte": "Sa carte nationale d’identité"
+      },
+      {
+        "id": "c",
+        "texte": "Sa carte de complémentaire santé"
+      },
+      {
+        "id": "d",
+        "texte": "Une facture à son nom"
+      }
+    ],
+    "reponse": "b",
+    "explication": "La procédure de la MSP impose de contrôler une pièce d’identité à la première venue. Les documents à haut niveau de confiance sont la carte nationale d’identité, le passeport et le titre de séjour. La carte Vitale, la carte de complémentaire santé ou un justificatif de domicile servent à d’autres démarches (droits, facturation, adresse) mais ne prouvent pas l’identité. Le contrôle sur pièce permet de passer l’identité au statut « validée ».",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-017",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT5",
+      "CP1.SAV13",
+      "CP1.SFT1"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "procédure d’accueil"
+    ],
+    "type": "texte-a-trous",
+    "enonce": "Complète la consigne d’identitovigilance de la MSP des Tilleuls.",
+    "texte": "À chaque venue, tu fais [[t1]] son identité par le patient lui-même, à l’aide de questions [[t2]]. Tu lui demandes son nom de [[t3]], son premier prénom de naissance et sa date de naissance. À la première venue, tu contrôles aussi une [[t4]].",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": [
+          "décliner"
+        ],
+        "choix": [
+          "décliner",
+          "confirmer",
+          "deviner"
+        ]
+      },
+      {
+        "id": "t2",
+        "reponses": [
+          "ouvertes"
+        ],
+        "choix": [
+          "ouvertes",
+          "fermées"
+        ]
+      },
+      {
+        "id": "t3",
+        "reponses": [
+          "naissance"
+        ],
+        "choix": [
+          "naissance",
+          "usage",
+          "épouse"
+        ]
+      },
+      {
+        "id": "t4",
+        "reponses": [
+          "pièce d’identité"
+        ],
+        "choix": [
+          "pièce d’identité",
+          "carte Vitale",
+          "carte de mutuelle"
+        ]
+      }
+    ],
+    "explication": "Faire décliner l’identité avec des questions ouvertes évite qu’un patient acquiesce par erreur à une identité qui n’est pas la sienne. Les traits demandés sont des traits stricts : le nom de naissance, et non le nom d’usage ou d’épouse, qui peut changer. À la première venue, le contrôle d’une pièce d’identité (carte nationale d’identité, passeport, titre de séjour) permet de valider l’identité ; la carte Vitale et la carte de mutuelle ne sont pas des pièces d’identité.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-018",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV13",
+      "CP1.SFT5"
+    ],
+    "niveau": 3,
+    "tags": [
+      "identitovigilance",
+      "INS",
+      "statut de l’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé (INS) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Mélanie Rousseau (nom de naissance : Lefèvre) présente sa carte nationale d’identité, et tu vérifies sa cohérence avec les traits saisis. Le téléservice INSi a par ailleurs retourné son identifiant national de santé (INS), et la vérification est concluante. Quel est le statut de son identité dans DPI Horizon ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Identité provisoire"
+      },
+      {
+        "id": "b",
+        "texte": "Identité récupérée"
+      },
+      {
+        "id": "c",
+        "texte": "Identité validée"
+      },
+      {
+        "id": "d",
+        "texte": "Identité qualifiée"
+      }
+    ],
+    "reponse": "d",
+    "explication": "Le statut dépend de deux contrôles. Contrôle d’une pièce d’identité à haut niveau de confiance seul : identité « validée ». Récupération ou vérification de l’INS par le téléservice INSi seule : identité « récupérée ». Les deux réunis : identité « qualifiée », seul statut qui permet d’utiliser l’INS pour référencer et échanger les données de santé. Sans aucun de ces contrôles, l’identité reste « provisoire ».",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-019",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SAV7",
+      "CP1.SFR6"
+    ],
+    "niveau": 1,
+    "tags": [
+      "secret professionnel",
+      "loi"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1110-4 ; Code pénal, art. 226-13 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "En tant que secrétaire médicale, tu es tenu(e) au secret professionnel, même si tu ne soignes pas les patients.",
+    "reponse": true,
+    "explication": "Le secret couvre l’ensemble des informations concernant le patient venues à la connaissance de tous les professionnels intervenant dans le système de santé, et pas seulement des médecins : la secrétaire y est soumise (article L1110-4 du Code de la santé publique). Sa violation est une infraction pénale (article 226-13 du Code pénal). Il porte aussi sur des informations qui paraissent anodines : le simple fait qu’une personne soit patiente de la structure, ses rendez-vous, son adresse.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-020",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SAV7",
+      "CP1.SAV6",
+      "CP1.SFR8"
+    ],
+    "niveau": 3,
+    "tags": [
+      "secret médical",
+      "décès",
+      "ayants droit"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1110-4 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "Le secret médical prend fin au décès du patient : sa famille peut alors obtenir tout son dossier sur simple appel au secrétariat.",
+    "reponse": false,
+    "explication": "Le secret médical ne s’éteint pas avec le décès. La loi permet seulement aux ayants droit, au concubin ou au partenaire de Pacs d’obtenir les informations qui leur sont nécessaires pour connaître les causes de la mort, défendre la mémoire du défunt ou faire valoir leurs droits, sauf si le patient s’y était opposé de son vivant. La demande suit une procédure écrite, avec justificatifs : rien ne se communique par téléphone. Tu informes la famille de cette procédure et tu l’orientes vers le service compétent.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-021",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR6",
+      "CP1.SFR8",
+      "CP1.SAV7",
+      "CP1.SFT12",
+      "CP1.SFR7"
+    ],
+    "niveau": 3,
+    "tags": [
+      "secret professionnel",
+      "secret médical",
+      "téléphone",
+      "tiers"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1110-4 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "mini-cas",
+    "enonce": "Pour chaque appel, choisis la réponse qui respecte le secret professionnel et le secret médical.",
+    "contexte": "Lundi matin, au secrétariat de la MSP des Tilleuls, tu reçois plusieurs appels à la suite. La procédure d’accueil est claire : ne jamais communiquer de résultat ni d’information médicale au téléphone, et proposer un rappel par le praticien.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "M. Bernard Charpentier, patient du Dr Morel, appelle : « Je voudrais juste savoir si ma prise de sang est bonne. » Tu vois que le résultat est arrivé dans DPI Horizon. Que réponds-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu vérifies son identité, puis tu lui lis les valeurs du compte rendu."
+          },
+          {
+            "id": "b",
+            "texte": "« Je vois votre résultat : rassurez-vous, rien n’est en rouge. »"
+          },
+          {
+            "id": "c",
+            "texte": "« Les résultats ne sont pas communiqués par téléphone. Je transmets votre demande au Dr Morel pour qu’il vous rappelle ; vous pouvez aussi prendre rendez-vous. »"
+          },
+          {
+            "id": "d",
+            "texte": "« Votre résultat n’est pas encore arrivé. »"
+          }
+        ],
+        "reponse": "c",
+        "explication": "Même après vérification de l’identité, tu ne communiques pas de résultat : au téléphone, tu ne peux pas être certain(e) de ton interlocuteur, et commenter un résultat (« rien en rouge ») revient à l’interpréter, ce qui relève du médecin. Mentir n’est pas une solution non plus. Tu proposes la suite prévue par la procédure (rappel par le praticien ou rendez-vous) et tu traces la demande.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR1",
+          "CT1.CR4"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Un homme se présente comme le mari de Mme Chloé Marchetti : « Ma femme a vu le Dr Benali hier, il lui a trouvé quoi ? » Que réponds-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« Je ne peux vous donner aucune information sur les patients de la maison de santé. Votre épouse peut nous contacter elle-même, ou vous pouvez en parler avec elle. »"
+          },
+          {
+            "id": "b",
+            "texte": "« Je ne peux pas vous donner le diagnostic, mais je vous confirme qu’elle est bien venue hier. »"
+          },
+          {
+            "id": "c",
+            "texte": "« Comme vous êtes son mari, je peux vous lire le compte rendu. »"
+          }
+        ],
+        "reponse": "a",
+        "explication": "Le secret s’applique aussi envers la famille, conjoint compris. Confirmer la venue est déjà une violation : le simple fait d’être patient d’une structure est couvert par le secret. Tu restes courtois(e), tu ne confirmes ni n’infirmes, et tu renvoies vers la patiente elle-même.",
+        "glossaire": [],
+        "criteres": [
+          "CT1.CR3"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Une compagnie d’assurance appelle pour obtenir des informations sur l’état de santé de M. Charpentier, qui demande un prêt immobilier. Quelle est la bonne réponse ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu donnes les informations si l’assureur te communique le numéro de contrat de M. Charpentier."
+          },
+          {
+            "id": "b",
+            "texte": "Tu envoies par courriel le dernier compte rendu de consultation."
+          },
+          {
+            "id": "c",
+            "texte": "Tu ne transmets rien : c’est le patient qui décide lui-même des documents qu’il remet à son assureur."
+          },
+          {
+            "id": "d",
+            "texte": "Tu confirmes seulement les dates de ses consultations."
+          }
+        ],
+        "reponse": "c",
+        "explication": "Un assureur est un tiers : il n’obtient aucune information par le secrétariat. Le patient peut obtenir ses propres documents et décider lui-même de ce qu’il transmet. Même les dates de consultation sont couvertes par le secret. Tu peux informer le médecin de cet appel.",
+        "glossaire": [],
+        "criteres": [
+          "CT1.CR3",
+          "CT1.CR4"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s4",
+        "type": "vrai-faux",
+        "enonce": "L’employeur de M. Charpentier appelle pour vérifier que son salarié était bien en consultation ce matin. Tu peux le lui confirmer, à condition de ne pas donner le motif.",
+        "reponse": false,
+        "explication": "Tu ne confirmes ni la venue ni l’heure : ces informations sont couvertes par le secret professionnel. Si l’employeur a besoin d’un justificatif, c’est au salarié de le demander et de le lui remettre lui-même.",
+        "glossaire": [],
+        "criteres": [
+          "CT1.CR3"
+        ],
+        "variables": {}
+      }
+    ],
+    "explication": "Face à un tiers (conjoint, assureur, employeur…), le réflexe est toujours le même : ne rien confirmer et renvoyer vers le patient. Face au patient lui-même, aucun résultat ni aucune information médicale au téléphone : le praticien rappelle ou reçoit le patient.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR4",
+      "CT1.CR3",
+      "CT1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-022",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT7",
+      "CP1.SFR7",
+      "CP1.SFR6",
+      "CP1.SFT12"
+    ],
+    "niveau": 2,
+    "tags": [
+      "messagerie vocale",
+      "confidentialité",
+      "appel sortant"
+    ],
+    "type": "choix-unique",
+    "enonce": "Tu dois rappeler M. Yannick Le Goff pour décaler son rendez-vous de dermatologie. Tu tombes sur sa messagerie vocale. Quel message laisses-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Bonjour, ici le secrétariat de la maison de santé des Tilleuls, message pour M. Le Goff. Pourriez-vous nous rappeler au 04 65 71 10 00 ? Merci, bonne journée. »"
+      },
+      {
+        "id": "b",
+        "texte": "« Bonjour M. Le Goff, le Dr Fontaine doit décaler l’exérèse de votre grain de beauté, rappelez-nous. »"
+      },
+      {
+        "id": "c",
+        "texte": "Tu raccroches sans laisser de message et tu réessaies la semaine suivante."
+      },
+      {
+        "id": "d",
+        "texte": "« Bonjour, c’est la MSP, votre rendez-vous de dermatologie de jeudi est annulé, merci de nous rappeler. »"
+      }
+    ],
+    "reponse": "a",
+    "explication": "Une messagerie vocale peut être écoutée par d’autres personnes (famille, collègues), et rien ne garantit que le numéro est toujours le bon. Le message reste donc minimal : nom de la structure, destinataire, demande de rappel, numéro. Citer la spécialité, l’acte ou un détail médical révèle des informations couvertes par le secret. Ne pas laisser de message du tout retarde la réorganisation : tu laisses un message neutre et tu traces la tentative d’appel.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR3",
+      "CT1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-023",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR7",
+      "CP1.SAV8",
+      "CP1.SFT6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "confidentialité",
+      "accueil physique",
+      "salle d’attente"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Quelles pratiques protègent la confidentialité à l’accueil de la MSP des Tilleuls ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Orienter l’écran de ton poste pour qu’il ne soit pas visible depuis le comptoir"
+      },
+      {
+        "id": "b",
+        "texte": "Verrouiller ta session dès que tu quittes ton poste, même quelques instants"
+      },
+      {
+        "id": "c",
+        "texte": "Appeler les patients en salle d’attente en précisant le motif : « Mme Roche, pour votre test de grossesse ! »"
+      },
+      {
+        "id": "d",
+        "texte": "Inviter un patient à poursuivre à l’espace de confidentialité pour parler de sa situation"
+      },
+      {
+        "id": "e",
+        "texte": "Laisser la liste des rendez-vous du jour sur le comptoir pour que les patients vérifient leur heure"
+      },
+      {
+        "id": "f",
+        "texte": "Ranger les documents reçus face cachée, hors de la vue du public"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "d",
+      "f"
+    ],
+    "explication": "À l’accueil, tout ce qui se voit ou s’entend peut révéler une information couverte par le secret : écran, documents, listes, conversations. Tu protèges donc les supports (écran orienté, session verrouillée, documents rangés) et les échanges (espace de confidentialité, voix basse). En salle d’attente, tu appelles le patient par son nom, sans jamais citer le motif. La liste des rendez-vous du jour révèle qui consulte qui : elle ne doit jamais être accessible au public.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-024",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR8",
+      "CP1.SFR7",
+      "CP1.SFT5"
+    ],
+    "niveau": 2,
+    "tags": [
+      "canal",
+      "compte rendu",
+      "remise en main propre"
+    ],
+    "type": "canal",
+    "enonce": "Quel canal choisis-tu pour transmettre ce document au patient ?",
+    "information": "M. Rachid Amrani se présente à l’accueil de la MSP pour récupérer le compte rendu de son échocardiographie. Le Dr Girard l’a validé et a demandé qu’il lui soit remis.",
+    "canauxProposes": [
+      "remise-en-main-propre",
+      "email",
+      "telephone"
+    ],
+    "reponses": [
+      "remise-en-main-propre"
+    ],
+    "explication": "Le patient est présent : tu lui remets le compte rendu en main propre, sous enveloppe, après lui avoir fait décliner son identité (nom de naissance, prénom, date de naissance). Un courriel classique n’est pas sécurisé pour des données de santé. Lire le compte rendu au téléphone est exclu : tu n’as pas à communiquer d’information médicale oralement, et encore moins à la commenter. Si le patient a des questions sur le contenu, il en parle avec le Dr Girard.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR2",
+      "CT1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-025",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT6",
+      "CP1.SAV12",
+      "CP1.SAV23"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RGPD",
+      "données de santé",
+      "sécurité"
+    ],
+    "source": {
+      "libelle": "CNIL — RGPD et données de santé",
+      "url": "https://www.cnil.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Quelles pratiques respectent le RGPD au secrétariat de la MSP ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Ne recueillir que les données nécessaires à la prise en charge du patient"
+      },
+      {
+        "id": "b",
+        "texte": "Informer le patient de l’utilisation de ses données et de ses droits (accès, rectification…)"
+      },
+      {
+        "id": "c",
+        "texte": "Noter dans le commentaire de l’agenda des remarques personnelles sur le caractère d’un patient"
+      },
+      {
+        "id": "d",
+        "texte": "Utiliser un mot de passe personnel et ne jamais le communiquer à tes collègues"
+      },
+      {
+        "id": "e",
+        "texte": "Envoyer la liste des patients du jour sur ta messagerie personnelle pour la consulter chez toi"
+      },
+      {
+        "id": "f",
+        "texte": "Transmettre un compte rendu à un confrère par une messagerie instantanée grand public, plus rapide"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explication": "Le RGPD impose de ne collecter que les données utiles (minimisation), d’informer les personnes de leurs droits et de garantir la sécurité des données. Les données de santé sont des données sensibles : accès protégé par des identifiants personnels, aucune copie sur des outils personnels, échanges uniquement par des canaux sécurisés (messagerie sécurisée de santé, DPI). Un commentaire subjectif sur un patient n’est ni nécessaire ni pertinent, et le patient peut demander à accéder aux données qui le concernent.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-026",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV9",
+      "CP1.SAV6",
+      "CP1.SFR5"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits des patients",
+      "loi du 4 mars 2002"
+    ],
+    "source": {
+      "libelle": "Droits du patient — service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Mme Josette Lemoine te demande quels sont ses droits de patiente. Parmi ces affirmations, lesquelles correspondent à des droits reconnus par la loi du 4 mars 2002 relative aux droits des malades ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Être informée sur son état de santé"
+      },
+      {
+        "id": "b",
+        "texte": "Accéder directement à son dossier médical, sans passer obligatoirement par un médecin"
+      },
+      {
+        "id": "c",
+        "texte": "Désigner une personne de confiance"
+      },
+      {
+        "id": "d",
+        "texte": "Refuser un soin ou un traitement"
+      },
+      {
+        "id": "e",
+        "texte": "Obtenir un rendez-vous le jour même avec le spécialiste de son choix"
+      },
+      {
+        "id": "f",
+        "texte": "Se faire communiquer ses résultats par la secrétaire au téléphone"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "explication": "La loi du 4 mars 2002 a notamment consacré le droit à l’information, le consentement libre et éclairé (donc le droit de refuser un soin), l’accès direct au dossier médical et la possibilité de désigner une personne de confiance. Le libre choix du praticien est un droit, mais il ne donne pas droit à un rendez-vous immédiat : l’agenda reste contraint. Quant aux résultats, l’information médicale est délivrée par le professionnel de santé, pas par le secrétariat au téléphone.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-027",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV10",
+      "CP1.SFR5",
+      "CP1.SAV9"
+    ],
+    "niveau": 2,
+    "tags": [
+      "charte de la personne hospitalisée",
+      "centre hospitalier"
+    ],
+    "source": {
+      "libelle": "Charte de la personne hospitalisée (circulaire du 2 mars 2006) — ministère de la Santé",
+      "url": "https://sante.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "Au CH des Quatre-Vents, un patient demande le texte complet de la charte de la personne hospitalisée. Il peut l’obtenir gratuitement, sans délai, sur simple demande auprès du service chargé de l’accueil.",
+    "reponse": true,
+    "explication": "La charte de la personne hospitalisée rappelle les droits des patients dans les établissements de santé : accès aux soins, information, consentement, respect de l’intimité, de la vie privée et de la confidentialité, possibilité d’exprimer des observations et des réclamations… Son résumé est affiché dans l’établissement et remis avec le livret d’accueil ; le document intégral peut être obtenu gratuitement, sans délai, sur simple demande auprès du service chargé de l’accueil. Tu dois donc savoir où le trouver.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-028",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV11",
+      "CP1.SFR1"
+    ],
+    "niveau": 2,
+    "tags": [
+      "charte Marianne",
+      "qualité de l’accueil",
+      "service public"
+    ],
+    "source": {
+      "libelle": "Charte Marianne — démarche qualité de l’accueil dans les services publics"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier la formulation actuelle des engagements : la charte Marianne (2005) a été remplacée par le référentiel Marianne, puis intégrée au programme Services Publics+. Confirmer la version attendue à l’examen.",
+    "type": "choix-unique",
+    "enonce": "Parmi ces engagements, lequel figure dans la charte Marianne, démarche qualité de l’accueil des usagers dans les services publics ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Un accueil attentif et courtois, et une réponse compréhensible dans un délai annoncé"
+      },
+      {
+        "id": "b",
+        "texte": "La gratuité de toutes les consultations pour les usagers"
+      },
+      {
+        "id": "c",
+        "texte": "La priorité systématique des usagers présents sur ceux qui téléphonent"
+      },
+      {
+        "id": "d",
+        "texte": "L’obligation pour l’usager de prendre rendez-vous en ligne"
+      }
+    ],
+    "reponse": "a",
+    "explication": "La charte Marianne fixe des engagements de qualité d’accueil dans les services publics : faciliter l’accès aux services, accueillir de façon attentive et courtoise, répondre de manière compréhensible dans un délai annoncé, traiter les réclamations et recueillir l’avis des usagers pour progresser. Ces principes s’appliquent à l’accueil d’un hôpital public comme le CH des Quatre-Vents et inspirent toute bonne pratique d’accueil. Elle ne crée ni gratuité, ni obligation de démarche en ligne.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-029",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV6",
+      "CP1.SAV9",
+      "CP1.SAV10",
+      "CP1.SAV11",
+      "CP1.SAV12",
+      "CP1.SAV13",
+      "CP1.SAV18"
+    ],
+    "niveau": 3,
+    "tags": [
+      "textes de référence",
+      "droits des patients",
+      "RGPD",
+      "handicap"
+    ],
+    "type": "appariement",
+    "enonce": "Associe chaque texte de référence à ce qu’il encadre.",
+    "paires": [
+      {
+        "gauche": "Loi du 4 mars 2002",
+        "droite": "Droits des malades et qualité du système de santé"
+      },
+      {
+        "gauche": "Loi du 11 février 2005",
+        "droite": "Égalité des droits et des chances des personnes handicapées, accessibilité"
+      },
+      {
+        "gauche": "RGPD",
+        "droite": "Protection des données personnelles"
+      },
+      {
+        "gauche": "Charte de la personne hospitalisée",
+        "droite": "Droits des patients accueillis dans un établissement de santé"
+      },
+      {
+        "gauche": "Charte Marianne",
+        "droite": "Qualité de l’accueil des usagers dans les services publics"
+      },
+      {
+        "gauche": "Référentiel national d’identitovigilance",
+        "droite": "Règles d’identification des usagers du système de santé"
+      }
+    ],
+    "explication": "Ces textes encadrent directement ton travail d’accueil. La loi du 4 mars 2002 (dite loi Kouchner) pose les droits des malades : information, consentement, accès au dossier, personne de confiance. La loi du 11 février 2005 impose l’accessibilité des lieux et des services aux personnes handicapées. Le RGPD protège les données personnelles, dont les données de santé. La charte de la personne hospitalisée décline les droits des patients à l’hôpital, la charte Marianne la qualité de l’accueil dans les services publics, et le RNIV les règles d’identitovigilance.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-030",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SAV9",
+      "CP1.SAV6",
+      "CP1.SFR5",
+      "CP1.SAV1",
+      "CP1.SFO3",
+      "CP1.SAV15"
+    ],
+    "niveau": 2,
+    "tags": [
+      "réclamation",
+      "accès au dossier",
+      "centre hospitalier",
+      "patient mécontent"
+    ],
+    "source": {
+      "libelle": "Accès au dossier médical — service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "type": "mini-cas",
+    "enonce": "Aide Mme Benhamou en restant dans ton rôle.",
+    "contexte": "Mme Aïcha Benhamou a été opérée il y a dix jours dans le service de chirurgie orthopédique du CH des Quatre-Vents. Elle se présente au secrétariat du service, très en colère : « On ne m’a rien expliqué sur mon opération ! Je veux me plaindre et récupérer tout mon dossier ! » Un autre patient attend derrière elle.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle première réponse adoptes-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« Je comprends que vous soyez contrariée. Installons-nous à l’écart, je vais vous expliquer à qui vous adresser. »"
+          },
+          {
+            "id": "b",
+            "texte": "« Ce n’est pas ici qu’il faut se plaindre, madame. »"
+          },
+          {
+            "id": "c",
+            "texte": "« Le chirurgien est très compétent, vous avez dû mal comprendre. »"
+          }
+        ],
+        "reponse": "a",
+        "explication": "Tu accueilles l’émotion sans la juger ni défendre l’équipe, et tu proposes un lieu à l’écart : la discussion porte sur sa santé et elle sera plus calme sans public. Un refus sec ou une prise de parti fait monter la tension.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR3"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Vers quel service l’orientes-tu pour sa réclamation ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Le bureau des admissions"
+          },
+          {
+            "id": "b",
+            "texte": "Le service des relations avec les usagers"
+          },
+          {
+            "id": "c",
+            "texte": "Les archives médicales"
+          },
+          {
+            "id": "d",
+            "texte": "Le service d’anesthésie"
+          }
+        ],
+        "reponse": "b",
+        "explication": "Au CH des Quatre-Vents, le service des relations avec les usagers reçoit les réclamations, fait le lien avec la commission des usagers et traite les demandes d’accès au dossier médical. Le bureau des admissions gère les admissions et les frais de séjour ; les archives conservent les dossiers et préparent les demandes, en lien avec la direction.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR4"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Que lui indiques-tu sur l’accès à son dossier médical ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« Je vous imprime tout de suite une copie de votre dossier. »"
+          },
+          {
+            "id": "b",
+            "texte": "« Votre demande se fait par écrit. Le dossier vous sera communiqué au plus tard {{reg:acces-dossier.delai-max}} après réception de votre demande, et pas avant un délai de réflexion de {{reg:acces-dossier.delai-reflexion}}. »"
+          },
+          {
+            "id": "c",
+            "texte": "« Seul votre médecin traitant peut obtenir votre dossier. »"
+          }
+        ],
+        "reponse": "b",
+        "explication": "Le patient a un droit d’accès direct à son dossier médical. Pour des informations de moins de {{reg:acces-dossier.seuil-anciennete}}, la communication intervient au plus tard {{reg:acces-dossier.delai-max}} après la demande, et pas avant {{reg:acces-dossier.delai-reflexion}} ; le délai passe à {{reg:acces-dossier.delai-max-ancien}} pour des informations plus anciennes. La procédure du CH prévoit d’enregistrer la demande écrite à réception et de la transmettre aux relations avec les usagers : tu n’imprimes rien toi-même.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR4",
+          "CT1.CR2"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s4",
+        "type": "vrai-faux",
+        "enonce": "Pour l’apaiser, tu peux lui lire le compte rendu opératoire enregistré dans DPI Horizon.",
+        "reponse": false,
+        "explication": "La procédure du CH est claire : le secrétariat informe de la démarche, des délais et des pièces à fournir, mais ne communique aucune information médicale lui-même. Les explications sur l’opération relèvent du chirurgien : tu peux proposer de lui transmettre sa demande d’entretien.",
+        "glossaire": [],
+        "criteres": [
+          "CT1.CR4"
+        ],
+        "variables": {}
+      }
+    ],
+    "explication": "Face à une patiente mécontente, tu accueilles l’émotion, tu l’éloignes du public, puis tu donnes des informations exactes et adaptées : à qui s’adresser, quelle procédure, quels délais. Tu ne communiques aucune information médicale toi-même.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CP1.CR4",
+      "CT1.CR1",
+      "CT1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-031",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR5",
+      "CP1.SAV9",
+      "CP1.SAV6",
+      "CP1.SFR7",
+      "CP1.SAV8",
+      "CP1.SFT5",
+      "CP1.SFR4"
+    ],
+    "niveau": 3,
+    "tags": [
+      "mineur",
+      "confidentialité",
+      "contraception",
+      "identitovigilance"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, art. L5134-1 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "mini-cas",
+    "enonce": "Accueille Inès en respectant ses droits et les règles de la structure.",
+    "contexte": "Mercredi après-midi, Inès Carvalho, 17 ans, se présente seule à l’accueil de la MSP des Tilleuls. À voix basse, elle demande un rendez-vous avec la sage-femme, Mme Roux, « pour une contraception », et précise que ses parents ne doivent pas être au courant. C’est sa première venue. Deux patients attendent derrière elle.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle est ta première réaction ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu lui demandes de répéter plus fort le motif, pour être certain(e) de bien le noter."
+          },
+          {
+            "id": "b",
+            "texte": "Tu lui réponds à voix basse, sans commentaire, et tu l’invites à poursuivre à l’espace de confidentialité."
+          },
+          {
+            "id": "c",
+            "texte": "Tu lui expliques qu’à son âge il faut l’accord de ses parents et tu lui demandes leur numéro."
+          },
+          {
+            "id": "d",
+            "texte": "Tu lui conseilles d’en parler d’abord à sa mère."
+          }
+        ],
+        "reponse": "b",
+        "explication": "Tu garantis la confidentialité (voix basse, espace de confidentialité) et une posture neutre, sans jugement ni conseil personnel. Lui faire répéter son motif à voix haute le révélerait aux autres patients.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR1",
+          "CP1.CR3"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "vrai-faux",
+        "enonce": "Le consentement des parents n’est pas exigé pour la prescription d’une contraception à une mineure : tu peux donner à Inès un rendez-vous avec la sage-femme.",
+        "reponse": true,
+        "explication": "Le Code de la santé publique (article L5134-1) prévoit que le consentement des titulaires de l’autorité parentale n’est pas requis pour la prescription, la délivrance ou l’administration de contraceptifs aux personnes mineures, et la sage-femme peut prescrire une contraception. Tu respectes son souhait de confidentialité.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR4",
+          "CT1.CR3"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Inès n’a pas de pièce d’identité sur elle. Que fais-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu refuses le rendez-vous tant qu’elle ne présente pas de pièce d’identité."
+          },
+          {
+            "id": "b",
+            "texte": "Tu crées son dossier en recopiant les informations du dossier de sa mère, déjà patiente de la MSP."
+          },
+          {
+            "id": "c",
+            "texte": "Tu enregistres les traits qu’elle te déclare ; son identité ne pourra pas être « validée » tant qu’une pièce d’identité n’aura pas été contrôlée : tu lui demandes de l’apporter au rendez-vous."
+          }
+        ],
+        "reponse": "c",
+        "explication": "L’absence de pièce d’identité n’empêche pas la prise en charge : l’identité reste simplement non validée jusqu’au contrôle sur pièce. Recopier le dossier d’un parent expose à une erreur d’identité et trahit la confidentialité demandée par Inès.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR1"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s4",
+        "type": "canal",
+        "enonce": "Inès souhaite recevoir la confirmation de son rendez-vous sans que ses parents la voient. Quels canaux sont adaptés ?",
+        "information": "Confirmation du rendez-vous d’Inès avec la sage-femme (date et heure), sans risque que ses parents en prennent connaissance.",
+        "canauxProposes": [
+          "courrier",
+          "remise-en-main-propre",
+          "telephone"
+        ],
+        "reponses": [
+          "remise-en-main-propre",
+          "telephone"
+        ],
+        "explication": "Tu peux lui remettre tout de suite un carton de rendez-vous, ou lui envoyer la confirmation sur son propre téléphone portable, après lui avoir demandé quel numéro utiliser. Un courrier envoyé au domicile familial risquerait d’être ouvert par ses parents.",
+        "glossaire": [],
+        "criteres": [
+          "CT1.CR1",
+          "CT1.CR3"
+        ],
+        "variables": {}
+      }
+    ],
+    "explication": "Accueillir une mineure seule, c’est garantir la confidentialité, respecter ses droits sans porter de jugement, appliquer l’identitovigilance et choisir avec elle un moyen de contact discret. En cas de doute, tu t’appuies sur le professionnel de santé concerné.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR3",
+      "CT1.CR1",
+      "CT1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-032",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV3",
+      "CP1.SAV2",
+      "CP1.SFR5",
+      "CP1.SFT3"
+    ],
+    "niveau": 1,
+    "tags": [
+      "PASS",
+      "précarité",
+      "orientation"
+    ],
+    "source": {
+      "libelle": "Permanences d’accès aux soins de santé (PASS) — ministère de la Santé",
+      "url": "https://sante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "M. Dragan Petrovic, sans couverture maladie et sans ressources, demande à voir un médecin pour une plaie qui ne guérit pas. Il explique qu’il ne peut pas payer la consultation. En plus d’informer le médecin, vers quel dispositif peux-tu l’orienter ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La permanence d’accès aux soins de santé (PASS) de l’hôpital le plus proche"
+      },
+      {
+        "id": "b",
+        "texte": "Le service des urgences, seul endroit où il peut être soigné sans payer"
+      },
+      {
+        "id": "c",
+        "texte": "Aucun : sans carte Vitale, il ne peut pas être soigné"
+      },
+      {
+        "id": "d",
+        "texte": "La caisse primaire d’assurance maladie, qui le soignera sur place"
+      }
+    ],
+    "reponse": "a",
+    "explication": "Les PASS, implantées dans des établissements de santé, accueillent les personnes en situation de précarité sans couverture maladie ou avec une couverture incomplète. Elles leur donnent accès aux soins et les accompagnent dans les démarches pour ouvrir leurs droits. La CPAM ouvre des droits mais ne soigne pas ; les urgences sont réservées aux situations urgentes. L’absence de carte Vitale n’empêche pas d’être soigné. Tu informes aussi le médecin de la situation : c’est lui qui décide de la suite.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-033",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV1",
+      "CP1.SFT3",
+      "CP1.SFT1",
+      "CP1.SAV6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "orientation",
+      "parcours de soins",
+      "cardiologie"
+    ],
+    "type": "choix-unique",
+    "enonce": "Mme Christine Aubert appelle la MSP des Tilleuls : elle veut un rendez-vous avec le Dr Girard, cardiologue, « pour faire un check-up du cœur ». Elle n’a pas de courrier de son médecin traitant. Que lui réponds-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu lui donnes le premier créneau disponible de première consultation de cardiologie."
+      },
+      {
+        "id": "b",
+        "texte": "Tu lui expliques que le Dr Girard reçoit sur adressage du médecin traitant, dans le cadre du parcours de soins, et tu lui proposes d’abord un rendez-vous avec son médecin traitant."
+      },
+      {
+        "id": "c",
+        "texte": "Tu refuses sa demande sans autre explication."
+      },
+      {
+        "id": "d",
+        "texte": "Tu lui dis qu’un bilan cardiaque n’est sûrement pas utile pour elle."
+      }
+    ],
+    "reponse": "b",
+    "explication": "Analyser la demande, c’est aussi vérifier qu’elle correspond aux règles de la structure. À la MSP, la cardiologie et la dermatologie reçoivent sur adressage du médecin traitant (parcours de soins coordonnés), sauf consigne contraire du praticien. Tu l’expliques simplement et tu proposes une solution : un rendez-vous avec son médecin traitant, qui jugera de l’utilité d’un avis cardiologique. Juger toi-même de l’utilité médicale d’un examen n’est pas ton rôle.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-034",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT4",
+      "CP1.SAV4",
+      "CP1.SAV5",
+      "CP1.SFT3",
+      "CP1.SFO2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "urgence vitale",
+      "15",
+      "vocabulaire médical"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Au téléphone, quels motifs doivent te conduire à orienter immédiatement vers le 15 (et à prévenir un médecin présent) plutôt qu’à proposer un rendez-vous ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Une douleur thoracique intense qui ne passe pas"
+      },
+      {
+        "id": "b",
+        "texte": "Une dyspnée importante : la personne a du mal à respirer et à parler"
+      },
+      {
+        "id": "c",
+        "texte": "Une bouche qui se déforme brutalement, avec une difficulté soudaine à parler"
+      },
+      {
+        "id": "d",
+        "texte": "Un renouvellement d’ordonnance pour une hypertension artérielle suivie"
+      },
+      {
+        "id": "e",
+        "texte": "Une rhinite depuis deux jours, sans autre gêne"
+      },
+      {
+        "id": "f",
+        "texte": "Une demande de certificat médical pour le sport"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explication": "Certains signes doivent faire penser à une urgence vitale : douleur thoracique (dans la poitrine), dyspnée (difficulté à respirer), signes brutaux d’accident vasculaire cérébral (visage qui se déforme, bras qui ne répond plus, trouble de la parole), perte de connaissance. Tu n’as pas à poser de diagnostic : reconnaître ces signes suffit pour orienter vers le 15 et alerter un médecin présent. Un renouvellement d’ordonnance, une rhinite (rhume) ou un certificat relèvent d’un rendez-vous classique ; au moindre doute, tu demandes l’avis d’un médecin.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-035",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV2",
+      "CP1.SFT4",
+      "CP1.SFO2",
+      "CP1.SAV17"
+    ],
+    "niveau": 1,
+    "tags": [
+      "numéros d’urgence",
+      "15",
+      "112",
+      "114"
+    ],
+    "source": {
+      "libelle": "Numéros d’urgence — service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "type": "appariement",
+    "enonce": "Associe chaque numéro d’urgence gratuit au service qu’il permet de joindre.",
+    "paires": [
+      {
+        "gauche": "15",
+        "droite": "SAMU : urgence médicale"
+      },
+      {
+        "gauche": "18",
+        "droite": "Sapeurs-pompiers : incendie, accident, secours à personne"
+      },
+      {
+        "gauche": "17",
+        "droite": "Police ou gendarmerie"
+      },
+      {
+        "gauche": "112",
+        "droite": "Numéro d’urgence européen, joignable dans tous les pays de l’Union européenne"
+      },
+      {
+        "gauche": "114",
+        "droite": "Urgences pour les personnes sourdes, malentendantes ou ayant des difficultés à parler (SMS, visio, tchat…)"
+      },
+      {
+        "gauche": "115",
+        "droite": "SAMU social : hébergement d’urgence"
+      }
+    ],
+    "explication": "À l’accueil, le numéro de référence pour une urgence médicale est le 15 (SAMU), qui régule l’appel et envoie les moyens adaptés ; le 112 fonctionne aussi partout en Europe. Le 18 et le 17 concernent les pompiers et les forces de l’ordre (agression, menace). Le 114 permet aux personnes sourdes ou malentendantes d’alerter par écrit ou en visio. Le 115 n’est pas un numéro de soins : il oriente les personnes sans abri vers un hébergement d’urgence.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-036",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFO2",
+      "CP1.SFT4",
+      "CP1.SFO6",
+      "CP1.SFR3"
+    ],
+    "niveau": 2,
+    "tags": [
+      "urgence vitale",
+      "malaise",
+      "procédure"
+    ],
+    "type": "ordre",
+    "enonce": "Dans la salle d’attente de la MSP des Tilleuls, un patient s’effondre et ne répond plus. Remets dans l’ordre les actions que tu mènes, conformément à la procédure (appeler le 15 et prévenir immédiatement un médecin présent).",
+    "elements": [
+      "Écarter les autres patients et dégager l’espace autour de la personne",
+      "Alerter : faire venir immédiatement un médecin présent et appeler le 15",
+      "Donner au régulateur l’adresse exacte de la MSP, ce qui s’est passé et ce que tu observes",
+      "Rester en ligne et suivre les consignes jusqu’à ce que le régulateur mette fin à l’appel",
+      "Une fois l’appel terminé, organiser l’arrivée des secours (accès dégagé, quelqu’un à l’entrée pour les guider)",
+      "Tracer l’événement selon la procédure de la structure"
+    ],
+    "explication": "Le réflexe suit la logique protéger, alerter, secourir. Tu sécurises d’abord l’espace (et tu préserves l’intimité de la personne), puis tu alertes sans attendre : un médecin présent et le 15. Au régulateur, tu donnes des informations précises et factuelles, et tu ne raccroches jamais en premier : il peut avoir des questions ou des consignes. Tu facilites ensuite l’arrivée des secours, puis tu traces l’événement. Tu ne fais aucun geste ni aucune administration de médicament hors de ta formation et des consignes reçues.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-037",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT4",
+      "CP1.SFO2",
+      "CP1.SFT12",
+      "CP1.SFO6",
+      "CP1.SFT3"
+    ],
+    "niveau": 2,
+    "tags": [
+      "urgence vitale",
+      "téléphone",
+      "nourrisson"
+    ],
+    "type": "choix-unique",
+    "enonce": "Au téléphone, Mme Laura Petit, très inquiète, explique que son bébé de 8 mois « respire très mal et devient tout bleu autour des lèvres ». Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu lui proposes le prochain rendez-vous disponible avec le Dr Lambert, la pédiatre."
+      },
+      {
+        "id": "b",
+        "texte": "Tu lui demandes d’appeler immédiatement le 15, tu préviens sans attendre un médecin présent de la MSP, puis tu traces l’appel."
+      },
+      {
+        "id": "c",
+        "texte": "Tu lui conseilles de donner un sirop à son bébé en attendant."
+      },
+      {
+        "id": "d",
+        "texte": "Tu la rassures : à cet âge, les bébés respirent souvent vite."
+      }
+    ],
+    "reponse": "b",
+    "explication": "Une difficulté à respirer avec des lèvres bleutées chez un nourrisson est un signe d’urgence vitale : la seule réponse est l’orientation immédiate vers le 15, sans perdre de temps. La procédure de la MSP prévoit aussi de prévenir immédiatement un médecin présent. Tu ne donnes ni conseil de traitement ni avis rassurant : ce serait sortir de ton rôle et retarder les secours. Tu traces ensuite l’appel (heure, nom, motif, orientation donnée).",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-038",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFO2"
+    ],
+    "niveau": 1,
+    "tags": [
+      "urgence",
+      "limite de responsabilités",
+      "malaise"
+    ],
+    "type": "vrai-faux",
+    "enonce": "Un patient fait un malaise à l’accueil et réclame un médicament : en attendant le médecin, tu peux lui en donner un de l’armoire à pharmacie de la MSP.",
+    "reponse": false,
+    "explication": "Donner un médicament relève d’une prescription et d’un acte de soin : c’est hors de tes responsabilités, même si le patient le réclame, et cela peut aggraver la situation (allergie, interaction, mauvaise évaluation). Ton rôle : alerter un médecin présent et, si nécessaire, le 15, rester auprès du patient, le rassurer et suivre les consignes reçues. Gérer une urgence dans la limite de ses responsabilités fait partie de la compétence évaluée.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-039",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFO1",
+      "CP1.SFO4",
+      "CP1.SFO5",
+      "CP1.SFO2",
+      "CP1.SFT4",
+      "CP1.SFR3"
+    ],
+    "niveau": 3,
+    "tags": [
+      "priorités",
+      "urgence vitale",
+      "accueil simultané",
+      "15"
+    ],
+    "type": "mini-cas",
+    "enonce": "Gère ces demandes simultanées en fixant les bonnes priorités.",
+    "contexte": "Samedi, 9 h 10. Personne d’autre que toi n’est à l’accueil de la MSP des Tilleuls ; un médecin généraliste consulte dans son cabinet. Mme Léonie Garnier est au comptoir pour prendre un rendez-vous de kinésithérapie. Le téléphone sonne. Au même moment, un homme d’une soixantaine d’années entre, très pâle, en sueur, une main sur la poitrine, et s’assoit lourdement.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle est ta priorité ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Mme Garnier, puisqu’elle était là la première"
+          },
+          {
+            "id": "b",
+            "texte": "Le téléphone, car l’appel peut cacher une urgence"
+          },
+          {
+            "id": "c",
+            "texte": "L’homme pâle : tu fais prévenir immédiatement le médecin et tu appelles le 15, selon la procédure"
+          },
+          {
+            "id": "d",
+            "texte": "L’homme pâle : tu lui demandes d’abord sa carte Vitale pour créer son dossier"
+          }
+        ],
+        "reponse": "c",
+        "explication": "Une douleur dans la poitrine avec pâleur et sueurs doit faire penser à une urgence vitale : elle passe avant toute autre demande. Les formalités administratives attendront.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR4"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Que dis-tu à Mme Garnier ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« Excusez-moi, je dois m’occuper d’une urgence. Je reviens vers vous dès que possible. »"
+          },
+          {
+            "id": "b",
+            "texte": "« Attendez, ce monsieur fait une crise cardiaque. »"
+          },
+          {
+            "id": "c",
+            "texte": "Rien : elle comprendra d’elle-même."
+          }
+        ],
+        "reponse": "a",
+        "explication": "Tu préviens brièvement et poliment la personne que tu interromps. Tu ne nommes aucun diagnostic : ce n’est pas ton rôle, et ce serait révéler une information sur l’état de santé d’un autre patient.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR3",
+          "CT1.CR4"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "choix-multiple",
+        "enonce": "Que transmets-tu au régulateur du 15 ? (plusieurs réponses)",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "L’adresse exacte (MSP des Tilleuls, 12 allée des Tilleuls à Bron) et l’accès à l’accueil"
+          },
+          {
+            "id": "b",
+            "texte": "Ce que tu observes : pâleur, sueurs, main sur la poitrine, personne consciente ou non"
+          },
+          {
+            "id": "c",
+            "texte": "Un numéro de téléphone où te rappeler"
+          },
+          {
+            "id": "d",
+            "texte": "Ton hypothèse de diagnostic"
+          },
+          {
+            "id": "e",
+            "texte": "Son numéro de sécurité sociale"
+          }
+        ],
+        "reponses": [
+          "a",
+          "b",
+          "c"
+        ],
+        "explication": "Le régulateur a besoin de faits : où (adresse précise et accès), quoi (ce que tu vois, l’état de conscience, la respiration), comment te rappeler. Ton avis médical n’est pas utile et peut induire en erreur ; les informations administratives viendront plus tard.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR4",
+          "CT1.CR2"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s4",
+        "type": "vrai-faux",
+        "enonce": "Dès que tu as donné l’adresse, tu raccroches pour libérer la ligne et retourner à l’accueil.",
+        "reponse": false,
+        "explication": "Tu restes en ligne et tu ne raccroches que lorsque le régulateur te le dit : il peut avoir des questions à te poser ou des consignes à te donner.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR1"
+        ],
+        "variables": {}
+      }
+    ],
+    "explication": "Face à des demandes simultanées, tu hiérarchises : l’urgence vitale d’abord, puis les autres demandes, en informant chacun. Tu restes dans ton rôle : alerter, transmettre des faits précis, suivre les consignes, puis tracer l’événement et revenir vers Mme Garnier et vers l’appelant.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR3",
+      "CP1.CR4",
+      "CT1.CR2",
+      "CT1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-040",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFO3",
+      "CP1.SAV15",
+      "CP1.SFR1",
+      "CP1.SFR4"
+    ],
+    "niveau": 2,
+    "tags": [
+      "patient mécontent",
+      "gestion de conflit",
+      "attente"
+    ],
+    "type": "choix-unique",
+    "enonce": "Mme Martine Rey attend depuis 45 minutes et s’énerve au comptoir : « C’est inadmissible, vous vous moquez des gens ! » Quelle réponse est la plus adaptée ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Calmez-vous, madame, vous n’êtes pas la seule à attendre. »"
+      },
+      {
+        "id": "b",
+        "texte": "« Je comprends que cette attente soit pénible. Le Dr Morel a pris du retard ; je me renseigne auprès de lui sur l’heure à laquelle il pourra vous recevoir et je reviens vers vous. »"
+      },
+      {
+        "id": "c",
+        "texte": "« Ce n’est pas ma faute, c’est le médecin qui est toujours en retard. »"
+      },
+      {
+        "id": "d",
+        "texte": "« Si vous n’êtes pas contente, vous pouvez aller ailleurs. »"
+      }
+    ],
+    "reponse": "b",
+    "explication": "Face à un mécontentement, tu restes calme et tu reconnais l’émotion (« je comprends que… ») sans te justifier ni accuser. Tu expliques la situation avec des faits et tu proposes une action concrète, dans la limite de tes responsabilités. « Calmez-vous » et la comparaison avec les autres patients agacent ; critiquer le médecin manque de réserve ; inviter la patiente à partir est une provocation. Un retard annoncé avec une estimation se vit mieux qu’une attente sans information.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-041",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFO3",
+      "CP1.SAV15",
+      "CP1.SFR1",
+      "CP1.SFT8",
+      "CP1.SFO6"
+    ],
+    "niveau": 3,
+    "tags": [
+      "gestion de conflit",
+      "méthode",
+      "patient mécontent"
+    ],
+    "type": "ordre",
+    "enonce": "À l’accueil de la MSP, un patient conteste vivement le dépassement d’honoraires du Dr Girard. Remets dans l’ordre les étapes de gestion de ce conflit.",
+    "elements": [
+      "Garder ton calme, adopter une attitude d’ouverture et, si possible, l’inviter à l’écart du public",
+      "Le laisser exprimer son mécontentement sans l’interrompre",
+      "Reformuler son mécontentement pour lui montrer que tu l’as compris",
+      "Expliquer la situation avec des faits (secteur du médecin, tarifs affichés en salle d’attente)",
+      "Proposer une solution dans la limite de tes responsabilités ou passer le relais au praticien",
+      "Tracer l’incident selon la procédure de la structure"
+    ],
+    "explication": "La gestion d’un conflit suit une progression : apaiser le cadre (calme, à l’écart), écouter, reformuler, puis seulement expliquer et proposer. Expliquer trop tôt donne l’impression de ne pas écouter et relance la tension. Si la demande dépasse ton rôle (contestation d’honoraires, geste commercial), tu passes le relais au praticien ou au responsable. Tracer l’incident permet d’en assurer le suivi et d’améliorer les pratiques.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR2",
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-042",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFO3",
+      "CP1.SAV15",
+      "CP1.SFO6",
+      "CP1.SAV2"
+    ],
+    "niveau": 3,
+    "tags": [
+      "agressivité",
+      "sécurité",
+      "signalement"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Un homme devient menaçant à l’accueil de la MSP : il hurle, frappe le comptoir et s’approche de toi. Quelles réactions sont adaptées ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Garder une distance de sécurité et appeler un collègue ou un médecin en renfort"
+      },
+      {
+        "id": "b",
+        "texte": "Lui répondre sur le même ton pour montrer que tu ne te laisses pas faire"
+      },
+      {
+        "id": "c",
+        "texte": "Appeler le 17 si la sécurité des personnes est menacée"
+      },
+      {
+        "id": "d",
+        "texte": "T’interposer physiquement pour le faire sortir"
+      },
+      {
+        "id": "e",
+        "texte": "Éloigner les autres patients de la zone si c’est possible"
+      },
+      {
+        "id": "f",
+        "texte": "Après l’incident, le signaler selon la procédure (fiche d’événement indésirable, information de la hiérarchie)"
+      }
+    ],
+    "reponses": [
+      "a",
+      "c",
+      "e",
+      "f"
+    ],
+    "explication": "Quand l’agressivité devient une menace, la priorité est la sécurité : la tienne et celle des autres. Tu gardes la distance, tu parles calmement, tu ne restes pas sans renfort et tu fais appel aux forces de l’ordre (17) si nécessaire. Répondre sur le même ton ou intervenir physiquement aggrave la situation et sort de ton rôle. Ensuite, tu signales l’incident : cela permet d’en assurer le suivi, de soutenir l’équipe et, si besoin, de porter plainte.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-043",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV16",
+      "CP1.SFO1",
+      "CP1.SFO4",
+      "CP1.SFR1"
+    ],
+    "niveau": 1,
+    "tags": [
+      "gestion du stress",
+      "priorités",
+      "affluence"
+    ],
+    "type": "choix-unique",
+    "enonce": "Lundi, 8 h 30 : file d’attente au comptoir, téléphone qui sonne sans arrêt, une collègue absente. Tu sens le stress monter. Quelle attitude t’aide à rester efficace ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Prendre quelques respirations lentes, puis traiter les demandes une par une, par ordre de priorité"
+      },
+      {
+        "id": "b",
+        "texte": "Répondre à tout le monde en même temps pour aller plus vite"
+      },
+      {
+        "id": "c",
+        "texte": "Laisser sonner le téléphone tant que la file n’est pas vide"
+      },
+      {
+        "id": "d",
+        "texte": "Montrer ton agacement pour que les patients comprennent la situation"
+      }
+    ],
+    "reponse": "a",
+    "explication": "La gestion du stress passe par des techniques simples : respiration lente pour faire baisser la tension, priorisation (urgences d’abord), une tâche à la fois, et appel à l’aide si la charge dépasse tes possibilités. Mener plusieurs échanges en même temps multiplie les erreurs (identité, rendez-vous). Ignorer le téléphone peut faire manquer une urgence. Ton agacement se transmet aux patients et fait monter les tensions. Après le pic d’activité, note ce qui pourrait être mieux organisé.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-044",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR9",
+      "CP1.SAV17",
+      "CP1.SAV18",
+      "CP1.SFR2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "accessibilité",
+      "chien guide"
+    ],
+    "source": {
+      "libelle": "Handicap et accessibilité — service-public.gouv.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Quelles pratiques facilitent l’accueil des personnes en situation de handicap à la MSP des Tilleuls ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Te déplacer ou utiliser la partie abaissée du comptoir pour être à hauteur d’une personne en fauteuil roulant"
+      },
+      {
+        "id": "b",
+        "texte": "Laisser entrer le chien guide qui accompagne une personne aveugle"
+      },
+      {
+        "id": "c",
+        "texte": "T’adresser à l’accompagnant plutôt qu’à la personne handicapée, pour aller plus vite"
+      },
+      {
+        "id": "d",
+        "texte": "Te présenter oralement à une personne malvoyante et lui décrire le trajet jusqu’à la salle d’attente"
+      },
+      {
+        "id": "e",
+        "texte": "Parler très fort et très lentement à toute personne en situation de handicap"
+      },
+      {
+        "id": "f",
+        "texte": "Demander un justificatif du handicap avant d’apporter ton aide"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "d"
+    ],
+    "explication": "Faciliter l’accueil, c’est s’adapter au besoin de chaque personne en s’adressant toujours directement à elle. Une personne en fauteuil doit pouvoir échanger à hauteur des yeux ; une personne malvoyante a besoin de repères verbaux (qui tu es, où aller, obstacles éventuels). Les chiens guides et d’assistance ont accès aux lieux ouverts au public, donc à la MSP. Parler fort et lentement à tout le monde, quel que soit le handicap, est inadapté et peut être vécu comme infantilisant ; aucun justificatif n’est à demander pour aider.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-045",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV18",
+      "CP1.SFR9",
+      "CP1.SAV17"
+    ],
+    "niveau": 1,
+    "tags": [
+      "accessibilité universelle",
+      "handicap",
+      "loi de 2005"
+    ],
+    "type": "vrai-faux",
+    "enonce": "L’accessibilité universelle concerne uniquement les personnes en fauteuil roulant : une rampe d’accès suffit.",
+    "reponse": false,
+    "explication": "L’accessibilité universelle vise à rendre les lieux, les services et l’information utilisables par tous, quel que soit le handicap (moteur, visuel, auditif, mental, psychique, cognitif), et plus largement par toute personne gênée dans ses déplacements (personne âgée, parent avec une poussette…). À l’accueil, elle passe aussi par une signalétique lisible, des documents faciles à lire et à comprendre (FALC), une boucle magnétique pour les personnes appareillées et un personnel formé. La loi du 11 février 2005 a renforcé ces obligations pour les établissements recevant du public.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-046",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFR9",
+      "CP1.SAV17",
+      "CP1.SFR2",
+      "CP1.SFT7"
+    ],
+    "niveau": 2,
+    "tags": [
+      "canal",
+      "surdité",
+      "handicap",
+      "rendez-vous"
+    ],
+    "type": "canal",
+    "enonce": "Quel canal choisis-tu pour prévenir M. Lefort ?",
+    "information": "M. Hugo Lefort, patient sourd qui ne téléphone pas, a rendez-vous demain à 9 h avec le Dr Morel. Le médecin doit décaler ce rendez-vous à 10 h. Il faut prévenir M. Lefort aujourd’hui et obtenir son accord.",
+    "canauxProposes": [
+      "telephone",
+      "email",
+      "courrier"
+    ],
+    "reponses": [
+      "email"
+    ],
+    "explication": "Le canal doit être adapté à la personne et au délai. M. Lefort ne téléphone pas : un appel classique est inadapté. Un courrier arriverait trop tard. Un courriel (ou un SMS si la structure l’utilise) lui permet de lire l’information et de répondre. Le message ne contient que l’information pratique (nouvel horaire, demande de confirmation), sans détail médical. Note dans son dossier son mode de contact préféré pour les prochaines fois.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-047",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SAV20",
+      "CP1.SFR4",
+      "CP1.SFR1",
+      "CP1.SFR2"
+    ],
+    "niveau": 3,
+    "tags": [
+      "illettrisme",
+      "analphabétisme",
+      "posture"
+    ],
+    "source": {
+      "libelle": "Agence nationale de lutte contre l’illettrisme (ANLCI)",
+      "url": "https://www.anlci.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Josiane Morin, 52 ans, a été scolarisée en France. À l’accueil, elle dit avoir oublié ses lunettes et te demande de remplir sa fiche de renseignements à sa place. Ce n’est pas la première fois. De quelle difficulté peut-il s’agir, et quelle attitude adoptes-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "D’analphabétisme : tu lui demandes devant les autres patients si elle sait lire."
+      },
+      {
+        "id": "b",
+        "texte": "D’un possible illettrisme : tu proposes discrètement ton aide, à l’écart, en lisant les questions à voix basse, sans l’interroger sur ses difficultés."
+      },
+      {
+        "id": "c",
+        "texte": "D’illectronisme : tu lui conseilles de remplir la fiche en ligne chez elle."
+      },
+      {
+        "id": "d",
+        "texte": "D’un possible illettrisme : tu refuses de remplir la fiche, car elle doit apprendre à se débrouiller."
+      }
+    ],
+    "reponse": "b",
+    "explication": "L’illettrisme concerne des personnes qui ont été scolarisées en France mais ne maîtrisent pas suffisamment la lecture, l’écriture ou le calcul pour être autonomes dans les situations simples de la vie courante. L’analphabétisme concerne des personnes qui n’ont jamais appris à lire ni à écrire. Ces difficultés sont souvent cachées par honte (« j’ai oublié mes lunettes ») et peuvent conduire à renoncer aux soins ou à mal suivre des consignes. Ton rôle : aider sans juger ni mettre la personne en difficulté devant les autres, privilégier l’oral et les pictogrammes, vérifier la compréhension.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-048",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SAV19",
+      "CP1.SFR2",
+      "CP1.SFR3",
+      "CP1.SAV23"
+    ],
+    "niveau": 2,
+    "tags": [
+      "illectronisme",
+      "numérique",
+      "Mon espace santé"
+    ],
+    "type": "choix-multiple",
+    "enonce": "M. Lucien Barre, 78 ans, n’a ni ordinateur ni smartphone. Il ne comprend pas qu’on lui parle de prise de rendez-vous en ligne et de Mon espace santé. Quelles réponses sont adaptées ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Lui proposer de prendre ses rendez-vous par téléphone ou directement à l’accueil"
+      },
+      {
+        "id": "b",
+        "texte": "Lui expliquer avec des mots simples ce qu’est Mon espace santé et lui dire qu’il peut se faire aider pour l’utiliser"
+      },
+      {
+        "id": "c",
+        "texte": "L’orienter vers un lieu d’accompagnement au numérique, par exemple un espace France services"
+      },
+      {
+        "id": "d",
+        "texte": "Lui dire que désormais tout se fait en ligne et qu’il doit s’équiper"
+      },
+      {
+        "id": "e",
+        "texte": "Créer à sa place un compte en ligne avec ton adresse électronique personnelle"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "explication": "L’illectronisme désigne la difficulté, voire l’incapacité, à utiliser les outils numériques, faute d’équipement ou de compétences. Ses conséquences sont réelles : isolement, difficulté à prendre rendez-vous ou à accéder à ses documents de santé, renoncement à des droits. Tu maintiens donc des canaux classiques (téléphone, accueil physique), tu expliques sans jargon et tu orientes vers un accompagnement (France services, conseillers numériques). Créer un compte avec tes propres identifiants poserait un problème de confidentialité et le rendrait dépendant de toi.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CP1.CR4",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-049",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SAV21",
+      "CP1.SFR2",
+      "CP1.SFR4",
+      "CP1.SFR1"
+    ],
+    "niveau": 2,
+    "tags": [
+      "interculturalité",
+      "interprète",
+      "patient non francophone"
+    ],
+    "type": "choix-unique",
+    "enonce": "Mme Mariam Traoré, arrivée en France récemment, comprend mal le français. Son fils de 10 ans l’accompagne et propose de traduire. Quelle attitude relève d’une bonne prise en compte de l’interculturalité ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Laisser l’enfant tout traduire, y compris les questions sur la santé de sa mère : c’est plus simple."
+      },
+      {
+        "id": "b",
+        "texte": "Proposer le service d’interprétariat par téléphone de la MSP, parler simplement, vérifier la compréhension et ne pas interpréter ses réactions selon tes propres codes culturels."
+      },
+      {
+        "id": "c",
+        "texte": "Parler plus fort en simplifiant à l’extrême : « Toi venir demain, docteur. »"
+      },
+      {
+        "id": "d",
+        "texte": "Considérer que toutes les personnes originaires de son pays ont les mêmes habitudes, et t’y adapter."
+      }
+    ],
+    "reponse": "b",
+    "explication": "L’interculturalité, c’est reconnaître que chacun a ses propres codes (rapport au temps, au corps, à la politesse, au regard, à la maladie) et adapter sa communication sans stéréotype ni jugement. Faire traduire un enfant le place dans un rôle qui n’est pas le sien et oblige sa mère à confier devant lui des informations intimes : la procédure de la MSP prévoit un interprète. Un français déformé est dévalorisant et n’aide pas à comprendre ; les généralisations sur un pays conduisent à des erreurs.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3",
+      "CT1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-050",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SAV22",
+      "CP1.SFT9"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "vocabulaire",
+      "accueil"
+    ],
+    "type": "appariement",
+    "enonce": "Associe chaque expression anglaise de l’accueil à sa traduction.",
+    "paires": [
+      {
+        "gauche": "appointment",
+        "droite": "rendez-vous"
+      },
+      {
+        "gauche": "waiting room",
+        "droite": "salle d’attente"
+      },
+      {
+        "gauche": "prescription",
+        "droite": "ordonnance"
+      },
+      {
+        "gauche": "health insurance card",
+        "droite": "carte d’assurance maladie"
+      },
+      {
+        "gauche": "opening hours",
+        "droite": "horaires d’ouverture"
+      },
+      {
+        "gauche": "GP (general practitioner)",
+        "droite": "médecin généraliste"
+      }
+    ],
+    "explication": "Ce vocabulaire de base suffit pour accueillir et orienter un patient non francophone. Retiens aussi quelques phrases utiles : « Could you spell it, please? » (pouvez-vous épeler ?), « Please, have a seat » (asseyez-vous, je vous prie), « Hold the line, please » (ne quittez pas), « to make an appointment » (prendre rendez-vous).",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR4"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-051",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT9",
+      "CP1.SFT10",
+      "CP1.SAV22"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "accueil",
+      "identité"
+    ],
+    "type": "texte-a-trous",
+    "enonce": "Complète ces phrases d’accueil en anglais.",
+    "texte": "« Good morning, do you have an [[t1]]? » — « Could you [[t2]] your last name, please? » — « What is your date of [[t3]]? » — « Please, have a [[t4]] in the waiting room. »",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": [
+          "appointment"
+        ],
+        "choix": [
+          "appointment",
+          "agreement",
+          "apartment"
+        ]
+      },
+      {
+        "id": "t2",
+        "reponses": [
+          "spell"
+        ],
+        "choix": [
+          "spell",
+          "speak",
+          "read"
+        ]
+      },
+      {
+        "id": "t3",
+        "reponses": [
+          "birth"
+        ],
+        "choix": [
+          "birth",
+          "born",
+          "birthday"
+        ]
+      },
+      {
+        "id": "t4",
+        "reponses": [
+          "seat"
+        ],
+        "choix": [
+          "seat",
+          "sit",
+          "chair"
+        ]
+      }
+    ],
+    "explication": "Ces quatre phrases couvrent l’essentiel d’un accueil : vérifier le rendez-vous (appointment), faire épeler le nom (to spell), demander la date de naissance (date of birth, et non « birthday », qui désigne l’anniversaire) et inviter à s’asseoir (have a seat). Avec « Thank you, the doctor will see you shortly », tu peux accueillir un patient anglophone du début à la fin.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR3"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-052",
+    "competences": [
+      "CP1"
+    ],
+    "couvre": [
+      "CP1.SFT10",
+      "CP1.SAV22",
+      "CP1.SFT11"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "épeler",
+      "alphabet"
+    ],
+    "type": "vrai-faux",
+    "enonce": "En anglais, la lettre E se prononce comme le « i » français, et la lettre I se prononce « aï ».",
+    "reponse": true,
+    "explication": "C’est la principale source d’erreur quand un patient épelle son nom en anglais. Autres pièges : A se prononce « eï », G « dji » et J « djeï », R « ar », Y « waï », W « double you ». Pour éviter toute erreur d’identité, relis le nom en l’épelant à ton tour et fais-le confirmer : « Is that correct? »",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-053",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT10",
+      "CP1.SFT11",
+      "CP1.SFT5",
+      "CP1.SAV22"
+    ],
+    "niveau": 3,
+    "tags": [
+      "anglais",
+      "date de naissance",
+      "identitovigilance"
+    ],
+    "type": "choix-unique",
+    "enonce": "Mme Emily Parker, patiente américaine, te dit : « I was born on April 7th, 1990. » Sur un document américain, elle a écrit 04/07/1990. Quelle date de naissance saisis-tu dans DPI Horizon (format français JJ/MM/AAAA) ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "04/07/1990"
+      },
+      {
+        "id": "b",
+        "texte": "07/04/1990"
+      },
+      {
+        "id": "c",
+        "texte": "17/04/1990"
+      }
+    ],
+    "reponse": "b",
+    "explication": "Aux États-Unis, les dates s’écrivent mois/jour/année : 04/07/1990 signifie « April 7th », soit le 7 avril 1990, noté 07/04/1990 en France. Recopier le document tel quel créerait une fausse date de naissance, donc une erreur sur un trait strict de l’identité. Fais confirmer oralement (« So, the seventh of April, nineteen ninety? ») et attention à « seventh » (7) qu’il ne faut pas confondre avec « seventeenth » (17).",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CT1.CR2"
+    ],
+    "variables": {}
+  },
+  {
+    "id": "q-cp1-054",
+    "competences": [
+      "CP1",
+      "CT1"
+    ],
+    "couvre": [
+      "CP1.SFT9",
+      "CP1.SFT10",
+      "CP1.SFT11",
+      "CP1.SAV22",
+      "CP1.SFR2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "patient non francophone",
+      "épeler",
+      "interprète"
+    ],
+    "type": "mini-cas",
+    "enonce": "Accueille ce patient en anglais et enregistre ses informations sans erreur.",
+    "contexte": "Mardi, 10 h 50, un homme entre à l’accueil de la MSP des Tilleuls : « Hello, I’m on holiday in Lyon and I’ve had a bad earache since yesterday. Can I see a doctor today? » Le Dr Morel accepte de le recevoir à 11 h 30.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Il épelle son nom : « o – apostrophe – si – o – double èn – i – double èl ». Que notes-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "O’CONNILL"
+          },
+          {
+            "id": "b",
+            "texte": "O’CONNELL"
+          },
+          {
+            "id": "c",
+            "texte": "O’SONNELL"
+          },
+          {
+            "id": "d",
+            "texte": "O’CONNEL"
+          }
+        ],
+        "reponse": "b",
+        "explication": "« si » correspond à la lettre C, « i » à la lettre E, « double èn » à NN et « double èl » à LL : O’CONNELL. Relis toujours le nom en l’épelant à ton tour pour le faire confirmer.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR1"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Il dicte son adresse électronique : « liam dot oconnell at mail dot example ». Que notes-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "liam.oconnell@mail.example"
+          },
+          {
+            "id": "b",
+            "texte": "liamdot.oconnell@mail.example"
+          },
+          {
+            "id": "c",
+            "texte": "liam.oconnell.at.mail.example"
+          },
+          {
+            "id": "d",
+            "texte": "liam-oconnell@mail.example"
+          }
+        ],
+        "reponse": "a",
+        "explication": "« dot » = point, « at » = arobase (@). Autres signes utiles : « underscore » = tiret bas (_), « hyphen » ou « dash » = tiret (-). Relis l’adresse pour la faire valider.",
+        "glossaire": [],
+        "criteres": [
+          "CT1.CR2"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Tu lui proposes le rendez-vous de 11 h 30. Quelle phrase utilises-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« The doctor can see you at a quarter past eleven. »"
+          },
+          {
+            "id": "b",
+            "texte": "« The doctor can see you at half past eleven. »"
+          },
+          {
+            "id": "c",
+            "texte": "« The doctor can see you at half past ten. »"
+          }
+        ],
+        "reponse": "b",
+        "explication": "« Half past eleven » = 11 h 30. « A quarter past eleven » = 11 h 15 ; « half past ten » = 10 h 30. Tu peux aussi dire « at eleven thirty ».",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR4"
+        ],
+        "variables": {}
+      },
+      {
+        "id": "s4",
+        "type": "vrai-faux",
+        "enonce": "Si tu ne parviens pas à lui expliquer les documents à présenter, tu peux faire appel au service d’interprétariat par téléphone de la MSP.",
+        "reponse": true,
+        "explication": "La procédure d’accueil de la MSP prévoit de proposer un interprète aux patients non francophones. Mieux vaut un interprète qu’un malentendu sur l’identité ou sur les consignes.",
+        "glossaire": [],
+        "criteres": [
+          "CP1.CR3",
+          "CT1.CR1"
+        ],
+        "variables": {}
+      }
+    ],
+    "explication": "En anglais d’accueil, les principaux risques sont les erreurs de transcription (lettres, adresse électronique, horaires). Fais épeler, relis à voix haute, fais confirmer, et appuie-toi sur l’interprétariat dès que l’échange dépasse des phrases simples.",
+    "glossaire": [],
+    "criteres": [
+      "CP1.CR1",
+      "CP1.CR3",
+      "CP1.CR4",
+      "CT1.CR1",
+      "CT1.CR2"
+    ],
+    "variables": {}
+  }
+]

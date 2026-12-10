@@ -1,0 +1,1771 @@
+[
+  {
+    "id": "gloss-consultation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "consultation"
+    ],
+    "terme": "Consultation",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Rendez-vous au cours duquel un professionnel de santé reçoit et examine un patient.",
+    "definitionExamen": "Acte au cours duquel un médecin ou un autre professionnel de santé reçoit un patient, l’interroge, l’examine et, si besoin, prescrit examens ou traitements. Elle a lieu au cabinet, à l’hôpital (consultation externe) ou à distance (téléconsultation).",
+    "decomposition": [],
+    "exemple": "Un nouveau patient appelle la MSP des Tilleuls : selon la procédure, tu le programmes en « première consultation », plus longue qu’une consultation de suivi.",
+    "anglais": {
+      "terme": "appointment (medical consultation)",
+      "exemple": "Would you like to make an appointment with Dr Morel?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Consultation (le patient se déplace au cabinet) ≠ visite (le médecin se déplace au domicile)."
+    ],
+    "lies": [
+      "gloss-teleconsultation",
+      "gloss-visite-a-domicile",
+      "gloss-ordonnance"
+    ]
+  },
+  {
+    "id": "gloss-teleconsultation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "consultation",
+      "telesante"
+    ],
+    "terme": "Téléconsultation",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Consultation à distance, par vidéo.",
+    "definitionExamen": "Consultation réalisée à distance, par vidéotransmission, entre un patient et un médecin. C’est un acte de télémédecine qui s’inscrit en principe dans le parcours de soins coordonnés.",
+    "decomposition": [
+      {
+        "morceau": "télé",
+        "sens": "à distance",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "consultation",
+        "sens": "consultation",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu programmes une téléconsultation dans AgendaSanté et le patient reçoit par SMS le lien de connexion, avec la consigne de se connecter quelques minutes avant, carte Vitale à portée de main.",
+    "anglais": {
+      "terme": "video consultation",
+      "exemple": "You will receive a link by text message for your video consultation."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Téléconsultation (le médecin et le patient, en vidéo) ≠ téléexpertise (avis demandé à un autre professionnel, sans le patient)."
+    ],
+    "lies": [
+      "gloss-consultation"
+    ]
+  },
+  {
+    "id": "gloss-visite-a-domicile",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "consultation"
+    ],
+    "terme": "Visite à domicile",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Le médecin se déplace chez le patient.",
+    "definitionExamen": "Consultation réalisée par le médecin au domicile du patient, réservée en principe aux personnes qui ne peuvent pas se déplacer (âge, handicap, état de santé).",
+    "decomposition": [],
+    "exemple": "La fille d’un patient alité appelle : tu notes l’adresse complète, le code d’accès, l’étage et le motif, puis tu programmes une visite à domicile selon les disponibilités du médecin.",
+    "anglais": {
+      "terme": "home visit",
+      "exemple": "What is the full address for the home visit?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Visite à domicile (médecin) ≠ soin infirmier à domicile (infirmier)."
+    ],
+    "lies": [
+      "gloss-consultation"
+    ]
+  },
+  {
+    "id": "gloss-consultation-pre-anesthesique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "consultation",
+      "anesthesie",
+      "chirurgie"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique — consultation pré-anesthésique (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "terme": "Consultation pré-anesthésique",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Rendez-vous obligatoire avec un médecin anesthésiste avant une opération programmée.",
+    "definitionExamen": "Consultation avec un médecin anesthésiste-réanimateur, obligatoire avant une intervention programmée nécessitant une anesthésie. Elle a lieu plusieurs jours avant l’intervention, pour évaluer les risques et choisir le type d’anesthésie.",
+    "decomposition": [
+      {
+        "morceau": "consultation",
+        "sens": "consultation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "pré",
+        "sens": "avant",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "an",
+        "sens": "sans, absence",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "esthés",
+        "sens": "sensibilité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Au CH des Quatre-Vents, tu programmes la consultation pré-anesthésique entre la consultation du chirurgien et l’intervention, en respectant le délai prévu par la procédure, et tu rappelles au patient d’apporter le questionnaire d’anesthésie rempli.",
+    "abreviation": "CPA",
+    "anglais": {
+      "terme": "pre-anaesthetic assessment",
+      "exemple": "Please bring the completed anaesthesia questionnaire."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Consultation pré-anesthésique (plusieurs jours avant) ≠ visite pré-anesthésique (dans les heures qui précèdent l’intervention, dans le service)."
+    ],
+    "lies": [
+      "gloss-anesthesie-generale",
+      "gloss-intervention-chirurgicale"
+    ]
+  },
+  {
+    "id": "gloss-ordonnance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "prescription"
+    ],
+    "terme": "Ordonnance",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Document par lequel un professionnel de santé prescrit un traitement, un examen ou des soins.",
+    "definitionExamen": "Document daté et signé par un prescripteur (médecin, sage-femme, chirurgien-dentiste…) qui prescrit médicaments, examens, soins ou appareillages. Elle peut être établie sur papier ou sous forme électronique.",
+    "decomposition": [],
+    "exemple": "Pour programmer un examen d’imagerie, tu demandes toujours l’ordonnance : type d’examen, région, prescripteur et caractère urgent.",
+    "anglais": {
+      "terme": "prescription",
+      "exemple": "Do you have your prescription with you?"
+    },
+    "synonymes": [
+      "prescription (l’acte de prescrire)"
+    ],
+    "pieges": [
+      "La secrétaire ne modifie jamais une ordonnance : un renouvellement ou une modification est décidé par le praticien.",
+      "Ordonnance (le document) ≠ prescription (l’acte du praticien), même si les deux mots sont souvent employés l’un pour l’autre."
+    ],
+    "lies": [
+      "gloss-consultation"
+    ]
+  },
+  {
+    "id": "gloss-injection",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "soin"
+    ],
+    "terme": "Injection",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Action de faire entrer un produit liquide dans le corps avec une seringue et une aiguille.",
+    "definitionExamen": "Administration d’un produit liquide à l’aide d’une seringue et d’une aiguille, selon différentes voies : intraveineuse (IV), intramusculaire (IM), sous-cutanée (SC) ou intradermique (ID).",
+    "decomposition": [],
+    "exemple": "Un patient appelle pour une injection prescrite : tu programmes un « soin infirmier » avec Mme Haddad et tu lui demandes d’apporter son ordonnance et le produit délivré par la pharmacie.",
+    "anglais": {
+      "terme": "injection",
+      "exemple": "Please bring the medicine from the pharmacy and your prescription."
+    },
+    "synonymes": [
+      "piqûre (langage courant)"
+    ],
+    "pieges": [
+      "IV (intraveineuse) ≠ IM (intramusculaire) ≠ SC (sous-cutanée)."
+    ],
+    "lies": [
+      "gloss-perfusion",
+      "gloss-vaccination",
+      "gloss-infiltration"
+    ]
+  },
+  {
+    "id": "gloss-perfusion",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "soin"
+    ],
+    "terme": "Perfusion",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Administration lente d’un liquide dans une veine, goutte à goutte.",
+    "definitionExamen": "Administration continue et prolongée d’un liquide (soluté, médicament…), le plus souvent par voie intraveineuse, à l’aide d’un cathéter relié à une poche.",
+    "decomposition": [],
+    "exemple": "Une infirmière à domicile doit poser une perfusion chez un patient : tu programmes le soin infirmier à domicile et tu notes les coordonnées complètes du patient.",
+    "anglais": {
+      "terme": "drip (IV infusion)",
+      "exemple": "The nurse will come to your home for the drip."
+    },
+    "synonymes": [
+      "« perf » (jargon)"
+    ],
+    "pieges": [
+      "Perfusion (goutte à goutte, durée longue) ≠ injection (rapide, à la seringue) ≠ transfusion (produits sanguins)."
+    ],
+    "lies": [
+      "gloss-injection",
+      "gloss-transfusion-sanguine",
+      "gloss-chimiotherapie"
+    ]
+  },
+  {
+    "id": "gloss-pansement",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "soin"
+    ],
+    "terme": "Pansement",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Protection posée sur une plaie pour la protéger et l’aider à cicatriser.",
+    "definitionExamen": "Soin qui consiste à nettoyer une plaie et à la recouvrir d’un dispositif protecteur. Le type de pansement et la fréquence de renouvellement sont prescrits ou décidés par le soignant.",
+    "decomposition": [],
+    "exemple": "Après un petit acte de dermatologie, tu programmes les soins de pansement avec l’infirmière, à la fréquence indiquée sur l’ordonnance.",
+    "anglais": {
+      "terme": "dressing",
+      "exemple": "The nurse will change your dressing on Thursday."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-suture",
+      "gloss-exerese"
+    ]
+  },
+  {
+    "id": "gloss-suture",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "soin",
+      "chirurgie"
+    ],
+    "terme": "Suture",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Fermeture d’une plaie avec des points (fils), des agrafes ou de la colle.",
+    "definitionExamen": "Rapprochement des bords d’une plaie ou d’une incision à l’aide de fils, d’agrafes ou de colle chirurgicale pour favoriser la cicatrisation. Les fils non résorbables doivent ensuite être retirés (ablation des fils).",
+    "decomposition": [],
+    "exemple": "Un patient appelle pour faire retirer ses points de suture : tu programmes l’ablation des fils à la date indiquée par le médecin.",
+    "anglais": {
+      "terme": "stitches",
+      "exemple": "When should your stitches be removed?"
+    },
+    "synonymes": [
+      "points de suture"
+    ],
+    "pieges": [
+      "Fils résorbables (disparaissent seuls) ≠ fils non résorbables (à retirer)."
+    ],
+    "lies": [
+      "gloss-pansement"
+    ]
+  },
+  {
+    "id": "gloss-platre",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "orthopedie",
+      "traumatologie"
+    ],
+    "terme": "Plâtre",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Coque rigide qui immobilise un membre, par exemple après une fracture.",
+    "definitionExamen": "Appareil d’immobilisation rigide en plâtre ou en résine, moulé autour d’un membre pour maintenir une fracture ou mettre une articulation au repos. Sa pose et son retrait se font en salle de plâtre.",
+    "decomposition": [],
+    "exemple": "Au CH des Quatre-Vents, tu programmes le retrait du plâtre sur le créneau « Pose ou retrait de plâtre » à la date fixée par le chirurgien.",
+    "anglais": {
+      "terme": "plaster cast",
+      "exemple": "Your cast will be removed on Monday."
+    },
+    "synonymes": [
+      "immobilisation plâtrée",
+      "résine"
+    ],
+    "pieges": [
+      "Plâtre (rigide, non amovible) ≠ attelle ou orthèse (amovibles)."
+    ],
+    "lies": [
+      "gloss-fracture",
+      "gloss-osteosynthese"
+    ]
+  },
+  {
+    "id": "gloss-infiltration",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "rhumatologie"
+    ],
+    "terme": "Infiltration",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Injection d’un médicament directement dans une articulation, autour d’un tendon ou près d’un nerf.",
+    "definitionExamen": "Injection locale d’un médicament (par exemple un corticoïde ou un anesthésique) dans une articulation, autour d’un tendon ou près d’un nerf, pour soulager une douleur ou une inflammation. Elle peut être guidée par l’imagerie.",
+    "decomposition": [],
+    "exemple": "Le Dr Vidal prévoit une infiltration du genou : tu programmes l’acte et tu remets au patient la fiche d’information du service.",
+    "anglais": {
+      "terme": "joint injection",
+      "exemple": "Here is the information sheet about your injection."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Infiltration (injection locale) ≠ perfusion (dans une veine, goutte à goutte)."
+    ],
+    "lies": [
+      "gloss-injection",
+      "gloss-arthrose",
+      "gloss-tendinite"
+    ]
+  },
+  {
+    "id": "gloss-ponction",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "prelevement"
+    ],
+    "terme": "Ponction",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Prélèvement de liquide dans le corps avec une aiguille.",
+    "definitionExamen": "Introduction d’une aiguille dans une cavité, un organe ou un vaisseau pour prélever un liquide (ponction lombaire, ponction articulaire…) ou pour l’évacuer.",
+    "decomposition": [],
+    "exemple": "Tu tapes un compte rendu qui mentionne une « ponction lombaire » : tu sais qu’il s’agit d’un prélèvement de liquide, pas d’une infiltration.",
+    "anglais": {
+      "terme": "puncture (tap)",
+      "exemple": "The doctor will explain the procedure to you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Ponction (on retire du liquide) ≠ injection (on fait entrer un produit).",
+      "Ponction-biopsie : prélèvement de tissu à l’aiguille."
+    ],
+    "lies": [
+      "gloss-biopsie",
+      "gloss-infiltration"
+    ]
+  },
+  {
+    "id": "gloss-vaccination",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "prevention"
+    ],
+    "source": {
+      "libelle": "Ministère de la Santé — calendrier des vaccinations",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Vaccination",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Administration d’un vaccin pour protéger contre une maladie infectieuse.",
+    "definitionExamen": "Administration d’un vaccin, le plus souvent par injection, pour stimuler les défenses de l’organisme contre une maladie infectieuse. Certaines vaccinations sont obligatoires pour les enfants, d’autres recommandées, selon le calendrier des vaccinations ; elles sont notées dans le carnet de santé et peuvent l’être dans Mon espace santé.",
+    "decomposition": [],
+    "exemple": "À la prise de rendez-vous pour le vaccin d’un enfant, tu demandes aux parents d’apporter le carnet de santé.",
+    "anglais": {
+      "terme": "vaccination (vaccine)",
+      "exemple": "Please bring your child’s health record book."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Vaccination (l’acte) ≠ vaccin (le produit)."
+    ],
+    "lies": [
+      "gloss-injection",
+      "gloss-grippe"
+    ]
+  },
+  {
+    "id": "gloss-transfusion-sanguine",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "hematologie"
+    ],
+    "terme": "Transfusion sanguine",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Administration à un patient de sang ou de composants du sang provenant de donneurs.",
+    "definitionExamen": "Administration par voie intraveineuse de produits sanguins (globules rouges, plaquettes, plasma) issus de dons. Elle est encadrée par des règles strictes de sécurité, notamment l’identitovigilance et le contrôle de compatibilité.",
+    "decomposition": [
+      {
+        "morceau": "trans",
+        "sens": "à travers, d’un lieu à un autre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "fusion",
+        "sens": "action de verser",
+        "nature": "racine"
+      },
+      {
+        "morceau": "sangu",
+        "sens": "sang",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ine",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "À l’admission d’un patient qui doit être transfusé, tu crées son dossier avec l’identité exacte de sa pièce d’identité : une erreur d’identité peut avoir des conséquences graves.",
+    "anglais": {
+      "terme": "blood transfusion",
+      "exemple": "May I see your ID card, please?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Transfusion (on reçoit du sang) ≠ don du sang (on donne son sang)."
+    ],
+    "lies": [
+      "gloss-anemie",
+      "gloss-perfusion"
+    ]
+  },
+  {
+    "id": "gloss-kinesitherapie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "reeducation"
+    ],
+    "terme": "Kinésithérapie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Rééducation par le mouvement, réalisée par un masseur-kinésithérapeute.",
+    "definitionExamen": "Traitement par le mouvement, les massages et des techniques manuelles ou instrumentales, réalisé par un masseur-kinésithérapeute, le plus souvent sur prescription médicale.",
+    "decomposition": [
+      {
+        "morceau": "kinési",
+        "sens": "mouvement",
+        "nature": "racine"
+      },
+      {
+        "morceau": "thérapie",
+        "sens": "traitement",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient apporte une ordonnance de kinésithérapie : tu programmes ses séances avec M. Perrin et tu lui rappelles d’apporter l’ordonnance, une serviette et une tenue adaptée.",
+    "abreviation": "kiné",
+    "anglais": {
+      "terme": "physiotherapy (US: physical therapy)",
+      "exemple": "Please bring a towel and comfortable clothes."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Kinésithérapie (la discipline) ≠ kinésithérapeute (le professionnel)."
+    ],
+    "lies": [
+      "gloss-reeducation",
+      "gloss-lombalgie",
+      "gloss-entorse"
+    ]
+  },
+  {
+    "id": "gloss-reeducation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "reeducation"
+    ],
+    "terme": "Rééducation",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Ensemble de soins pour retrouver une fonction (marcher, bouger, parler…) après une maladie ou une opération.",
+    "definitionExamen": "Ensemble des techniques visant à restaurer ou à compenser une fonction diminuée (motricité, parole, déglutition…) après une maladie, un accident ou une intervention. Elle est assurée notamment par le masseur-kinésithérapeute, l’orthophoniste ou l’ergothérapeute.",
+    "decomposition": [],
+    "exemple": "Après une prothèse de genou, tu organises avec le patient ses rendez-vous de rééducation selon la prescription du chirurgien.",
+    "anglais": {
+      "terme": "rehabilitation (rehab)",
+      "exemple": "Your rehabilitation sessions start next week."
+    },
+    "synonymes": [
+      "réadaptation (sens proche)"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-kinesitherapie",
+      "gloss-prothese"
+    ]
+  },
+  {
+    "id": "gloss-dialyse",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "traitement",
+      "nephrologie"
+    ],
+    "terme": "Dialyse",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Traitement qui filtre le sang à la place des reins quand ils ne fonctionnent plus assez.",
+    "definitionExamen": "Technique d’épuration du sang qui remplace la fonction des reins en cas d’insuffisance rénale avancée : hémodialyse (le sang est filtré par une machine) ou dialyse péritonéale (filtration à travers le péritoine, dans le ventre). Les séances sont régulières et programmées.",
+    "decomposition": [
+      {
+        "morceau": "dia",
+        "sens": "à travers",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "lyse",
+        "sens": "séparation, dissolution",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient dialysé plusieurs fois par semaine demande un rendez-vous : tu lui demandes ses jours et heures de dialyse pour lui proposer un créneau compatible.",
+    "anglais": {
+      "terme": "dialysis",
+      "exemple": "Which days do you go for dialysis?"
+    },
+    "synonymes": [
+      "hémodialyse (forme la plus courante)"
+    ],
+    "pieges": [
+      "Hémodialyse (machine) ≠ dialyse péritonéale (à travers le péritoine)."
+    ],
+    "lies": [
+      "gloss-insuffisance-renale",
+      "gloss-greffe"
+    ]
+  },
+  {
+    "id": "gloss-chimiotherapie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "traitement",
+      "cancerologie"
+    ],
+    "terme": "Chimiothérapie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Traitement, le plus souvent d’un cancer, par des médicaments qui détruisent les cellules malades.",
+    "definitionExamen": "Traitement médicamenteux, le plus souvent d’un cancer, utilisant des substances qui détruisent les cellules cancéreuses ou freinent leur multiplication. Il est administré par cures, en perfusion ou par voie orale.",
+    "decomposition": [
+      {
+        "morceau": "chimi",
+        "sens": "chimie",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "thérapie",
+        "sens": "traitement",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu programmes les rendez-vous de suivi d’une patiente en tenant compte du calendrier des cures de chimiothérapie transmis par le service d’oncologie.",
+    "anglais": {
+      "terme": "chemotherapy (chemo)",
+      "exemple": "Let us find a date that fits with your chemotherapy."
+    },
+    "synonymes": [
+      "« chimio » (langage courant)"
+    ],
+    "pieges": [
+      "Chimiothérapie (médicaments) ≠ radiothérapie (rayons)."
+    ],
+    "lies": [
+      "gloss-radiotherapie",
+      "gloss-cancer",
+      "gloss-perfusion"
+    ]
+  },
+  {
+    "id": "gloss-radiotherapie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "traitement",
+      "cancerologie"
+    ],
+    "terme": "Radiothérapie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Traitement, le plus souvent d’un cancer, par des rayons.",
+    "definitionExamen": "Traitement, le plus souvent d’un cancer, utilisant des rayonnements ionisants pour détruire les cellules malades dans une zone précise. Il se déroule en général en plusieurs séances rapprochées.",
+    "decomposition": [
+      {
+        "morceau": "radi",
+        "sens": "rayon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "thérapie",
+        "sens": "traitement",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente en radiothérapie demande un rendez-vous de suivi : si possible, tu le places le même jour qu’une séance pour limiter ses déplacements.",
+    "anglais": {
+      "terme": "radiotherapy (radiation therapy)",
+      "exemple": "Can we book it on the same day as your radiotherapy session?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Radiothérapie (traitement) ≠ radiographie (examen) ≠ radiologie (spécialité de l’imagerie)."
+    ],
+    "lies": [
+      "gloss-chimiotherapie",
+      "gloss-radiographie"
+    ]
+  },
+  {
+    "id": "gloss-greffe",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "traitement",
+      "chirurgie"
+    ],
+    "terme": "Greffe",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Remplacement d’un organe ou d’un tissu malade par celui d’un donneur.",
+    "definitionExamen": "Transfert d’un organe (rein, foie, cœur…), d’un tissu (cornée, peau) ou de cellules (moelle osseuse) d’un donneur vers un receveur, ou d’un endroit à un autre chez la même personne (autogreffe).",
+    "decomposition": [],
+    "exemple": "Un patient greffé du rein demande à décaler son bilan de suivi : tu vérifies auprès du service les contraintes de date avant de lui proposer un nouveau créneau.",
+    "anglais": {
+      "terme": "transplant",
+      "exemple": "I will check the new date with the transplant team."
+    },
+    "synonymes": [
+      "transplantation (pour un organe)"
+    ],
+    "pieges": [
+      "Greffe (organe ou tissu vivant) ≠ prothèse (dispositif artificiel)."
+    ],
+    "lies": [
+      "gloss-dialyse",
+      "gloss-insuffisance-renale",
+      "gloss-prothese"
+    ]
+  },
+  {
+    "id": "gloss-anesthesie-generale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "anesthesie",
+      "chirurgie"
+    ],
+    "terme": "Anesthésie générale",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Sommeil provoqué par des médicaments pour qu’une opération ne soit ni ressentie ni mémorisée.",
+    "definitionExamen": "Perte de conscience réversible provoquée par des médicaments, qui supprime la conscience et la douleur pendant une intervention. Elle est réalisée et surveillée par une équipe d’anesthésie.",
+    "decomposition": [
+      {
+        "morceau": "an",
+        "sens": "sans, absence",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "esthésie",
+        "sens": "sensibilité",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "génér",
+        "sens": "ensemble, tout le corps",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ale",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Avant une intervention sous anesthésie générale, tu vérifies que la consultation pré-anesthésique a eu lieu et que son compte rendu est dans le dossier.",
+    "abreviation": "AG",
+    "anglais": {
+      "terme": "general anaesthetic",
+      "exemple": "You will see the anaesthetist before your operation."
+    },
+    "synonymes": [],
+    "pieges": [
+      "AG (anesthésie générale) ≠ ALR (anesthésie locorégionale) ≠ anesthésie locale."
+    ],
+    "lies": [
+      "gloss-anesthesie-locoregionale",
+      "gloss-consultation-pre-anesthesique"
+    ]
+  },
+  {
+    "id": "gloss-anesthesie-locoregionale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "anesthesie",
+      "chirurgie"
+    ],
+    "terme": "Anesthésie locorégionale",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Anesthésie qui endort seulement une partie du corps ; le patient peut rester éveillé.",
+    "definitionExamen": "Technique qui supprime la sensibilité d’une région du corps en bloquant les nerfs qui l’innervent : rachianesthésie, péridurale, bloc d’un membre… Le patient peut rester conscient.",
+    "decomposition": [
+      {
+        "morceau": "an",
+        "sens": "sans, absence",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "esthésie",
+        "sens": "sensibilité",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "loc",
+        "sens": "lieu",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "région",
+        "sens": "région",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ale",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un compte rendu opératoire, tu lis « intervention sous ALR » : tu développes le sigle en « anesthésie locorégionale ».",
+    "abreviation": "ALR",
+    "anglais": {
+      "terme": "regional anaesthetic (nerve block)",
+      "exemple": "The anaesthetist will explain which type of anaesthetic you will have."
+    },
+    "synonymes": [],
+    "pieges": [
+      "La péridurale est une forme d’ALR, très utilisée pour l’accouchement."
+    ],
+    "lies": [
+      "gloss-anesthesie-generale",
+      "gloss-consultation-pre-anesthesique"
+    ]
+  },
+  {
+    "id": "gloss-intervention-chirurgicale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "chirurgie"
+    ],
+    "terme": "Intervention chirurgicale",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Opération réalisée par un chirurgien.",
+    "definitionExamen": "Acte réalisé par un chirurgien au bloc opératoire, le plus souvent sous anesthésie, pour traiter ou explorer. Elle peut être programmée ou urgente, en ambulatoire ou avec hospitalisation complète.",
+    "decomposition": [
+      {
+        "morceau": "intervention",
+        "sens": "action d’intervenir",
+        "nature": "racine"
+      },
+      {
+        "morceau": "chir",
+        "sens": "main",
+        "nature": "racine"
+      },
+      {
+        "morceau": "urg",
+        "sens": "travail, action",
+        "nature": "racine"
+      },
+      {
+        "morceau": "icale",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Au CH des Quatre-Vents, tu respectes l’ordre : consultation du chirurgien, consultation pré-anesthésique, pré-admission, intervention, puis consultation post-opératoire.",
+    "anglais": {
+      "terme": "surgery (operation)",
+      "exemple": "Your operation is scheduled for the 12th of March."
+    },
+    "synonymes": [
+      "opération",
+      "acte chirurgical"
+    ],
+    "pieges": [
+      "Pré-opératoire (avant) ≠ per-opératoire (pendant) ≠ post-opératoire (après)."
+    ],
+    "lies": [
+      "gloss-chirurgie-ambulatoire",
+      "gloss-consultation-pre-anesthesique"
+    ]
+  },
+  {
+    "id": "gloss-chirurgie-ambulatoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "hopital"
+    ],
+    "terme": "Chirurgie ambulatoire",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Opération avec entrée et sortie le même jour, sans nuit à l’hôpital.",
+    "definitionExamen": "Prise en charge chirurgicale qui permet au patient d’entrer et de sortir de l’établissement le jour même de l’intervention, sans hospitalisation de nuit. Elle suppose une organisation précise : consignes de préparation, accompagnant pour le retour, suivi après la sortie.",
+    "decomposition": [
+      {
+        "morceau": "chir",
+        "sens": "main",
+        "nature": "racine"
+      },
+      {
+        "morceau": "urgie",
+        "sens": "travail, action",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "ambul",
+        "sens": "marcher",
+        "nature": "racine"
+      },
+      {
+        "morceau": "atoire",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour une intervention en ambulatoire, tu rappelles au patient de prévoir un accompagnant pour le retour à domicile, comme l’indiquent les consignes remises par le chirurgien et l’anesthésiste.",
+    "anglais": {
+      "terme": "day surgery",
+      "exemple": "Please arrange for someone to take you home after your day surgery."
+    },
+    "synonymes": [
+      "« ambulatoire » (langage courant)"
+    ],
+    "pieges": [
+      "« Ambulatoire » (sans nuit à l’hôpital) et « ambulance » viennent du même mot latin (marcher), mais n’ont pas le même sens."
+    ],
+    "lies": [
+      "gloss-intervention-chirurgicale",
+      "gloss-arthroscopie",
+      "gloss-cataracte"
+    ]
+  },
+  {
+    "id": "gloss-coelioscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "digestif"
+    ],
+    "terme": "Cœlioscopie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Opération ou examen du ventre réalisé par de petites incisions, à l’aide d’une caméra.",
+    "definitionExamen": "Technique qui consiste à introduire une caméra et des instruments dans l’abdomen par de petites incisions, après avoir gonflé la cavité avec un gaz. Elle peut être diagnostique ou opératoire (cholécystectomie, appendicectomie…).",
+    "decomposition": [
+      {
+        "morceau": "cœli",
+        "sens": "ventre, abdomen",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le chirurgien dicte « cholécystectomie sous cœlioscopie » : tu écris cœlioscopie avec « œ » (o et e liés).",
+    "anglais": {
+      "terme": "laparoscopy (keyhole surgery)",
+      "exemple": "It is keyhole surgery, with small cuts."
+    },
+    "synonymes": [
+      "laparoscopie"
+    ],
+    "pieges": [
+      "Cœlioscopie (petites incisions) ≠ laparotomie (ouverture large du ventre)."
+    ],
+    "lies": [
+      "gloss-laparotomie",
+      "gloss-cholecystectomie",
+      "gloss-appendicectomie"
+    ]
+  },
+  {
+    "id": "gloss-laparotomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "digestif"
+    ],
+    "terme": "Laparotomie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Ouverture chirurgicale du ventre.",
+    "definitionExamen": "Incision chirurgicale de la paroi de l’abdomen pour accéder aux organes. On l’oppose à la cœlioscopie, réalisée par de petites incisions.",
+    "decomposition": [
+      {
+        "morceau": "lapar",
+        "sens": "flanc, abdomen",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "tomie",
+        "sens": "incision (action de couper)",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un compte rendu opératoire, tu ne confonds pas « laparotomie » (ouverture du ventre) et « cœlioscopie » (petites incisions) : un seul mot change le sens du compte rendu.",
+    "anglais": {
+      "terme": "laparotomy (open abdominal surgery)",
+      "exemple": "The surgeon will explain the type of operation."
+    },
+    "synonymes": [],
+    "pieges": [
+      "-tomie (couper, ouvrir) ≠ -ectomie (enlever) ≠ -stomie (créer une ouverture vers l’extérieur)."
+    ],
+    "lies": [
+      "gloss-coelioscopie"
+    ]
+  },
+  {
+    "id": "gloss-arthroscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "orthopedie"
+    ],
+    "terme": "Arthroscopie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Examen ou opération d’une articulation avec une petite caméra.",
+    "definitionExamen": "Technique d’exploration et d’intervention à l’intérieur d’une articulation (genou, épaule…) à l’aide d’une caméra introduite par de petites incisions. Elle est souvent réalisée en chirurgie ambulatoire.",
+    "decomposition": [
+      {
+        "morceau": "arthr",
+        "sens": "articulation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Dupuis programme une arthroscopie du genou en ambulatoire : tu réserves le créneau « Intervention en chirurgie ambulatoire » après validation du chirurgien.",
+    "anglais": {
+      "terme": "arthroscopy (keyhole joint surgery)",
+      "exemple": "Your knee arthroscopy is a day surgery procedure."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Arthroscopie (regarder dans l’articulation) ≠ arthrose (maladie de l’articulation)."
+    ],
+    "lies": [
+      "gloss-chirurgie-ambulatoire",
+      "gloss-gonarthrose"
+    ]
+  },
+  {
+    "id": "gloss-osteosynthese",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "orthopedie"
+    ],
+    "terme": "Ostéosynthèse",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Fixation chirurgicale d’un os cassé avec du matériel (plaque, vis, clou).",
+    "definitionExamen": "Intervention chirurgicale qui consiste à réunir et à fixer les fragments d’un os fracturé à l’aide de matériel (plaques, vis, clous, broches). Ce matériel peut être retiré plus tard lors d’une ablation de matériel.",
+    "decomposition": [
+      {
+        "morceau": "osté",
+        "sens": "os",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "syn",
+        "sens": "avec, ensemble",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "thèse",
+        "sens": "action de poser, placer",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un compte rendu du Dr Dupuis, tu lis « ostéosynthèse par plaque vissée » : tu orthographies le mot sans faute (ostéo + synthèse).",
+    "anglais": {
+      "terme": "internal fixation (plates and screws)",
+      "exemple": "The surgeon fixed the bone with a plate and screws."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Ostéosynthèse (fixer un os) ≠ prothèse (remplacer une articulation)."
+    ],
+    "lies": [
+      "gloss-fracture",
+      "gloss-prothese",
+      "gloss-platre"
+    ]
+  },
+  {
+    "id": "gloss-prothese",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "orthopedie"
+    ],
+    "terme": "Prothèse",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Pièce artificielle qui remplace un organe, une articulation ou un membre.",
+    "definitionExamen": "Dispositif artificiel qui remplace tout ou partie d’un organe ou d’un membre : prothèse articulaire (hanche, genou), dentaire, auditive, prothèse de membre… La prothèse totale de hanche (PTH) et la prothèse totale de genou (PTG) sont des interventions fréquentes en orthopédie.",
+    "decomposition": [
+      {
+        "morceau": "pro",
+        "sens": "en plus, à la place de",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "thèse",
+        "sens": "action de poser, placer",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour une PTH programmée par le Dr Ferreira, tu organises les rendez-vous dans l’ordre de la procédure du CH et tu prépares le dossier d’admission.",
+    "anglais": {
+      "terme": "prosthesis (hip or knee replacement)",
+      "exemple": "Your hip replacement is planned for next month."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Prothèse (remplace) ≠ orthèse (soutient : attelle, semelle, corset).",
+      "PTH (hanche) ≠ PTG (genou)."
+    ],
+    "lies": [
+      "gloss-coxarthrose",
+      "gloss-reeducation",
+      "gloss-osteosynthese"
+    ]
+  },
+  {
+    "id": "gloss-appendicectomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "digestif"
+    ],
+    "terme": "Appendicectomie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Opération qui consiste à enlever l’appendice.",
+    "definitionExamen": "Ablation chirurgicale de l’appendice, le plus souvent pour une appendicite. Elle est souvent réalisée par cœlioscopie.",
+    "decomposition": [
+      {
+        "morceau": "appendic",
+        "sens": "appendice",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ectomie",
+        "sens": "ablation (action d’enlever)",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu programmes la consultation de contrôle d’un enfant après son appendicectomie, à la date indiquée sur le compte rendu de sortie.",
+    "anglais": {
+      "terme": "appendectomy (appendix removal)",
+      "exemple": "This is the check-up after your son’s appendix operation."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Appendicectomie (-ectomie : on enlève) ≠ appendicite (-ite : inflammation).",
+      "Français : appendicectomie ; anglais : appendectomy."
+    ],
+    "lies": [
+      "gloss-appendicite",
+      "gloss-coelioscopie"
+    ]
+  },
+  {
+    "id": "gloss-cholecystectomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "digestif"
+    ],
+    "terme": "Cholécystectomie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Opération qui consiste à enlever la vésicule biliaire.",
+    "definitionExamen": "Ablation chirurgicale de la vésicule biliaire, le plus souvent en raison de calculs (lithiase) ou d’une cholécystite. Elle est généralement réalisée par cœlioscopie.",
+    "decomposition": [
+      {
+        "morceau": "chol",
+        "sens": "bile",
+        "nature": "racine"
+      },
+      {
+        "morceau": "é",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "cyst",
+        "sens": "vessie, vésicule",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ectomie",
+        "sens": "ablation (action d’enlever)",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu tapes un compte rendu opératoire de cholécystectomie : tu découpes le mot pour l’écrire sans faute (chol-é-cyst-ectomie).",
+    "anglais": {
+      "terme": "gallbladder removal (cholecystectomy)",
+      "exemple": "Your gallbladder operation is a day surgery procedure."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Cholécystectomie (on enlève la vésicule) ≠ cholécystite (inflammation de la vésicule)."
+    ],
+    "lies": [
+      "gloss-cholecystite",
+      "gloss-coelioscopie"
+    ]
+  },
+  {
+    "id": "gloss-amygdalectomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "orl"
+    ],
+    "aVerifier": true,
+    "noteVerification": "Vérifier que la règle de l’autorisation d’opérer d’un mineur (signature des titulaires de l’autorité parentale) est formulée comme dans la procédure de l’établissement.",
+    "terme": "Amygdalectomie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Opération qui consiste à enlever les amygdales.",
+    "definitionExamen": "Ablation chirurgicale des amygdales palatines, réalisée par un chirurgien ORL, souvent chez l’enfant, par exemple après des angines à répétition ou en cas d’amygdales trop volumineuses.",
+    "decomposition": [
+      {
+        "morceau": "amygdal",
+        "sens": "amygdale",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ectomie",
+        "sens": "ablation (action d’enlever)",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Les parents d’une fillette appellent pour l’amygdalectomie prévue : tu leur rappelles d’apporter le carnet de santé et l’autorisation d’opérer signée par les titulaires de l’autorité parentale.",
+    "anglais": {
+      "terme": "tonsillectomy (tonsil removal)",
+      "exemple": "Please bring the consent form signed by both parents."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Amygdalectomie (on enlève les amygdales) ≠ angine (inflammation de la gorge)."
+    ],
+    "lies": [
+      "gloss-angine"
+    ]
+  },
+  {
+    "id": "gloss-angioplastie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "acte",
+      "cardiologie"
+    ],
+    "terme": "Angioplastie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Technique qui élargit une artère rétrécie à l’aide d’un petit ballon, souvent avec pose d’un stent.",
+    "definitionExamen": "Technique qui consiste à dilater une artère rétrécie ou bouchée à l’aide d’un ballonnet introduit par un cathéter, souvent complétée par la pose d’un stent (petit ressort qui maintient l’artère ouverte). Elle est notamment pratiquée sur les artères coronaires.",
+    "decomposition": [
+      {
+        "morceau": "angi",
+        "sens": "vaisseau",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "plastie",
+        "sens": "réparation, modelage",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un courrier de sortie, tu lis « angioplastie avec pose de stent » : tu programmes la consultation de cardiologie de suivi demandée avec le Dr Girard.",
+    "anglais": {
+      "terme": "angioplasty (stent)",
+      "exemple": "Your follow-up with the cardiologist is booked for next month."
+    },
+    "synonymes": [],
+    "pieges": [
+      "-plastie (réparer, modeler) ≠ -plasie (formation d’un tissu, comme dans dysplasie)."
+    ],
+    "lies": [
+      "gloss-coronarographie",
+      "gloss-infarctus-du-myocarde"
+    ]
+  },
+  {
+    "id": "gloss-exerese",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "chirurgie",
+      "dermatologie"
+    ],
+    "terme": "Exérèse",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Retrait chirurgical d’un tissu ou d’une lésion, par exemple d’un grain de beauté.",
+    "definitionExamen": "Ablation chirurgicale d’un tissu, d’une lésion ou d’une tumeur (grain de beauté, kyste…). La pièce retirée est souvent envoyée en analyse (examen anatomopathologique).",
+    "decomposition": [
+      {
+        "morceau": "ex",
+        "sens": "hors de",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "érèse",
+        "sens": "action d’enlever",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Fontaine prévoit l’exérèse d’un grain de beauté : tu programmes l’acte sur le créneau « Petit acte de dermatologie » et non sur une consultation simple.",
+    "anglais": {
+      "terme": "excision (removal)",
+      "exemple": "Please plan to have a dressing on the same day."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Exérèse = ablation d’un tissu ; -ectomie = ablation d’un organe (appendicectomie)."
+    ],
+    "lies": [
+      "gloss-melanome",
+      "gloss-pansement",
+      "gloss-cryotherapie"
+    ]
+  },
+  {
+    "id": "gloss-cryotherapie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "acte",
+      "traitement",
+      "dermatologie"
+    ],
+    "terme": "Cryothérapie",
+    "categorie": "actes-traitements",
+    "definitionSimple": "Traitement par le froid.",
+    "definitionExamen": "Traitement par le froid. En dermatologie, application d’azote liquide pour détruire une lésion superficielle de la peau (verrue, kératose…).",
+    "decomposition": [
+      {
+        "morceau": "cry",
+        "sens": "froid",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "thérapie",
+        "sens": "traitement",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient appelle pour « faire brûler une verrue au froid » : tu reconnais une cryothérapie et tu programmes l’acte avec le Dr Fontaine sur le créneau prévu.",
+    "anglais": {
+      "terme": "cryotherapy (freezing treatment)",
+      "exemple": "The dermatologist will freeze the wart."
+    },
+    "synonymes": [],
+    "pieges": [
+      "cry(o)- = froid ≠ thermo- = chaleur."
+    ],
+    "lies": [
+      "gloss-exerese"
+    ]
+  }
+]

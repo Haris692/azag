@@ -1,4 +1,4 @@
-import type { ButtonHTMLAttributes, ReactNode } from 'react'
+import type { ComponentProps, ReactNode } from 'react'
 import { Link, type LinkProps } from 'react-router'
 import { cn } from './cn'
 
@@ -24,7 +24,7 @@ function classesBouton(variante: Variante = 'principal', taille: Taille = 'md') 
   return cn(base, variantes[variante], tailles[taille])
 }
 
-interface BoutonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+interface BoutonProps extends ComponentProps<'button'> {
   variante?: Variante
   taille?: Taille
   icone?: ReactNode

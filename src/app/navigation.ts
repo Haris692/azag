@@ -27,7 +27,7 @@ import {
 import type { CompetenceId } from '@/schemas/common'
 
 /** Phase livrée actuellement : les modules des phases suivantes affichent « bientôt ». */
-export const PHASE_COURANTE = 0
+export const PHASE_COURANTE = 1
 
 export interface ModuleNav {
   id: string

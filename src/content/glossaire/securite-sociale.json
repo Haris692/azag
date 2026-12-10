@@ -1,0 +1,2088 @@
+[
+  {
+    "id": "gloss-securite-sociale",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "protection sociale",
+      "bases"
+    ],
+    "source": {
+      "libelle": "Portail de la Sécurité sociale",
+      "url": "https://www.securite-sociale.fr"
+    },
+    "terme": "Sécurité sociale",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Ensemble des organismes publics qui protègent les personnes contre les grands risques de la vie : maladie, accident du travail, vieillesse, charges de famille, perte d’autonomie.",
+    "definitionExamen": "Système de protection sociale créé en 1945 et organisé en branches : maladie, accidents du travail et maladies professionnelles, vieillesse (retraite), famille et autonomie. Il est financé principalement par les cotisations sociales et des impôts affectés, et géré par plusieurs régimes (général, agricole, spéciaux).",
+    "decomposition": [],
+    "exemple": "Un patient te demande à quoi sert son « numéro de Sécu » : tu lui expliques que c’est le numéro qui l’identifie auprès de la Sécurité sociale et qu’il figure sur sa carte Vitale.",
+    "synonymes": [
+      "« la Sécu »"
+    ],
+    "pieges": [
+      "« Sécurité sociale » ≠ « Assurance maladie » : l’Assurance maladie n’est qu’une des branches de la Sécurité sociale."
+    ],
+    "lies": [
+      "gloss-assurance-maladie-obligatoire",
+      "gloss-regime-general"
+    ]
+  },
+  {
+    "id": "gloss-assurance-maladie-obligatoire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante"
+    ],
+    "niveau": 1,
+    "tags": [
+      "remboursement",
+      "AMO"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Assurance maladie obligatoire",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Partie de la Sécurité sociale qui rembourse une partie des frais de santé de toute personne qui travaille ou réside en France de façon stable et régulière.",
+    "definitionExamen": "Couverture de base, obligatoire, assurée par le régime d’affiliation de la personne (général, agricole ou spécial). Elle rembourse les soins sur la base des tarifs de référence, selon un taux qui dépend de l’acte et de la situation du patient (par exemple {{reg:remboursement.taux-amo-consultation}} pour une consultation dans le parcours de soins). La part non remboursée de la base s’appelle le ticket modérateur.",
+    "decomposition": [],
+    "exemple": "Pour une consultation chez le Dr Morel à la MSP des Tilleuls, FactuVital calcule d’abord la part AMO, puis la part qui reste à couvrir par la complémentaire du patient.",
+    "abreviation": "AMO",
+    "synonymes": [
+      "assurance maladie de base",
+      "régime obligatoire"
+    ],
+    "pieges": [
+      "AMO (obligatoire, la « Sécu ») ≠ AMC (complémentaire, souvent appelée « mutuelle »)."
+    ],
+    "lies": [
+      "gloss-assurance-maladie-complementaire",
+      "gloss-ticket-moderateur",
+      "gloss-base-de-remboursement"
+    ]
+  },
+  {
+    "id": "gloss-assurance-maladie-complementaire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "remboursement",
+      "AMC",
+      "complémentaire"
+    ],
+    "terme": "Assurance maladie complémentaire",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Contrat (mutuelle, assurance, institution de prévoyance) qui rembourse tout ou partie de ce que l’Assurance maladie obligatoire ne prend pas en charge.",
+    "definitionExamen": "Couverture santé, individuelle ou collective (contrat d’entreprise), proposée par une mutuelle, une société d’assurance ou une institution de prévoyance. Elle intervient après l’AMO : ticket modérateur, forfait journalier, dépassements d’honoraires, optique, dentaire… selon les garanties du contrat.",
+    "decomposition": [],
+    "exemple": "À l’accueil, tu scannes la carte de complémentaire santé de M. Vasseur pour vérifier ses dates de validité et savoir s’il bénéficie du tiers payant sur la part complémentaire.",
+    "abreviation": "AMC",
+    "synonymes": [
+      "complémentaire santé",
+      "organisme complémentaire",
+      "mutuelle (dans le langage courant)"
+    ],
+    "pieges": [
+      "AMC ≠ AMO : la complémentaire n’intervient qu’après l’Assurance maladie obligatoire.",
+      "Chaque contrat a ses propres garanties : ne promets jamais un remboursement au patient."
+    ],
+    "lies": [
+      "gloss-assurance-maladie-obligatoire",
+      "gloss-mutuelle",
+      "gloss-contrat-responsable"
+    ]
+  },
+  {
+    "id": "gloss-mutuelle",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante"
+    ],
+    "niveau": 1,
+    "tags": [
+      "complémentaire"
+    ],
+    "terme": "Mutuelle",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Organisme à but non lucratif qui propose des contrats de complémentaire santé à ses adhérents.",
+    "definitionExamen": "Organisme de droit privé à but non lucratif, régi par le Code de la mutualité. Avec les sociétés d’assurance et les institutions de prévoyance, il fait partie des organismes complémentaires d’assurance maladie. Dans le langage courant, « mutuelle » désigne n’importe quelle complémentaire santé.",
+    "decomposition": [],
+    "exemple": "Mme Chevalier te dit : « Je n’ai pas de mutuelle, j’ai une assurance santé. » Tu enregistres simplement son organisme complémentaire et son numéro d’adhérent : pour la facturation, le rôle est le même.",
+    "synonymes": [],
+    "pieges": [
+      "Le patient dit souvent « ma mutuelle » pour n’importe quelle complémentaire : demande-lui sa carte plutôt que le type d’organisme.",
+      "La Mutualité sociale agricole (MSA) n’est pas une mutuelle complémentaire : c’est un régime obligatoire."
+    ],
+    "lies": [
+      "gloss-assurance-maladie-complementaire",
+      "gloss-mutualite-sociale-agricole"
+    ]
+  },
+  {
+    "id": "gloss-contrat-responsable",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "complémentaire",
+      "réglementation"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Contrat responsable",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Contrat de complémentaire santé qui respecte des règles fixées par l’État, en échange d’avantages fiscaux et sociaux.",
+    "definitionExamen": "Contrat de complémentaire santé qui doit notamment prendre en charge, en principe, le ticket modérateur et le forfait journalier hospitalier, et qui ne doit rembourser ni la participation forfaitaire, ni les franchises médicales, ni la majoration du ticket modérateur hors parcours de soins. Il encadre aussi le remboursement des dépassements d’honoraires des médecins non adhérents à l’OPTAM.",
+    "decomposition": [],
+    "exemple": "Une patiente s’étonne que sa complémentaire ne lui rembourse pas la participation forfaitaire déduite par sa caisse : tu lui expliques que c’est la règle des contrats responsables.",
+    "synonymes": [
+      "contrat solidaire et responsable"
+    ],
+    "pieges": [
+      "Si la participation forfaitaire ou les franchises restent à la charge du patient, ce n’est pas une erreur de facturation."
+    ],
+    "lies": [
+      "gloss-participation-forfaitaire",
+      "gloss-franchise-medicale",
+      "gloss-assurance-maladie-complementaire"
+    ]
+  },
+  {
+    "id": "gloss-ticket-moderateur",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-des-calculs-arithmetiques-de-base"
+    ],
+    "niveau": 2,
+    "tags": [
+      "remboursement",
+      "calcul"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Ticket modérateur",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Partie du tarif de base qui n’est pas remboursée par l’Assurance maladie obligatoire.",
+    "definitionExamen": "Différence entre la base de remboursement et le montant remboursé par l’AMO, avant déduction de la participation forfaitaire et des franchises. Il peut être pris en charge par la complémentaire santé. Il est majoré si le patient consulte hors du parcours de soins coordonnés ; certaines situations en sont exonérées (soins en rapport avec une ALD, maternité, accident du travail…).",
+    "decomposition": [],
+    "exemple": "Pour une consultation de médecine générale à {{reg:tarifs.consultation-generaliste-secteur1}} remboursée à {{reg:remboursement.taux-amo-consultation}} par l’AMO, la part restante de la base est le ticket modérateur : tu la factures à la complémentaire si le patient bénéficie du tiers payant intégral.",
+    "abreviation": "TM",
+    "synonymes": [],
+    "pieges": [
+      "Ticket modérateur ≠ participation forfaitaire : la complémentaire peut rembourser le premier, jamais la seconde (contrat responsable).",
+      "Ticket modérateur ≠ dépassement d’honoraires : le TM est calculé sur la base de remboursement, le dépassement se situe au-delà."
+    ],
+    "lies": [
+      "gloss-base-de-remboursement",
+      "gloss-exoneration-du-ticket-moderateur",
+      "gloss-reste-a-charge"
+    ]
+  },
+  {
+    "id": "gloss-base-de-remboursement",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-calculs-arithmetiques-de-base"
+    ],
+    "niveau": 2,
+    "tags": [
+      "remboursement",
+      "tarifs",
+      "calcul"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "terme": "Base de remboursement",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Tarif de référence sur lequel l’Assurance maladie calcule son remboursement.",
+    "definitionExamen": "Tarif fixé pour chaque acte ou produit, qui sert au calcul du remboursement (taux de remboursement appliqué à la base). Selon les cas, on parle de tarif de convention (professionnel conventionné), de tarif d’autorité (professionnel non conventionné) ou de tarif de responsabilité (médicaments, dispositifs médicaux).",
+    "decomposition": [],
+    "exemple": "Le Dr Fontaine (secteur 2, non adhérente à l’OPTAM) facture plus que la base : tu expliques à la patiente que le remboursement est calculé sur la base de remboursement ({{reg:tarifs.base-remboursement-secteur2-non-optam}} pour une consultation), pas sur le prix payé.",
+    "abreviation": "BR",
+    "synonymes": [
+      "tarif de référence"
+    ],
+    "pieges": [
+      "Le remboursement est calculé sur la base de remboursement, jamais sur le prix réellement payé par le patient."
+    ],
+    "lies": [
+      "gloss-tarif-conventionnel",
+      "gloss-ticket-moderateur",
+      "gloss-depassement-d-honoraires"
+    ]
+  },
+  {
+    "id": "gloss-tarif-conventionnel",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "tarifs",
+      "convention"
+    ],
+    "terme": "Tarif conventionnel",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Prix d’un acte fixé par la convention signée entre l’Assurance maladie et les professionnels de santé.",
+    "definitionExamen": "Tarif négocié dans la convention nationale entre l’Assurance maladie et les syndicats représentatifs d’une profession. Le médecin de secteur 1 doit l’appliquer, sauf exceptions prévues ; il sert alors de base de remboursement.",
+    "decomposition": [],
+    "exemple": "Un patient demande combien coûte une consultation chez le Dr Benali : il est en secteur 1, tu annonces donc le tarif conventionnel, affiché dans la salle d’attente.",
+    "synonymes": [
+      "tarif de convention",
+      "tarif opposable"
+    ],
+    "pieges": [
+      "Tarif conventionnel ≠ prix payé : chez un médecin de secteur 2, le prix peut être supérieur."
+    ],
+    "lies": [
+      "gloss-convention-medicale",
+      "gloss-secteur-1",
+      "gloss-base-de-remboursement"
+    ]
+  },
+  {
+    "id": "gloss-convention-medicale",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "convention",
+      "tarifs"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Convention médicale",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Accord national entre l’Assurance maladie et les syndicats de médecins libéraux, qui fixe notamment les tarifs.",
+    "definitionExamen": "Accord signé entre l’Union nationale des caisses d’assurance maladie (UNCAM) et les syndicats représentatifs des médecins libéraux. Il fixe les tarifs, les secteurs d’exercice, certaines rémunérations et les engagements réciproques. Un médecin peut être conventionné (secteur 1 ou 2) ou non conventionné (secteur 3).",
+    "decomposition": [],
+    "exemple": "Une nouvelle convention modifie le tarif d’une consultation : avant de facturer, tu vérifies que la mise à jour de FactuVital a bien été installée.",
+    "synonymes": [],
+    "pieges": [
+      "Chaque profession (médecins, infirmiers, kinésithérapeutes, sages-femmes…) a sa propre convention avec l’Assurance maladie."
+    ],
+    "lies": [
+      "gloss-tarif-conventionnel",
+      "gloss-secteur-1",
+      "gloss-secteur-3"
+    ]
+  },
+  {
+    "id": "gloss-secteur-1",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "secteur",
+      "tarifs",
+      "médecins"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "terme": "Secteur 1",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Catégorie de médecins conventionnés qui appliquent les tarifs fixés par la convention, sans dépassement sauf exception.",
+    "definitionExamen": "Secteur conventionnel à honoraires opposables : le médecin applique le tarif conventionnel. Un dépassement n’est possible que dans des cas limités, par exemple une exigence particulière du patient (rendez-vous en dehors des heures habituelles à sa demande, visite non justifiée) ou la consultation d’un spécialiste hors parcours de soins.",
+    "decomposition": [],
+    "exemple": "Les Dr Morel et Benali sont en secteur 1 : FactuVital propose automatiquement le tarif conventionnel, sans dépassement.",
+    "synonymes": [
+      "secteur à honoraires opposables"
+    ],
+    "pieges": [
+      "Secteur 1 = tarif opposable ; secteur 2 = honoraires libres avec dépassements possibles ; secteur 3 = non conventionné."
+    ],
+    "lies": [
+      "gloss-secteur-2",
+      "gloss-secteur-3",
+      "gloss-tarif-conventionnel"
+    ]
+  },
+  {
+    "id": "gloss-secteur-2",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "secteur",
+      "dépassement",
+      "médecins"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "terme": "Secteur 2",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Catégorie de médecins conventionnés autorisés à pratiquer des dépassements d’honoraires.",
+    "definitionExamen": "Secteur conventionnel à honoraires libres (dits « différents ») : le médecin peut facturer au-delà du tarif conventionnel, avec tact et mesure. Le remboursement de l’AMO reste calculé sur la base de remboursement, plus favorable si le médecin adhère à l’OPTAM. Les bénéficiaires de la C2S ne paient pas de dépassement, sauf exigence particulière.",
+    "decomposition": [],
+    "exemple": "Le Dr Girard, cardiologue en secteur 2 adhérent à l’OPTAM, pratique des dépassements modérés : tu informes la patiente du tarif au moment de la prise de rendez-vous, en plus de l’affichage obligatoire en salle d’attente.",
+    "synonymes": [
+      "secteur à honoraires libres",
+      "secteur à honoraires différents"
+    ],
+    "pieges": [
+      "Secteur 2 ≠ non conventionné : le médecin de secteur 2 est conventionné.",
+      "Le dépassement n’est jamais remboursé par l’AMO ; la complémentaire peut le prendre en charge selon le contrat."
+    ],
+    "lies": [
+      "gloss-secteur-1",
+      "gloss-optam",
+      "gloss-depassement-d-honoraires"
+    ]
+  },
+  {
+    "id": "gloss-secteur-3",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "secteur",
+      "non conventionné"
+    ],
+    "terme": "Secteur 3",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Médecins non conventionnés : ils fixent librement leurs tarifs et le patient est très peu remboursé.",
+    "definitionExamen": "Secteur des médecins qui n’ont pas adhéré à la convention médicale. Ils fixent librement leurs honoraires ; l’Assurance maladie rembourse sur la base d’un tarif d’autorité, très inférieur au tarif conventionnel, si bien que le reste à charge du patient est très élevé. Ces médecins sont rares.",
+    "decomposition": [],
+    "exemple": "Un patient veut consulter un médecin « non conventionné » : tu lui expliques que son remboursement sera calculé sur un tarif d’autorité très bas.",
+    "synonymes": [
+      "médecin non conventionné",
+      "hors convention"
+    ],
+    "pieges": [
+      "Tarif d’autorité (secteur 3, très bas) ≠ tarif de convention (secteurs 1 et 2)."
+    ],
+    "lies": [
+      "gloss-secteur-1",
+      "gloss-secteur-2",
+      "gloss-convention-medicale"
+    ]
+  },
+  {
+    "id": "gloss-depassement-d-honoraires",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "dépassement",
+      "tarifs"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "terme": "Dépassement d’honoraires",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Part du prix d’une consultation ou d’un acte qui dépasse le tarif de base de l’Assurance maladie.",
+    "definitionExamen": "Somme facturée au-delà de la base de remboursement. Elle n’est jamais remboursée par l’AMO et peut l’être par la complémentaire, selon le contrat. Le professionnel doit informer le patient de ses tarifs (affichage, et information écrite préalable au-delà d’un montant fixé par la réglementation).",
+    "decomposition": [],
+    "exemple": "Le Dr Fontaine facture un dépassement : dans FactuVital, la base de remboursement et le dépassement apparaissent séparément, et la patiente règle le tout par carte bancaire.",
+    "synonymes": [],
+    "pieges": [
+      "En secteur 1, un dépassement n’est possible que dans des cas précis (exigence particulière du patient, hors parcours) ; en secteur 2, il est habituel.",
+      "Pas de dépassement pour un bénéficiaire de la C2S, sauf exigence particulière du patient."
+    ],
+    "lies": [
+      "gloss-secteur-2",
+      "gloss-optam",
+      "gloss-reste-a-charge"
+    ]
+  },
+  {
+    "id": "gloss-optam",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "secteur 2",
+      "dépassement"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "terme": "Option de pratique tarifaire maîtrisée",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Engagement d’un médecin de secteur 2 à limiter ses dépassements d’honoraires, ce qui améliore le remboursement de ses patients.",
+    "definitionExamen": "Dispositif conventionnel par lequel un médecin, principalement de secteur 2, s’engage à modérer ses dépassements et à réaliser une partie de son activité au tarif opposable. Ses patients sont remboursés sur la même base qu’en secteur 1, et les complémentaires responsables peuvent mieux prendre en charge ses dépassements. L’OPTAM-CO concerne les chirurgiens et les gynécologues-obstétriciens.",
+    "decomposition": [],
+    "exemple": "Le Dr Girard adhère à l’OPTAM : la base de remboursement de sa consultation est celle du secteur 1, contrairement à celle du Dr Fontaine, qui n’y adhère pas.",
+    "abreviation": "OPTAM",
+    "synonymes": [],
+    "pieges": [
+      "L’OPTAM ne supprime pas les dépassements : il les limite."
+    ],
+    "lies": [
+      "gloss-secteur-2",
+      "gloss-depassement-d-honoraires",
+      "gloss-base-de-remboursement"
+    ]
+  },
+  {
+    "id": "gloss-parcours-de-soins-coordonnes",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "parcours de soins",
+      "médecin traitant"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Parcours de soins coordonnés",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Organisation dans laquelle le patient consulte d’abord son médecin traitant, qui l’oriente si besoin vers un spécialiste.",
+    "definitionExamen": "Dispositif issu de la réforme de l’Assurance maladie de 2004 : le patient déclare un médecin traitant, qui coordonne ses soins et l’oriente vers les spécialistes. Hors parcours, le remboursement est réduit ({{reg:remboursement.taux-amo-hors-parcours}} au lieu de {{reg:remboursement.taux-amo-consultation}} pour une consultation) et des dépassements peuvent s’appliquer. Il existe des exceptions : urgence, éloignement du domicile, accès direct spécifique…",
+    "decomposition": [],
+    "exemple": "Une patiente demande un rendez-vous avec le Dr Girard (cardiologue) : tu lui demandes si son médecin traitant l’adresse, car il reçoit dans le cadre du parcours de soins coordonnés.",
+    "synonymes": [],
+    "pieges": [
+      "Hors parcours, c’est le remboursement de l’Assurance maladie qui baisse ; une complémentaire responsable ne compense pas cette majoration."
+    ],
+    "lies": [
+      "gloss-declaration-de-medecin-traitant",
+      "gloss-acces-direct-specifique",
+      "gloss-ticket-moderateur"
+    ]
+  },
+  {
+    "id": "gloss-declaration-de-medecin-traitant",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:completer-la-partie-administrative-d-un-formulaire-cerfa"
+    ],
+    "niveau": 1,
+    "tags": [
+      "parcours de soins",
+      "médecin traitant"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Déclaration de médecin traitant",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Démarche par laquelle le patient choisit officiellement son médecin traitant auprès de l’Assurance maladie.",
+    "definitionExamen": "Choix d’un médecin traitant (généraliste ou spécialiste, libéral ou hospitalier) déclaré à la caisse d’assurance maladie, le plus souvent en ligne par le médecin lui-même avec l’accord du patient, ou à l’aide du formulaire Cerfa prévu. Elle place le patient dans le parcours de soins coordonnés ; il peut changer de médecin traitant à tout moment par une nouvelle déclaration.",
+    "decomposition": [],
+    "exemple": "M. Belkacem vient de s’installer à Bron et demande si le Dr Morel accepte de devenir son médecin traitant : tu vérifies la consigne de la MSP et, si c’est possible, tu lui proposes une première consultation, au cours de laquelle la déclaration sera faite.",
+    "synonymes": [
+      "choix du médecin traitant"
+    ],
+    "pieges": [
+      "Un médecin consulté souvent mais non déclaré n’est pas le médecin traitant : le patient est alors hors parcours.",
+      "Le médecin traitant n’est pas forcément un généraliste."
+    ],
+    "lies": [
+      "gloss-parcours-de-soins-coordonnes",
+      "gloss-protocole-de-soins"
+    ]
+  },
+  {
+    "id": "gloss-acces-direct-specifique",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "parcours de soins",
+      "spécialistes"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Accès direct spécifique",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Possibilité de consulter certains spécialistes sans passer par son médecin traitant, sans être moins bien remboursé.",
+    "definitionExamen": "Exception au parcours de soins coordonnés : le patient peut consulter directement un gynécologue, un ophtalmologue, un stomatologue ou, s’il est jeune adulte, un psychiatre ou un neuropsychiatre, tout en étant remboursé normalement. La liste et les conditions peuvent évoluer.",
+    "decomposition": [],
+    "exemple": "Mme Prévost veut voir une ophtalmologue pour renouveler ses lunettes sans passer par son médecin traitant : c’est un accès direct spécifique, elle sera remboursée normalement.",
+    "synonymes": [],
+    "pieges": [
+      "Accès direct spécifique ≠ consultation hors parcours : le remboursement n’est pas réduit."
+    ],
+    "lies": [
+      "gloss-parcours-de-soins-coordonnes",
+      "gloss-declaration-de-medecin-traitant"
+    ]
+  },
+  {
+    "id": "gloss-affection-de-longue-duree",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ALD",
+      "exonération"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Affection de longue durée",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Maladie grave ou chronique qui nécessite un traitement long et coûteux ; les soins en rapport avec elle sont pris en charge à taux plein.",
+    "definitionExamen": "Maladie dont la gravité ou le caractère chronique nécessite un traitement prolongé et coûteux. Une ALD dite exonérante permet la prise en charge à {{reg:remboursement.taux-amo-ald}} des soins en rapport avec elle, dans la limite des tarifs conventionnels, après accord du médecin-conseil sur le protocole de soins établi par le médecin traitant. Les dépassements d’honoraires, la participation forfaitaire et les franchises restent dus.",
+    "decomposition": [],
+    "exemple": "M. Vasseur est en ALD : pour une consultation en rapport avec son affection, tu indiques l’ALD dans FactuVital ; pour une entorse sans lien avec elle, la facturation est classique.",
+    "abreviation": "ALD",
+    "synonymes": [],
+    "pieges": [
+      "Être en ALD ne veut pas dire que tous les soins sont pris en charge à taux plein : seuls les soins en rapport avec l’ALD le sont.",
+      "ALD (affection de longue durée) ≠ AT (accident du travail)."
+    ],
+    "lies": [
+      "gloss-protocole-de-soins",
+      "gloss-ordonnance-bizone",
+      "gloss-exoneration-du-ticket-moderateur"
+    ]
+  },
+  {
+    "id": "gloss-protocole-de-soins",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ALD"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Protocole de soins",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Document qui liste les soins pris en charge au titre d’une ALD ; il est établi par le médecin traitant.",
+    "definitionExamen": "Document établi par le médecin traitant, validé par le médecin-conseil de l’Assurance maladie et remis au patient, qui le signe. Il précise les soins et traitements en rapport avec l’affection de longue durée, pris en charge sans ticket modérateur, et la durée de l’exonération.",
+    "decomposition": [],
+    "exemple": "Mme Diallo revient avec l’accord de sa caisse sur son protocole de soins : tu mets à jour sa situation dans FactuVital et tu classes le document dans son dossier.",
+    "synonymes": [],
+    "pieges": [
+      "Le protocole de soins relève du médecin traitant et du médecin-conseil : le secrétariat ne fait que le classer et mettre à jour la situation administrative."
+    ],
+    "lies": [
+      "gloss-affection-de-longue-duree",
+      "gloss-medecin-conseil",
+      "gloss-declaration-de-medecin-traitant"
+    ]
+  },
+  {
+    "id": "gloss-ordonnance-bizone",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ALD",
+      "ordonnance"
+    ],
+    "terme": "Ordonnance bizone",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Ordonnance divisée en deux parties : en haut les soins liés à l’ALD, en bas les autres.",
+    "definitionExamen": "Ordonnance utilisée pour les patients en ALD. La partie haute regroupe les prescriptions en rapport avec l’affection de longue durée (prise en charge à taux plein) ; la partie basse, les prescriptions sans rapport avec elle, remboursées aux taux habituels.",
+    "decomposition": [],
+    "exemple": "Une patiente en ALD demande pourquoi son ordonnance a deux cadres : tu lui expliques à quoi sert chaque zone, sans commenter les traitements prescrits.",
+    "synonymes": [
+      "ordonnancier bizone"
+    ],
+    "pieges": [
+      "C’est le médecin qui répartit les prescriptions entre les deux zones, jamais le secrétariat."
+    ],
+    "lies": [
+      "gloss-affection-de-longue-duree",
+      "gloss-protocole-de-soins"
+    ]
+  },
+  {
+    "id": "gloss-complementaire-sante-solidaire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "C2S",
+      "précarité",
+      "tiers payant"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Complémentaire santé solidaire",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Complémentaire santé gratuite ou à faible coût, accordée sous conditions de ressources.",
+    "definitionExamen": "Dispositif qui a remplacé en 2019 la CMU complémentaire et l’aide au paiement d’une complémentaire santé (ACS). Selon ses ressources, le bénéficiaire l’obtient gratuitement ou avec une participation financière. Il bénéficie du tiers payant intégral et ne paie ni dépassement d’honoraires (sauf exigence particulière), ni participation forfaitaire, ni franchises.",
+    "decomposition": [],
+    "exemple": "L’attestation de droits de M. Ferrand mentionne la C2S : tu appliques le tarif conventionnel et le tiers payant intégral, il n’a rien à régler.",
+    "abreviation": "C2S",
+    "synonymes": [],
+    "pieges": [
+      "C2S ≠ AME : la C2S concerne des assurés sociaux ; l’AME concerne des personnes étrangères en situation irrégulière.",
+      "Les anciens sigles CMU-C et ACS ne sont plus utilisés."
+    ],
+    "lies": [
+      "gloss-aide-medicale-de-l-etat",
+      "gloss-tiers-payant-integral",
+      "gloss-protection-universelle-maladie"
+    ]
+  },
+  {
+    "id": "gloss-aide-medicale-de-l-etat",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "AME",
+      "précarité"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Aide médicale de l’État",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Aide qui permet à des personnes étrangères en situation irrégulière, aux ressources faibles, d’accéder aux soins sans avancer les frais.",
+    "definitionExamen": "Dispositif financé par l’État pour les personnes étrangères en situation irrégulière qui résident en France de façon stable, sous conditions de ressources. Le bénéficiaire reçoit une carte d’admission à l’AME (et non une carte Vitale) et bénéficie d’une dispense d’avance des frais dans la limite des tarifs de la Sécurité sociale, sans participation forfaitaire ni franchises.",
+    "decomposition": [],
+    "exemple": "M. Traoré présente sa carte d’admission à l’AME : tu ne lui demandes pas de carte Vitale et tu appliques la procédure de facturation prévue par la MSP pour l’AME.",
+    "abreviation": "AME",
+    "synonymes": [],
+    "pieges": [
+      "La carte AME n’est pas une carte Vitale : elle ne se lit pas dans le lecteur.",
+      "AME ≠ C2S."
+    ],
+    "lies": [
+      "gloss-complementaire-sante-solidaire",
+      "gloss-tiers-payant"
+    ]
+  },
+  {
+    "id": "gloss-protection-universelle-maladie",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "PUMa",
+      "droits"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Protection universelle maladie",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Droit, pour toute personne qui travaille ou réside en France de façon stable et régulière, à la prise en charge de ses frais de santé.",
+    "definitionExamen": "Dispositif entré en vigueur en 2016, qui a remplacé la CMU de base : toute personne qui travaille ou réside en France de manière stable et régulière a droit à la prise en charge de ses frais de santé par l’Assurance maladie, à titre personnel et de façon continue, même en cas de changement de situation professionnelle.",
+    "decomposition": [],
+    "exemple": "Une étudiante étrangère inscrite à l’université te demande si elle peut être remboursée : tu l’invites à vérifier ses droits auprès de la CPAM, qui gère son affiliation.",
+    "abreviation": "PUMa",
+    "synonymes": [],
+    "pieges": [
+      "PUMa (couverture de base) ≠ C2S (complémentaire) ≠ AME (personnes en situation irrégulière)."
+    ],
+    "lies": [
+      "gloss-assurance-maladie-obligatoire",
+      "gloss-complementaire-sante-solidaire",
+      "gloss-ayant-droit"
+    ]
+  },
+  {
+    "id": "gloss-regime-general",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 1,
+    "tags": [
+      "régimes"
+    ],
+    "source": {
+      "libelle": "Portail de la Sécurité sociale",
+      "url": "https://www.securite-sociale.fr"
+    },
+    "terme": "Régime général",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Principal régime de Sécurité sociale : il couvre la majorité des salariés, et aujourd’hui aussi les travailleurs indépendants.",
+    "definitionExamen": "Régime obligatoire géré, pour la maladie, par la Caisse nationale de l’Assurance maladie (CNAM) et son réseau de CPAM. Il couvre les salariés du secteur privé, les étudiants, les travailleurs indépendants (depuis la suppression du RSI) et les personnes affiliées au titre de leur résidence (PUMa).",
+    "decomposition": [],
+    "exemple": "Sur l’attestation de droits de Mme Chevalier, le code régime indique le régime général et sa CPAM de rattachement : FactuVital orientera la FSE vers cette caisse.",
+    "synonymes": [],
+    "pieges": [
+      "Régime général ≠ régime local d’Alsace-Moselle : le régime local s’ajoute au régime général, il ne le remplace pas."
+    ],
+    "lies": [
+      "gloss-regimes-speciaux",
+      "gloss-mutualite-sociale-agricole",
+      "gloss-cpam"
+    ]
+  },
+  {
+    "id": "gloss-regimes-speciaux",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "régimes"
+    ],
+    "source": {
+      "libelle": "Portail de la Sécurité sociale",
+      "url": "https://www.securite-sociale.fr"
+    },
+    "terme": "Régimes spéciaux",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Régimes de Sécurité sociale propres à certaines professions ou entreprises.",
+    "definitionExamen": "Régimes obligatoires qui couvrent certaines catégories professionnelles avec leurs propres caisses ou règles : par exemple les agents de la SNCF ou de la RATP, les industries électriques et gazières, les marins, les militaires, les clercs et employés de notaire. Ils évoluent avec les réformes successives.",
+    "decomposition": [],
+    "exemple": "Un agent de la SNCF te tend sa carte Vitale : la lecture indique un régime spécial ; tu factures normalement, la FSE est orientée vers sa caisse.",
+    "synonymes": [],
+    "pieges": [
+      "Un patient relevant d’un régime spécial a lui aussi une carte Vitale : la facturation SESAM-Vitale fonctionne de la même façon."
+    ],
+    "lies": [
+      "gloss-regime-general",
+      "gloss-mutualite-sociale-agricole"
+    ]
+  },
+  {
+    "id": "gloss-mutualite-sociale-agricole",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "régimes",
+      "agricole"
+    ],
+    "terme": "Mutualité sociale agricole",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Régime de Sécurité sociale des exploitants et des salariés agricoles.",
+    "definitionExamen": "Régime obligatoire de protection sociale du monde agricole (exploitants, salariés de l’agriculture et de secteurs rattachés). Elle gère, en guichet unique, la santé, la famille et la retraite de ses affiliés ; c’est le deuxième régime de protection sociale en France.",
+    "decomposition": [],
+    "exemple": "Mme Rolland, exploitante agricole, est affiliée à la MSA : sa FSE part vers sa caisse MSA, tu n’as rien de particulier à faire si sa carte Vitale est à jour.",
+    "abreviation": "MSA",
+    "synonymes": [],
+    "pieges": [
+      "Malgré son nom, la MSA n’est pas une mutuelle complémentaire : c’est un régime obligatoire."
+    ],
+    "lies": [
+      "gloss-regime-general",
+      "gloss-regimes-speciaux",
+      "gloss-mutuelle"
+    ]
+  },
+  {
+    "id": "gloss-regime-local-alsace-moselle",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "régimes",
+      "Alsace-Moselle"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Faire confirmer les taux du régime local (valeur réglementaire elle-même à vérifier) et la prise en charge du forfait journalier par le régime local.",
+    "terme": "Régime local d’Alsace-Moselle",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Régime obligatoire qui complète le régime général pour les salariés du Bas-Rhin, du Haut-Rhin et de la Moselle et améliore leurs remboursements.",
+    "definitionExamen": "Régime obligatoire qui complète le régime général pour les salariés (et certains retraités) qui travaillent ou ont travaillé dans les trois départements d’Alsace-Moselle. Financé par une cotisation salariale supplémentaire, il augmente les taux de remboursement (par exemple {{reg:remboursement.taux-amo-alsace-moselle-consultation}} pour une consultation) et prend en charge le forfait journalier hospitalier.",
+    "decomposition": [],
+    "exemple": "Un patient strasbourgeois de passage à Lyon présente sa carte Vitale : elle indique le régime local, FactuVital applique automatiquement les taux correspondants.",
+    "synonymes": [
+      "régime local"
+    ],
+    "pieges": [
+      "Le régime local s’ajoute au régime général : ce n’est pas une mutuelle, et le patient peut avoir en plus une complémentaire."
+    ],
+    "lies": [
+      "gloss-regime-general",
+      "gloss-assurance-maladie-obligatoire"
+    ]
+  },
+  {
+    "id": "gloss-accident-du-travail",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "AT-MP",
+      "nature d’assurance"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Accident du travail",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Accident survenu par le fait ou à l’occasion du travail, pris en charge par une branche spécifique de la Sécurité sociale.",
+    "definitionExamen": "Accident survenu, quelle qu’en soit la cause, par le fait ou à l’occasion du travail ; l’accident de trajet entre le domicile et le travail suit des règles proches. Les soins en rapport sont pris en charge à taux plein dans la limite des tarifs de la Sécurité sociale, avec dispense d’avance des frais, sur présentation de la feuille d’accident du travail remise par l’employeur.",
+    "decomposition": [],
+    "exemple": "M. Lefèvre, blessé sur un chantier, présente sa feuille d’accident du travail : dans FactuVital, tu choisis la nature d’assurance « accident du travail » et tu reportes la date de l’accident.",
+    "abreviation": "AT",
+    "anglais": {
+      "terme": "work-related accident",
+      "exemple": "Did the accident happen at work?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Une consultation sans lien avec l’accident se facture en assurance maladie, pas en accident du travail.",
+      "AT (accident du travail) ≠ ALD (affection de longue durée)."
+    ],
+    "lies": [
+      "gloss-maladie-professionnelle",
+      "gloss-exoneration-du-ticket-moderateur"
+    ]
+  },
+  {
+    "id": "gloss-maladie-professionnelle",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "AT-MP",
+      "nature d’assurance"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Maladie professionnelle",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Maladie causée par l’activité professionnelle et reconnue comme telle par l’Assurance maladie.",
+    "definitionExamen": "Maladie qui est la conséquence directe de l’exposition à un risque lors de l’activité professionnelle. Elle est reconnue si elle figure dans un tableau de maladies professionnelles et en remplit les conditions, ou après avis d’un comité régional de reconnaissance. Les soins en rapport sont pris en charge comme pour un accident du travail (branche AT-MP).",
+    "decomposition": [],
+    "exemple": "Mme Ollivier présente la feuille de maladie professionnelle délivrée par sa CPAM : tu factures les soins en rapport dans la nature d’assurance « accident du travail / maladie professionnelle ».",
+    "abreviation": "MP",
+    "synonymes": [],
+    "pieges": [
+      "C’est la caisse qui reconnaît la maladie professionnelle, ni le secrétariat ni le médecin seul."
+    ],
+    "lies": [
+      "gloss-accident-du-travail",
+      "gloss-cpam"
+    ]
+  },
+  {
+    "id": "gloss-assurance-maternite",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "maternité",
+      "nature d’assurance"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Assurance maternité",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Prise en charge particulière des frais liés à la grossesse et à l’accouchement.",
+    "definitionExamen": "Volet de l’assurance maladie qui prend en charge à taux plein les examens obligatoires de la grossesse puis, pendant une période fixée par la réglementation (de la fin de la grossesse à quelques jours après l’accouchement), l’ensemble des soins remboursables, ainsi que les frais d’accouchement. Pendant cette période, la participation forfaitaire et les franchises ne s’appliquent pas.",
+    "decomposition": [],
+    "exemple": "Mme Roux, sage-femme, reçoit une patiente enceinte : tu choisis la nature d’assurance « maternité » dans FactuVital et tu renseignes les dates demandées par le logiciel.",
+    "synonymes": [],
+    "pieges": [
+      "Toutes les consultations d’une femme enceinte ne relèvent pas automatiquement de l’assurance maternité : cela dépend de la période et du motif ; en cas de doute, demande au praticien."
+    ],
+    "lies": [
+      "gloss-exoneration-du-ticket-moderateur",
+      "gloss-participation-forfaitaire"
+    ]
+  },
+  {
+    "id": "gloss-participation-forfaitaire",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-calculs-arithmetiques-de-base"
+    ],
+    "niveau": 2,
+    "tags": [
+      "reste à charge",
+      "calcul"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Participation forfaitaire",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Petite somme fixe laissée à la charge du patient pour chaque consultation ou acte médical.",
+    "definitionExamen": "Somme de {{reg:reste-a-charge.participation-forfaitaire.montant}} retenue sur le remboursement de chaque consultation ou acte d’un médecin, et de chaque examen de radiologie ou de biologie. Elle est plafonnée à {{reg:reste-a-charge.participation-forfaitaire.plafond-journalier}} par jour pour un même professionnel et à {{reg:reste-a-charge.participation-forfaitaire.plafond-annuel}} par an. Elle ne s’applique pas aux mineurs, aux femmes enceintes pendant une période fixée par la réglementation, aux bénéficiaires de la C2S et de l’AME, ni pendant une hospitalisation complète.",
+    "decomposition": [],
+    "exemple": "Un patient s’étonne d’un remboursement plus faible que prévu : tu lui expliques que sa caisse a retenu la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}} et que sa complémentaire ne la rembourse pas.",
+    "synonymes": [],
+    "pieges": [
+      "Participation forfaitaire (consultations, actes médicaux, radiologie, biologie) ≠ franchise médicale (médicaments, actes paramédicaux, transports).",
+      "Elle n’est jamais remboursée par un contrat responsable."
+    ],
+    "lies": [
+      "gloss-franchise-medicale",
+      "gloss-contrat-responsable",
+      "gloss-reste-a-charge"
+    ]
+  },
+  {
+    "id": "gloss-franchise-medicale",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "reste à charge"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Franchise médicale",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Somme retenue par l’Assurance maladie sur chaque boîte de médicament, chaque acte paramédical et chaque transport sanitaire.",
+    "definitionExamen": "Montant déduit des remboursements : {{reg:reste-a-charge.franchise.boite-medicament}} par boîte de médicament, {{reg:reste-a-charge.franchise.acte-paramedical}} par acte paramédical (au plus {{reg:reste-a-charge.franchise.acte-paramedical-plafond-journalier}} par jour) et {{reg:reste-a-charge.franchise.transport}} par transport sanitaire (au plus {{reg:reste-a-charge.franchise.transport-plafond-journalier}} par jour), dans la limite de {{reg:reste-a-charge.franchise.plafond-annuel}} par an. Certains publics en sont exonérés (mineurs, femmes enceintes pendant une période donnée, bénéficiaires de la C2S ou de l’AME…).",
+    "decomposition": [],
+    "exemple": "Après ses séances de kinésithérapie avec M. Perrin, une patiente s’étonne de son remboursement : tu lui expliques qu’une franchise est retenue sur chaque acte paramédical.",
+    "synonymes": [
+      "franchise"
+    ],
+    "pieges": [
+      "Ne pas confondre avec la « franchise » d’un contrat d’assurance automobile ou habitation.",
+      "Franchise médicale ≠ participation forfaitaire."
+    ],
+    "lies": [
+      "gloss-participation-forfaitaire",
+      "gloss-contrat-responsable"
+    ]
+  },
+  {
+    "id": "gloss-forfait-actes-lourds",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 3,
+    "tags": [
+      "reste à charge",
+      "actes lourds"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Forfait sur les actes lourds",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Somme fixe qui remplace le ticket modérateur pour les actes médicaux coûteux.",
+    "definitionExamen": "Pour un acte dont le tarif est égal ou supérieur à {{reg:reste-a-charge.forfait-actes-lourds.seuil}}, le ticket modérateur est remplacé par un forfait de {{reg:reste-a-charge.forfait-actes-lourds.montant}}, à la charge du patient ou de sa complémentaire. Certains patients et certains actes en sont exonérés.",
+    "decomposition": [],
+    "exemple": "Une patiente programmée pour une intervention au CH des Quatre-Vents demande ce qu’elle devra régler : tu lui indiques que ce forfait peut s’appliquer, que sa complémentaire peut le prendre en charge selon son contrat, et tu l’orientes vers le bureau des admissions pour le détail.",
+    "synonymes": [
+      "forfait actes lourds"
+    ],
+    "pieges": [
+      "Le forfait sur les actes lourds remplace le ticket modérateur ; il ne s’y ajoute pas."
+    ],
+    "lies": [
+      "gloss-ticket-moderateur",
+      "gloss-reste-a-charge"
+    ]
+  },
+  {
+    "id": "gloss-forfait-patient-urgences",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "urgences",
+      "reste à charge"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Forfait hospitalier et forfait patient urgences au 1er mars 2026 (A18830)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18830"
+    },
+    "terme": "Forfait patient urgences",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Somme fixe due pour un passage aux urgences qui n’est pas suivi d’une hospitalisation.",
+    "definitionExamen": "Depuis 2022, chaque passage aux urgences non suivi d’une hospitalisation donne lieu à un forfait de {{reg:reste-a-charge.forfait-patient-urgences}}, qui remplace le ticket modérateur. Il est minoré ({{reg:reste-a-charge.forfait-patient-urgences-minore}}) pour certains patients, notamment en ALD, et peut être pris en charge par la complémentaire santé.",
+    "decomposition": [],
+    "exemple": "Au CH des Quatre-Vents, M. Lefort ressort des urgences sans être hospitalisé : l’agent d’accueil lui explique que le forfait patient urgences lui sera facturé, ou à sa complémentaire.",
+    "abreviation": "FPU",
+    "synonymes": [],
+    "pieges": [
+      "Si le passage aux urgences est suivi d’une hospitalisation, ce sont les règles de l’hospitalisation qui s’appliquent, pas le FPU."
+    ],
+    "lies": [
+      "gloss-ticket-moderateur",
+      "gloss-reste-a-charge"
+    ]
+  },
+  {
+    "id": "gloss-tiers-payant",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante"
+    ],
+    "niveau": 1,
+    "tags": [
+      "tiers payant",
+      "paiement"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Tiers payant",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Système qui dispense le patient d’avancer tout ou partie des frais : le professionnel est payé directement par l’Assurance maladie et/ou la complémentaire.",
+    "definitionExamen": "Mécanisme par lequel l’Assurance maladie (et éventuellement la complémentaire) règle directement le professionnel de santé. Il est obligatoire dans certaines situations (C2S, soins en rapport avec une ALD, maternité, accident du travail…) et facultatif sinon. Il peut être partiel (part AMO seulement) ou intégral (parts AMO et AMC).",
+    "decomposition": [],
+    "exemple": "M. Ferrand bénéficie de la C2S : tu appliques le tiers payant intégral, il repart sans rien régler.",
+    "synonymes": [
+      "dispense d’avance des frais",
+      "dispense d’avance de frais"
+    ],
+    "pieges": [
+      "Tiers payant ne veut pas dire gratuité : le patient reste redevable de certaines sommes (participation forfaitaire, franchises, dépassements non couverts…)."
+    ],
+    "lies": [
+      "gloss-tiers-payant-integral",
+      "gloss-tiers-payant-partiel",
+      "gloss-reste-a-charge"
+    ]
+  },
+  {
+    "id": "gloss-tiers-payant-integral",
+    "competences": [
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "tiers payant",
+      "complémentaire"
+    ],
+    "terme": "Tiers payant intégral",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Tiers payant sur la part de l’Assurance maladie et sur celle de la complémentaire : le patient n’avance pas ces sommes.",
+    "definitionExamen": "Dispense d’avance des frais portant à la fois sur la part AMO et sur la part AMC. Avant de l’appliquer, le secrétariat vérifie les droits auprès de la complémentaire (carte valide pour la période, organisme accepté par la structure).",
+    "decomposition": [],
+    "exemple": "Mme Chevalier présente sa carte de complémentaire valable pour l’année en cours : tu appliques le tiers payant intégral dans FactuVital pour sa consultation chez le Dr Benali.",
+    "synonymes": [],
+    "pieges": [
+      "Vérifie toujours la période de validité de la carte de complémentaire : un tiers payant sur des droits expirés sera rejeté."
+    ],
+    "lies": [
+      "gloss-tiers-payant",
+      "gloss-tiers-payant-partiel"
+    ]
+  },
+  {
+    "id": "gloss-tiers-payant-partiel",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante"
+    ],
+    "niveau": 2,
+    "tags": [
+      "tiers payant"
+    ],
+    "terme": "Tiers payant partiel",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Tiers payant limité à la part de l’Assurance maladie : le patient règle la part complémentaire, qui lui sera remboursée ensuite.",
+    "definitionExamen": "Dispense d’avance des frais limitée à la part AMO. Le patient paie au professionnel le ticket modérateur (et un éventuel dépassement), puis sa complémentaire le rembourse selon son contrat.",
+    "decomposition": [],
+    "exemple": "M. Belkacem n’a pas sa carte de complémentaire : tu appliques le tiers payant sur la seule part AMO et il règle le reste par carte bancaire.",
+    "synonymes": [
+      "tiers payant sur la part obligatoire"
+    ],
+    "pieges": [
+      "Tiers payant partiel = part AMO seule ; la part complémentaire est payée par le patient."
+    ],
+    "lies": [
+      "gloss-tiers-payant",
+      "gloss-tiers-payant-integral"
+    ]
+  },
+  {
+    "id": "gloss-reste-a-charge",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-calculs-arithmetiques-de-base"
+    ],
+    "niveau": 2,
+    "tags": [
+      "reste à charge",
+      "calcul"
+    ],
+    "terme": "Reste à charge",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Ce que le patient paie lui-même une fois versés les remboursements de l’Assurance maladie et de la complémentaire.",
+    "definitionExamen": "Somme finale supportée par le patient. Elle peut comprendre la participation forfaitaire, les franchises, les dépassements d’honoraires non couverts, et, si la complémentaire ne les prend pas en charge, le ticket modérateur, le forfait journalier ou la chambre particulière.",
+    "decomposition": [],
+    "exemple": "Une patiente demande combien elle paiera « au final » chez le Dr Fontaine : tu lui expliques que son reste à charge dépend du dépassement et des garanties de sa complémentaire, que tu ne connais pas.",
+    "abreviation": "RAC",
+    "synonymes": [],
+    "pieges": [
+      "Reste à charge ≠ ticket modérateur : le TM peut être entièrement remboursé par la complémentaire, le reste à charge est ce qui reste vraiment au patient."
+    ],
+    "lies": [
+      "gloss-ticket-moderateur",
+      "gloss-depassement-d-honoraires",
+      "gloss-reste-a-charge-zero"
+    ]
+  },
+  {
+    "id": "gloss-reste-a-charge-zero",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "optique",
+      "dentaire",
+      "audiologie"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Reste à charge zéro",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Réforme qui permet d’obtenir certaines lunettes, prothèses dentaires et aides auditives sans rien payer, avec une complémentaire responsable.",
+    "definitionExamen": "Réforme mise en place progressivement de 2019 à 2021 : pour une sélection d’équipements d’optique, de prothèses dentaires et d’aides auditives (paniers dits « 100 % Santé »), l’Assurance maladie et la complémentaire santé responsable remboursent la totalité du prix, qui est plafonné.",
+    "decomposition": [],
+    "exemple": "Un patient de la MSP demande s’il existe des lunettes « sans rien à payer » : tu lui indiques que l’opticien doit lui proposer une offre du panier sans reste à charge, prise en charge si sa complémentaire est un contrat responsable.",
+    "abreviation": "RAC 0",
+    "synonymes": [
+      "100 % Santé"
+    ],
+    "pieges": [
+      "Le reste à charge zéro ne concerne que les équipements des paniers définis ; le patient peut choisir d’autres équipements, avec un reste à charge."
+    ],
+    "lies": [
+      "gloss-reste-a-charge",
+      "gloss-contrat-responsable"
+    ]
+  },
+  {
+    "id": "gloss-affiliation",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits",
+      "régimes"
+    ],
+    "terme": "Affiliation",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Rattachement d’une personne à un régime de Sécurité sociale et à une caisse.",
+    "definitionExamen": "Opération par laquelle une personne est rattachée à un régime obligatoire (général, agricole, spécial) et à une caisse, ce qui lui ouvre des droits aux prestations. Elle suppose une immatriculation préalable, c’est-à-dire l’attribution du numéro de sécurité sociale.",
+    "decomposition": [],
+    "exemple": "Une patiente qui vient de changer d’emploi te dit qu’elle « change de caisse » : avant de facturer, tu vérifies son affiliation à jour sur son attestation de droits.",
+    "synonymes": [
+      "rattachement"
+    ],
+    "pieges": [
+      "Immatriculation (attribution du numéro, une seule fois) ≠ affiliation (rattachement à une caisse, qui peut changer)."
+    ],
+    "lies": [
+      "gloss-attestation-de-droits",
+      "gloss-numero-d-inscription-au-repertoire"
+    ]
+  },
+  {
+    "id": "gloss-assure",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 1,
+    "tags": [
+      "droits"
+    ],
+    "terme": "Assuré",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Personne qui bénéficie de l’Assurance maladie en son nom propre.",
+    "definitionExamen": "Personne affiliée à un régime obligatoire en son nom propre, au titre de son activité professionnelle ou de sa résidence. On parle d’« ouvrant droit » lorsque des ayants droit (enfants) lui sont rattachés.",
+    "decomposition": [],
+    "exemple": "Dans FactuVital, la fiche de Lucas, 8 ans, est rattachée à sa mère, l’assurée ouvrant droit : la FSE est faite avec la carte Vitale de sa mère, où Lucas apparaît.",
+    "synonymes": [
+      "assuré social",
+      "ouvrant droit"
+    ],
+    "pieges": [
+      "Assuré (ouvrant droit) ≠ ayant droit ≠ patient : la personne soignée n’est pas toujours l’assuré."
+    ],
+    "lies": [
+      "gloss-ayant-droit",
+      "gloss-carte-vitale"
+    ]
+  },
+  {
+    "id": "gloss-ayant-droit",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits",
+      "enfants"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Ayant droit",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Personne qui bénéficie de l’Assurance maladie grâce à son lien avec un assuré, par exemple un enfant mineur rattaché à ses parents.",
+    "definitionExamen": "Personne qui bénéficie des prestations non pas en son nom propre mais par l’intermédiaire d’un assuré (ouvrant droit). Depuis la PUMa, les adultes sont assurés à titre personnel : la notion concerne surtout les enfants mineurs, qui peuvent être rattachés à leurs deux parents.",
+    "decomposition": [],
+    "exemple": "Pour la consultation de Lina, 6 ans, chez le Dr Lambert, tu sélectionnes Lina parmi les bénéficiaires de la carte Vitale de son père.",
+    "synonymes": [],
+    "pieges": [
+      "L’identité du patient (l’enfant) ne doit jamais être remplacée par celle de l’assuré (le parent) dans le dossier.",
+      "Le numéro lu sur la carte Vitale du parent n’est pas le matricule INS de l’enfant."
+    ],
+    "lies": [
+      "gloss-assure",
+      "gloss-matricule-ins"
+    ]
+  },
+  {
+    "id": "gloss-attestation-de-droits",
+    "competences": [
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "droits",
+      "documents"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Attestation de droits",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Document de l’Assurance maladie qui prouve que le patient a des droits ouverts et précise sa situation.",
+    "definitionExamen": "Document, papier ou téléchargeable depuis le compte en ligne de l’assuré, qui indique l’identité, le numéro de sécurité sociale, la caisse d’affiliation, la période de validité des droits et les situations particulières (ALD, C2S, exonérations, enfants rattachés). Il complète ou remplace la carte Vitale lorsqu’elle est absente ou pas à jour.",
+    "decomposition": [],
+    "exemple": "M. Diallo a oublié sa carte Vitale mais présente son attestation de droits sur son téléphone : tu vérifies la période de validité et tu factures selon la procédure prévue sans carte.",
+    "synonymes": [
+      "attestation d’assurance maladie"
+    ],
+    "pieges": [
+      "Vérifie toujours la période de validité : une attestation ancienne peut ne plus refléter la situation du patient."
+    ],
+    "lies": [
+      "gloss-carte-vitale",
+      "gloss-affiliation",
+      "gloss-acquisition-des-droits-integree"
+    ]
+  },
+  {
+    "id": "gloss-carte-vitale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "carte Vitale",
+      "accueil"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Carte Vitale",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Carte à puce de l’Assurance maladie qui prouve les droits du patient et permet de faire des feuilles de soins électroniques.",
+    "definitionExamen": "Carte d’assurance maladie à puce, qui contient les données administratives de l’assuré : identité, numéro de sécurité sociale, régime, caisse, droits et exonérations, éventuels enfants rattachés. Elle ne contient aucune donnée médicale. Elle doit être mise à jour après tout changement de situation et existe aussi sous forme d’application (appli carte Vitale).",
+    "decomposition": [],
+    "exemple": "À l’arrivée de chaque patient à la MSP, tu insères sa carte Vitale dans le lecteur pour lire ses droits avant de créer la feuille de soins électronique.",
+    "anglais": {
+      "terme": "French health insurance card",
+      "exemple": "May I have your health insurance card, please?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "La carte Vitale n’est pas une pièce d’identité : elle ne permet pas de valider l’identité du patient.",
+      "Aucune donnée médicale n’est inscrite dans la carte Vitale."
+    ],
+    "lies": [
+      "gloss-attestation-de-droits",
+      "gloss-application-carte-vitale",
+      "gloss-piece-d-identite-a-haut-niveau-de-confiance"
+    ]
+  },
+  {
+    "id": "gloss-numero-d-inscription-au-repertoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-des-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "NIR",
+      "identification"
+    ],
+    "terme": "Numéro d’inscription au répertoire",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Numéro unique de 13 chiffres, suivi d’une clé de 2 chiffres, qui identifie chaque personne auprès de la Sécurité sociale.",
+    "definitionExamen": "Numéro d’inscription au Répertoire national d’identification des personnes physiques (RNIPP), attribué par l’INSEE. Ses 13 chiffres indiquent le sexe, l’année et le mois de naissance, le département et la commune de naissance, puis un numéro d’ordre ; une clé de contrôle de 2 chiffres s’y ajoute. Le NIR propre à la personne sert de matricule INS.",
+    "decomposition": [],
+    "exemple": "Tu saisis le numéro de sécurité sociale de M. Vasseur : FactuVital signale une clé incorrecte, tu lui redemandes le numéro chiffre par chiffre.",
+    "abreviation": "NIR",
+    "synonymes": [
+      "numéro de sécurité sociale",
+      "numéro INSEE"
+    ],
+    "pieges": [
+      "Sur la carte Vitale d’un parent, le numéro affiché est celui de l’assuré, pas celui de l’enfant.",
+      "NIR ≠ numéro d’adhérent de la complémentaire santé."
+    ],
+    "lies": [
+      "gloss-matricule-ins",
+      "gloss-carte-vitale",
+      "gloss-affiliation"
+    ]
+  },
+  {
+    "id": "gloss-cpam",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "caisses",
+      "régime général"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Caisse primaire d’assurance maladie",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Organisme local de l’Assurance maladie qui gère les droits et les remboursements des assurés du régime général.",
+    "definitionExamen": "Organisme de droit privé chargé d’une mission de service public, en général départemental. Il affilie les assurés du régime général, verse les remboursements et les indemnités journalières, et entretient les relations avec les professionnels de santé de sa circonscription. Les CPAM forment un réseau piloté par la Caisse nationale de l’Assurance maladie (CNAM).",
+    "decomposition": [],
+    "exemple": "Une FSE est rejetée pour « droits non ouverts » : tu contactes la CPAM du patient par le canal réservé aux professionnels, selon la procédure de la MSP.",
+    "abreviation": "CPAM",
+    "synonymes": [
+      "caisse primaire"
+    ],
+    "pieges": [
+      "CPAM (caisse locale) ≠ CNAM (caisse nationale) ≠ ARS (agence de l’État)."
+    ],
+    "lies": [
+      "gloss-caisse-nationale-de-l-assurance-maladie",
+      "gloss-regime-general"
+    ]
+  },
+  {
+    "id": "gloss-demande-de-prise-en-charge",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "complémentaire",
+      "hospitalisation"
+    ],
+    "terme": "Demande de prise en charge",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Demande adressée à la complémentaire santé, avant certains soins, pour connaître ce qu’elle paiera et obtenir son accord.",
+    "definitionExamen": "Démarche réalisée avant des soins coûteux (hospitalisation, chambre particulière, optique, dentaire…) auprès de l’organisme complémentaire, par le patient, le secrétariat ou le bureau des admissions. L’accord obtenu, appelé « prise en charge », précise les montants garantis et permet souvent le tiers payant sur la part complémentaire.",
+    "decomposition": [],
+    "exemple": "Avant l’hospitalisation programmée de Mme Marchetti, le bureau des admissions du CH des Quatre-Vents adresse à sa complémentaire une demande de prise en charge pour le séjour et la chambre particulière.",
+    "synonymes": [
+      "demande de PEC",
+      "accord de prise en charge"
+    ],
+    "pieges": [
+      "Demande de prise en charge (complémentaire) ≠ entente préalable (Assurance maladie obligatoire).",
+      "« Prise en charge » financière (qui paie) ≠ « prise en charge » médicale (qui soigne) : précise toujours de laquelle tu parles."
+    ],
+    "lies": [
+      "gloss-assurance-maladie-complementaire",
+      "gloss-demande-d-accord-prealable"
+    ]
+  },
+  {
+    "id": "gloss-demande-d-accord-prealable",
+    "competences": [
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:completer-la-partie-administrative-d-un-formulaire-cerfa"
+    ],
+    "niveau": 2,
+    "tags": [
+      "accord préalable",
+      "Cerfa"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Demande d’accord préalable",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Demande que le professionnel adresse à l’Assurance maladie avant certains soins, qui ne sont remboursés qu’avec son accord.",
+    "definitionExamen": "Procédure, appelée aussi entente préalable, par laquelle certains actes, traitements ou transports (par exemple des transports de longue distance ou en série, l’orthodontie) ne sont remboursés qu’après accord de la caisse, demandé par le professionnel sur le formulaire prévu. L’absence de réponse dans le délai réglementaire vaut en principe accord.",
+    "decomposition": [],
+    "exemple": "Le Dr Benali prescrit des transports en série pour un patient : tu vérifies que la demande d’accord préalable a bien été remplie et envoyée avant le premier transport.",
+    "abreviation": "DAP",
+    "synonymes": [
+      "entente préalable",
+      "accord préalable"
+    ],
+    "pieges": [
+      "Entente préalable (accord de l’Assurance maladie avant les soins) ≠ prise en charge de la complémentaire."
+    ],
+    "lies": [
+      "gloss-prescription-medicale-de-transport",
+      "gloss-medecin-conseil",
+      "gloss-formulaire-cerfa"
+    ]
+  },
+  {
+    "id": "gloss-medecin-conseil",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante"
+    ],
+    "niveau": 2,
+    "tags": [
+      "caisses",
+      "ALD"
+    ],
+    "terme": "Médecin-conseil",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Médecin de l’Assurance maladie qui donne des avis médicaux sur les droits des assurés.",
+    "definitionExamen": "Médecin du service médical de l’Assurance maladie. Il donne son avis sur les demandes d’ALD (protocole de soins), d’accord préalable, d’arrêt de travail ou d’invalidité, et contrôle le bien-fondé médical de certaines prestations.",
+    "decomposition": [],
+    "exemple": "Un patient te demande où en est sa demande d’ALD : tu lui expliques qu’elle est examinée par le médecin-conseil de sa caisse et qu’il recevra la réponse de l’Assurance maladie.",
+    "synonymes": [
+      "service médical de l’Assurance maladie"
+    ],
+    "pieges": [
+      "Le médecin-conseil ne soigne pas le patient : il donne un avis pour l’Assurance maladie."
+    ],
+    "lies": [
+      "gloss-protocole-de-soins",
+      "gloss-demande-d-accord-prealable"
+    ]
+  },
+  {
+    "id": "gloss-exoneration-du-ticket-moderateur",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "exonération",
+      "remboursement"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "terme": "Exonération du ticket modérateur",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Situation où le patient n’a pas de ticket modérateur : l’Assurance maladie rembourse toute la base de remboursement.",
+    "definitionExamen": "Prise en charge à taux plein de la base de remboursement par l’AMO, dans des situations prévues par les textes : soins en rapport avec une ALD exonérante, maternité (selon la période), accident du travail et maladie professionnelle, invalidité, hospitalisation à partir du {{reg:hospitalisation.prise-en-charge-integrale-jour}}e jour consécutif… Les dépassements, la participation forfaitaire et les franchises peuvent rester dus.",
+    "decomposition": [],
+    "exemple": "Dans FactuVital, tu indiques le motif d’exonération (ALD, accident du travail, maternité…) : le logiciel calcule alors une prise en charge à taux plein par l’Assurance maladie.",
+    "synonymes": [
+      "prise en charge à taux plein"
+    ],
+    "pieges": [
+      "Exonération du ticket modérateur ≠ gratuité totale : un dépassement d’honoraires reste à la charge du patient ou de sa complémentaire."
+    ],
+    "lies": [
+      "gloss-ticket-moderateur",
+      "gloss-affection-de-longue-duree",
+      "gloss-accident-du-travail"
+    ]
+  },
+  {
+    "id": "gloss-nomenclature-generale-des-actes-professionnels",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-nomenclature-generale-des-actes-professionnels-et-du-codage-des-actes-medicaux",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "NGAP",
+      "codage",
+      "facturation"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Nomenclature générale des actes professionnels",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Liste officielle des actes cliniques des médecins et des actes des auxiliaires médicaux, avec leur code de facturation.",
+    "definitionExamen": "Nomenclature qui code principalement les actes cliniques (consultations, visites) et les actes des auxiliaires médicaux (infirmiers, masseurs-kinésithérapeutes…) et des sages-femmes. Chaque acte est désigné par une lettre clé affectée d’un coefficient, par exemple G pour une consultation de médecine générale ou AMI pour un acte infirmier.",
+    "decomposition": [],
+    "exemple": "Pour la consultation de Mme Chevalier chez le Dr Morel, FactuVital propose le code NGAP « G » ; tu vérifies qu’il correspond à ce que le médecin a indiqué.",
+    "abreviation": "NGAP",
+    "synonymes": [],
+    "pieges": [
+      "NGAP (surtout actes cliniques et paramédicaux, lettres clés) ≠ CCAM (actes techniques médicaux, codes à 7 caractères)."
+    ],
+    "lies": [
+      "gloss-classification-commune-des-actes-medicaux",
+      "gloss-lettre-cle"
+    ]
+  },
+  {
+    "id": "gloss-classification-commune-des-actes-medicaux",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-nomenclature-generale-des-actes-professionnels-et-du-codage-des-actes-medicaux",
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "CCAM",
+      "codage",
+      "facturation"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Classification commune des actes médicaux",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Liste officielle des actes techniques réalisés par les médecins et les chirurgiens-dentistes, avec un code pour chacun.",
+    "definitionExamen": "Classification utilisée pour décrire et facturer les actes techniques médicaux (imagerie, chirurgie, endoscopie…), en ville comme à l’hôpital. Chaque acte a un code de 7 caractères (4 lettres puis 3 chiffres). La CCAM sert aussi au codage des actes dans le PMSI.",
+    "decomposition": [],
+    "exemple": "À Imagerie Rhône Horizon, chaque examen réalisé par le Dr Marchand est facturé avec son code CCAM : tu contrôles que l’examen facturé est bien celui de l’ordonnance.",
+    "abreviation": "CCAM",
+    "synonymes": [],
+    "pieges": [
+      "CCAM (actes) ≠ CIM-10 (diagnostics).",
+      "CCAM ≠ NGAP."
+    ],
+    "lies": [
+      "gloss-nomenclature-generale-des-actes-professionnels",
+      "gloss-codage",
+      "gloss-pmsi"
+    ]
+  },
+  {
+    "id": "gloss-lettre-cle",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-nomenclature-generale-des-actes-professionnels-et-du-codage-des-actes-medicaux",
+      "cle:connaissance-des-calculs-arithmetiques-de-base"
+    ],
+    "niveau": 3,
+    "tags": [
+      "NGAP",
+      "facturation"
+    ],
+    "terme": "Lettre clé",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Lettre (ou groupe de lettres) qui désigne un type d’acte dans la NGAP.",
+    "definitionExamen": "Dans la NGAP, chaque acte est noté par une lettre clé suivie d’un coefficient : la valeur de la lettre clé, fixée par la convention, multipliée par le coefficient donne le tarif de l’acte. Par exemple, AMI désigne les actes infirmiers.",
+    "decomposition": [],
+    "exemple": "Sur une feuille de soins de Mme Haddad, l’infirmière de la MSP, tu lis « AMI » suivi d’un coefficient : c’est la lettre clé des actes infirmiers.",
+    "synonymes": [],
+    "pieges": [
+      "La lettre clé seule ne donne pas le tarif : il faut tenir compte du coefficient et des éventuelles majorations."
+    ],
+    "lies": [
+      "gloss-nomenclature-generale-des-actes-professionnels"
+    ]
+  },
+  {
+    "id": "gloss-prescription-medicale-de-transport",
+    "competences": [
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:completer-la-partie-administrative-d-un-formulaire-cerfa"
+    ],
+    "niveau": 2,
+    "tags": [
+      "transport",
+      "Cerfa"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Prescription médicale de transport",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Formulaire rempli par le médecin pour qu’un transport sanitaire (ambulance, VSL, taxi conventionné) puisse être remboursé.",
+    "definitionExamen": "Formulaire Cerfa établi par le médecin, en principe avant le transport (sauf urgence), qui précise le mode de transport adapté à l’état du patient. Il conditionne le remboursement ; certains transports exigent en plus un accord préalable. Une franchise de {{reg:reste-a-charge.franchise.transport}} s’applique par transport.",
+    "decomposition": [],
+    "exemple": "Pour la sortie de M. Lefort du CH des Quatre-Vents, tu prépares la partie administrative de la prescription médicale de transport ; le Dr Dupuis choisit le mode de transport et signe.",
+    "abreviation": "PMT",
+    "synonymes": [
+      "bon de transport"
+    ],
+    "pieges": [
+      "C’est le médecin qui choisit le mode de transport selon l’état du patient, ni le secrétariat ni le patient.",
+      "VSL (véhicule sanitaire léger, patient assis) ≠ ambulance (patient allongé ou sous surveillance)."
+    ],
+    "lies": [
+      "gloss-demande-d-accord-prealable",
+      "gloss-formulaire-cerfa",
+      "gloss-franchise-medicale"
+    ]
+  },
+  {
+    "id": "gloss-formulaire-cerfa",
+    "competences": [
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:completer-la-partie-administrative-d-un-formulaire-cerfa",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "Cerfa",
+      "documents"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Formulaire Cerfa",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Formulaire administratif officiel, identifié par un numéro, que l’on doit utiliser tel quel.",
+    "definitionExamen": "Formulaire réglementé, enregistré et numéroté par le Centre d’enregistrement et de révision des formulaires administratifs (Cerfa). En santé : feuille de soins, prescription médicale de transport, déclaration de choix du médecin traitant, demande d’accord préalable, avis d’arrêt de travail… Beaucoup existent aussi en téléservice.",
+    "decomposition": [],
+    "exemple": "Tu complètes la partie administrative d’un Cerfa (identité, numéro de sécurité sociale, caisse) en recopiant exactement l’attestation de droits ; la partie médicale reste au médecin.",
+    "synonymes": [
+      "imprimé Cerfa"
+    ],
+    "pieges": [
+      "Utilise toujours la version en vigueur du formulaire : une ancienne version peut être refusée.",
+      "Le secrétariat ne remplit jamais la partie médicale."
+    ],
+    "lies": [
+      "gloss-prescription-medicale-de-transport",
+      "gloss-demande-d-accord-prealable"
+    ]
+  },
+  {
+    "id": "gloss-loi-de-financement-de-la-securite-sociale",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "lois",
+      "financement"
+    ],
+    "source": {
+      "libelle": "Portail de la Sécurité sociale",
+      "url": "https://www.securite-sociale.fr"
+    },
+    "terme": "Loi de financement de la sécurité sociale",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Loi votée chaque année par le Parlement pour fixer les recettes et les dépenses de la Sécurité sociale.",
+    "definitionExamen": "Loi annuelle, votée chaque automne, qui détermine les conditions de l’équilibre financier de la Sécurité sociale et fixe l’objectif national des dépenses d’assurance maladie (ONDAM). Elle modifie souvent des règles utiles au secrétariat : franchises, participations, forfaits, conditions de remboursement.",
+    "decomposition": [],
+    "exemple": "Après le vote de la LFSS, la MSP reçoit une mise à jour de FactuVital : tu vérifies avec ta responsable quels forfaits ou taux ont changé avant de renseigner les patients.",
+    "abreviation": "LFSS",
+    "synonymes": [],
+    "pieges": [
+      "Les montants changent souvent : ne cite jamais un tarif de mémoire, vérifie la valeur à jour (ameli.fr, service-public.gouv.fr)."
+    ],
+    "lies": [
+      "gloss-securite-sociale",
+      "gloss-franchise-medicale"
+    ]
+  },
+  {
+    "id": "gloss-carte-europeenne-d-assurance-maladie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "Europe",
+      "accueil",
+      "anglais"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Carte européenne d’assurance maladie",
+    "categorie": "securite-sociale",
+    "definitionSimple": "Carte gratuite qui permet à un assuré d’être pris en charge pour ses soins lors d’un séjour temporaire dans un autre pays européen.",
+    "definitionExamen": "Carte individuelle délivrée par la caisse d’assurance maladie. Lors d’un séjour temporaire dans un pays de l’Union européenne, de l’Espace économique européen ou en Suisse, elle donne accès aux soins médicalement nécessaires, pris en charge selon la législation du pays de séjour. Un patient européen de passage en France présente la carte délivrée par son propre pays.",
+    "decomposition": [],
+    "exemple": "Une touriste irlandaise consulte en urgence à la MSP : tu lui demandes sa carte européenne d’assurance maladie et une pièce d’identité, puis tu appliques la procédure de facturation prévue pour les patients européens.",
+    "abreviation": "CEAM",
+    "anglais": {
+      "terme": "European Health Insurance Card (EHIC)",
+      "exemple": "Do you have your European Health Insurance Card with you?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "La CEAM ne se lit pas dans le lecteur SESAM-Vitale : ce n’est pas une carte Vitale."
+    ],
+    "lies": [
+      "gloss-carte-vitale"
+    ]
+  }
+]

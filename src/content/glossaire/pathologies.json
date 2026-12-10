@@ -1,0 +1,3095 @@
+[
+  {
+    "id": "gloss-hypertension-arterielle",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Hypertension artérielle",
+    "categorie": "pathologies",
+    "definitionSimple": "Pression du sang dans les artères trop élevée de façon durable.",
+    "definitionExamen": "Élévation permanente de la pression artérielle au-dessus des valeurs normales, constatée lors de plusieurs mesures. Maladie chronique fréquente, souvent sans symptôme, qui augmente le risque d’accident cardiovasculaire (AVC, infarctus).",
+    "decomposition": [
+      {
+        "morceau": "hyper",
+        "sens": "au-dessus, excès",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "tension",
+        "sens": "pression",
+        "nature": "racine"
+      },
+      {
+        "morceau": "artéri",
+        "sens": "artère",
+        "nature": "racine"
+      },
+      {
+        "morceau": "elle",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente téléphone « pour le suivi de sa tension » : tu notes « suivi HTA » comme motif dans AgendaSanté et tu n’interprètes pas les chiffres qu’elle te donne.",
+    "abreviation": "HTA",
+    "anglais": {
+      "terme": "high blood pressure (hypertension)",
+      "exemple": "Is this appointment for your high blood pressure follow-up?"
+    },
+    "synonymes": [
+      "hypertension",
+      "« tension » (langage courant)"
+    ],
+    "pieges": [
+      "Hypertension (hyper- : trop) ≠ hypotension (hypo- : pas assez).",
+      "« Avoir de la tension » signifie, dans le langage courant, avoir de l’hypertension."
+    ],
+    "lies": [
+      "gloss-hypotension-arterielle",
+      "gloss-accident-vasculaire-cerebral"
+    ]
+  },
+  {
+    "id": "gloss-hypotension-arterielle",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Hypotension artérielle",
+    "categorie": "pathologies",
+    "definitionSimple": "Pression du sang dans les artères trop basse.",
+    "definitionExamen": "Baisse de la pression artérielle en dessous des valeurs habituelles. Elle peut être passagère, par exemple au passage en position debout (hypotension orthostatique), et provoquer vertiges ou malaise.",
+    "decomposition": [
+      {
+        "morceau": "hypo",
+        "sens": "au-dessous, insuffisance",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "tension",
+        "sens": "pression",
+        "nature": "racine"
+      },
+      {
+        "morceau": "artéri",
+        "sens": "artère",
+        "nature": "racine"
+      },
+      {
+        "morceau": "elle",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En salle d’attente, un patient dit avoir la tête qui tourne en se levant : tu le fais asseoir et tu préviens immédiatement un soignant, sans faire d’hypothèse sur la cause.",
+    "anglais": {
+      "terme": "low blood pressure",
+      "exemple": "Please sit down, I am calling a nurse."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hypotension (pression trop basse) ≠ hypertension (pression trop élevée) : un seul préfixe change tout le sens."
+    ],
+    "lies": [
+      "gloss-hypertension-arterielle"
+    ]
+  },
+  {
+    "id": "gloss-insuffisance-cardiaque",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Insuffisance cardiaque",
+    "categorie": "pathologies",
+    "definitionSimple": "Le cœur n’arrive plus à pomper assez de sang pour les besoins du corps.",
+    "definitionExamen": "Incapacité du cœur à assurer un débit sanguin suffisant pour couvrir les besoins de l’organisme. Maladie chronique qui provoque notamment un essoufflement et des œdèmes (gonflement des jambes).",
+    "decomposition": [
+      {
+        "morceau": "in",
+        "sens": "non, pas",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "suffis",
+        "sens": "suffire",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ance",
+        "sens": "état",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "cardi",
+        "sens": "cœur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "aque",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Girard suit M. Rousseau pour une insuffisance cardiaque : tu programmes sa consultation de suivi en cardiologie et, s’il le demande, son échocardiographie sur le créneau « acte technique ».",
+    "abreviation": "IC",
+    "anglais": {
+      "terme": "heart failure",
+      "exemple": "Your heart failure follow-up is with Dr Girard on Tuesday."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Insuffisance cardiaque (maladie chronique de la « pompe ») ≠ infarctus du myocarde (accident brutal dû au bouchage d’une artère)."
+    ],
+    "lies": [
+      "gloss-infarctus-du-myocarde",
+      "gloss-echocardiographie"
+    ]
+  },
+  {
+    "id": "gloss-infarctus-du-myocarde",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire",
+      "urgence"
+    ],
+    "terme": "Infarctus du myocarde",
+    "categorie": "pathologies",
+    "definitionSimple": "Destruction d’une partie du muscle du cœur à cause d’une artère bouchée : c’est une urgence vitale.",
+    "definitionExamen": "Nécrose (mort) d’une partie du myocarde, le muscle cardiaque, due à l’obstruction d’une artère coronaire. Urgence vitale : une douleur dans la poitrine signalée au téléphone ou à l’accueil impose d’appliquer la procédure d’urgence (appel du 15). Myocarde : my(o)- = muscle, -carde = cœur.",
+    "decomposition": [],
+    "exemple": "Un homme appelle le cabinet : il a une forte douleur dans la poitrine depuis vingt minutes. Tu ne proposes pas de rendez-vous : tu appliques immédiatement la procédure d’urgence (appel du 15) et tu préviens un médecin.",
+    "abreviation": "IDM",
+    "anglais": {
+      "terme": "heart attack (myocardial infarction)",
+      "exemple": "This may be a heart attack: we are calling the emergency services now."
+    },
+    "synonymes": [
+      "crise cardiaque (langage courant)"
+    ],
+    "pieges": [
+      "IDM (infarctus du myocarde) ≠ IRM (examen d’imagerie).",
+      "Infarctus du myocarde (cœur) ≠ AVC (cerveau)."
+    ],
+    "lies": [
+      "gloss-angor",
+      "gloss-insuffisance-cardiaque",
+      "gloss-accident-vasculaire-cerebral"
+    ]
+  },
+  {
+    "id": "gloss-angor",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Angor",
+    "categorie": "pathologies",
+    "definitionSimple": "Douleur dans la poitrine due à un manque d’oxygène du muscle du cœur.",
+    "definitionExamen": "Douleur thoracique, souvent déclenchée par l’effort, traduisant un apport insuffisant d’oxygène au myocarde à cause du rétrécissement des artères coronaires.",
+    "decomposition": [],
+    "exemple": "Dans le courrier d’adressage au Dr Girard, tu lis « angor d’effort » : tu comprends qu’il s’agit d’un problème cardiaque, pas d’une angine de la gorge.",
+    "anglais": {
+      "terme": "angina",
+      "exemple": "Your GP’s letter mentions angina: you will see the cardiologist."
+    },
+    "synonymes": [
+      "angine de poitrine"
+    ],
+    "pieges": [
+      "Angor = angine de poitrine (cœur) ≠ angine (gorge)."
+    ],
+    "lies": [
+      "gloss-angine",
+      "gloss-infarctus-du-myocarde",
+      "gloss-epreuve-d-effort"
+    ]
+  },
+  {
+    "id": "gloss-arythmie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Arythmie",
+    "categorie": "pathologies",
+    "definitionSimple": "Battements du cœur irréguliers.",
+    "definitionExamen": "Trouble du rythme cardiaque : battements irréguliers, trop rapides ou trop lents. La fibrillation atriale (ou auriculaire) en est la forme la plus fréquente ; on la recherche notamment par ECG ou Holter.",
+    "decomposition": [
+      {
+        "morceau": "a",
+        "sens": "absence, privation",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "rythm",
+        "sens": "rythme",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ie",
+        "sens": "état",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu tapes un compte rendu de cardiologie qui mentionne une « arythmie » : tu l’écris avec un seul r et un y.",
+    "anglais": {
+      "terme": "arrhythmia (irregular heartbeat)",
+      "exemple": "The cardiologist will check your irregular heartbeat."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : « arythmie » en français (un seul r), mais « arrhythmia » en anglais."
+    ],
+    "lies": [
+      "gloss-tachycardie",
+      "gloss-bradycardie",
+      "gloss-holter"
+    ]
+  },
+  {
+    "id": "gloss-tachycardie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Tachycardie",
+    "categorie": "pathologies",
+    "definitionSimple": "Cœur qui bat trop vite.",
+    "definitionExamen": "Accélération du rythme cardiaque au-dessus de la fréquence normale au repos. Elle peut être un simple signe (fièvre, effort, émotion) ou traduire un trouble du rythme.",
+    "decomposition": [
+      {
+        "morceau": "tachy",
+        "sens": "rapide",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "card",
+        "sens": "cœur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ie",
+        "sens": "état",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente dit au téléphone : « Mon cœur bat très vite depuis ce matin. » Tu ne fais aucune interprétation et tu transmets immédiatement l’appel au médecin, selon la procédure.",
+    "anglais": {
+      "terme": "tachycardia (fast heart rate)",
+      "exemple": "I am putting you through to the doctor now."
+    },
+    "synonymes": [],
+    "pieges": [
+      "tachy- (rapide) ≠ brady- (lent) : tachycardie ≠ bradycardie."
+    ],
+    "lies": [
+      "gloss-bradycardie",
+      "gloss-arythmie"
+    ]
+  },
+  {
+    "id": "gloss-bradycardie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Bradycardie",
+    "categorie": "pathologies",
+    "definitionSimple": "Cœur qui bat trop lentement.",
+    "definitionExamen": "Ralentissement du rythme cardiaque en dessous de la fréquence normale au repos. Elle peut être normale chez certains sportifs ou traduire un trouble de la conduction du cœur.",
+    "decomposition": [
+      {
+        "morceau": "brady",
+        "sens": "lent",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "card",
+        "sens": "cœur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ie",
+        "sens": "état",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans une demande d’ECG, le médecin a écrit « bradycardie » : tu programmes l’examen sur le créneau « Électrocardiogramme (acte technique) » du Dr Girard.",
+    "anglais": {
+      "terme": "bradycardia (slow heart rate)",
+      "exemple": "Your ECG is booked for tomorrow morning."
+    },
+    "synonymes": [],
+    "pieges": [
+      "brady- (lent) ≠ tachy- (rapide)."
+    ],
+    "lies": [
+      "gloss-tachycardie",
+      "gloss-arythmie",
+      "gloss-electrocardiogramme"
+    ]
+  },
+  {
+    "id": "gloss-accident-vasculaire-cerebral",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "neurologie",
+      "urgence"
+    ],
+    "terme": "Accident vasculaire cérébral",
+    "categorie": "pathologies",
+    "definitionSimple": "Arrêt brutal de la circulation du sang dans une partie du cerveau : c’est une urgence vitale.",
+    "definitionExamen": "Interruption soudaine de la circulation sanguine dans une zone du cerveau, par obstruction d’une artère (AVC ischémique, le plus fréquent) ou par rupture d’un vaisseau (AVC hémorragique). Urgence vitale : des signes évocateurs signalés au téléphone imposent d’appeler le 15.",
+    "decomposition": [
+      {
+        "morceau": "accident",
+        "sens": "événement brutal",
+        "nature": "racine"
+      },
+      {
+        "morceau": "vascul",
+        "sens": "vaisseau",
+        "nature": "racine"
+      },
+      {
+        "morceau": "aire",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "cérébr",
+        "sens": "cerveau",
+        "nature": "racine"
+      },
+      {
+        "morceau": "al",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une femme appelle : son mari a soudain la bouche déformée et n’arrive plus à parler. Tu ne proposes pas de rendez-vous : tu appliques immédiatement la procédure d’urgence (appel du 15).",
+    "abreviation": "AVC",
+    "anglais": {
+      "terme": "stroke",
+      "exemple": "This may be a stroke: we are calling the emergency services now."
+    },
+    "synonymes": [
+      "attaque cérébrale (langage courant)"
+    ],
+    "pieges": [
+      "AVC (cerveau) ≠ infarctus du myocarde (cœur).",
+      "Le « petit AVC » dont parlent certains patients est souvent un AIT (accident ischémique transitoire), lui aussi urgent."
+    ],
+    "lies": [
+      "gloss-hypertension-arterielle",
+      "gloss-infarctus-du-myocarde"
+    ]
+  },
+  {
+    "id": "gloss-phlebite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire"
+    ],
+    "terme": "Phlébite",
+    "categorie": "pathologies",
+    "definitionSimple": "Caillot de sang qui bouche une veine, le plus souvent dans la jambe.",
+    "definitionExamen": "Terme courant pour la thrombose veineuse : formation d’un caillot (thrombus) dans une veine, le plus souvent du membre inférieur. Le caillot peut migrer jusqu’au poumon (embolie pulmonaire) ; le diagnostic repose notamment sur l’écho-doppler veineux.",
+    "decomposition": [
+      {
+        "morceau": "phléb",
+        "sens": "veine",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le médecin demande en urgence un écho-doppler veineux pour suspicion de phlébite : tu cherches un créneau le jour même auprès du centre d’imagerie et tu notes le caractère urgent.",
+    "anglais": {
+      "terme": "blood clot in a vein (deep vein thrombosis, DVT)",
+      "exemple": "The doctor wants an ultrasound of your leg today."
+    },
+    "synonymes": [
+      "thrombose veineuse profonde (TVP)"
+    ],
+    "pieges": [
+      "phléb- = veine (≠ artère).",
+      "Phlébite ≠ embolie pulmonaire, mais la seconde peut compliquer la première."
+    ],
+    "lies": [
+      "gloss-embolie-pulmonaire",
+      "gloss-doppler"
+    ]
+  },
+  {
+    "id": "gloss-embolie-pulmonaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "respiratoire",
+      "urgence"
+    ],
+    "terme": "Embolie pulmonaire",
+    "categorie": "pathologies",
+    "definitionSimple": "Caillot qui bouche une artère du poumon : c’est une urgence.",
+    "definitionExamen": "Obstruction d’une artère pulmonaire par un caillot (embole), le plus souvent venu d’une veine des jambes (phlébite). Urgence médicale qui se manifeste notamment par un essoufflement brutal ou une douleur thoracique.",
+    "decomposition": [
+      {
+        "morceau": "embol",
+        "sens": "bouchon lancé dans un vaisseau",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ie",
+        "sens": "état",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "pulmon",
+        "sens": "poumon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "aire",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un compte rendu d’hospitalisation, tu lis « EP » : tu sais qu’il s’agit d’une embolie pulmonaire et tu classes le document dans le dossier du patient.",
+    "abreviation": "EP",
+    "anglais": {
+      "terme": "pulmonary embolism (blood clot in the lung)",
+      "exemple": "You were in hospital for a blood clot in the lung, is that right?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "pulmon- (latin) et pneum(o)- (grec) désignent tous deux le poumon."
+    ],
+    "lies": [
+      "gloss-phlebite"
+    ]
+  },
+  {
+    "id": "gloss-hypercholesterolemie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cardiovasculaire",
+      "metabolisme"
+    ],
+    "terme": "Hypercholestérolémie",
+    "categorie": "pathologies",
+    "definitionSimple": "Taux de cholestérol trop élevé dans le sang.",
+    "definitionExamen": "Excès de cholestérol dans le sang, mis en évidence par un bilan lipidique. C’est un facteur de risque cardiovasculaire.",
+    "decomposition": [
+      {
+        "morceau": "hyper",
+        "sens": "au-dessus, excès",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "cholestérol",
+        "sens": "cholestérol (graisse du sang)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "émie",
+        "sens": "dans le sang",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une ordonnance de bilan lipidique porte la mention « hypercholestérolémie » : tu programmes le prélèvement sanguin et tu rappelles au patient de vérifier s’il doit venir à jeun.",
+    "anglais": {
+      "terme": "high cholesterol",
+      "exemple": "Please check whether you need to fast before the blood test."
+    },
+    "synonymes": [],
+    "pieges": [
+      "-émie = dans le sang : hypercholestérolémie, glycémie, anémie."
+    ],
+    "lies": [
+      "gloss-bilan-lipidique",
+      "gloss-hypertension-arterielle"
+    ]
+  },
+  {
+    "id": "gloss-diabete",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "metabolisme"
+    ],
+    "terme": "Diabète",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie chronique où le taux de sucre dans le sang est trop élevé.",
+    "definitionExamen": "Maladie chronique caractérisée par une hyperglycémie persistante, due à un défaut de production ou d’action de l’insuline. On distingue notamment le diabète de type 1 et le diabète de type 2 ; le diabète peut être reconnu en affection de longue durée (ALD).",
+    "decomposition": [],
+    "exemple": "M. Diallo prend rendez-vous pour le suivi de son diabète : tu notes le motif dans AgendaSanté et tu lui rappelles d’apporter ses derniers résultats d’analyses si le médecin les a demandés.",
+    "anglais": {
+      "terme": "diabetes",
+      "exemple": "Please bring your latest blood test results for your diabetes check-up."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Diabète de type 1 ≠ diabète de type 2 : ce ne sont pas les mêmes mécanismes.",
+      "« Diabétique » désigne la personne qui a un diabète."
+    ],
+    "lies": [
+      "gloss-hyperglycemie",
+      "gloss-hypoglycemie",
+      "gloss-glycemie"
+    ]
+  },
+  {
+    "id": "gloss-hyperglycemie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "metabolisme"
+    ],
+    "terme": "Hyperglycémie",
+    "categorie": "pathologies",
+    "definitionSimple": "Taux de sucre dans le sang trop élevé.",
+    "definitionExamen": "Élévation du taux de glucose dans le sang (glycémie) au-dessus des valeurs normales ; c’est le signe caractéristique du diabète.",
+    "decomposition": [
+      {
+        "morceau": "hyper",
+        "sens": "au-dessus, excès",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "glyc",
+        "sens": "sucre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "émie",
+        "sens": "dans le sang",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En tapant un courrier, tu vérifies l’orthographe : « hyperglycémie » s’écrit avec un y dans hyper- et dans glyc-.",
+    "anglais": {
+      "terme": "high blood sugar",
+      "exemple": "The doctor will call you back about your blood sugar."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hyperglycémie (trop de sucre) ≠ hypoglycémie (pas assez de sucre)."
+    ],
+    "lies": [
+      "gloss-hypoglycemie",
+      "gloss-diabete",
+      "gloss-glycemie"
+    ]
+  },
+  {
+    "id": "gloss-hypoglycemie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "metabolisme",
+      "urgence"
+    ],
+    "terme": "Hypoglycémie",
+    "categorie": "pathologies",
+    "definitionSimple": "Taux de sucre dans le sang trop bas.",
+    "definitionExamen": "Baisse du taux de glucose dans le sang en dessous des valeurs normales. Elle peut survenir notamment chez une personne diabétique traitée et provoquer sueurs, tremblements, malaise, voire perte de connaissance.",
+    "decomposition": [
+      {
+        "morceau": "hypo",
+        "sens": "au-dessous, insuffisance",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "glyc",
+        "sens": "sucre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "émie",
+        "sens": "dans le sang",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient diabétique devient pâle et tremble en salle d’attente : tu alertes immédiatement un soignant et tu appliques la procédure d’urgence de la structure.",
+    "anglais": {
+      "terme": "low blood sugar",
+      "exemple": "Please sit down, a nurse is coming."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hypoglycémie (pas assez de sucre) ≠ hyperglycémie (trop de sucre)."
+    ],
+    "lies": [
+      "gloss-hyperglycemie",
+      "gloss-diabete"
+    ]
+  },
+  {
+    "id": "gloss-hypothyroidie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "endocrinologie"
+    ],
+    "terme": "Hypothyroïdie",
+    "categorie": "pathologies",
+    "definitionSimple": "La thyroïde ne fabrique pas assez d’hormones.",
+    "definitionExamen": "Production insuffisante d’hormones par la glande thyroïde, entraînant notamment fatigue, frilosité et prise de poids. Elle est recherchée par un dosage sanguin (TSH).",
+    "decomposition": [
+      {
+        "morceau": "hypo",
+        "sens": "au-dessous, insuffisance",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "thyroïd",
+        "sens": "thyroïde",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ie",
+        "sens": "état",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente demande un rendez-vous pour une prise de sang « pour la thyroïde » : tu lui demandes son ordonnance pour programmer le bon prélèvement.",
+    "anglais": {
+      "terme": "underactive thyroid (hypothyroidism)",
+      "exemple": "Do you have a prescription for the thyroid blood test?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hypothyroïdie (thyroïde qui fonctionne trop peu) ≠ hyperthyroïdie (trop)."
+    ],
+    "lies": [
+      "gloss-hyperthyroidie",
+      "gloss-prise-de-sang"
+    ]
+  },
+  {
+    "id": "gloss-hyperthyroidie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "endocrinologie"
+    ],
+    "terme": "Hyperthyroïdie",
+    "categorie": "pathologies",
+    "definitionSimple": "La thyroïde fabrique trop d’hormones.",
+    "definitionExamen": "Production excessive d’hormones thyroïdiennes, entraînant notamment amaigrissement, nervosité et accélération du cœur (tachycardie). Le bilan peut comporter une scintigraphie de la thyroïde.",
+    "decomposition": [
+      {
+        "morceau": "hyper",
+        "sens": "au-dessus, excès",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "thyroïd",
+        "sens": "thyroïde",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ie",
+        "sens": "état",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une ordonnance de scintigraphie thyroïdienne porte la mention « hyperthyroïdie » : tu orientes le patient vers le service de médecine nucléaire qui réalise l’examen.",
+    "anglais": {
+      "terme": "overactive thyroid (hyperthyroidism)",
+      "exemple": "This scan is done in the nuclear medicine department."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hyperthyroïdie (trop d’hormones) ≠ hypothyroïdie (pas assez)."
+    ],
+    "lies": [
+      "gloss-hypothyroidie",
+      "gloss-tachycardie",
+      "gloss-scintigraphie"
+    ]
+  },
+  {
+    "id": "gloss-obesite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "metabolisme"
+    ],
+    "terme": "Obésité",
+    "categorie": "pathologies",
+    "definitionSimple": "Excès de masse grasse qui peut nuire à la santé.",
+    "definitionExamen": "Maladie chronique définie par un excès de masse grasse ayant des conséquences sur la santé. On l’évalue notamment par l’indice de masse corporelle (IMC), calculé à partir du poids et de la taille.",
+    "decomposition": [],
+    "exemple": "Pour accueillir un patient en situation d’obésité, tu veilles à ce que la salle d’attente propose des sièges adaptés, et tu ne fais aucune remarque sur son poids.",
+    "anglais": {
+      "terme": "obesity",
+      "exemple": "Please take a seat, this chair may be more comfortable."
+    },
+    "synonymes": [],
+    "pieges": [
+      "IMC (indice de masse corporelle) ≠ IRM (examen d’imagerie)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-asthme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "respiratoire"
+    ],
+    "terme": "Asthme",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie chronique des bronches qui provoque des crises de gêne respiratoire.",
+    "definitionExamen": "Maladie inflammatoire chronique des bronches, caractérisée par des épisodes de rétrécissement des voies aériennes (crises) avec essoufflement, sifflements et toux. Son suivi peut comporter des explorations fonctionnelles respiratoires (spirométrie).",
+    "decomposition": [],
+    "exemple": "Une maman appelle pour le suivi de l’asthme de son fils de 8 ans : selon la procédure de la MSP, tu proposes une consultation avec la pédiatre ou avec le médecin traitant de l’enfant.",
+    "anglais": {
+      "terme": "asthma",
+      "exemple": "Is this appointment for your son’s asthma follow-up?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : asthme (s-t-h-m-e), adjectif « asthmatique »."
+    ],
+    "lies": [
+      "gloss-bronchopneumopathie-chronique-obstructive",
+      "gloss-spirometrie"
+    ]
+  },
+  {
+    "id": "gloss-bronchite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "respiratoire"
+    ],
+    "terme": "Bronchite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation des bronches, souvent due à un virus, qui fait tousser.",
+    "definitionExamen": "Inflammation de la muqueuse des bronches, le plus souvent d’origine virale ; elle peut être aiguë ou chronique.",
+    "decomposition": [
+      {
+        "morceau": "bronch",
+        "sens": "bronches",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient tousse depuis plusieurs jours et demande à voir son médecin : tu lui proposes une consultation et, si c’est la consigne de la structure, un masque en salle d’attente.",
+    "anglais": {
+      "terme": "bronchitis",
+      "exemple": "Would you like a mask while you wait?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Bronchite (bronches) ≠ bronchiolite (bronchioles, surtout chez le nourrisson) ≠ pneumopathie (poumon)."
+    ],
+    "lies": [
+      "gloss-bronchiolite",
+      "gloss-pneumopathie"
+    ]
+  },
+  {
+    "id": "gloss-bronchiolite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "respiratoire",
+      "pediatrie"
+    ],
+    "terme": "Bronchiolite",
+    "categorie": "pathologies",
+    "definitionSimple": "Infection respiratoire du nourrisson qui touche les plus petites bronches.",
+    "definitionExamen": "Infection virale des bronchioles (plus petites ramifications des bronches), fréquente chez le nourrisson lors des épidémies d’hiver ; elle peut gêner la respiration et l’alimentation.",
+    "decomposition": [
+      {
+        "morceau": "bronchiol",
+        "sens": "bronchioles (petites bronches)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En hiver, un père appelle pour son bébé qui tousse : tu appliques la procédure de la MSP (créneau le jour même avec la pédiatre ou le médecin traitant) et tu appelles le 15 devant tout signe d’urgence décrit par le protocole.",
+    "anglais": {
+      "terme": "bronchiolitis",
+      "exemple": "We can see your baby today at 2 p.m."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Bronchiolite (nourrisson, bronchioles) ≠ bronchite (bronches)."
+    ],
+    "lies": [
+      "gloss-bronchite"
+    ]
+  },
+  {
+    "id": "gloss-pneumopathie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "respiratoire"
+    ],
+    "terme": "Pneumopathie",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie du poumon ; le mot désigne souvent une infection pulmonaire (pneumonie).",
+    "definitionExamen": "Terme général désignant une atteinte du poumon. En pratique, il désigne souvent une pneumopathie infectieuse, c’est-à-dire une infection du tissu pulmonaire (pneumonie), confirmée notamment par une radiographie du thorax.",
+    "decomposition": [
+      {
+        "morceau": "pneum",
+        "sens": "poumon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "pathie",
+        "sens": "maladie",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le médecin prescrit une radiographie du thorax en urgence pour suspicion de pneumopathie : tu notes le caractère urgent en contactant le centre d’imagerie.",
+    "anglais": {
+      "terme": "pneumonia (lung infection)",
+      "exemple": "The doctor would like a chest X-ray today."
+    },
+    "synonymes": [
+      "pneumonie (pour une pneumopathie infectieuse)"
+    ],
+    "pieges": [
+      "-pathie = maladie en général ≠ -ite = inflammation."
+    ],
+    "lies": [
+      "gloss-bronchite",
+      "gloss-radiographie"
+    ]
+  },
+  {
+    "id": "gloss-bronchopneumopathie-chronique-obstructive",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "pathologie",
+      "respiratoire"
+    ],
+    "terme": "Bronchopneumopathie chronique obstructive",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie durable des bronches et des poumons qui rend la respiration difficile.",
+    "definitionExamen": "Maladie respiratoire chronique caractérisée par une obstruction permanente et progressive des voies aériennes, dont le tabagisme est la cause principale. Elle est diagnostiquée et suivie par spirométrie.",
+    "decomposition": [
+      {
+        "morceau": "bronch",
+        "sens": "bronches",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "pneum",
+        "sens": "poumon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "pathie",
+        "sens": "maladie",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "chron",
+        "sens": "temps (qui dure)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "obstruct",
+        "sens": "boucher",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ive",
+        "sens": "qui a la propriété de",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un courrier de pneumologie mentionne une « BPCO » : tu sais développer le sigle et tu programmes la spirométrie de contrôle demandée.",
+    "abreviation": "BPCO",
+    "anglais": {
+      "terme": "COPD (chronic obstructive pulmonary disease)",
+      "exemple": "Your breathing test is booked for next week."
+    },
+    "synonymes": [],
+    "pieges": [
+      "BPCO ≠ asthme : dans la BPCO, l’obstruction des bronches est permanente."
+    ],
+    "lies": [
+      "gloss-asthme",
+      "gloss-spirometrie",
+      "gloss-pneumopathie"
+    ]
+  },
+  {
+    "id": "gloss-grippe",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "infectieux",
+      "respiratoire"
+    ],
+    "terme": "Grippe",
+    "categorie": "pathologies",
+    "definitionSimple": "Infection virale contagieuse, surtout en hiver, avec fièvre, courbatures et grande fatigue.",
+    "definitionExamen": "Infection respiratoire aiguë due aux virus influenza, qui survient surtout sous forme d’épidémies hivernales. Une vaccination est proposée chaque année, en particulier aux personnes les plus fragiles.",
+    "decomposition": [],
+    "exemple": "Pendant l’épidémie de grippe, les appels augmentent : tu utilises les créneaux « urgence du jour » selon la procédure et tu proposes un masque aux patients qui toussent.",
+    "anglais": {
+      "terme": "flu (influenza)",
+      "exemple": "Have you come for the flu vaccine?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Grippe » est souvent employé à tort pour un simple rhume (rhinopharyngite)."
+    ],
+    "lies": [
+      "gloss-rhinopharyngite",
+      "gloss-vaccination"
+    ]
+  },
+  {
+    "id": "gloss-rhinopharyngite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "orl",
+      "infectieux"
+    ],
+    "terme": "Rhinopharyngite",
+    "categorie": "pathologies",
+    "definitionSimple": "Le rhume : inflammation du nez et de la gorge.",
+    "definitionExamen": "Inflammation, le plus souvent virale, des fosses nasales et du pharynx. C’est le « rhume » courant, très fréquent chez l’enfant.",
+    "decomposition": [
+      {
+        "morceau": "rhin",
+        "sens": "nez",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "pharyng",
+        "sens": "pharynx (gorge)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un parent appelle pour la rhinopharyngite de sa fille : tu proposes un rendez-vous selon les disponibilités et tu notes le motif dans AgendaSanté.",
+    "anglais": {
+      "terme": "common cold",
+      "exemple": "What is the reason for the appointment? A cold?"
+    },
+    "synonymes": [
+      "rhume (langage courant)"
+    ],
+    "pieges": [
+      "pharyng- = pharynx (gorge) ≠ laryng- = larynx (cordes vocales)."
+    ],
+    "lies": [
+      "gloss-sinusite",
+      "gloss-angine",
+      "gloss-otite"
+    ]
+  },
+  {
+    "id": "gloss-angine",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "orl",
+      "infectieux"
+    ],
+    "terme": "Angine",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation de la gorge et des amygdales.",
+    "definitionExamen": "Inflammation aiguë des amygdales et du pharynx, le plus souvent virale. Le médecin peut réaliser au cabinet un test rapide pour rechercher une origine bactérienne (streptocoque).",
+    "decomposition": [],
+    "exemple": "Un patient appelle pour une angine avec fièvre : tu lui proposes un créneau de consultation le jour même si la procédure le prévoit, sans donner de conseil de traitement.",
+    "anglais": {
+      "terme": "tonsillitis (sore throat)",
+      "exemple": "We have an appointment today for your sore throat."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Angine (gorge) ≠ angine de poitrine (angor : douleur cardiaque)."
+    ],
+    "lies": [
+      "gloss-angor",
+      "gloss-amygdalectomie",
+      "gloss-rhinopharyngite"
+    ]
+  },
+  {
+    "id": "gloss-otite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "orl",
+      "pediatrie"
+    ],
+    "terme": "Otite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation de l’oreille, très fréquente chez l’enfant.",
+    "definitionExamen": "Inflammation de l’oreille. L’otite moyenne aiguë, située derrière le tympan, est très fréquente chez le jeune enfant ; l’otite externe touche le conduit auditif.",
+    "decomposition": [
+      {
+        "morceau": "ot",
+        "sens": "oreille",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une maman appelle : son fils a mal à l’oreille depuis la nuit. Tu cherches un créneau le jour même avec la pédiatre ou le médecin traitant, selon la procédure de la MSP.",
+    "anglais": {
+      "terme": "ear infection (otitis)",
+      "exemple": "We can see your son this afternoon for his ear infection."
+    },
+    "synonymes": [],
+    "pieges": [
+      "ot(o)- = oreille, comme dans ORL (oto-rhino-laryngologie) ; ≠ odont(o)- = dent."
+    ],
+    "lies": [
+      "gloss-rhinopharyngite",
+      "gloss-audiogramme"
+    ]
+  },
+  {
+    "id": "gloss-sinusite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "orl"
+    ],
+    "terme": "Sinusite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation des sinus, les cavités creusées dans les os du visage.",
+    "definitionExamen": "Inflammation de la muqueuse des sinus de la face, souvent à la suite d’un rhume ; elle peut provoquer des douleurs du visage et un écoulement nasal.",
+    "decomposition": [
+      {
+        "morceau": "sinus",
+        "sens": "sinus (cavités de la face)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le médecin prescrit un scanner des sinus : tu orientes le patient vers Imagerie Rhône Horizon et tu lui demandes d’apporter l’ordonnance.",
+    "anglais": {
+      "terme": "sinusitis",
+      "exemple": "Please bring your prescription for the sinus scan."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-rhinopharyngite",
+      "gloss-tomodensitometrie"
+    ]
+  },
+  {
+    "id": "gloss-gastro-enterite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "digestif",
+      "infectieux"
+    ],
+    "terme": "Gastro-entérite",
+    "categorie": "pathologies",
+    "definitionSimple": "Infection de l’estomac et de l’intestin qui provoque diarrhée et vomissements.",
+    "definitionExamen": "Inflammation aiguë de l’estomac et de l’intestin, le plus souvent virale et contagieuse. Elle provoque diarrhée, vomissements et parfois fièvre, avec un risque de déshydratation chez le nourrisson et la personne âgée.",
+    "decomposition": [
+      {
+        "morceau": "gastr",
+        "sens": "estomac",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "entér",
+        "sens": "intestin",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pendant une épidémie, tu reçois de nombreux appels pour une gastro-entérite : tu notes le motif et tu signales au médecin les appels concernant un nourrisson ou une personne âgée, selon la procédure.",
+    "anglais": {
+      "terme": "gastroenteritis (stomach bug)",
+      "exemple": "Is it for vomiting and diarrhoea?"
+    },
+    "synonymes": [
+      "« gastro » (langage courant)",
+      "GEA (gastro-entérite aiguë)"
+    ],
+    "pieges": [
+      "« Une gastro » (gastro-entérite) ≠ une gastroscopie (examen de l’estomac)."
+    ],
+    "lies": [
+      "gloss-gastroscopie"
+    ]
+  },
+  {
+    "id": "gloss-appendicite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "digestif",
+      "urgence"
+    ],
+    "terme": "Appendicite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation de l’appendice, qui nécessite souvent une opération en urgence.",
+    "definitionExamen": "Inflammation aiguë de l’appendice, petit prolongement du côlon. C’est une urgence chirurgicale fréquente dont le traitement habituel est l’appendicectomie.",
+    "decomposition": [
+      {
+        "morceau": "appendic",
+        "sens": "appendice",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un compte rendu des urgences, tu lis « appendicite » puis « appendicectomie » : tu distingues bien l’inflammation de l’opération qui enlève l’appendice.",
+    "anglais": {
+      "terme": "appendicitis",
+      "exemple": "Your son was operated on for appendicitis, is that right?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Appendicite (-ite : inflammation) ≠ appendicectomie (-ectomie : ablation)."
+    ],
+    "lies": [
+      "gloss-appendicectomie"
+    ]
+  },
+  {
+    "id": "gloss-cholecystite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "digestif"
+    ],
+    "terme": "Cholécystite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation de la vésicule biliaire.",
+    "definitionExamen": "Inflammation aiguë de la vésicule biliaire, le plus souvent liée à des calculs (lithiase biliaire). Elle peut conduire à une cholécystectomie.",
+    "decomposition": [
+      {
+        "morceau": "chol",
+        "sens": "bile",
+        "nature": "racine"
+      },
+      {
+        "morceau": "é",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "cyst",
+        "sens": "vessie, vésicule",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le chirurgien dicte : « cholécystite lithiasique, cholécystectomie programmée ». Tu transcris sans faute : chol-é-cyst-ite.",
+    "anglais": {
+      "terme": "cholecystitis (gallbladder inflammation)",
+      "exemple": "Your gallbladder surgery is scheduled for next month."
+    },
+    "synonymes": [],
+    "pieges": [
+      "cyst- = vessie ou vésicule : cholécystite (vésicule biliaire) ≠ cystite (vessie urinaire)."
+    ],
+    "lies": [
+      "gloss-cholecystectomie",
+      "gloss-cystite"
+    ]
+  },
+  {
+    "id": "gloss-hepatite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "digestif",
+      "infectieux"
+    ],
+    "terme": "Hépatite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation du foie.",
+    "definitionExamen": "Inflammation du foie, d’origine virale (virus des hépatites A, B, C…), toxique (alcool, médicaments) ou auto-immune. Elle peut être aiguë ou chronique.",
+    "decomposition": [
+      {
+        "morceau": "hépat",
+        "sens": "foie",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une ordonnance de bilan sanguin mentionne « sérologies hépatite B » : tu programmes le prélèvement sanguin et tu ne commentes pas la prescription.",
+    "anglais": {
+      "terme": "hepatitis",
+      "exemple": "Your blood test is on Monday morning."
+    },
+    "synonymes": [],
+    "pieges": [
+      "hépat- = foie ≠ hém(at)- = sang."
+    ],
+    "lies": [
+      "gloss-prise-de-sang",
+      "gloss-vaccination"
+    ]
+  },
+  {
+    "id": "gloss-reflux-gastro-oesophagien",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "digestif"
+    ],
+    "terme": "Reflux gastro-œsophagien",
+    "categorie": "pathologies",
+    "definitionSimple": "Remontée du contenu acide de l’estomac vers l’œsophage.",
+    "definitionExamen": "Remontée anormale d’une partie du contenu de l’estomac dans l’œsophage, responsable de brûlures et de remontées acides. Une gastroscopie peut être prescrite dans le bilan.",
+    "decomposition": [
+      {
+        "morceau": "re",
+        "sens": "en retour",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "flux",
+        "sens": "écoulement",
+        "nature": "racine"
+      },
+      {
+        "morceau": "gastr",
+        "sens": "estomac",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "œsophag",
+        "sens": "œsophage",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ien",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une ordonnance de gastroscopie mentionne « RGO » : tu développes le sigle et tu orientes le patient vers le service qui réalise l’examen.",
+    "abreviation": "RGO",
+    "anglais": {
+      "terme": "acid reflux (GORD/GERD)",
+      "exemple": "Your stomach examination is booked with the gastroenterology department."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : œsophage s’écrit avec « œ » (o et e liés)."
+    ],
+    "lies": [
+      "gloss-gastroscopie"
+    ]
+  },
+  {
+    "id": "gloss-hernie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "digestif",
+      "rhumatologie"
+    ],
+    "terme": "Hernie",
+    "categorie": "pathologies",
+    "definitionSimple": "Organe ou tissu qui sort de sa place normale par un point faible.",
+    "definitionExamen": "Saillie d’un organe ou d’une partie d’organe hors de la cavité qui le contient normalement, à travers un orifice naturel ou une zone de faiblesse : hernie inguinale, ombilicale, discale…",
+    "decomposition": [],
+    "exemple": "Un patient appelle pour « sa hernie » : tu lui demandes s’il s’agit d’une hernie au pli de l’aine ou d’une hernie discale, car ce ne sont pas les mêmes spécialistes.",
+    "anglais": {
+      "terme": "hernia",
+      "exemple": "Is it a hernia in the groin or in the back?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hernie inguinale (paroi du ventre, au pli de l’aine) ≠ hernie discale (disque entre deux vertèbres)."
+    ],
+    "lies": [
+      "gloss-intervention-chirurgicale",
+      "gloss-lombalgie"
+    ]
+  },
+  {
+    "id": "gloss-arthrose",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "rhumatologie"
+    ],
+    "terme": "Arthrose",
+    "categorie": "pathologies",
+    "definitionSimple": "Usure du cartilage des articulations.",
+    "definitionExamen": "Maladie dégénérative des articulations, caractérisée par l’usure progressive du cartilage. Elle provoque douleurs et raideur et touche souvent le genou, la hanche et les mains.",
+    "decomposition": [
+      {
+        "morceau": "arthr",
+        "sens": "articulation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ose",
+        "sens": "maladie non inflammatoire, dégénérescence",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Vidal reçoit une patiente pour une arthrose des mains : tu programmes la consultation de rhumatologie et tu lui demandes d’apporter ses radiographies.",
+    "anglais": {
+      "terme": "osteoarthritis",
+      "exemple": "Please bring your X-rays to the appointment."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Arthrose (-ose : usure, dégénérescence) ≠ arthrite (-ite : inflammation)."
+    ],
+    "lies": [
+      "gloss-arthrite",
+      "gloss-coxarthrose",
+      "gloss-gonarthrose"
+    ]
+  },
+  {
+    "id": "gloss-arthrite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "rhumatologie"
+    ],
+    "terme": "Arthrite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation d’une articulation.",
+    "definitionExamen": "Inflammation d’une ou de plusieurs articulations (gonflement, douleur, chaleur), d’origine infectieuse, rhumatismale ou liée à des cristaux (goutte).",
+    "decomposition": [
+      {
+        "morceau": "arthr",
+        "sens": "articulation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le médecin écrit « arthrite du genou » sur une demande d’avis : tu ne la confonds pas avec une arthrose et tu notes le motif tel quel.",
+    "anglais": {
+      "terme": "arthritis",
+      "exemple": "The rheumatologist will see you about your arthritis."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Arthrite (inflammation) ≠ arthrose (usure).",
+      "En anglais, « arthritis » désigne aussi l’arthrose (osteoarthritis) : fais préciser."
+    ],
+    "lies": [
+      "gloss-arthrose",
+      "gloss-polyarthrite-rhumatoide"
+    ]
+  },
+  {
+    "id": "gloss-coxarthrose",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "rhumatologie",
+      "orthopedie"
+    ],
+    "terme": "Coxarthrose",
+    "categorie": "pathologies",
+    "definitionSimple": "Arthrose de la hanche.",
+    "definitionExamen": "Arthrose de l’articulation de la hanche. À un stade avancé, elle peut conduire à la pose d’une prothèse totale de hanche (PTH).",
+    "decomposition": [
+      {
+        "morceau": "cox",
+        "sens": "hanche",
+        "nature": "racine"
+      },
+      {
+        "morceau": "arthr",
+        "sens": "articulation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ose",
+        "sens": "maladie non inflammatoire, dégénérescence",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Ferreira programme une prothèse de hanche pour coxarthrose : tu organises les rendez-vous dans l’ordre de la procédure (consultation pré-anesthésique, pré-admission, intervention, consultation post-opératoire).",
+    "anglais": {
+      "terme": "hip osteoarthritis",
+      "exemple": "Your hip replacement is planned for March."
+    },
+    "synonymes": [],
+    "pieges": [
+      "cox- = hanche ; gon- = genou : coxarthrose ≠ gonarthrose."
+    ],
+    "lies": [
+      "gloss-gonarthrose",
+      "gloss-prothese",
+      "gloss-arthrose"
+    ]
+  },
+  {
+    "id": "gloss-gonarthrose",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "rhumatologie",
+      "orthopedie"
+    ],
+    "terme": "Gonarthrose",
+    "categorie": "pathologies",
+    "definitionSimple": "Arthrose du genou.",
+    "definitionExamen": "Arthrose de l’articulation du genou. À un stade avancé, elle peut conduire à la pose d’une prothèse totale de genou (PTG).",
+    "decomposition": [
+      {
+        "morceau": "gon",
+        "sens": "genou",
+        "nature": "racine"
+      },
+      {
+        "morceau": "arthr",
+        "sens": "articulation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ose",
+        "sens": "maladie non inflammatoire, dégénérescence",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Sur une demande de consultation d’orthopédie, tu lis « gonarthrose droite » : tu sais qu’il s’agit du genou et tu programmes une première consultation.",
+    "anglais": {
+      "terme": "knee osteoarthritis",
+      "exemple": "Is it your right knee?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "gon- = genou ≠ cox- = hanche."
+    ],
+    "lies": [
+      "gloss-coxarthrose",
+      "gloss-prothese",
+      "gloss-arthroscopie"
+    ]
+  },
+  {
+    "id": "gloss-polyarthrite-rhumatoide",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "pathologie",
+      "rhumatologie"
+    ],
+    "terme": "Polyarthrite rhumatoïde",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie inflammatoire chronique qui touche plusieurs articulations.",
+    "definitionExamen": "Rhumatisme inflammatoire chronique d’origine auto-immune, qui atteint plusieurs articulations, souvent les mains et les poignets, de façon symétrique. Elle peut être reconnue en affection de longue durée (ALD).",
+    "decomposition": [
+      {
+        "morceau": "poly",
+        "sens": "plusieurs",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "arthr",
+        "sens": "articulation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "rhumat",
+        "sens": "rhumatisme",
+        "nature": "racine"
+      },
+      {
+        "morceau": "oïde",
+        "sens": "qui ressemble à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente suivie par le Dr Vidal pour une polyarthrite rhumatoïde demande à avancer son rendez-vous : tu notes « PR » comme motif et tu transmets la demande au praticien.",
+    "abreviation": "PR",
+    "anglais": {
+      "terme": "rheumatoid arthritis",
+      "exemple": "I will ask the rheumatologist if we can see you earlier."
+    },
+    "synonymes": [],
+    "pieges": [
+      "poly- = plusieurs : polyarthrite (plusieurs articulations) ≠ arthrite (une ou plusieurs)."
+    ],
+    "lies": [
+      "gloss-arthrite",
+      "gloss-infiltration"
+    ]
+  },
+  {
+    "id": "gloss-osteoporose",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "rhumatologie"
+    ],
+    "terme": "Ostéoporose",
+    "categorie": "pathologies",
+    "definitionSimple": "Fragilité des os, qui deviennent poreux et se cassent plus facilement.",
+    "definitionExamen": "Maladie du squelette caractérisée par une diminution de la masse osseuse et une altération de sa structure, qui augmente le risque de fracture. Elle est dépistée et suivie par une densitométrie osseuse.",
+    "decomposition": [
+      {
+        "morceau": "osté",
+        "sens": "os",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "por",
+        "sens": "pore, trou",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ose",
+        "sens": "maladie non inflammatoire, dégénérescence",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une ordonnance de densitométrie osseuse mentionne « ostéoporose » : tu orientes la patiente vers le centre d’imagerie qui réalise cet examen.",
+    "anglais": {
+      "terme": "osteoporosis",
+      "exemple": "The bone density scan is done at the imaging centre."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Ostéoporose (os fragiles) ≠ arthrose (cartilage usé)."
+    ],
+    "lies": [
+      "gloss-densitometrie-osseuse",
+      "gloss-fracture"
+    ]
+  },
+  {
+    "id": "gloss-fracture",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "traumatologie",
+      "orthopedie"
+    ],
+    "terme": "Fracture",
+    "categorie": "pathologies",
+    "definitionSimple": "Os cassé, complètement ou en partie.",
+    "definitionExamen": "Rupture (cassure) d’un os, complète ou incomplète, le plus souvent due à un traumatisme. Elle est confirmée par une radiographie et peut être traitée par immobilisation (plâtre) ou par chirurgie (ostéosynthèse).",
+    "decomposition": [],
+    "exemple": "Un patient du Dr Dupuis vient pour le contrôle de sa fracture : tu programmes la radiographie de contrôle avant la consultation, le même jour, selon la procédure du CH des Quatre-Vents.",
+    "anglais": {
+      "terme": "fracture (broken bone)",
+      "exemple": "You need an X-ray before seeing the surgeon."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Fracture (os cassé) ≠ luxation (os déboîtés) ≠ entorse (ligaments)."
+    ],
+    "lies": [
+      "gloss-entorse",
+      "gloss-platre",
+      "gloss-osteosynthese"
+    ]
+  },
+  {
+    "id": "gloss-entorse",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "traumatologie"
+    ],
+    "terme": "Entorse",
+    "categorie": "pathologies",
+    "definitionSimple": "Étirement ou déchirure des ligaments d’une articulation, souvent la cheville.",
+    "definitionExamen": "Lésion des ligaments d’une articulation à la suite d’un mouvement forcé (torsion), de gravité variable. La cheville et le genou sont souvent touchés.",
+    "decomposition": [],
+    "exemple": "Un sportif appelle après une entorse de la cheville : tu lui proposes un rendez-vous et, s’il a une ordonnance de radiographie, tu lui indiques qu’il doit l’apporter.",
+    "anglais": {
+      "terme": "sprain (sprained ankle)",
+      "exemple": "Do you have a prescription for an X-ray of your ankle?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Entorse = ligaments ; luxation = os déboîtés ; fracture = os cassé."
+    ],
+    "lies": [
+      "gloss-luxation",
+      "gloss-fracture",
+      "gloss-kinesitherapie"
+    ]
+  },
+  {
+    "id": "gloss-luxation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "traumatologie"
+    ],
+    "terme": "Luxation",
+    "categorie": "pathologies",
+    "definitionSimple": "Déboîtement d’une articulation : les os ne sont plus en face l’un de l’autre.",
+    "definitionExamen": "Perte du contact normal entre les surfaces d’une articulation (os déboîtés), le plus souvent après un traumatisme. L’épaule est fréquemment concernée.",
+    "decomposition": [],
+    "exemple": "Dans un compte rendu de traumatologie, tu lis « luxation de l’épaule réduite aux urgences » : tu classes le document et tu programmes la consultation de suivi demandée.",
+    "anglais": {
+      "terme": "dislocation (dislocated shoulder)",
+      "exemple": "Your follow-up appointment for your shoulder is on Friday."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Luxation (os déboîtés) ≠ entorse (ligaments) ≠ fracture (os cassé)."
+    ],
+    "lies": [
+      "gloss-entorse",
+      "gloss-fracture"
+    ]
+  },
+  {
+    "id": "gloss-tendinite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "rhumatologie"
+    ],
+    "terme": "Tendinite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation d’un tendon.",
+    "definitionExamen": "Inflammation d’un tendon (attache du muscle sur l’os), souvent liée à des gestes répétés. Les médecins emploient aussi le terme plus large de tendinopathie.",
+    "decomposition": [
+      {
+        "morceau": "tendin",
+        "sens": "tendon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient apporte une ordonnance de kinésithérapie pour une tendinite de l’épaule : tu programmes ses séances avec M. Perrin.",
+    "anglais": {
+      "terme": "tendinitis",
+      "exemple": "Your physiotherapy sessions start on Monday."
+    },
+    "synonymes": [
+      "tendinopathie (terme plus large)"
+    ],
+    "pieges": [
+      "Orthographe : tendinite (et non « tendonite »)."
+    ],
+    "lies": [
+      "gloss-kinesitherapie",
+      "gloss-infiltration"
+    ]
+  },
+  {
+    "id": "gloss-lombalgie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "rhumatologie"
+    ],
+    "terme": "Lombalgie",
+    "categorie": "pathologies",
+    "definitionSimple": "Douleur du bas du dos.",
+    "definitionExamen": "Douleur de la région lombaire (bas du dos). Le « lumbago » désigne une lombalgie aiguë ; quand la douleur descend dans la jambe, on parle de lombosciatique.",
+    "decomposition": [
+      {
+        "morceau": "lomb",
+        "sens": "lombes (bas du dos)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "algie",
+        "sens": "douleur",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient bloqué par une lombalgie demande une visite à domicile : tu notes le motif et tu transmets la demande au médecin, qui décide.",
+    "anglais": {
+      "terme": "low back pain",
+      "exemple": "Can you come to the practice, or do you need a home visit?"
+    },
+    "synonymes": [
+      "mal de dos",
+      "lumbago (forme aiguë)"
+    ],
+    "pieges": [
+      "-algie = douleur (lombalgie, névralgie) ≠ -ite = inflammation."
+    ],
+    "lies": [
+      "gloss-kinesitherapie",
+      "gloss-hernie"
+    ]
+  },
+  {
+    "id": "gloss-migraine",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "neurologie"
+    ],
+    "terme": "Migraine",
+    "categorie": "pathologies",
+    "definitionSimple": "Maux de tête intenses qui reviennent par crises.",
+    "definitionExamen": "Maladie neurologique caractérisée par des crises récurrentes de céphalées (maux de tête), souvent d’un seul côté et pulsatiles, parfois accompagnées de nausées et d’une gêne à la lumière et au bruit.",
+    "decomposition": [],
+    "exemple": "Une patiente en crise de migraine attend son rendez-vous : si c’est possible, tu lui proposes un endroit plus calme et moins éclairé de la salle d’attente.",
+    "anglais": {
+      "terme": "migraine",
+      "exemple": "Would you like to wait in a quieter room?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Migraine (maladie évoluant par crises) ≠ céphalée (tout mal de tête)."
+    ],
+    "lies": [
+      "gloss-epilepsie"
+    ]
+  },
+  {
+    "id": "gloss-epilepsie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "neurologie"
+    ],
+    "terme": "Épilepsie",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie du cerveau qui provoque des crises (convulsions, absences…).",
+    "definitionExamen": "Maladie neurologique caractérisée par la répétition de crises dues à une activité électrique anormale du cerveau. Les crises prennent des formes variées (convulsions, absences…) ; l’électroencéphalogramme (EEG) fait partie du bilan.",
+    "decomposition": [
+      {
+        "morceau": "épi",
+        "sens": "sur",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "lepsie",
+        "sens": "crise, fait d’être saisi",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient fait une crise convulsive en salle d’attente : tu alertes immédiatement un soignant, tu éloignes les objets autour de lui et tu appliques la procédure d’urgence.",
+    "anglais": {
+      "terme": "epilepsy (seizure)",
+      "exemple": "Is your EEG appointment for epilepsy?"
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-electroencephalogramme",
+      "gloss-migraine"
+    ]
+  },
+  {
+    "id": "gloss-depression",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "psychiatrie"
+    ],
+    "terme": "Dépression",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie qui entraîne une tristesse durable et une perte d’intérêt pour les activités.",
+    "definitionExamen": "Trouble de l’humeur caractérisé par une tristesse persistante, une perte d’intérêt ou de plaisir et d’autres symptômes (fatigue, troubles du sommeil, de l’appétit, de la concentration) qui durent plusieurs semaines.",
+    "decomposition": [],
+    "exemple": "Un patient très abattu appelle pour un rendez-vous : tu l’écoutes avec bienveillance, tu proposes un créneau rapide et tu signales au médecin toute parole inquiétante.",
+    "anglais": {
+      "terme": "depression",
+      "exemple": "I can offer you an appointment tomorrow morning."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Dépression (maladie) ≠ « coup de déprime » passager du langage courant."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-eczema",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "dermatologie"
+    ],
+    "terme": "Eczéma",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie de la peau avec des plaques rouges qui démangent.",
+    "definitionExamen": "Inflammation de la peau (dermatose) qui se manifeste par des plaques rouges, des démangeaisons et parfois de petites vésicules. Les formes les plus fréquentes sont l’eczéma atopique et l’eczéma de contact ; il n’est pas contagieux.",
+    "decomposition": [],
+    "exemple": "Le médecin traitant adresse un enfant pour un eczéma : tu programmes la consultation de dermatologie avec le Dr Fontaine et tu demandes d’apporter le courrier d’adressage.",
+    "anglais": {
+      "terme": "eczema",
+      "exemple": "Please bring the letter from your GP."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : eczéma (c puis z).",
+      "Eczéma ≠ psoriasis."
+    ],
+    "lies": [
+      "gloss-psoriasis",
+      "gloss-allergie"
+    ]
+  },
+  {
+    "id": "gloss-psoriasis",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "dermatologie"
+    ],
+    "terme": "Psoriasis",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie chronique de la peau avec des plaques rouges couvertes de petites peaux blanches.",
+    "definitionExamen": "Maladie inflammatoire chronique de la peau, non contagieuse, évoluant par poussées. Elle se manifeste par des plaques rouges épaisses couvertes de squames (petites peaux blanches qui se détachent).",
+    "decomposition": [
+      {
+        "morceau": "psor",
+        "sens": "démangeaison",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iasis",
+        "sens": "état maladif",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient suivi pour un psoriasis demande un rendez-vous de suivi avec le Dr Fontaine : tu vérifies l’adressage par le médecin traitant et tu programmes la consultation.",
+    "anglais": {
+      "terme": "psoriasis",
+      "exemple": "Your dermatology appointment is on Thursday."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : le p initial ne se prononce pas mais s’écrit (psoriasis).",
+      "Psoriasis ≠ eczéma."
+    ],
+    "lies": [
+      "gloss-eczema"
+    ]
+  },
+  {
+    "id": "gloss-melanome",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "dermatologie",
+      "cancerologie"
+    ],
+    "terme": "Mélanome",
+    "categorie": "pathologies",
+    "definitionSimple": "Cancer de la peau qui naît des cellules qui donnent sa couleur à la peau.",
+    "definitionExamen": "Tumeur maligne développée à partir des mélanocytes, cellules qui fabriquent le pigment de la peau (mélanine). Il peut apparaître sur un grain de beauté existant ou sur une peau saine.",
+    "decomposition": [
+      {
+        "morceau": "mélan",
+        "sens": "noir",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ome",
+        "sens": "tumeur",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient veut faire examiner un grain de beauté qui a changé d’aspect : tu proposes une consultation au médecin traitant, qui l’adressera si besoin au Dr Fontaine, selon le parcours de soins.",
+    "anglais": {
+      "terme": "melanoma (skin cancer)",
+      "exemple": "First, your GP will see you, then the dermatologist if needed."
+    },
+    "synonymes": [],
+    "pieges": [
+      "-ome = tumeur (mélanome, carcinome…), mais une tumeur en -ome n’est pas toujours un cancer (le lipome est bénin)."
+    ],
+    "lies": [
+      "gloss-tumeur",
+      "gloss-cancer",
+      "gloss-exerese"
+    ]
+  },
+  {
+    "id": "gloss-allergie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "immunologie"
+    ],
+    "terme": "Allergie",
+    "categorie": "pathologies",
+    "definitionSimple": "Réaction excessive du corps contre une substance habituellement sans danger.",
+    "definitionExamen": "Réaction anormale et excessive du système immunitaire au contact d’une substance étrangère (allergène) : pollens, aliments, médicaments, produits de contraste… Elle va d’une gêne légère à une réaction grave (choc anaphylactique).",
+    "decomposition": [
+      {
+        "morceau": "all",
+        "sens": "autre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ergie",
+        "sens": "réaction",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour un scanner avec injection, tu demandes au patient, dès la prise de rendez-vous, de signaler toute allergie connue ; tu transmets l’information au radiologue, qui décide.",
+    "anglais": {
+      "terme": "allergy",
+      "exemple": "Do you have any allergies?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Une allergie déclarée par le patient ne se juge pas à l’accueil : elle est transmise au médecin ou au radiologue."
+    ],
+    "lies": [
+      "gloss-produit-de-contraste",
+      "gloss-eczema"
+    ]
+  },
+  {
+    "id": "gloss-cataracte",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "ophtalmologie"
+    ],
+    "terme": "Cataracte",
+    "categorie": "pathologies",
+    "definitionSimple": "Le cristallin de l’œil devient opaque et la vue se trouble.",
+    "definitionExamen": "Opacification progressive du cristallin (lentille naturelle de l’œil), fréquente avec l’âge, qui entraîne une baisse de la vision. Elle est traitée par une intervention chirurgicale, le plus souvent en ambulatoire.",
+    "decomposition": [],
+    "exemple": "Une patiente opérée de la cataracte en ambulatoire demande un rendez-vous de contrôle : tu le programmes à la date indiquée par le chirurgien.",
+    "anglais": {
+      "terme": "cataract",
+      "exemple": "Your cataract check-up is booked for next week."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Cataracte (cristallin opaque) ≠ glaucome (atteinte du nerf optique)."
+    ],
+    "lies": [
+      "gloss-glaucome",
+      "gloss-chirurgie-ambulatoire"
+    ]
+  },
+  {
+    "id": "gloss-glaucome",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "ophtalmologie"
+    ],
+    "terme": "Glaucome",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie de l’œil qui abîme le nerf optique, souvent à cause d’une pression trop forte dans l’œil.",
+    "definitionExamen": "Maladie du nerf optique, le plus souvent associée à une pression trop élevée à l’intérieur de l’œil, qui réduit progressivement le champ visuel. Dépistée tôt, elle peut être surveillée et traitée.",
+    "decomposition": [],
+    "exemple": "Un patient suivi pour un glaucome appelle pour son contrôle annuel : tu programmes la consultation et, si le médecin l’a prévu, l’examen du fond d’œil.",
+    "anglais": {
+      "terme": "glaucoma",
+      "exemple": "Your eye check-up is booked for May."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Glaucome (nerf optique) ≠ cataracte (cristallin)."
+    ],
+    "lies": [
+      "gloss-cataracte",
+      "gloss-fond-d-oeil"
+    ]
+  },
+  {
+    "id": "gloss-conjonctivite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "ophtalmologie"
+    ],
+    "terme": "Conjonctivite",
+    "categorie": "pathologies",
+    "definitionSimple": "Inflammation de la membrane qui recouvre le blanc de l’œil : l’œil est rouge.",
+    "definitionExamen": "Inflammation de la conjonctive, fine membrane qui tapisse l’intérieur des paupières et le blanc de l’œil, d’origine infectieuse, allergique ou irritative. L’œil est rouge et larmoie.",
+    "decomposition": [
+      {
+        "morceau": "conjonctiv",
+        "sens": "conjonctive",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un parent appelle : son enfant a les yeux rouges et collés, et la crèche lui demande de consulter. Tu proposes un rendez-vous avec la pédiatre ou le médecin traitant, selon la procédure de la MSP.",
+    "anglais": {
+      "terme": "conjunctivitis (pink eye)",
+      "exemple": "We can see your child this afternoon."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-allergie"
+    ]
+  },
+  {
+    "id": "gloss-cystite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "urologie",
+      "infectieux"
+    ],
+    "terme": "Cystite",
+    "categorie": "pathologies",
+    "definitionSimple": "Infection urinaire de la vessie, avec des brûlures en urinant.",
+    "definitionExamen": "Inflammation de la vessie, le plus souvent due à une infection bactérienne. Fréquente chez la femme, elle provoque brûlures et envies fréquentes d’uriner ; le médecin peut prescrire un ECBU.",
+    "decomposition": [
+      {
+        "morceau": "cyst",
+        "sens": "vessie",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente appelle pour une cystite : tu lui proposes un créneau de consultation le jour même si la procédure le prévoit, sans lui donner de conseil de traitement.",
+    "anglais": {
+      "terme": "cystitis (bladder infection)",
+      "exemple": "The doctor can see you this afternoon."
+    },
+    "synonymes": [
+      "infection urinaire basse (sens proche)"
+    ],
+    "pieges": [
+      "cyst- = vessie : cystite ≠ cholécystite (vésicule biliaire)."
+    ],
+    "lies": [
+      "gloss-examen-cytobacteriologique-des-urines",
+      "gloss-cystoscopie",
+      "gloss-cholecystite"
+    ]
+  },
+  {
+    "id": "gloss-insuffisance-renale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "nephrologie"
+    ],
+    "terme": "Insuffisance rénale",
+    "categorie": "pathologies",
+    "definitionSimple": "Les reins ne filtrent plus assez bien le sang.",
+    "definitionExamen": "Diminution de la capacité des reins à filtrer le sang et à éliminer les déchets ; elle peut être aiguë ou chronique. Au stade le plus avancé, une dialyse ou une greffe de rein peut être nécessaire.",
+    "decomposition": [
+      {
+        "morceau": "in",
+        "sens": "non, pas",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "suffis",
+        "sens": "suffire",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ance",
+        "sens": "état",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "rén",
+        "sens": "rein",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ale",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient en insuffisance rénale est dialysé plusieurs fois par semaine : tu évites ses jours de dialyse quand tu lui proposes un rendez-vous.",
+    "abreviation": "IR",
+    "anglais": {
+      "terme": "kidney failure",
+      "exemple": "Which days do you have dialysis?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "rén- (latin) et néphr- (grec) désignent tous deux le rein."
+    ],
+    "lies": [
+      "gloss-dialyse",
+      "gloss-greffe"
+    ]
+  },
+  {
+    "id": "gloss-anemie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "hematologie"
+    ],
+    "terme": "Anémie",
+    "categorie": "pathologies",
+    "definitionSimple": "Manque d’hémoglobine dans le sang, qui donne fatigue et pâleur.",
+    "definitionExamen": "Diminution du taux d’hémoglobine dans le sang en dessous des valeurs normales. Elle est mise en évidence par une numération formule sanguine (NFS).",
+    "decomposition": [
+      {
+        "morceau": "an",
+        "sens": "sans, absence",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "émie",
+        "sens": "dans le sang",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le médecin prescrit une NFS de contrôle pour une anémie : tu programmes le prélèvement sanguin avec Mme Haddad et tu demandes à la patiente d’apporter l’ordonnance.",
+    "anglais": {
+      "terme": "anaemia (US: anemia)",
+      "exemple": "Please bring your prescription for the blood test."
+    },
+    "synonymes": [],
+    "pieges": [
+      "an- = sans, mais l’anémie n’est pas une « absence de sang » : c’est un manque d’hémoglobine."
+    ],
+    "lies": [
+      "gloss-numeration-formule-sanguine",
+      "gloss-transfusion-sanguine"
+    ]
+  },
+  {
+    "id": "gloss-cancer",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "cancerologie"
+    ],
+    "terme": "Cancer",
+    "categorie": "pathologies",
+    "definitionSimple": "Maladie due à des cellules anormales qui se multiplient sans contrôle.",
+    "definitionExamen": "Maladie caractérisée par la prolifération incontrôlée de cellules anormales, qui forment une tumeur maligne capable d’envahir les tissus voisins et de se disséminer à distance (métastases). Il peut être reconnu en affection de longue durée (ALD).",
+    "decomposition": [],
+    "exemple": "Une patiente en traitement pour un cancer appelle pour décaler un rendez-vous : tu fais preuve de discrétion et tu ne nommes jamais sa maladie à voix haute à l’accueil.",
+    "anglais": {
+      "terme": "cancer",
+      "exemple": "I will move your appointment to Thursday."
+    },
+    "synonymes": [
+      "tumeur maligne"
+    ],
+    "pieges": [
+      "« Tumeur » ne veut pas toujours dire cancer : une tumeur peut être bénigne."
+    ],
+    "lies": [
+      "gloss-tumeur",
+      "gloss-metastase",
+      "gloss-chimiotherapie"
+    ]
+  },
+  {
+    "id": "gloss-tumeur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pathologie",
+      "cancerologie"
+    ],
+    "terme": "Tumeur",
+    "categorie": "pathologies",
+    "definitionSimple": "Masse due à la multiplication anormale de cellules ; elle peut être bénigne ou maligne.",
+    "definitionExamen": "Prolifération anormale de cellules formant une masse. Une tumeur bénigne reste localisée et ne donne pas de métastases ; une tumeur maligne (cancer) peut envahir les tissus voisins et se disséminer.",
+    "decomposition": [],
+    "exemple": "En classant un compte rendu de biopsie, tu ne commentes jamais auprès du patient la nature de la tumeur : c’est le médecin qui annonce le résultat.",
+    "anglais": {
+      "terme": "tumour (US: tumor)",
+      "exemple": "The doctor will explain your results during the appointment."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Tumeur bénigne (non cancéreuse) ≠ tumeur maligne (cancéreuse).",
+      "Orthographe au féminin : bénigne, maligne."
+    ],
+    "lies": [
+      "gloss-cancer",
+      "gloss-biopsie",
+      "gloss-melanome"
+    ]
+  },
+  {
+    "id": "gloss-metastase",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-terminologie-liee-aux-pathologies-courantes",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pathologie",
+      "cancerologie"
+    ],
+    "terme": "Métastase",
+    "categorie": "pathologies",
+    "definitionSimple": "Foyer de cancer apparu à distance de la tumeur de départ.",
+    "definitionExamen": "Tumeur secondaire formée par des cellules cancéreuses qui ont migré, par le sang ou la lymphe, depuis la tumeur primitive vers un autre organe.",
+    "decomposition": [
+      {
+        "morceau": "méta",
+        "sens": "changement",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "stase",
+        "sens": "position, place",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En préparant un dossier pour la réunion de concertation pluridisciplinaire, tu rassembles les comptes rendus d’imagerie qui recherchent d’éventuelles métastases.",
+    "anglais": {
+      "terme": "metastasis (secondary cancer)",
+      "exemple": "The doctor will discuss your scan results with you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Une métastase osseuse d’un cancer du sein reste un cancer du sein, pas un cancer des os."
+    ],
+    "lies": [
+      "gloss-cancer",
+      "gloss-tomographie-par-emission-de-positons"
+    ]
+  }
+]

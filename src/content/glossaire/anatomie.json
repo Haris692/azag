@@ -1,0 +1,1721 @@
+[
+  {
+    "id": "gloss-appareil-digestif",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "appareil",
+      "digestif"
+    ],
+    "terme": "Appareil digestif",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble des organes qui transforment les aliments pour que le corps puisse les utiliser.",
+    "definitionExamen": "Ensemble formé par le tube digestif (bouche, œsophage, estomac, intestin grêle, côlon, rectum, anus) et les glandes annexes (foie, vésicule biliaire, pancréas). Spécialité : (hépato-)gastro-entérologie.",
+    "decomposition": [],
+    "exemple": "Un courrier d’adressage mentionne des « troubles digestifs » : tu sais que la demande relève de la gastro-entérologie, la spécialité de l’appareil digestif.",
+    "anglais": {
+      "terme": "digestive system",
+      "exemple": "This department treats the digestive system. Please take a seat, the doctor will call you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le foie et le pancréas font partie de l’appareil digestif, même si les aliments n’y passent pas"
+    ],
+    "lies": [
+      "gloss-estomac",
+      "gloss-intestin",
+      "gloss-foie"
+    ]
+  },
+  {
+    "id": "gloss-appareil-respiratoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "appareil",
+      "respiratoire"
+    ],
+    "terme": "Appareil respiratoire",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble des organes qui permettent de respirer.",
+    "definitionExamen": "Ensemble formé par les voies aériennes (nez, pharynx, larynx, trachée, bronches) et les poumons, qui assurent les échanges entre l’air et le sang (apport d’oxygène, rejet du gaz carbonique). Spécialité : pneumologie.",
+    "decomposition": [],
+    "exemple": "Le Dr Benali adresse M. Lopez à un pneumologue pour un bilan respiratoire : tu sais que la pneumologie s’occupe de l’appareil respiratoire et tu prépares le courrier.",
+    "anglais": {
+      "terme": "respiratory system",
+      "exemple": "The lung specialist checks your respiratory system. Please bring your last chest X-ray."
+    },
+    "synonymes": [],
+    "pieges": [
+      "pharynx (carrefour de l’air et des aliments) ≠ larynx (organe de la voix, uniquement sur le trajet de l’air)"
+    ],
+    "lies": [
+      "gloss-poumon",
+      "gloss-racine-pneumo",
+      "gloss-thorax"
+    ]
+  },
+  {
+    "id": "gloss-appareil-cardiovasculaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "appareil",
+      "cardiovasculaire"
+    ],
+    "terme": "Appareil cardiovasculaire",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble formé par le cœur et les vaisseaux sanguins, qui fait circuler le sang dans le corps.",
+    "definitionExamen": "Ensemble formé par le cœur et les vaisseaux (artères, veines, capillaires), qui assure la circulation du sang dans tout l’organisme. Le mot réunit cardi(o)- (cœur) et vasculaire (vaisseaux). Spécialités : cardiologie, médecine vasculaire (angiologie).",
+    "decomposition": [],
+    "exemple": "Tu orientes vers les plages du Dr Girard, cardiologue, les demandes d’adressage qui concernent l’appareil cardiovasculaire (cœur et vaisseaux).",
+    "anglais": {
+      "terme": "cardiovascular system",
+      "exemple": "The heart specialist will see you in a few minutes. Please have a seat."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Cardiovasculaire s’écrit en un seul mot"
+    ],
+    "lies": [
+      "gloss-coeur",
+      "gloss-artere",
+      "gloss-veine"
+    ]
+  },
+  {
+    "id": "gloss-appareil-urinaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "appareil",
+      "urinaire"
+    ],
+    "terme": "Appareil urinaire",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble des organes qui fabriquent l’urine et l’évacuent.",
+    "definitionExamen": "Ensemble formé par les deux reins, qui filtrent le sang et produisent l’urine, les uretères, la vessie et l’urètre. Spécialités : néphrologie (maladies des reins) et urologie (chirurgie de l’appareil urinaire).",
+    "decomposition": [],
+    "exemple": "Pour un avis sur des infections urinaires à répétition, le médecin choisit entre un néphrologue et un urologue : tu prépares le courrier vers le spécialiste qu’il t’indique.",
+    "anglais": {
+      "terme": "urinary system",
+      "exemple": "Please bring your urine sample to the nurse."
+    },
+    "synonymes": [],
+    "pieges": [
+      "uretère (du rein à la vessie) ≠ urètre (de la vessie vers l’extérieur)"
+    ],
+    "lies": [
+      "gloss-rein",
+      "gloss-vessie",
+      "gloss-racine-uro"
+    ]
+  },
+  {
+    "id": "gloss-appareil-locomoteur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "appareil",
+      "locomoteur"
+    ],
+    "terme": "Appareil locomoteur",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble des os, des articulations et des muscles qui permettent de bouger.",
+    "definitionExamen": "Ensemble des os, des articulations, des muscles, des tendons et des ligaments qui assurent le maintien du corps et ses mouvements. Spécialités : rhumatologie (médicale) et chirurgie orthopédique.",
+    "decomposition": [],
+    "exemple": "Au CH des Quatre-Vents, tu orientes les demandes qui concernent l’appareil locomoteur vers la rhumatologie (Dr Vidal) ou l’orthopédie (Dr Dupuis, Dr Ferreira), selon le courrier du médecin.",
+    "anglais": {
+      "terme": "musculoskeletal system",
+      "exemple": "For bone and joint problems, please go to the orthopaedic clinic on the ground floor."
+    },
+    "synonymes": [],
+    "pieges": [
+      "rhumatologue (traitement médical des os et des articulations) ≠ chirurgien orthopédiste (qui opère)"
+    ],
+    "lies": [
+      "gloss-os",
+      "gloss-articulation",
+      "gloss-muscle"
+    ]
+  },
+  {
+    "id": "gloss-systeme-nerveux",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "appareil",
+      "nerveux"
+    ],
+    "terme": "Système nerveux",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble formé par le cerveau, la moelle épinière et les nerfs, qui commande le corps.",
+    "definitionExamen": "Ensemble formé par le système nerveux central (encéphale et moelle épinière) et le système nerveux périphérique (nerfs) ; il commande les mouvements et reçoit les informations des sens. Spécialité : neurologie.",
+    "decomposition": [],
+    "exemple": "Un courrier d’adressage demande un « avis neurologique » : tu sais que la neurologie s’occupe du système nerveux et tu vérifies que le rendez-vous est pris auprès d’un neurologue.",
+    "anglais": {
+      "terme": "nervous system",
+      "exemple": "The neurologist treats problems of the brain and the nerves."
+    },
+    "synonymes": [],
+    "pieges": [
+      "moelle épinière (tissu nerveux, dans la colonne vertébrale) ≠ moelle osseuse (dans les os, fabrique les cellules du sang)"
+    ],
+    "lies": [
+      "gloss-cerveau",
+      "gloss-encephale",
+      "gloss-racine-neuro"
+    ]
+  },
+  {
+    "id": "gloss-coeur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "cardiovasculaire"
+    ],
+    "terme": "Cœur",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe musculaire qui pompe le sang dans tout le corps.",
+    "definitionExamen": "Muscle creux (myocarde) situé dans le thorax, entre les deux poumons ; ses contractions propulsent le sang dans les artères. Racine : cardi(o)-.",
+    "decomposition": [],
+    "exemple": "Une patiente demande « un rendez-vous pour le cœur » : si son médecin traitant l’a adressée, tu lui proposes une première consultation de cardiologie avec le Dr Girard.",
+    "anglais": {
+      "terme": "heart",
+      "exemple": "The heart doctor will see you now. Please follow me."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-racine-cardio",
+      "gloss-myocarde",
+      "gloss-appareil-cardiovasculaire"
+    ]
+  },
+  {
+    "id": "gloss-myocarde",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "organe",
+      "cardiovasculaire"
+    ],
+    "terme": "Myocarde",
+    "categorie": "anatomie",
+    "definitionSimple": "Muscle qui forme la paroi du cœur.",
+    "definitionExamen": "Tissu musculaire du cœur, dont les contractions propulsent le sang. L’infarctus du myocarde correspond à la destruction d’une partie de ce muscle par manque d’oxygène, le plus souvent à cause de l’obstruction d’une artère coronaire.",
+    "decomposition": [
+      {
+        "morceau": "my",
+        "sens": "muscle",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "carde",
+        "sens": "cœur",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu reçois le courrier de sortie de M. Schmitt, hospitalisé pour un infarctus du myocarde : tu le classes dans son dossier et tu le signales au Dr Girard et au médecin traitant.",
+    "anglais": {
+      "terme": "myocardium (heart muscle)",
+      "exemple": "The cardiologist will check your heart muscle with an ultrasound."
+    },
+    "synonymes": [],
+    "pieges": [
+      "myocarde (muscle du cœur) ≠ péricarde (enveloppe autour du cœur) ≠ endocarde (paroi interne du cœur)"
+    ],
+    "lies": [
+      "gloss-racine-myo",
+      "gloss-coeur",
+      "gloss-racine-cardio"
+    ]
+  },
+  {
+    "id": "gloss-poumon",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "respiratoire"
+    ],
+    "terme": "Poumon",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe de la respiration, situé dans la poitrine.",
+    "definitionExamen": "Organe pair (droit et gauche) situé dans le thorax et entouré par la plèvre ; il permet le passage de l’oxygène de l’air vers le sang. Racine : pneum(o)-.",
+    "decomposition": [],
+    "exemple": "Pour une radiographie des poumons, l’ordonnance indique souvent « radiographie du thorax » : tu enregistres l’examen sous ce libellé à Imagerie Rhône Horizon.",
+    "anglais": {
+      "terme": "lung",
+      "exemple": "The doctor wants an X-ray of your lungs. Please wait here."
+    },
+    "synonymes": [],
+    "pieges": [
+      "poumon (organe) ≠ plèvre (enveloppe qui l’entoure)"
+    ],
+    "lies": [
+      "gloss-racine-pneumo",
+      "gloss-thorax",
+      "gloss-appareil-respiratoire"
+    ]
+  },
+  {
+    "id": "gloss-foie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "digestif"
+    ],
+    "terme": "Foie",
+    "categorie": "anatomie",
+    "definitionSimple": "Gros organe situé en haut à droite du ventre, qui participe à la digestion et filtre le sang.",
+    "definitionExamen": "Volumineux organe situé dans la partie haute et droite de l’abdomen, sous le diaphragme ; il produit la bile, participe à la digestion, transforme et stocke de nombreuses substances et élimine certains déchets. Racine : hépat(o)-.",
+    "decomposition": [],
+    "exemple": "Une ordonnance demande une « échographie hépatique » : tu comprends qu’il s’agit d’une échographie du foie et tu proposes un créneau d’échographie abdominale.",
+    "anglais": {
+      "terme": "liver",
+      "exemple": "Please follow the preparation instructions for your liver ultrasound."
+    },
+    "synonymes": [],
+    "pieges": [
+      "hépatique (foie) ≠ hématique (sang)"
+    ],
+    "lies": [
+      "gloss-racine-hepato",
+      "gloss-appareil-digestif",
+      "gloss-abdomen"
+    ]
+  },
+  {
+    "id": "gloss-rein",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "urinaire"
+    ],
+    "terme": "Rein",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe qui filtre le sang et fabrique l’urine ; nous en avons deux.",
+    "definitionExamen": "Organe pair (droit et gauche) situé dans la région lombaire, de chaque côté de la colonne vertébrale ; il filtre le sang et produit l’urine. Racines : néphr(o)- (grec) et rén- (latin : rénal).",
+    "decomposition": [],
+    "exemple": "Le néphrologue demande une échographie rénale pour M. Lopez : tu réserves un créneau d’échographie à Imagerie Rhône Horizon et tu notes « reins » dans le motif.",
+    "anglais": {
+      "terme": "kidney",
+      "exemple": "Your kidney ultrasound is in room two."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Dans le langage courant, « avoir mal aux reins » désigne souvent une douleur du bas du dos, pas forcément un problème des reins"
+    ],
+    "lies": [
+      "gloss-racine-nephro",
+      "gloss-appareil-urinaire",
+      "gloss-bilateral"
+    ]
+  },
+  {
+    "id": "gloss-estomac",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "digestif"
+    ],
+    "terme": "Estomac",
+    "categorie": "anatomie",
+    "definitionSimple": "Poche du tube digestif où les aliments commencent à être digérés.",
+    "definitionExamen": "Poche du tube digestif située entre l’œsophage et l’intestin grêle, dans la partie haute de l’abdomen ; les aliments y sont brassés et commencent à être digérés. Racine : gastr(o)-.",
+    "decomposition": [],
+    "exemple": "Une patiente dit avoir « mal à l’estomac » : tu notes le motif avec ses mots et tu lui proposes un rendez-vous avec son médecin traitant, sans interpréter.",
+    "anglais": {
+      "terme": "stomach",
+      "exemple": "Please read the instructions before your stomach examination."
+    },
+    "synonymes": [],
+    "pieges": [
+      "estomac (gastr(o)-) ≠ stomat(o)- (bouche)"
+    ],
+    "lies": [
+      "gloss-racine-gastro",
+      "gloss-appareil-digestif",
+      "gloss-intestin"
+    ]
+  },
+  {
+    "id": "gloss-intestin",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "digestif"
+    ],
+    "terme": "Intestin",
+    "categorie": "anatomie",
+    "definitionSimple": "Long tube digestif qui fait suite à l’estomac.",
+    "definitionExamen": "Partie du tube digestif qui fait suite à l’estomac : l’intestin grêle (absorption des nutriments), puis le gros intestin, formé du côlon et du rectum. Racines : entér(o)- (intestin) et col(o)- (côlon).",
+    "decomposition": [],
+    "exemple": "Pour la coloscopie de M. Boyer, un examen du gros intestin, tu lui envoies la fiche de préparation du service avec sa convocation.",
+    "anglais": {
+      "terme": "intestine (bowel)",
+      "exemple": "Here are the preparation instructions for your bowel examination."
+    },
+    "synonymes": [],
+    "pieges": [
+      "intestin grêle (long et fin) ≠ gros intestin (côlon et rectum)"
+    ],
+    "lies": [
+      "gloss-racine-entero",
+      "gloss-racine-colo",
+      "gloss-appareil-digestif"
+    ]
+  },
+  {
+    "id": "gloss-vessie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "urinaire"
+    ],
+    "terme": "Vessie",
+    "categorie": "anatomie",
+    "definitionSimple": "Réservoir où l’urine s’accumule avant d’être évacuée.",
+    "definitionExamen": "Réservoir musculaire situé dans le petit bassin, qui stocke l’urine venue des reins avant son évacuation par l’urètre. Racine : cyst(o)-.",
+    "decomposition": [],
+    "exemple": "Si la fiche de préparation d’une échographie pelvienne demande d’arriver avec la vessie pleine, tu relis cette consigne écrite à la patiente lors de la prise de rendez-vous.",
+    "anglais": {
+      "terme": "bladder",
+      "exemple": "Please come with a full bladder, as written on your instruction sheet."
+    },
+    "synonymes": [],
+    "pieges": [
+      "vessie (cyst(o)-) ≠ vésicule biliaire (poche de la bile, sous le foie)"
+    ],
+    "lies": [
+      "gloss-racine-cysto",
+      "gloss-appareil-urinaire"
+    ]
+  },
+  {
+    "id": "gloss-cerveau",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "nerveux"
+    ],
+    "terme": "Cerveau",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe situé dans le crâne, qui commande le corps et permet de penser.",
+    "definitionExamen": "Partie principale de l’encéphale, protégée par le crâne ; il commande les mouvements volontaires, reçoit les informations des sens et permet la pensée, le langage et la mémoire. L’adjectif est « cérébral ».",
+    "decomposition": [],
+    "exemple": "Imagerie Rhône Horizon reçoit une demande d’« IRM cérébrale » : tu sais que « cérébral » se rapporte au cerveau et tu réserves un créneau d’IRM.",
+    "anglais": {
+      "terme": "brain",
+      "exemple": "Your brain MRI is on Thursday morning."
+    },
+    "synonymes": [],
+    "pieges": [
+      "cerveau ≠ encéphale : l’encéphale comprend le cerveau, le cervelet et le tronc cérébral"
+    ],
+    "lies": [
+      "gloss-encephale",
+      "gloss-systeme-nerveux",
+      "gloss-racine-neuro"
+    ]
+  },
+  {
+    "id": "gloss-encephale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "organe",
+      "nerveux"
+    ],
+    "terme": "Encéphale",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble des organes nerveux contenus dans le crâne.",
+    "definitionExamen": "Partie du système nerveux central contenue dans la boîte crânienne : cerveau, cervelet et tronc cérébral. L’électroencéphalogramme (EEG) enregistre son activité électrique.",
+    "decomposition": [
+      {
+        "morceau": "en",
+        "sens": "dans",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "céphale",
+        "sens": "tête",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un neurologue demande un électroencéphalogramme : tu notes le sigle EEG dans le dossier et tu sais que l’examen enregistre l’activité électrique de l’encéphale.",
+    "anglais": {
+      "terme": "brain (encephalon)",
+      "exemple": "This test, an EEG, records the electrical activity of your brain."
+    },
+    "synonymes": [],
+    "pieges": [
+      "encéphale (tout le contenu nerveux du crâne) ≠ cerveau (une partie de l’encéphale)"
+    ],
+    "lies": [
+      "gloss-racine-cephalo",
+      "gloss-cerveau",
+      "gloss-racine-electro"
+    ]
+  },
+  {
+    "id": "gloss-peau",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "peau"
+    ],
+    "terme": "Peau",
+    "categorie": "anatomie",
+    "definitionSimple": "Enveloppe qui recouvre et protège tout le corps.",
+    "definitionExamen": "Organe qui recouvre et protège le corps, formé de trois couches : l’épiderme (en surface), le derme et l’hypoderme (en profondeur). Racine : derm(at)o-.",
+    "decomposition": [],
+    "exemple": "Une patiente veut montrer une tache sur la peau : tu lui proposes une consultation de dermatologie avec le Dr Fontaine, sans commenter ce qu’elle décrit.",
+    "anglais": {
+      "terme": "skin",
+      "exemple": "The skin doctor, the dermatologist, can see you next Monday."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-racine-dermato",
+      "gloss-epiderme"
+    ]
+  },
+  {
+    "id": "gloss-epiderme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "peau"
+    ],
+    "terme": "Épiderme",
+    "categorie": "anatomie",
+    "definitionSimple": "Couche superficielle de la peau, celle que l’on voit.",
+    "definitionExamen": "Couche la plus externe de la peau, posée sur le derme ; elle se renouvelle en permanence et protège l’organisme. Sous le derme se trouve l’hypoderme.",
+    "decomposition": [
+      {
+        "morceau": "épi",
+        "sens": "sur",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "derme",
+        "sens": "peau",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "En saisissant un compte rendu du Dr Fontaine, tu écris « lésion de l’épiderme » : épi- (sur) + derme (peau) t’aide à l’orthographier.",
+    "anglais": {
+      "terme": "epidermis (outer layer of the skin)",
+      "exemple": "The doctor will look at the outer layer of your skin."
+    },
+    "synonymes": [],
+    "pieges": [
+      "épiderme (surface) ≠ hypoderme (profondeur)"
+    ],
+    "lies": [
+      "gloss-peau",
+      "gloss-prefixe-epi",
+      "gloss-racine-dermato"
+    ]
+  },
+  {
+    "id": "gloss-oeil",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "vision",
+      "lateralite"
+    ],
+    "terme": "Œil",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe de la vue (au pluriel : les yeux).",
+    "definitionExamen": "Organe de la vue, logé dans l’orbite ; au pluriel, on dit « les yeux ». Racines : ophtalm(o)- (grec) et ocul- (latin : oculaire).",
+    "decomposition": [],
+    "exemple": "Un patient appelle après s’être blessé à l’œil droit : tu notes « œil droit » dans le motif et tu préviens immédiatement le médecin, qui décide de la suite.",
+    "anglais": {
+      "terme": "eye",
+      "exemple": "Which eye is it, the right eye or the left eye?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Pluriel : un œil, des yeux",
+      "Sur une ordonnance de lunettes, OD = œil droit, OG = œil gauche"
+    ],
+    "lies": [
+      "gloss-racine-ophtalmo",
+      "gloss-lateralite"
+    ]
+  },
+  {
+    "id": "gloss-oreille",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "orl",
+      "lateralite"
+    ],
+    "terme": "Oreille",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe de l’audition et de l’équilibre.",
+    "definitionExamen": "Organe de l’audition et de l’équilibre, formé de l’oreille externe (pavillon et conduit auditif), de l’oreille moyenne (tympan et osselets) et de l’oreille interne. Racine : ot(o)-.",
+    "decomposition": [],
+    "exemple": "La mère de Noé Bertrand dit qu’il a mal à l’oreille gauche : tu notes le côté dans le motif et tu proposes un rendez-vous avec le Dr Lambert.",
+    "anglais": {
+      "terme": "ear",
+      "exemple": "Is it your right ear or your left ear?"
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-racine-oto",
+      "gloss-lateralite"
+    ]
+  },
+  {
+    "id": "gloss-sein",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "gynecologie"
+    ],
+    "terme": "Sein",
+    "categorie": "anatomie",
+    "definitionSimple": "Partie avant de la poitrine qui contient la glande mammaire.",
+    "definitionExamen": "Organe formé de la glande mammaire et des tissus qui l’entourent, situé sur la face avant du thorax. Racines : mamm(o)- (latin) et mast(o)- (grec).",
+    "decomposition": [],
+    "exemple": "Pour une mammographie, tu notes dans le dossier si l’examen porte sur les deux seins ou sur un seul côté, comme indiqué sur la prescription.",
+    "anglais": {
+      "terme": "breast",
+      "exemple": "Please bring your previous mammograms to your breast examination."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-racine-mammo",
+      "gloss-racine-masto",
+      "gloss-bilateral"
+    ]
+  },
+  {
+    "id": "gloss-uterus",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "organe",
+      "gynecologie"
+    ],
+    "terme": "Utérus",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe de la femme dans lequel le bébé se développe pendant la grossesse.",
+    "definitionExamen": "Organe creux et musculaire de l’appareil génital féminin, situé dans le petit bassin, dans lequel se développe la grossesse. Racines : hystér(o)- (grec), utér- (latin : utérin) et métr(o)- (endomètre).",
+    "decomposition": [],
+    "exemple": "Une patiente doit passer une échographie pelvienne pour un examen de l’utérus : tu lui donnes un créneau à Imagerie Rhône Horizon et tu lui transmets la fiche de préparation.",
+    "anglais": {
+      "terme": "uterus (womb)",
+      "exemple": "Your pelvic ultrasound is to examine your uterus. Please read this instruction sheet."
+    },
+    "synonymes": [],
+    "pieges": [
+      "utérus ≠ ovaires : l’hystérectomie concerne l’utérus"
+    ],
+    "lies": [
+      "gloss-racine-hystero",
+      "gloss-racine-gyneco"
+    ]
+  },
+  {
+    "id": "gloss-artere",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "cardiovasculaire"
+    ],
+    "terme": "Artère",
+    "categorie": "anatomie",
+    "definitionSimple": "Vaisseau qui transporte le sang du cœur vers les organes.",
+    "definitionExamen": "Vaisseau à paroi épaisse et élastique qui conduit le sang du cœur vers les organes ; les artères coronaires nourrissent le muscle du cœur. Racine : artéri(o)-.",
+    "decomposition": [],
+    "exemple": "Une ordonnance demande un « écho-doppler artériel » : tu comprends qu’il s’agit d’un examen des artères et tu ne le confonds pas avec un écho-doppler veineux en enregistrant le rendez-vous.",
+    "anglais": {
+      "terme": "artery",
+      "exemple": "This test checks the blood flow in your arteries."
+    },
+    "synonymes": [],
+    "pieges": [
+      "artère (part du cœur) ≠ veine (revient au cœur)"
+    ],
+    "lies": [
+      "gloss-racine-arterio",
+      "gloss-veine",
+      "gloss-appareil-cardiovasculaire"
+    ]
+  },
+  {
+    "id": "gloss-veine",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "cardiovasculaire"
+    ],
+    "terme": "Veine",
+    "categorie": "anatomie",
+    "definitionSimple": "Vaisseau qui ramène le sang vers le cœur.",
+    "definitionExamen": "Vaisseau qui ramène le sang des organes vers le cœur ; c’est dans une veine que l’on réalise la plupart des prises de sang et des perfusions. Racines : phléb(o)- (grec) et ven- (latin : veineux, intraveineux).",
+    "decomposition": [],
+    "exemple": "Mme Haddad réalise les prises de sang à la MSP : tu réserves un créneau de prélèvement sanguin, c’est-à-dire une ponction dans une veine, le plus souvent au pli du coude.",
+    "anglais": {
+      "terme": "vein",
+      "exemple": "The nurse will take a blood sample from a vein in your arm."
+    },
+    "synonymes": [],
+    "pieges": [
+      "veine (revient au cœur) ≠ artère (part du cœur)"
+    ],
+    "lies": [
+      "gloss-racine-phlebo",
+      "gloss-artere",
+      "gloss-prefixe-intra"
+    ]
+  },
+  {
+    "id": "gloss-os",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur"
+    ],
+    "terme": "Os",
+    "categorie": "anatomie",
+    "definitionSimple": "Élément dur qui forme le squelette.",
+    "definitionExamen": "Organe dur et rigide qui forme le squelette ; il soutient le corps, protège les organes et fabrique les cellules du sang dans la moelle osseuse. Racine : osté(o)-.",
+    "decomposition": [],
+    "exemple": "Après une chute, Mme Colin doit faire une radiographie prescrite par le médecin : tu programmes l’examen en recopiant exactement l’os et le côté indiqués sur l’ordonnance.",
+    "anglais": {
+      "terme": "bone",
+      "exemple": "The doctor wants an X-ray of the bone in your arm."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Au singulier, on prononce le s (un os) ; au pluriel, on ne le prononce pas (des os)"
+    ],
+    "lies": [
+      "gloss-racine-osteo",
+      "gloss-articulation",
+      "gloss-appareil-locomoteur"
+    ]
+  },
+  {
+    "id": "gloss-articulation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur"
+    ],
+    "terme": "Articulation",
+    "categorie": "anatomie",
+    "definitionSimple": "Zone où deux os se rejoignent et qui permet de bouger.",
+    "definitionExamen": "Zone de jonction entre deux os ou plus, qui permet ou limite les mouvements (genou, hanche, épaule…) ; elle comprend du cartilage, une capsule et des ligaments. Racine : arthr(o)-.",
+    "decomposition": [],
+    "exemple": "Une demande d’avis en rhumatologie parle de « douleurs articulaires » : tu sais qu’il s’agit des articulations et tu proposes un créneau avec le Dr Vidal.",
+    "anglais": {
+      "terme": "joint",
+      "exemple": "Which joint is painful: your knee, your hip or your shoulder?"
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-racine-arthro",
+      "gloss-genou",
+      "gloss-hanche"
+    ]
+  },
+  {
+    "id": "gloss-muscle",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur"
+    ],
+    "terme": "Muscle",
+    "categorie": "anatomie",
+    "definitionSimple": "Organe qui se contracte et permet les mouvements.",
+    "definitionExamen": "Organe formé de fibres capables de se contracter : les muscles squelettiques permettent les mouvements, le muscle cardiaque fait battre le cœur, d’autres muscles assurent le fonctionnement des organes (intestin, vessie). Racine : my(o)-.",
+    "decomposition": [],
+    "exemple": "M. Mercier appelle pour une « déchirure musculaire » au mollet : tu notes le motif et tu lui proposes un rendez-vous avec son médecin traitant.",
+    "anglais": {
+      "terme": "muscle",
+      "exemple": "The doctor will examine your injured muscle. Please take a seat."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-racine-myo",
+      "gloss-appareil-locomoteur",
+      "gloss-myocarde"
+    ]
+  },
+  {
+    "id": "gloss-colonne-vertebrale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur"
+    ],
+    "terme": "Colonne vertébrale",
+    "categorie": "anatomie",
+    "definitionSimple": "Ensemble des vertèbres qui forment l’axe du dos.",
+    "definitionExamen": "Axe osseux du dos, formé de vertèbres empilées et séparées par des disques intervertébraux ; elle protège la moelle épinière. On distingue les régions cervicale (cou), dorsale (ou thoracique), lombaire (bas du dos), puis le sacrum et le coccyx.",
+    "decomposition": [],
+    "exemple": "Une ordonnance demande une « IRM du rachis lombaire » : tu reconnais la colonne vertébrale au niveau du bas du dos et tu réserves un créneau d’IRM.",
+    "anglais": {
+      "terme": "spine (backbone)",
+      "exemple": "Your spine MRI is on Friday morning."
+    },
+    "synonymes": [
+      "rachis"
+    ],
+    "pieges": [
+      "cervical (cou) ≠ lombaire (bas du dos)",
+      "rachis = colonne vertébrale : « rachidien » veut dire « de la colonne »"
+    ],
+    "lies": [
+      "gloss-prefixe-inter",
+      "gloss-os",
+      "gloss-systeme-nerveux"
+    ]
+  },
+  {
+    "id": "gloss-genou",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur",
+      "lateralite"
+    ],
+    "terme": "Genou",
+    "categorie": "anatomie",
+    "definitionSimple": "Articulation qui permet de plier la jambe.",
+    "definitionExamen": "Articulation du membre inférieur entre le fémur, le tibia et la rotule (patella) ; elle permet de plier et d’étendre la jambe. Les ménisques et les ligaments croisés en font partie.",
+    "decomposition": [],
+    "exemple": "Le Dr Ferreira prévoit une arthroscopie du genou droit : tu vérifies que le côté est le même sur la prescription, la convocation et le planning du bloc.",
+    "anglais": {
+      "terme": "knee",
+      "exemple": "Your knee X-ray is in room three. Please wait here."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Note toujours le côté (genou droit ou genou gauche) : une erreur de côté peut avoir des conséquences graves au bloc"
+    ],
+    "lies": [
+      "gloss-articulation",
+      "gloss-lateralite",
+      "gloss-membre-inferieur"
+    ]
+  },
+  {
+    "id": "gloss-hanche",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur",
+      "lateralite"
+    ],
+    "terme": "Hanche",
+    "categorie": "anatomie",
+    "definitionSimple": "Articulation qui relie la cuisse au bassin.",
+    "definitionExamen": "Articulation entre le fémur et l’os du bassin (os coxal) ; elle porte le poids du corps et permet la marche. La prothèse totale de hanche (PTH) la remplace.",
+    "decomposition": [],
+    "exemple": "Après sa prothèse de hanche, M. Delmas doit revenir en consultation de contrôle postopératoire : tu fixes le rendez-vous avec le Dr Dupuis à la date prévue dans le compte rendu.",
+    "anglais": {
+      "terme": "hip",
+      "exemple": "Your follow-up appointment for your hip is with Doctor Dupuis."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Une fracture du « col du fémur » touche la hanche, même si le mot « hanche » n’apparaît pas"
+    ],
+    "lies": [
+      "gloss-articulation",
+      "gloss-membre-inferieur",
+      "gloss-suffixe-plastie"
+    ]
+  },
+  {
+    "id": "gloss-epaule",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur",
+      "lateralite"
+    ],
+    "terme": "Épaule",
+    "categorie": "anatomie",
+    "definitionSimple": "Articulation qui relie le bras au tronc.",
+    "definitionExamen": "Articulation qui relie le bras (humérus) au tronc, avec l’omoplate (scapula) et la clavicule ; c’est l’articulation la plus mobile du corps.",
+    "decomposition": [],
+    "exemple": "M. Hamidi doit avoir une infiltration de l’épaule droite prescrite par le Dr Vidal : tu programmes l’acte en notant bien le côté.",
+    "anglais": {
+      "terme": "shoulder",
+      "exemple": "Please take off your jacket for the shoulder X-ray."
+    },
+    "synonymes": [],
+    "pieges": [
+      "omoplate et scapula désignent le même os"
+    ],
+    "lies": [
+      "gloss-articulation",
+      "gloss-membre-superieur"
+    ]
+  },
+  {
+    "id": "gloss-cheville",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur",
+      "lateralite"
+    ],
+    "terme": "Cheville",
+    "categorie": "anatomie",
+    "definitionSimple": "Articulation entre la jambe et le pied.",
+    "definitionExamen": "Articulation entre la jambe (tibia et fibula, anciennement appelée péroné) et le pied (talus) ; l’entorse de la cheville est un traumatisme fréquent.",
+    "decomposition": [],
+    "exemple": "Un patient appelle pour une entorse de la cheville gauche : tu notes le côté et tu lui proposes un créneau d’urgence du jour, selon les consignes du cabinet.",
+    "anglais": {
+      "terme": "ankle",
+      "exemple": "Did you twist your ankle? The doctor will see you shortly."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Péroné est l’ancien nom de la fibula : tu peux trouver les deux mots dans les comptes rendus"
+    ],
+    "lies": [
+      "gloss-articulation",
+      "gloss-membre-inferieur"
+    ]
+  },
+  {
+    "id": "gloss-poignet",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur",
+      "lateralite"
+    ],
+    "terme": "Poignet",
+    "categorie": "anatomie",
+    "definitionSimple": "Articulation entre l’avant-bras et la main.",
+    "definitionExamen": "Articulation entre l’avant-bras (radius et ulna, anciennement appelée cubitus) et la main (os du carpe).",
+    "decomposition": [],
+    "exemple": "Après une chute, Mme Petit doit faire une radiographie du poignet droit puis passer en salle de plâtre : tu enchaînes les deux rendez-vous dans le bon ordre.",
+    "anglais": {
+      "terme": "wrist",
+      "exemple": "First you will have an X-ray of your wrist, then you will go to the plaster room."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Ulna est le nom actuel du cubitus",
+      "Le radius (os de l’avant-bras) n’a rien à voir avec radi(o)- (rayons) dans radiographie"
+    ],
+    "lies": [
+      "gloss-membre-superieur",
+      "gloss-articulation",
+      "gloss-racine-radio"
+    ]
+  },
+  {
+    "id": "gloss-coude",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "locomoteur",
+      "lateralite"
+    ],
+    "terme": "Coude",
+    "categorie": "anatomie",
+    "definitionSimple": "Articulation qui permet de plier le bras.",
+    "definitionExamen": "Articulation du membre supérieur entre le bras (humérus) et l’avant-bras (radius et ulna) ; elle permet de plier et d’étendre l’avant-bras.",
+    "decomposition": [],
+    "exemple": "La mère d’un enfant qui s’est fait mal au coude en tombant appelle : tu notes le côté (droit ou gauche) et tu proposes un rendez-vous selon la procédure du cabinet.",
+    "anglais": {
+      "terme": "elbow",
+      "exemple": "The doctor will examine your elbow. Please take a seat."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-membre-superieur",
+      "gloss-articulation"
+    ]
+  },
+  {
+    "id": "gloss-thorax",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "region"
+    ],
+    "terme": "Thorax",
+    "categorie": "anatomie",
+    "definitionSimple": "Partie haute du tronc, qui contient le cœur et les poumons.",
+    "definitionExamen": "Partie haute du tronc, entre le cou et l’abdomen, délimitée par les côtes, le sternum et la colonne vertébrale ; il contient le cœur et les poumons. Le diaphragme le sépare de l’abdomen.",
+    "decomposition": [],
+    "exemple": "Une ordonnance indique « radiographie du thorax de face » : tu programmes une radiographie standard à Imagerie Rhône Horizon.",
+    "anglais": {
+      "terme": "chest",
+      "exemple": "Please take off your top for the chest X-ray."
+    },
+    "synonymes": [
+      "poitrine (langage courant)"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-coeur",
+      "gloss-poumon",
+      "gloss-abdomen"
+    ]
+  },
+  {
+    "id": "gloss-abdomen",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "region"
+    ],
+    "terme": "Abdomen",
+    "categorie": "anatomie",
+    "definitionSimple": "Partie du tronc située sous la poitrine : le ventre.",
+    "definitionExamen": "Partie du tronc située sous le thorax, dont elle est séparée par le diaphragme ; elle contient la plupart des organes digestifs (estomac, intestins, foie, pancréas) ainsi que les reins.",
+    "decomposition": [],
+    "exemple": "Imagerie Rhône Horizon reçoit une demande d’« échographie abdominale » : tu réserves le créneau correspondant et tu envoies au patient les consignes de préparation.",
+    "anglais": {
+      "terme": "abdomen (belly)",
+      "exemple": "Your abdominal ultrasound is tomorrow morning. Please read the preparation sheet."
+    },
+    "synonymes": [
+      "ventre (langage courant)"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-thorax",
+      "gloss-appareil-digestif"
+    ]
+  },
+  {
+    "id": "gloss-membre-superieur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "region"
+    ],
+    "terme": "Membre supérieur",
+    "categorie": "anatomie",
+    "definitionSimple": "Le bras au sens large : de l’épaule jusqu’à la main.",
+    "definitionExamen": "Ensemble formé par l’épaule, le bras, le coude, l’avant-bras, le poignet et la main. En anatomie, le « bras » désigne seulement la partie située entre l’épaule et le coude.",
+    "decomposition": [],
+    "exemple": "Une patiente signale qu’on ne doit pas utiliser son membre supérieur gauche pour les prises de sang : tu l’inscris en alerte dans son dossier pour l’infirmière.",
+    "anglais": {
+      "terme": "upper limb (arm)",
+      "exemple": "Please tell the nurse which arm we should not use."
+    },
+    "synonymes": [],
+    "pieges": [
+      "En anatomie, bras (de l’épaule au coude) ≠ avant-bras (du coude au poignet)"
+    ],
+    "lies": [
+      "gloss-membre-inferieur",
+      "gloss-epaule",
+      "gloss-coude"
+    ]
+  },
+  {
+    "id": "gloss-membre-inferieur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anatomie",
+      "region"
+    ],
+    "terme": "Membre inférieur",
+    "categorie": "anatomie",
+    "definitionSimple": "La jambe au sens large : de la hanche jusqu’au pied.",
+    "definitionExamen": "Ensemble formé par la hanche, la cuisse, le genou, la jambe, la cheville et le pied. En anatomie, la « jambe » désigne seulement la partie située entre le genou et la cheville.",
+    "decomposition": [],
+    "exemple": "Le Dr Girard prescrit un écho-doppler veineux des membres inférieurs pour M. Guillot : tu comprends qu’il s’agit des deux jambes et tu réserves le créneau d’échographie correspondant.",
+    "anglais": {
+      "terme": "lower limb (leg)",
+      "exemple": "Your leg ultrasound is on Wednesday afternoon."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Dans les comptes rendus : MI = membres inférieurs, MS = membres supérieurs",
+      "En anatomie, cuisse (de la hanche au genou) ≠ jambe (du genou à la cheville)"
+    ],
+    "lies": [
+      "gloss-membre-superieur",
+      "gloss-genou",
+      "gloss-cheville"
+    ]
+  },
+  {
+    "id": "gloss-lateralite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "lateralite",
+      "securite"
+    ],
+    "terme": "Latéralité",
+    "categorie": "anatomie",
+    "definitionSimple": "Le côté du corps concerné : droit ou gauche.",
+    "definitionExamen": "Indication du côté du corps concerné par une lésion, un examen ou une intervention : droit, gauche ou bilatéral. Le côté s’entend toujours du point de vue du patient. Une erreur de côté est une erreur grave : la latéralité se vérifie à chaque étape (prescription, rendez-vous, convocation, accueil).",
+    "decomposition": [
+      {
+        "morceau": "latér",
+        "sens": "côté",
+        "nature": "racine"
+      },
+      {
+        "morceau": "al",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "ité",
+        "sens": "caractère, qualité",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En programmant une arthroscopie, tu recopies le côté exact de la prescription (« genou gauche ») dans le planning et dans la convocation, et tu le fais confirmer par le patient à l’accueil.",
+    "anglais": {
+      "terme": "side (right or left)",
+      "exemple": "Is it on your right side or on your left side?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "La droite est celle du patient : quand tu lui fais face, sa droite est de ton côté gauche",
+      "D = droit, G = gauche : une seule lettre change tout, vérifie-la"
+    ],
+    "lies": [
+      "gloss-bilateral",
+      "gloss-genou",
+      "gloss-prefixe-bi"
+    ]
+  },
+  {
+    "id": "gloss-bilateral",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "lateralite"
+    ],
+    "terme": "Bilatéral",
+    "categorie": "anatomie",
+    "definitionSimple": "Qui concerne les deux côtés du corps, droit et gauche.",
+    "definitionExamen": "Qui concerne les deux côtés, droit et gauche : mammographie bilatérale, radiographie bilatérale des genoux. Contraire : unilatéral (un seul côté, qu’il faut alors préciser).",
+    "decomposition": [
+      {
+        "morceau": "bi",
+        "sens": "deux",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "latér",
+        "sens": "côté",
+        "nature": "racine"
+      },
+      {
+        "morceau": "al",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "L’ordonnance de Mme Simon indique « échographie mammaire bilatérale » : tu notes dans le planning que l’examen porte sur les deux seins.",
+    "anglais": {
+      "terme": "bilateral (both sides)",
+      "exemple": "The X-ray is for both knees, the right one and the left one."
+    },
+    "synonymes": [],
+    "pieges": [
+      "bilatéral (les deux côtés) ≠ unilatéral (un seul côté : précise lequel)"
+    ],
+    "lies": [
+      "gloss-lateralite",
+      "gloss-prefixe-bi"
+    ]
+  },
+  {
+    "id": "gloss-decubitus-dorsal",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "position"
+    ],
+    "terme": "Décubitus dorsal",
+    "categorie": "anatomie",
+    "definitionSimple": "Position allongée sur le dos.",
+    "definitionExamen": "Position du corps couché à plat sur le dos, le visage vers le haut ; c’est la position habituelle de nombreux examens d’imagerie et de beaucoup d’interventions. Le décubitus latéral est la position couchée sur le côté.",
+    "decomposition": [],
+    "exemple": "Un patient qui ne peut pas rester longtemps allongé sur le dos appelle avant son IRM : tu notes l’information et tu la transmets à l’équipe d’imagerie, sans modifier toi-même l’examen.",
+    "anglais": {
+      "terme": "lying on your back (supine position)",
+      "exemple": "For this examination you will lie on your back. Can you stay in that position?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "décubitus dorsal (sur le dos) ≠ décubitus ventral (sur le ventre)"
+    ],
+    "lies": [
+      "gloss-decubitus-ventral"
+    ]
+  },
+  {
+    "id": "gloss-decubitus-ventral",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anatomie",
+      "position"
+    ],
+    "terme": "Décubitus ventral",
+    "categorie": "anatomie",
+    "definitionSimple": "Position allongée sur le ventre.",
+    "definitionExamen": "Position du corps couché sur le ventre, le visage vers le bas ; elle est utilisée pour certains examens et certaines interventions, ainsi qu’en réanimation.",
+    "decomposition": [],
+    "exemple": "En saisissant un compte rendu de biopsie, tu lis « patient installé en décubitus ventral » : tu comprends qu’il était couché sur le ventre.",
+    "anglais": {
+      "terme": "lying face down (prone position)",
+      "exemple": "You will lie face down on the table for a few minutes."
+    },
+    "synonymes": [
+      "procubitus"
+    ],
+    "pieges": [
+      "décubitus ventral (sur le ventre) ≠ décubitus dorsal (sur le dos)"
+    ],
+    "lies": [
+      "gloss-decubitus-dorsal"
+    ]
+  }
+]

@@ -1,0 +1,1141 @@
+[
+  {
+    "id": "gloss-secret-professionnel",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical",
+      "cle:respecter-le-secret-professionnel",
+      "cle:respecter-le-secret-professionnel-et-le-secret-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "secret",
+      "déontologie",
+      "Code pénal"
+    ],
+    "terme": "Secret professionnel",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Obligation de ne rien révéler de ce que tu apprends sur les patients dans ton travail, même à tes proches.",
+    "definitionExamen": "Obligation légale de taire les informations à caractère secret dont on est dépositaire par état, profession, fonction ou mission (article 226-13 du Code pénal). Dans le système de santé, elle s’impose à tous les professionnels, secrétaire médicale comprise, et couvre l’ensemble des informations concernant la personne (article L1110-4 du Code de la santé publique). Sa violation est un délit.",
+    "decomposition": [],
+    "exemple": "Ta voisine te demande au supermarché si M. Lebrun « est bien suivi chez vous ». Tu réponds que tu ne peux rien dire sur les personnes reçues à la maison de santé, pas même confirmer qu’elles y viennent.",
+    "anglais": {
+      "terme": "professional confidentiality",
+      "exemple": "I’m sorry, I can’t give you any information about our patients."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le secret couvre aussi le simple fait qu’une personne soit patiente de la structure.",
+      "Il continue après la fin du contrat de travail et après le décès du patient (sauf exceptions prévues par la loi).",
+      "Secret professionnel (toute personne qui travaille dans le système de santé) ≠ secret médical (sa forme propre aux informations de santé, d’abord pour le médecin)."
+    ],
+    "lies": [
+      "gloss-secret-medical",
+      "gloss-secret-partage",
+      "gloss-confidentialite"
+    ],
+    "source": {
+      "libelle": "Code pénal, article 226-13 ; Code de la santé publique, article L1110-4 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-secret-medical",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical",
+      "cle:respecter-le-secret-medical",
+      "cle:respecter-le-secret-professionnel-et-le-secret-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "secret",
+      "déontologie"
+    ],
+    "terme": "Secret médical",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Tout ce que le médecin apprend sur la santé d’un patient doit rester secret ; les personnes qui l’assistent, secrétaire comprise, y sont aussi tenues.",
+    "definitionExamen": "Forme du secret professionnel propre au domaine de la santé, institué dans l’intérêt du patient. Il couvre tout ce qui est venu à la connaissance du médecin dans l’exercice de sa profession : ce qui lui a été confié, mais aussi ce qu’il a vu, entendu ou compris (Code de déontologie médicale, article R4127-4 du Code de la santé publique). Le médecin veille à ce que les personnes qui l’assistent le respectent.",
+    "decomposition": [],
+    "exemple": "Un employeur appelle pour savoir pourquoi son salarié a consulté ce matin. Tu refuses poliment : le motif de consultation, le diagnostic et même la venue du patient sont couverts par le secret médical.",
+    "anglais": {
+      "terme": "medical confidentiality",
+      "exemple": "Medical information is confidential; the doctor will discuss it with the patient only."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le secret médical n’est pas opposable au patient lui-même : il a le droit d’accéder aux informations qui le concernent.",
+      "Un membre de la famille n’a pas, du seul fait de ce lien, accès aux informations médicales d’un patient majeur."
+    ],
+    "lies": [
+      "gloss-secret-professionnel",
+      "gloss-secret-partage",
+      "gloss-droit-acces-dossier-medical"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, articles R4127-4 et R4127-72 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-secret-partage",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical",
+      "cle:respecter-le-secret-professionnel",
+      "cle:respecter-le-secret-medical",
+      "cle:respecter-le-secret-professionnel-et-le-secret-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "secret",
+      "équipe de soins",
+      "coordination"
+    ],
+    "terme": "Secret partagé",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Possibilité, encadrée par la loi, pour les professionnels qui prennent en charge le même patient d’échanger les informations utiles à ses soins.",
+    "definitionExamen": "Exception au secret professionnel prévue par l’article L1110-4 du Code de la santé publique : des professionnels qui participent à la prise en charge d’une même personne peuvent échanger les seules informations strictement nécessaires à la coordination ou à la continuité des soins, à la prévention ou au suivi médico-social et social. Au sein d’une même équipe de soins, le patient est informé et peut s’y opposer ; en dehors de l’équipe de soins, son consentement préalable est requis.",
+    "decomposition": [],
+    "exemple": "Le Dr Morel demande que le compte rendu de cardiologie de Mme Ferrand soit transmis à l’infirmière de la MSP qui la suit : c’est un échange au sein de l’équipe de soins. Tu l’envoies par la messagerie sécurisée, jamais par une messagerie personnelle.",
+    "synonymes": [],
+    "pieges": [
+      "« Partagé » ne veut pas dire « public » : seulement les informations nécessaires, et seulement aux professionnels qui prennent en charge le patient.",
+      "La famille ne fait pas partie de l’équipe de soins."
+    ],
+    "lies": [
+      "gloss-secret-professionnel",
+      "gloss-secret-medical",
+      "gloss-droits-des-patients"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article L1110-4 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-confidentialite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-en-matiere-de-confidentialite",
+      "cle:connaissance-des-regles-liees-a-la-confidentialite",
+      "cle:connaissance-des-regles-de-confidentialite",
+      "cle:respecter-les-regles-de-confidentialite",
+      "cle:appliquer-les-regles-de-confidentialite-des-informations"
+    ],
+    "niveau": 1,
+    "tags": [
+      "confidentialité",
+      "accueil",
+      "discrétion"
+    ],
+    "terme": "Confidentialité",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Fait de protéger les informations sur les patients pour que seules les personnes autorisées puissent les voir ou les entendre.",
+    "definitionExamen": "Ensemble des règles et des précautions qui garantissent que les informations personnelles et médicales ne sont accessibles qu’aux personnes autorisées. Elle se traduit par des gestes concrets : discrétion à l’accueil et au téléphone, écran orienté hors de la vue du public, documents rangés, session verrouillée, transmission par des canaux sécurisés.",
+    "decomposition": [],
+    "exemple": "Tu évites de répéter à voix haute le motif de consultation de M. Okafor devant la salle d’attente, tu retournes les ordonnances posées sur le comptoir et tu verrouilles ton poste quand tu t’absentes.",
+    "anglais": {
+      "terme": "confidentiality",
+      "exemple": "Your information is kept strictly confidential."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Confidentialité (règles pratiques de protection) ≠ secret professionnel (obligation légale de se taire) : la confidentialité sert à respecter le secret."
+    ],
+    "lies": [
+      "gloss-secret-professionnel",
+      "gloss-rgpd",
+      "gloss-verrouillage-session"
+    ]
+  },
+  {
+    "id": "gloss-rgpd",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RGPD",
+      "données personnelles",
+      "CNIL"
+    ],
+    "terme": "Règlement général sur la protection des données",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Règlement européen qui fixe les règles pour collecter, utiliser et protéger les données personnelles.",
+    "definitionExamen": "Règlement (UE) 2016/679, applicable depuis le 25 mai 2018 dans toute l’Union européenne. Il impose notamment une finalité précise, la minimisation des données, une durée de conservation limitée, la sécurité des données et l’information des personnes, qui disposent de droits (accès, rectification, effacement, opposition, limitation, portabilité). Les données de santé y sont des données sensibles, soumises à des règles renforcées ; en France, la CNIL contrôle son application.",
+    "decomposition": [],
+    "exemple": "Une patiente demande pourquoi tu notes son numéro de téléphone : tu expliques qu’il sert uniquement à la joindre au sujet de ses rendez-vous, et tu ne saisis dans AgendaSanté que les informations nécessaires.",
+    "abreviation": "RGPD",
+    "anglais": {
+      "terme": "GDPR (General Data Protection Regulation)"
+    },
+    "synonymes": [],
+    "pieges": [
+      "En anglais, le RGPD se dit GDPR.",
+      "Le RGPD ne remplace pas le secret médical : les deux s’appliquent en même temps."
+    ],
+    "lies": [
+      "gloss-donnee-de-sante",
+      "gloss-donnee-personnelle",
+      "gloss-commission-nationale-de-l-informatique-et-des-libertes"
+    ],
+    "source": {
+      "libelle": "CNIL — Le règlement général sur la protection des données",
+      "url": "https://www.cnil.fr"
+    }
+  },
+  {
+    "id": "gloss-donnee-personnelle",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+    ],
+    "niveau": 1,
+    "tags": [
+      "RGPD",
+      "données personnelles"
+    ],
+    "terme": "Donnée à caractère personnel",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Toute information qui permet d’identifier une personne, directement ou indirectement.",
+    "definitionExamen": "Au sens du RGPD, toute information se rapportant à une personne physique identifiée ou identifiable, directement (nom, photo) ou indirectement (numéro de sécurité sociale, numéro de téléphone, adresse e-mail, identifiant, voix, ou combinaison de plusieurs informations).",
+    "decomposition": [],
+    "exemple": "Le nom, la date de naissance, l’adresse e-mail et le numéro de sécurité sociale saisis dans le dossier administratif d’un patient sont des données personnelles : tu ne les communiques qu’aux personnes autorisées.",
+    "synonymes": [
+      "donnée personnelle"
+    ],
+    "pieges": [
+      "Une donnée peut être personnelle même sans le nom : un numéro de sécurité sociale ou un numéro de téléphone suffit à retrouver la personne."
+    ],
+    "lies": [
+      "gloss-rgpd",
+      "gloss-donnee-de-sante"
+    ],
+    "source": {
+      "libelle": "CNIL — Définition d’une donnée personnelle",
+      "url": "https://www.cnil.fr"
+    }
+  },
+  {
+    "id": "gloss-donnee-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RGPD",
+      "données de santé",
+      "donnée sensible"
+    ],
+    "terme": "Donnée de santé",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Information sur la santé physique ou mentale d’une personne : c’est une donnée sensible, très protégée.",
+    "definitionExamen": "Donnée à caractère personnel relative à la santé physique ou mentale d’une personne, y compris la prestation de soins, qui révèle des informations sur son état de santé (article 4 du RGPD). C’est une catégorie particulière de données (donnée « sensible ») dont le traitement est en principe interdit, sauf exceptions comme la prise en charge sanitaire ; son hébergement par un prestataire extérieur exige un hébergeur certifié HDS.",
+    "decomposition": [],
+    "exemple": "Le simple fait qu’un patient ait rendez-vous en psychiatrie ou en oncologie est une donnée de santé : sur un répondeur, tu laisses un message neutre (« merci de rappeler le secrétariat ») sans préciser le motif.",
+    "synonymes": [],
+    "pieges": [
+      "Un rendez-vous, une ordonnance ou une prise en charge en ALD sont déjà des données de santé, même sans diagnostic écrit."
+    ],
+    "lies": [
+      "gloss-rgpd",
+      "gloss-donnee-personnelle",
+      "gloss-hebergeur-donnees-sante"
+    ],
+    "source": {
+      "libelle": "CNIL — Qu’est-ce qu’une donnée de santé ?",
+      "url": "https://www.cnil.fr"
+    }
+  },
+  {
+    "id": "gloss-delegue-protection-donnees",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:appliquer-les-obligations-en-matiere-de-protection-des-donnees-personnelles"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RGPD",
+      "DPO"
+    ],
+    "terme": "Délégué à la protection des données",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Personne chargée, dans une organisation, de veiller au respect des règles de protection des données personnelles.",
+    "definitionExamen": "Personne désignée par un organisme (obligatoirement pour les organismes publics, dont les hôpitaux, et pour ceux qui traitent des données sensibles à grande échelle) pour informer, conseiller et contrôler la conformité au RGPD. Elle est l’interlocutrice de la CNIL et des personnes concernées.",
+    "decomposition": [],
+    "exemple": "Une patiente demande à exercer son droit d’accès à ses données administratives : tu enregistres sa demande et tu la transmets au délégué à la protection des données du centre hospitalier, selon la procédure.",
+    "abreviation": "DPO",
+    "anglais": {
+      "terme": "Data Protection Officer (DPO)"
+    },
+    "synonymes": [
+      "DPD"
+    ],
+    "pieges": [
+      "DPO vient de l’anglais « Data Protection Officer » ; le sigle français est DPD."
+    ],
+    "lies": [
+      "gloss-rgpd",
+      "gloss-commission-nationale-de-l-informatique-et-des-libertes"
+    ],
+    "source": {
+      "libelle": "CNIL — Le délégué à la protection des données",
+      "url": "https://www.cnil.fr"
+    }
+  },
+  {
+    "id": "gloss-droits-des-patients",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "droits des patients",
+      "éthique"
+    ],
+    "terme": "Droits des patients",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Ensemble des droits reconnus à toute personne soignée : être informée, consentir, accéder à son dossier, être respectée…",
+    "definitionExamen": "Droits garantis par le Code de la santé publique, renforcés par la loi du 4 mars 2002 : respect de la dignité et de la vie privée, non-discrimination, secret des informations, information sur son état de santé, consentement libre et éclairé, libre choix du praticien et de l’établissement, accès direct au dossier médical, désignation d’une personne de confiance, directives anticipées, soulagement de la douleur, possibilité de réclamation.",
+    "decomposition": [],
+    "exemple": "Mme Rossi souhaite être suivie par un autre médecin de la MSP : c’est son droit (libre choix du praticien). Tu enregistres sa demande sans porter de jugement et tu lui expliques la démarche.",
+    "synonymes": [],
+    "pieges": [
+      "Informer le patient sur son état de santé est le rôle du médecin, pas celui de la secrétaire."
+    ],
+    "lies": [
+      "gloss-loi-kouchner",
+      "gloss-charte-personne-hospitalisee",
+      "gloss-consentement-libre-et-eclaire"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Droits du patient",
+      "url": "https://www.service-public.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-loi-kouchner",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-loi-du-4-mars-2002-relative-aux-droits-des-malades-et-a-la-qualite-du-systeme-de-sante",
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "loi",
+      "droits des patients",
+      "dossier médical"
+    ],
+    "terme": "Loi du 4 mars 2002",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Grande loi qui a renforcé les droits des patients, notamment l’accès direct à leur dossier médical.",
+    "definitionExamen": "Loi n° 2002-303 du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé, dite loi Kouchner. Elle consacre notamment le droit à l’information et le consentement du patient, l’accès direct au dossier médical sans passer par un médecin, la personne de confiance, la représentation des usagers et l’indemnisation des accidents médicaux, y compris sans faute (aléa thérapeutique).",
+    "decomposition": [],
+    "exemple": "Un patient s’étonne de pouvoir obtenir lui-même la copie de son dossier : tu lui expliques que c’est un droit depuis la loi du 4 mars 2002 et tu lui remets la procédure de demande.",
+    "synonymes": [
+      "loi Kouchner",
+      "loi relative aux droits des malades et à la qualité du système de santé"
+    ],
+    "pieges": [
+      "Avant cette loi, le patient devait passer par un médecin pour connaître son dossier ; depuis, l’accès est direct (ou par un médecin s’il le préfère).",
+      "Loi du 4 mars 2002 (droits des malades) ≠ loi du 11 février 2005 (handicap)."
+    ],
+    "lies": [
+      "gloss-droit-acces-dossier-medical",
+      "gloss-personne-de-confiance",
+      "gloss-droits-des-patients"
+    ],
+    "source": {
+      "libelle": "Loi n° 2002-303 du 4 mars 2002 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-refus-de-soins",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "consentement",
+      "droits des patients"
+    ],
+    "terme": "Refus de soins",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Droit du patient de refuser un examen ou un traitement, ou de l’interrompre, même après avoir donné son accord.",
+    "definitionExamen": "Conséquence du principe du consentement libre et éclairé : aucun acte médical ni aucun traitement ne peut être pratiqué sans le consentement de la personne, qui peut le retirer à tout moment (article L1111-4 du Code de la santé publique). Le médecin respecte la volonté de la personne après l’avoir informée des conséquences de son choix ; la décision est tracée dans le dossier médical.",
+    "decomposition": [],
+    "exemple": "Mme Petit appelle pour annuler l’intervention programmée, car elle ne souhaite plus être opérée : tu ne cherches pas à la convaincre, tu enregistres sa décision, tu préviens le chirurgien et tu lui proposes d’en reparler avec lui si elle le souhaite.",
+    "anglais": {
+      "terme": "refusal of treatment"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Refus de soins par le patient (un droit) ≠ refus de soins discriminatoire par un professionnel (interdit).",
+      "Libre = sans pression ; éclairé = après information : ces deux conditions valent pour l’accord comme pour le refus."
+    ],
+    "lies": [
+      "gloss-consentement-libre-et-eclaire",
+      "gloss-droit-information",
+      "gloss-non-discrimination"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article L1111-4 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-droit-information",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients"
+    ],
+    "niveau": 2,
+    "tags": [
+      "information",
+      "droits des patients"
+    ],
+    "terme": "Droit à l’information du patient",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Droit du patient d’être informé sur son état de santé, sur les soins proposés, leurs risques et leurs coûts.",
+    "definitionExamen": "Toute personne a le droit d’être informée sur son état de santé : examens, traitements, leur utilité, leur urgence, leurs conséquences, les risques fréquents ou graves normalement prévisibles et les autres solutions possibles (article L1111-2 du Code de la santé publique). Cette information est délivrée par le professionnel de santé, au cours d’un entretien individuel. La personne a aussi droit à une information sur les frais de sa prise en charge.",
+    "decomposition": [],
+    "exemple": "Une patiente te demande ce que signifie un mot du compte rendu de son IRM : tu ne l’interprètes pas, tu lui proposes un rendez-vous ou un rappel par le médecin. En revanche, tu peux l’informer sur les honoraires et les modalités de règlement.",
+    "synonymes": [],
+    "pieges": [
+      "Le droit à l’information médicale est exercé par le médecin, pas par la secrétaire.",
+      "La personne peut demander à ne pas être informée d’un diagnostic, sauf si des tiers sont exposés à un risque de transmission."
+    ],
+    "lies": [
+      "gloss-consentement-libre-et-eclaire",
+      "gloss-refus-de-soins",
+      "gloss-droits-des-patients"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, articles L1111-2 et L1111-3 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-droit-acces-dossier-medical",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-procedure-de-demande-d-acces-au-dossier-medical",
+      "cle:connaissance-des-delais-legaux-de-transmission-du-dossier-medical",
+      "cle:transmettre-le-dossier-medical-dans-les-delais-impartis",
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-de-la-loi-du-4-mars-2002-relative-aux-droits-des-malades-et-a-la-qualite-du-systeme-de-sante"
+    ],
+    "niveau": 3,
+    "tags": [
+      "dossier médical",
+      "délais",
+      "droits des patients"
+    ],
+    "terme": "Droit d’accès au dossier médical",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Droit du patient de consulter ou d’obtenir une copie de son dossier médical, directement ou par un médecin qu’il choisit.",
+    "definitionExamen": "Article L1111-7 du Code de la santé publique : la personne accède aux informations de santé la concernant, directement ou par l’intermédiaire d’un médecin qu’elle désigne. La communication intervient au plus tard dans les {{reg:acces-dossier.delai-max}} suivant la demande, et au plus tôt après un délai de réflexion de {{reg:acces-dossier.delai-reflexion}} ; le délai est porté à {{reg:acces-dossier.delai-max-ancien}} lorsque les informations datent de plus de {{reg:acces-dossier.seuil-anciennete}}. La consultation sur place est gratuite ; en cas de copie, seuls les frais de reproduction et d’envoi peuvent être facturés.",
+    "decomposition": [],
+    "exemple": "M. Gauthier dépose au CH des Quatre-Vents une demande écrite de copie de son dossier. Tu la dates à réception, tu vérifies qu’il a joint une copie de sa pièce d’identité et tu la transmets au service des relations avec les usagers, sans communiquer toi-même d’information médicale.",
+    "synonymes": [],
+    "pieges": [
+      "Le délai de {{reg:acces-dossier.delai-reflexion}} est un minimum : on ne communique pas le dossier avant, même si le patient insiste.",
+      "La personne de confiance n’a pas, du seul fait de sa désignation, de droit d’accès au dossier."
+    ],
+    "lies": [
+      "gloss-loi-kouchner",
+      "gloss-ayant-droit-patient-decede",
+      "gloss-secret-medical"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, articles L1111-7 et R1111-1 et suivants (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-ayant-droit-patient-decede",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-procedure-de-demande-d-acces-au-dossier-medical",
+      "cle:connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "dossier médical",
+      "décès",
+      "secret"
+    ],
+    "terme": "Ayant droit d’un patient décédé",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Héritier d’un patient décédé, qui peut obtenir certaines informations de son dossier médical, pour des motifs précis.",
+    "definitionExamen": "Les ayants droit d’un patient décédé (ses héritiers), ainsi que son concubin ou son partenaire de PACS, peuvent obtenir les informations médicales nécessaires pour connaître les causes de la mort, défendre la mémoire du défunt ou faire valoir leurs droits, sauf opposition exprimée par la personne de son vivant (article L1110-4 du Code de la santé publique). La demande précise le motif et s’accompagne des justificatifs de cette qualité.",
+    "decomposition": [],
+    "exemple": "La fille d’un patient décédé demande son dossier : tu enregistres sa demande, tu lui indiques qu’elle doit justifier de sa qualité d’ayant droit et préciser le motif de sa demande, puis tu la transmets au service compétent.",
+    "synonymes": [],
+    "pieges": [
+      "L’ayant droit n’accède pas à tout le dossier : seulement aux informations utiles au motif invoqué.",
+      "Ayant droit (dossier d’un défunt) ≠ ayant droit au sens de l’Assurance maladie (personne rattachée à un assuré, surtout l’enfant mineur) : même mot, deux sens."
+    ],
+    "lies": [
+      "gloss-droit-acces-dossier-medical",
+      "gloss-secret-medical",
+      "gloss-ayant-droit"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article L1110-4 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-directives-anticipees",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "fin de vie",
+      "droits des patients"
+    ],
+    "terme": "Directives anticipées",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Document écrit dans lequel une personne indique ses volontés sur sa fin de vie, pour le cas où elle ne pourrait plus s’exprimer.",
+    "definitionExamen": "Toute personne majeure peut rédiger des directives anticipées exprimant sa volonté relative à sa fin de vie : poursuivre, limiter, arrêter ou refuser des traitements ou actes médicaux (article L1111-11 du Code de la santé publique). Révisables et révocables à tout moment, elles s’imposent au médecin, sauf en cas d’urgence vitale le temps d’évaluer la situation ou si elles paraissent manifestement inappropriées. Elles peuvent être conservées dans le dossier médical, confiées à la personne de confiance ou enregistrées dans Mon espace santé.",
+    "decomposition": [],
+    "exemple": "Un patient demande comment rédiger ses directives anticipées : tu lui indiques qu’il existe un modèle officiel et que le médecin peut en parler avec lui ; tu ne l’aides pas à en choisir le contenu.",
+    "anglais": {
+      "terme": "advance directives"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Elles n’ont plus de durée de validité limitée : elles restent valables tant qu’elles ne sont pas modifiées ou révoquées.",
+      "Directives anticipées ≠ désignation de la personne de confiance : ce sont deux documents distincts, souvent proposés ensemble."
+    ],
+    "lies": [
+      "gloss-personne-de-confiance",
+      "gloss-droits-des-patients"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article L1111-11 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-charte-personne-hospitalisee",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-charte-de-la-personne-hospitalisee",
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients"
+    ],
+    "niveau": 2,
+    "tags": [
+      "charte",
+      "hospitalisation",
+      "droits des patients"
+    ],
+    "terme": "Charte de la personne hospitalisée",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Texte officiel qui résume les droits des patients hospitalisés ; il doit être affiché et remis aux patients.",
+    "definitionExamen": "Charte annexée à la circulaire du 2 mars 2006 relative aux droits des personnes hospitalisées. Ses onze principes généraux portent notamment sur : le libre choix de l’établissement et l’accès de tous au service public hospitalier, la qualité de l’accueil et des soins, une information accessible et loyale, le consentement libre et éclairé, les consentements spécifiques (recherche biomédicale, dons, dépistage), la liberté de quitter l’établissement, le respect des croyances et de l’intimité, la vie privée et la confidentialité, l’accès aux informations de santé, le droit d’exprimer des observations et de demander réparation. Son résumé est affiché dans les services et remis avec le livret d’accueil.",
+    "decomposition": [],
+    "exemple": "Un patient hospitalisé en orthopédie demande au secrétariat s’il peut sortir contre avis médical : tu ne décides pas, tu préviens l’équipe soignante ; la charte rappelle qu’il peut quitter l’établissement après avoir été informé des risques, sauf exceptions prévues par la loi.",
+    "synonymes": [],
+    "pieges": [
+      "Charte de la personne hospitalisée (droits du patient à l’hôpital) ≠ charte Marianne (qualité de l’accueil dans les services publics)."
+    ],
+    "lies": [
+      "gloss-droits-des-patients",
+      "gloss-charte-marianne",
+      "gloss-commission-des-usagers"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — Charte de la personne hospitalisée (circulaire du 2 mars 2006)",
+      "url": "https://sante.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-charte-marianne",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-charte-marianne"
+    ],
+    "niveau": 2,
+    "tags": [
+      "charte",
+      "accueil",
+      "service public"
+    ],
+    "terme": "Charte Marianne",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Charte d’engagements des services publics pour bien accueillir les usagers : accueil courtois, réponses claires et rapides, traitement des réclamations.",
+    "definitionExamen": "Charte de qualité de l’accueil mise en place dans les services de l’État au milieu des années 2000. Ses engagements : faciliter l’accès aux services, accueillir de manière attentive et courtoise, répondre de manière compréhensible et dans un délai annoncé, traiter systématiquement les réclamations, recueillir les propositions des usagers pour améliorer le service. Elle a évolué en référentiel Marianne, puis a été remplacée par le programme Services Publics+.",
+    "decomposition": [],
+    "exemple": "Un patient attend au guichet des admissions : tu le salues dès son arrivée, tu lui annonces le temps d’attente estimé et tu l’orientes vers le bon interlocuteur, comme le prévoient les engagements Marianne.",
+    "synonymes": [],
+    "pieges": [
+      "Ne pas confondre avec Marianne, symbole de la République : ici, c’est un ensemble d’engagements de qualité d’accueil."
+    ],
+    "lies": [
+      "gloss-charte-personne-hospitalisee",
+      "gloss-reclamation"
+    ],
+    "source": {
+      "libelle": "Modernisation de l’action publique — Référentiel Marianne, puis Services Publics+"
+    },
+    "aVerifier": true,
+    "noteVerification": "Faire confirmer l’historique (charte Marianne vers 2005, référentiel Marianne, remplacement par Services Publics+ vers 2021) et la version à enseigner pour l’examen."
+  },
+  {
+    "id": "gloss-defenseur-des-droits",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "autorité",
+      "discrimination",
+      "recours"
+    ],
+    "terme": "Défenseur des droits",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Autorité indépendante que chacun peut saisir gratuitement en cas de discrimination ou de difficulté avec un service public.",
+    "definitionExamen": "Autorité administrative indépendante inscrite dans la Constitution. Elle défend les droits des usagers des services publics, lutte contre les discriminations, défend les droits de l’enfant, veille au respect de la déontologie par les forces de sécurité et protège les lanceurs d’alerte. Sa saisine est gratuite, notamment auprès de délégués présents dans chaque département.",
+    "decomposition": [],
+    "exemple": "Une patiente explique qu’un cabinet lui a refusé un rendez-vous parce qu’elle bénéficie de la complémentaire santé solidaire : tu l’écoutes, tu en informes ta hiérarchie ; elle peut aussi saisir le Défenseur des droits ou sa caisse d’assurance maladie.",
+    "synonymes": [],
+    "pieges": [
+      "Le Défenseur des droits n’est ni un avocat ni un tribunal : il peut proposer une médiation, faire des recommandations et présenter des observations en justice."
+    ],
+    "lies": [
+      "gloss-non-discrimination",
+      "gloss-reclamation"
+    ],
+    "source": {
+      "libelle": "Défenseur des droits",
+      "url": "https://www.defenseurdesdroits.fr"
+    }
+  },
+  {
+    "id": "gloss-reclamation",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-techniques-de-gestion-de-conflit",
+      "cle:gerer-une-situation-difficile-d-accueil-dans-la-limite-de-ses-responsabilites"
+    ],
+    "niveau": 2,
+    "tags": [
+      "réclamation",
+      "plainte",
+      "usagers"
+    ],
+    "terme": "Réclamation",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Mécontentement exprimé par un patient ou un proche, à l’oral ou par écrit, que la structure doit enregistrer et traiter.",
+    "definitionExamen": "Expression d’un grief sur l’accueil, les soins ou l’organisation. En établissement de santé, l’usager doit pouvoir l’exprimer oralement auprès des responsables du service ; s’il n’est pas satisfait, il peut adresser une plainte ou réclamation écrite au représentant légal de l’établissement, qui lui répond et peut l’orienter vers un médiateur. Les réclamations sont examinées par la commission des usagers.",
+    "decomposition": [],
+    "exemple": "Mme Dubreuil se plaint d’avoir attendu une heure sans explication. Tu l’écoutes sans l’interrompre, tu reformules, tu t’excuses pour l’attente et tu lui indiques comment formuler une réclamation écrite si elle le souhaite.",
+    "anglais": {
+      "terme": "complaint",
+      "exemple": "If you wish, you can make a written complaint; I will pass it on to the manager."
+    },
+    "synonymes": [
+      "plainte (au sens courant)"
+    ],
+    "pieges": [
+      "Réclamation (démarche auprès de la structure) ≠ plainte pénale (auprès de la police, de la gendarmerie ou du procureur) ≠ plainte ordinale (auprès de l’Ordre des médecins).",
+      "Tu ne juges pas le bien-fondé de la réclamation : tu l’écoutes, tu la recueilles et tu la transmets."
+    ],
+    "lies": [
+      "gloss-commission-des-usagers",
+      "gloss-defenseur-des-droits"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, articles R1112-91 et suivants (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-commission-des-usagers",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "usagers",
+      "établissement de santé",
+      "réclamation"
+    ],
+    "terme": "Commission des usagers",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Instance de chaque établissement de santé qui veille au respect des droits des patients et examine leurs réclamations.",
+    "definitionExamen": "Commission présente dans chaque établissement de santé, public ou privé, qui a remplacé en 2016 la commission des relations avec les usagers et de la qualité de la prise en charge (CRUQPC). Elle veille au respect des droits des usagers, contribue à l’amélioration de la qualité de l’accueil et de la prise en charge, examine les plaintes et réclamations et informe sur les voies de recours ; elle comprend notamment des représentants des usagers et des médiateurs.",
+    "decomposition": [],
+    "exemple": "Après sa réclamation écrite, M. Baptiste demande ce qu’elle va devenir : tu lui expliques qu’elle sera traitée par la direction et examinée par la commission des usagers, où siègent des représentants des usagers.",
+    "abreviation": "CDU",
+    "synonymes": [],
+    "pieges": [
+      "CDU (commission des usagers d’un établissement de santé) ≠ CDAPH (commission des droits et de l’autonomie des personnes handicapées, à la MDPH)."
+    ],
+    "lies": [
+      "gloss-reclamation",
+      "gloss-charte-personne-hospitalisee"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Commission des usagers d’un établissement de santé",
+      "url": "https://www.service-public.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-signalement",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-relatives-au-secret-professionnel-et-au-secret-medical",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 3,
+    "tags": [
+      "maltraitance",
+      "secret",
+      "protection"
+    ],
+    "terme": "Signalement",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Fait de transmettre aux autorités une situation de danger ou de maltraitance concernant un enfant ou une personne vulnérable.",
+    "definitionExamen": "Transmission aux autorités (procureur de la République) d’une situation de danger ou de maltraitance ; pour un enfant en danger, une « information préoccupante » peut aussi être adressée à la cellule départementale de recueil des informations préoccupantes (CRIP). L’article 226-14 du Code pénal autorise alors la levée du secret professionnel, et le professionnel qui signale de bonne foi ne peut pas être sanctionné pour cela. Dans une structure, la secrétaire ne décide pas seule : elle alerte le médecin ou sa hiérarchie selon la procédure.",
+    "decomposition": [],
+    "exemple": "Une patiente âgée confie à l’accueil qu’un proche lui prend son argent et la menace. Tu l’écoutes, tu notes ses propos sans les déformer et tu alertes immédiatement le médecin, qui décidera des suites à donner.",
+    "synonymes": [],
+    "pieges": [
+      "Le 119 (Allô enfance en danger) et le 3977 (maltraitance des personnes âgées et des adultes en situation de handicap) sont des numéros d’écoute et de conseil.",
+      "Signalement (danger pour une personne) ≠ déclaration d’événement indésirable (dysfonctionnement dans les soins ou l’organisation)."
+    ],
+    "lies": [
+      "gloss-secret-professionnel",
+      "gloss-declaration-evenement-indesirable"
+    ],
+    "source": {
+      "libelle": "Code pénal, article 226-14 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-devoir-de-reserve",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:adapter-sa-posture",
+      "cle:respecter-le-secret-professionnel"
+    ],
+    "niveau": 2,
+    "tags": [
+      "déontologie",
+      "fonction publique",
+      "posture"
+    ],
+    "terme": "Devoir de réserve",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Obligation, pour un agent public, de rester mesuré dans l’expression de ses opinions, pour ne pas nuire à l’image du service.",
+    "definitionExamen": "Obligation pour l’agent public de faire preuve de retenue dans l’expression de ses opinions personnelles, en service comme en dehors, afin de ne pas porter atteinte à la considération du service public ; son intensité dépend des fonctions exercées. Elle complète l’obligation de discrétion professionnelle (ne pas divulguer les faits et documents connus dans l’exercice des fonctions) et le secret professionnel. Dans le secteur privé, le salarié est tenu à une obligation de loyauté et de discrétion envers son employeur.",
+    "decomposition": [],
+    "exemple": "Après une journée difficile au CH des Quatre-Vents, tu évites de critiquer publiquement ton service ou un médecin sur les réseaux sociaux, même sans citer de nom.",
+    "synonymes": [],
+    "pieges": [
+      "Devoir de réserve (modération des opinions) ≠ discrétion professionnelle (ne pas divulguer les informations du service) ≠ secret professionnel (ne pas révéler les informations sur les personnes)."
+    ],
+    "lies": [
+      "gloss-neutralite",
+      "gloss-secret-professionnel"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Droits et obligations du fonctionnaire",
+      "url": "https://www.service-public.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-neutralite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:adapter-sa-posture"
+    ],
+    "niveau": 2,
+    "tags": [
+      "service public",
+      "posture",
+      "égalité"
+    ],
+    "terme": "Neutralité du service public",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Principe selon lequel le service public traite tout le monde de la même façon, sans tenir compte des opinions ou des croyances.",
+    "definitionExamen": "Principe du service public qui impose de traiter également tous les usagers et interdit à l’agent de manifester, dans l’exercice de ses fonctions, ses opinions politiques, religieuses ou philosophiques. Dans une structure privée, une obligation de neutralité ne peut être imposée aux salariés que par le règlement intérieur, si elle est justifiée et proportionnée.",
+    "decomposition": [],
+    "exemple": "À l’accueil de l’hôpital public, tu ne portes pas de badge militant et tu ne fais aucun commentaire sur les opinions d’un patient : chacun est accueilli de la même manière.",
+    "synonymes": [],
+    "pieges": [
+      "La neutralité s’impose à l’agent, pas à l’usager : un patient peut exprimer ses convictions, dans le respect du fonctionnement du service."
+    ],
+    "lies": [
+      "gloss-laicite",
+      "gloss-devoir-de-reserve",
+      "gloss-non-discrimination"
+    ]
+  },
+  {
+    "id": "gloss-laicite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:adapter-sa-posture",
+      "cle:connaissance-de-la-notion-d-interculturalite"
+    ],
+    "niveau": 2,
+    "tags": [
+      "laïcité",
+      "service public",
+      "croyances"
+    ],
+    "terme": "Laïcité",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Principe qui sépare l’État et les religions : l’État est neutre et chacun est libre de croire ou de ne pas croire.",
+    "definitionExamen": "Principe constitutionnel, issu notamment de la loi du 9 décembre 1905 : la République assure la liberté de conscience, garantit le libre exercice des cultes et n’en reconnaît aucun. À l’hôpital public, les agents sont tenus à la neutralité religieuse, tandis que les patients peuvent exprimer leurs convictions dans la limite du bon fonctionnement du service, de l’hygiène, de la sécurité et du respect des autres patients.",
+    "decomposition": [],
+    "exemple": "Une patiente hospitalisée demande à rencontrer un représentant de son culte : tu l’orientes vers le service compétent (aumônerie). De ton côté, en tant qu’agent du service public, tu ne manifestes pas tes convictions religieuses pendant ton service.",
+    "synonymes": [],
+    "pieges": [
+      "La laïcité ne supprime pas les religions : elle garantit la liberté de chacun et la neutralité de l’État."
+    ],
+    "lies": [
+      "gloss-neutralite",
+      "gloss-interculturalite"
+    ],
+    "source": {
+      "libelle": "Loi du 9 décembre 1905 ; Charte de la laïcité dans les services publics (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-interculturalite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-notion-d-interculturalite",
+      "cle:adapter-sa-communication",
+      "cle:instaurer-un-climat-de-confiance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "interculturalité",
+      "communication",
+      "accueil"
+    ],
+    "terme": "Interculturalité",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Relations et échanges entre personnes de cultures différentes, qui demandent ouverture et attention pour bien se comprendre.",
+    "definitionExamen": "Démarche qui consiste à prendre en compte les différences culturelles (langue, codes de politesse, rapport au corps, à la maladie, au temps, à la famille) dans la relation, sans jugement ni stéréotype, pour construire une communication réciproque. À l’accueil, elle passe par l’écoute, la reformulation, des mots simples, des supports visuels et, si besoin, le recours à un interprète professionnel.",
+    "decomposition": [],
+    "exemple": "M. Tran comprend mal le français et vient avec son fils de douze ans pour traduire. Tu proposes le service d’interprétariat par téléphone de la MSP plutôt que de faire traduire des informations médicales par l’enfant.",
+    "synonymes": [],
+    "pieges": [
+      "Évite les généralisations (« dans leur culture, ils… ») : chaque personne est unique.",
+      "Un proche, surtout un enfant, n’est pas un interprète neutre : il peut déformer les propos ou être exposé à des informations difficiles."
+    ],
+    "lies": [
+      "gloss-laicite",
+      "gloss-non-discrimination"
+    ]
+  },
+  {
+    "id": "gloss-non-discrimination",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:respecter-les-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "discrimination",
+      "égalité",
+      "droits des patients"
+    ],
+    "terme": "Non-discrimination",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Principe qui interdit de traiter un patient moins bien en raison de son origine, de son handicap, de sa situation sociale, etc.",
+    "definitionExamen": "Aucune personne ne peut faire l’objet de discriminations dans l’accès à la prévention ou aux soins (article L1110-3 du Code de la santé publique). Un professionnel de santé ne peut pas refuser de soigner une personne pour un motif discriminatoire, notamment parce qu’elle bénéficie de la complémentaire santé solidaire ou de l’aide médicale de l’État.",
+    "decomposition": [],
+    "exemple": "Un patient bénéficiaire de l’AME appelle pour un rendez-vous : tu le programmes exactement comme les autres patients, sans lui demander de justification supplémentaire liée à sa couverture.",
+    "synonymes": [],
+    "pieges": [
+      "Hors urgence, un médecin peut refuser des soins pour des raisons professionnelles ou personnelles, mais jamais pour un motif discriminatoire."
+    ],
+    "lies": [
+      "gloss-defenseur-des-droits",
+      "gloss-droits-des-patients"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article L1110-3 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-conservation-dossier-medical",
+    "competences": [
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-de-conservation-et-d-archivage",
+      "cle:connaissance-des-regles-juridiques-de-conservation-des-documents-et-des-donnees"
+    ],
+    "niveau": 3,
+    "tags": [
+      "archivage",
+      "dossier médical",
+      "durée"
+    ],
+    "terme": "Conservation du dossier médical",
+    "categorie": "droit-ethique",
+    "definitionSimple": "Obligation de garder le dossier médical pendant une durée fixée par la loi, de façon sûre et confidentielle.",
+    "definitionExamen": "En établissement de santé, le dossier médical est conservé {{reg:conservation.dossier-medical-etablissement}} à compter de la date du dernier séjour ou de la dernière consultation externe du patient, avec des règles particulières (patient mineur, décès). Il est archivé de façon à rester confidentiel, sécurisé et accessible ; s’il est confié à un prestataire extérieur sous forme numérique, celui-ci doit être certifié hébergeur de données de santé (HDS).",
+    "decomposition": [],
+    "exemple": "Lors du déménagement des archives du CH des Quatre-Vents, tu vérifies que les dossiers sont classés selon la date du dernier passage et rangés dans un local fermé, accessible aux seules personnes autorisées.",
+    "synonymes": [],
+    "pieges": [
+      "La durée de conservation court à partir du dernier passage du patient, pas de l’ouverture du dossier."
+    ],
+    "lies": [
+      "gloss-droit-acces-dossier-medical",
+      "gloss-hebergeur-donnees-sante"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article R1112-7 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Durée et règles particulières (mineurs, décès) à confirmer avec la formatrice : la valeur réglementaire citée est elle-même marquée « à vérifier »."
+  }
+]

@@ -1,0 +1,1131 @@
+[
+  {
+    "id": "q-cp6-001",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV3", "CP6.SFT13"],
+    "niveau": 2,
+    "tags": ["transcription", "fidélité", "syntaxe"],
+    "type": "choix-unique",
+    "enonce": "Le Dr Girard dicte : « Alors le patient, euh, il présente une dyspnée d’effort, voilà, depuis trois semaines. » Comment transcris-tu ce passage dans son courrier ?",
+    "choix": [
+      { "id": "a", "texte": "« Alors le patient, euh, il présente une dyspnée d’effort, voilà, depuis trois semaines. » : tu écris tout, mot pour mot." },
+      { "id": "b", "texte": "« Le patient présente une dyspnée d’effort depuis trois semaines. » : tu retires les tics de langage sans rien changer au sens." },
+      { "id": "c", "texte": "« Le patient est très essoufflé depuis quelque temps. » : tu simplifies pour que ce soit plus clair." },
+      { "id": "d", "texte": "Tu laisses un blanc et tu demandes au Dr Girard de redicter la phrase." }
+    ],
+    "reponse": "b",
+    "explication": "Transcrire fidèlement, c’est restituer tout le contenu de la dictée dans un français écrit correct : tu retires les hésitations (« euh », « voilà ») et les reprises orales (« le patient, il ») sans ajouter, retirer ni reformuler l’information médicale. Le mot à mot reproduit des tics oraux qui n’ont pas leur place dans un document professionnel. Remplacer « dyspnée d’effort » par « très essoufflé » ou « trois semaines » par « quelque temps » trahit la dictée : la terminologie et les durées restent exactement celles du médecin. Demander de redicter n’est utile que si un passage est inaudible.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CP6.CR7"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-002",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT3", "CP6.SAV2"],
+    "niveau": 1,
+    "tags": ["kit de transcription", "pédalier", "dictée numérique"],
+    "type": "choix-unique",
+    "enonce": "Au CH des Quatre-Vents, ton poste de transcription comprend un casque audio et un pédalier. À quoi sert le pédalier ?",
+    "choix": [
+      { "id": "a", "texte": "À régler le volume et la tonalité du casque." },
+      { "id": "b", "texte": "À piloter l’écoute de la dictée (lecture, retour en arrière, avance) avec le pied, en gardant les deux mains sur le clavier." },
+      { "id": "c", "texte": "À envoyer le document terminé au médecin pour validation." },
+      { "id": "d", "texte": "À lancer la reconnaissance vocale sur la dictée." }
+    ],
+    "reponse": "b",
+    "explication": "Le pédalier commande la lecture de la dictée numérique : tu lances, arrêtes, reviens en arrière ou avances avec le pied, sans lâcher le clavier. C’est ce qui permet une saisie continue et efficace, et un retour rapide sur un passage mal compris pour rester fidèle à l’enregistrement. Le volume se règle dans le logiciel ou sur le casque ; l’envoi pour validation se fait dans le logiciel métier. Le casque, lui, sert aussi la confidentialité : personne autour de toi n’entend la dictée.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-003",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT12", "CP6.SFR1"],
+    "niveau": 2,
+    "tags": ["reconnaissance vocale", "médicament", "alerte"],
+    "source": {
+      "libelle": "Base de données publique des médicaments (ministère chargé de la Santé)",
+      "url": "https://base-donnees-publique.medicaments.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "En relisant un courrier du Dr Morel produit par reconnaissance vocale, tu trouves dans le traitement un nom de médicament absent de la base de données publique des médicaments. Deux noms proches existent. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu remplaces par le nom le plus proche à l’oreille : c’est sûrement une erreur du logiciel." },
+      { "id": "b", "texte": "Tu réécoutes la dictée ; si le doute persiste, tu signales le passage au Dr Morel et tu attends sa réponse avant toute diffusion." },
+      { "id": "c", "texte": "Tu supprimes la ligne : mieux vaut un traitement incomplet qu’un traitement faux." },
+      { "id": "d", "texte": "Tu choisis celui des deux médicaments que le patient prenait déjà d’après son dossier." }
+    ],
+    "reponse": "b",
+    "explication": "Un nom de médicament fait partie des éléments que tu ne corriges jamais seule : une confusion entre deux produits proches peut avoir des conséquences graves pour le patient. Tu commences par rechercher l’information (réécoute, base de données publique des médicaments) ; si le doute persiste, tu alertes le médecin en citant le passage précis et tu bloques la diffusion jusqu’à sa correction. Choisir le nom le plus proche ou celui du dossier, c’est décider à la place du médecin ; supprimer la ligne rend le document incomplet et faux.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2", "CP6.CR6", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-004",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV6", "CP6.SFT4"],
+    "niveau": 1,
+    "tags": ["abréviations", "HTA"],
+    "type": "choix-unique",
+    "enonce": "Le Dr Benali dicte « patient suivi pour une HTA ». La consigne de la MSP est de développer les abréviations dans les courriers. Qu’écris-tu ?",
+    "choix": [
+      { "id": "a", "texte": "hypotension artérielle" },
+      { "id": "b", "texte": "hypertension artérielle" },
+      { "id": "c", "texte": "hypertrophie artérielle" },
+      { "id": "d", "texte": "hypertension abdominale" }
+    ],
+    "reponse": "b",
+    "explication": "HTA signifie hypertension artérielle : « hyper- » (excès) + « tension artérielle ». Le piège classique est « hypotension », qui dit l’inverse : quelques lettres changent tout le sens médical. Quand tu développes une abréviation, vérifie-la dans une liste de référence (glossaire du service, dictionnaire médical) ; si une abréviation dictée est ambiguë ou inconnue, demande au médecin plutôt que de deviner.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-005",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT7", "CP6.SAV11"],
+    "niveau": 2,
+    "tags": ["identitovigilance", "nom de naissance", "nom utilisé"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)" },
+    "type": "choix-unique",
+    "enonce": "Tu transcris le compte rendu d’une patiente que le Dr Cohen appelle « Mme Garnier ». Dans DPI Horizon, son identité est : LOPES Sabrina, nom utilisé GARNIER, née le 14/03/1971. Comment son identité doit-elle apparaître dans l’en-tête du compte rendu ?",
+    "choix": [
+      { "id": "a", "texte": "Mme GARNIER Sabrina, puisque c’est le nom sous lequel le médecin la connaît." },
+      { "id": "b", "texte": "Mme LOPES Sabrina, née le 14/03/1971, avec le nom utilisé GARNIER en complément." },
+      { "id": "c", "texte": "Mme GARNIER, avec son adresse pour la distinguer des homonymes." },
+      { "id": "d", "texte": "Sabrina, née le 14/03/1971 : le prénom et la date de naissance suffisent." }
+    ],
+    "reponse": "b",
+    "explication": "L’identification repose sur les traits stricts, dont le nom de naissance, le premier prénom de naissance et la date de naissance : c’est LOPES qui identifie la patiente, le nom utilisé GARNIER s’ajoute en complément pour la reconnaître. Le nom utilisé seul ne suffit pas : il peut changer et créer des confusions avec des homonymes. L’adresse n’est pas un trait d’identification. Reprends toujours l’identité depuis le DPI, où elle a été vérifiée, plutôt que de la recopier depuis la dictée.",
+    "glossaire": [],
+    "criteres": ["CP6.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-006",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT5", "CP6.SAV7"],
+    "niveau": 1,
+    "tags": ["mise en page", "modèle", "normes"],
+    "type": "choix-unique",
+    "enonce": "Tu mets en page un compte rendu de consultation de chirurgie orthopédique au CH des Quatre-Vents. Quel choix respecte les normes professionnelles ?",
+    "choix": [
+      { "id": "a", "texte": "Utiliser le modèle du service (en-tête, police, rubriques) et garder une présentation homogène d’une rubrique à l’autre." },
+      { "id": "b", "texte": "Mettre en couleur et en gras les phrases qui te paraissent importantes." },
+      { "id": "c", "texte": "Changer de police à chaque rubrique pour bien les distinguer." },
+      { "id": "d", "texte": "Écrire la conclusion entièrement en majuscules pour qu’elle ressorte." }
+    ],
+    "reponse": "a",
+    "explication": "Un document médical suit la charte de l’établissement : modèle du service, en-tête, police et taille imposées, titres de rubriques homogènes, alignements et interlignes réguliers. Cette uniformité permet au lecteur de retrouver l’information au même endroit dans chaque document. Mettre en valeur un passage selon ton appréciation revient à interpréter le contenu médical, ce qui ne t’appartient pas. Les paragraphes entiers en majuscules et les changements de police nuisent à la lisibilité.",
+    "glossaire": [],
+    "criteres": ["CP6.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-007",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SAV2", "CP6.SFT13"],
+    "niveau": 1,
+    "tags": ["reconnaissance vocale", "relecture"],
+    "type": "choix-unique",
+    "enonce": "Le Dr Lemaire dicte ses comptes rendus de consultation d’anesthésie avec un logiciel de reconnaissance vocale. Le texte arrive dans ta liste de travail. Quel est ton rôle ?",
+    "choix": [
+      { "id": "a", "texte": "Aucun : le texte produit par le logiciel est définitif, tu l’envoies tel quel." },
+      { "id": "b", "texte": "Relire tout le texte, corriger orthographe et grammaire, vérifier la terminologie, compléter l’identité du patient, mettre en page et signaler au médecin toute erreur de fond." },
+      { "id": "c", "texte": "Corriger uniquement les fautes soulignées par le logiciel." },
+      { "id": "d", "texte": "Réécrire les passages médicaux qui te semblent imprécis." }
+    ],
+    "reponse": "b",
+    "explication": "La reconnaissance vocale fait gagner du temps, mais elle ne comprend pas le sens : elle produit des homophones (« voix » pour « voie »), déforme les termes rares, écrit parfois la ponctuation en toutes lettres et ne complète pas l’identité. Ta relecture complète est donc indispensable : orthographe, grammaire, terminologie, identité, mise en page. Tu ne réécris jamais le fond médical : une erreur de fond (côté, médicament, dose, résultat) se signale au médecin.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2", "CP6.CR3", "CP6.CR7", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-008",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFR5", "CP6.SFR7", "CP6.SAV8"],
+    "niveau": 1,
+    "tags": ["secret professionnel", "secret médical"],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1110-4 ; Code pénal, art. 226-13",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Le soir, ta voisine te demande : « Tu travailles au CH ; M. Fabre, c’est bien lui qui se fait opérer du genou la semaine prochaine ? » Tu as justement transcrit son compte rendu de consultation ce matin. Que réponds-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu confirmes seulement la date, sans parler du diagnostic." },
+      { "id": "b", "texte": "Tu réponds librement : le secret médical ne concerne que les médecins." },
+      { "id": "c", "texte": "Tu ne confirmes rien, pas même que M. Fabre est suivi au CH." },
+      { "id": "d", "texte": "Tu réponds si elle t’assure qu’elle fait partie de sa famille." }
+    ],
+    "reponse": "c",
+    "explication": "Le secret professionnel couvre toutes les informations venues à ta connaissance dans ton travail, y compris le simple fait qu’une personne soit prise en charge dans l’établissement. Il s’impose à tous les professionnels du système de santé, secrétaires comprises, et sa violation est sanctionnée par le Code pénal. Être de la famille ne donne pas droit à l’information : c’est le patient qui décide de ce qu’il partage. La seule bonne réponse est neutre : elle ne confirme ni n’infirme rien.",
+    "glossaire": [],
+    "criteres": [],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-009",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFO1", "CP6.SAV1"],
+    "niveau": 2,
+    "tags": ["priorités", "délais", "lettre de liaison"],
+    "source": {
+      "libelle": "Code de la santé publique, art. R1112-1-2 (lettre de liaison)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Confirmer la règle de l’article R1112-1-2 du Code de la santé publique : lettre de liaison remise au patient le jour de sa sortie et adressée le même jour au médecin traitant et aux praticiens désignés.",
+    "type": "choix-unique",
+    "enonce": "Lundi, 9 h, au CH des Quatre-Vents. Quatre dictées t’attendent. Laquelle traites-tu en premier ?",
+    "choix": [
+      { "id": "a", "texte": "Le compte rendu d’une consultation de suivi faite jeudi dernier." },
+      { "id": "b", "texte": "La lettre de liaison d’un patient hospitalisé qui sort à 11 h ce matin." },
+      { "id": "c", "texte": "La réponse du Dr Dupuis à un confrère pour un rendez-vous prévu dans un mois." },
+      { "id": "d", "texte": "La mise à jour du modèle de courrier du service demandée par la cadre." }
+    ],
+    "reponse": "b",
+    "explication": "Tu hiérarchises selon l’échéance et l’enjeu pour le patient. La lettre de liaison est remise au patient à sa sortie et adressée à son médecin traitant : si elle n’est pas prête à 11 h, la continuité des soins est compromise. Le compte rendu de suivi et la réponse au confrère restent à traiter rapidement, mais leur échéance est moins immédiate ; la mise à jour du modèle peut attendre. Si une surcharge menace un délai, préviens ta hiérarchie pour réorganiser les priorités.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-010",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT9", "CP6.SAV13"],
+    "niveau": 1,
+    "tags": ["sécurité informatique", "session"],
+    "type": "choix-unique",
+    "enonce": "Tu dois t’absenter cinq minutes de ton poste alors qu’un compte rendu est ouvert à l’écran. Quel est le bon réflexe ?",
+    "choix": [
+      { "id": "a", "texte": "Réduire la fenêtre du document." },
+      { "id": "b", "texte": "Éteindre seulement l’écran." },
+      { "id": "c", "texte": "Verrouiller ta session avant de te lever." },
+      { "id": "d", "texte": "Demander à une collègue de surveiller ton poste resté ouvert." }
+    ],
+    "reponse": "c",
+    "explication": "Verrouiller ta session (raccourci clavier ou menu) protège à la fois l’affichage et l’accès : personne ne peut lire le document ni agir sous ton identifiant pendant ton absence. Réduire la fenêtre ou éteindre l’écran laisse la session ouverte : un clic suffit pour accéder aux données. Laisser une collègue « surveiller » un poste ouvert engage aussi ta responsabilité, car toute action serait tracée à ton nom. Le verrouillage doit devenir un geste automatique dès que tu te lèves.",
+    "glossaire": [],
+    "criteres": ["CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-011",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT8", "CP6.SAV12"],
+    "niveau": 2,
+    "tags": ["RGPD", "minimisation", "données de santé"],
+    "source": { "libelle": "CNIL — RGPD et données de santé", "url": "https://www.cnil.fr" },
+    "type": "choix-unique",
+    "enonce": "Pour suivre les dictées en retard, tu veux créer un tableau partagé avec tes collègues du secrétariat. Quelle façon de faire respecte le RGPD ?",
+    "choix": [
+      { "id": "a", "texte": "Y noter le nom du patient, le médecin, la date de la dictée et le diagnostic, pour prioriser plus vite." },
+      { "id": "b", "texte": "N’y noter que les informations utiles au suivi, l’enregistrer sur l’espace partagé sécurisé de l’établissement et en retirer les lignes traitées." },
+      { "id": "c", "texte": "Le déposer sur un service de stockage en ligne grand public pour que chacune y accède de chez elle." },
+      { "id": "d", "texte": "L’enregistrer sur ta clé USB personnelle pour l’avoir toujours sur toi." }
+    ],
+    "reponse": "b",
+    "explication": "Les données de santé sont des données sensibles. Le RGPD impose notamment de ne traiter que les données nécessaires à la finalité (minimisation), de les sécuriser et de ne pas les conserver plus longtemps qu’utile. Pour suivre un retard, le diagnostic est inutile : la référence de la dictée, le médecin et la date suffisent souvent. Un service en ligne grand public ou une clé USB personnelle font sortir les données des outils maîtrisés par l’établissement. En cas de doute, demande conseil au délégué à la protection des données (DPO) de la structure.",
+    "glossaire": [],
+    "criteres": ["CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-012",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV5", "CP6.SFT4"],
+    "niveau": 2,
+    "tags": ["terminologie", "paronymes", "reconnaissance vocale"],
+    "type": "choix-unique",
+    "enonce": "Le Dr Benali dicte : « patient adressé pour une [dis-fa-ji] aux solides, il a du mal à avaler la viande ». La reconnaissance vocale a écrit « dysphasie ». Après réécoute, quel terme écris-tu ?",
+    "choix": [
+      { "id": "a", "texte": "dysphasie" },
+      { "id": "b", "texte": "dysphagie" },
+      { "id": "c", "texte": "dyspepsie" },
+      { "id": "d", "texte": "dysphonie" }
+    ],
+    "reponse": "b",
+    "explication": "La dysphagie est une difficulté à avaler (« phag- » : manger, avaler), ce que confirme le contexte « du mal à avaler ». La dysphasie est un trouble du langage, la dyspepsie une gêne digestive, la dysphonie un trouble de la voix. Ces paronymes ne diffèrent que d’une ou deux lettres : la reconnaissance vocale les confond facilement. Tu corriges quand la réécoute lève le doute ; si le doute persiste, tu demandes au médecin.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-013",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT12", "CP6.SAV15", "CP6.SFR3"],
+    "niveau": 3,
+    "tags": ["recherche d’information", "MSSanté", "annuaire"],
+    "source": { "libelle": "Agence du numérique en santé — Annuaire santé et MSSanté", "url": "https://esante.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "Le Dr Girard veut adresser son courrier à un pneumologue de Villeurbanne qui ne figure pas dans le carnet d’adresses de MessSanté Pro. Où cherches-tu son adresse de messagerie sécurisée de santé ?",
+    "choix": [
+      { "id": "a", "texte": "Dans l’Annuaire santé, l’annuaire national des professionnels de santé, qui recense les adresses de messagerie sécurisée (MSSanté)." },
+      { "id": "b", "texte": "Sur un moteur de recherche grand public : tu prends l’adresse courriel trouvée sur le site du cabinet." },
+      { "id": "c", "texte": "Auprès du patient, qui connaît peut-être l’adresse courriel personnelle du médecin." },
+      { "id": "d", "texte": "Nulle part : tu envoies le courrier à l’adresse courriel classique du secrétariat du pneumologue." }
+    ],
+    "reponse": "a",
+    "explication": "Une recherche d’information fiable passe par une source officielle. L’Annuaire santé, publié par l’Agence du numérique en santé, référence les professionnels de santé et leurs adresses de messagerie sécurisée de santé (MSSanté). Une adresse courriel classique, trouvée en ligne ou donnée par le patient, n’offre pas les garanties de sécurité exigées pour des données de santé. Vérifie aussi l’identité du destinataire (nom, spécialité, lieu d’exercice) pour éviter un homonyme.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-014",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV1", "CP6.SFO1"],
+    "niveau": 1,
+    "tags": ["circuit du document", "validation"],
+    "type": "choix-unique",
+    "enonce": "Dans le circuit d’un compte rendu au CH des Quatre-Vents, qui valide le document avant sa diffusion ?",
+    "choix": [
+      { "id": "a", "texte": "La secrétaire qui l’a transcrit, après relecture." },
+      { "id": "b", "texte": "Le médecin qui l’a dicté." },
+      { "id": "c", "texte": "Le cadre de santé du service." },
+      { "id": "d", "texte": "Le bureau des admissions." }
+    ],
+    "reponse": "b",
+    "explication": "Le compte rendu engage la responsabilité du médecin : c’est lui qui le relit, le valide et le signe (signature manuscrite ou électronique) avant toute diffusion. Ton rôle est de produire un document fidèle, correct et bien présenté, puis de le diffuser et de le classer une fois validé. Le cadre de santé organise le service mais ne valide pas le contenu médical ; les admissions gèrent le dossier administratif. Retiens le circuit : dictée → transcription → relecture → validation par le médecin → diffusion → classement.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-015",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFO3", "CP6.SFT2", "CP6.SAV10"],
+    "niveau": 2,
+    "tags": ["traçabilité", "logiciel métier", "diffusion"],
+    "type": "choix-unique",
+    "enonce": "Le Dr Benali te demande si son courrier au cardiologue pour M. Yannick Le Goff est bien parti. Comment le vérifies-tu le plus sûrement ?",
+    "choix": [
+      { "id": "a", "texte": "Tu consultes l’historique du document dans DPI Horizon : statut, date et heure d’envoi, destinataires." },
+      { "id": "b", "texte": "Tu appelles le secrétariat du cardiologue pour savoir s’il l’a reçu." },
+      { "id": "c", "texte": "Tu te fies à ton souvenir : tu penses l’avoir envoyé la semaine dernière." },
+      { "id": "d", "texte": "Tu le renvoies par précaution, au risque d’un doublon." }
+    ],
+    "reponse": "a",
+    "explication": "Le logiciel métier trace chaque étape du document (création, validation, diffusion) avec la date, l’heure et l’auteur : cette traçabilité permet de répondre vite et sans erreur. Encore faut-il l’alimenter : quand tu diffuses, tu renseignes les destinataires et le mode d’envoi. Appeler le correspondant fait perdre du temps à tout le monde ; un souvenir n’est pas une preuve ; un renvoi « par précaution » crée des doublons dans le dossier du destinataire.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-016",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT13", "CP6.SAV3"],
+    "niveau": 3,
+    "tags": ["reconnaissance vocale", "relecture", "alerte"],
+    "type": "choix-multiple",
+    "enonce": "Tu relis un compte rendu produit par reconnaissance vocale et tu as réécouté la dictée. Quelles corrections peux-tu faire toi-même, sans demander au médecin ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "« hernie de la haine » corrigé en « hernie de l’aine »" },
+      { "id": "b", "texte": "« douleur abdominale virgule pas de fièvre » : tu remplaces « virgule » par le signe de ponctuation" },
+      { "id": "c", "texte": "« les examens réalisé ce jour » corrigé en « les examens réalisés ce jour »" },
+      { "id": "d", "texte": "« genou droit » dans le titre, « genou gauche » dans le corps : tu harmonises avec le titre" },
+      { "id": "e", "texte": "Une dose qui te paraît élevée : tu la remplaces par la dose habituelle" },
+      { "id": "f", "texte": "Le premier prénom de naissance manquant : tu le complètes depuis le DPI, après avoir vérifié que les autres traits correspondent" }
+    ],
+    "reponses": ["a", "b", "c", "f"],
+    "explication": "Tu corriges toi-même ce qui relève de la forme : homophones évidents confirmés par l’écoute, ponctuation dictée écrite en toutes lettres, accords, et identité complétée à partir du dossier vérifié. En revanche, tout ce qui touche au fond médical se signale au médecin : une latéralité incohérente, une dose, un médicament, un résultat. Pour le côté, rien ne dit que le titre est juste et le corps faux. Pour la dose, tu n’as ni la compétence ni le droit de la modifier.",
+    "glossaire": [],
+    "criteres": ["CP6.CR3", "CP6.CR6", "CP6.CR7"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-017",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT9", "CP6.SAV13"],
+    "niveau": 1,
+    "tags": ["sécurité informatique", "mot de passe", "hameçonnage"],
+    "type": "choix-multiple",
+    "enonce": "Quelles pratiques respectent les règles élémentaires de sécurité informatique au secrétariat ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Choisir un mot de passe long et personnel, que tu ne notes pas sur un papier près de l’écran." },
+      { "id": "b", "texte": "Ne jamais brancher une clé USB trouvée ou d’origine inconnue." },
+      { "id": "c", "texte": "Donner ton identifiant à la secrétaire remplaçante pour qu’elle accède plus vite à tes dictées." },
+      { "id": "d", "texte": "Enregistrer tes documents sur le serveur de l’établissement, sauvegardé, plutôt que sur le bureau de ton poste." },
+      { "id": "e", "texte": "Cliquer sur le lien d’un courriel annonçant que ton mot de passe expire, pour le changer tout de suite." },
+      { "id": "f", "texte": "Signaler au service informatique tout message ou comportement suspect de ton poste." }
+    ],
+    "reponses": ["a", "b", "d", "f"],
+    "explication": "Un mot de passe est personnel et secret : le partager fausse la traçabilité (tout est enregistré à ton nom), et la remplaçante doit avoir ses propres accès. Une clé USB inconnue peut contenir un logiciel malveillant. Le serveur de l’établissement est sauvegardé, le bureau de ton poste ne l’est pas forcément. Un courriel qui presse de cliquer pour changer un mot de passe est un hameçonnage typique : ne clique pas et signale-le au service informatique.",
+    "glossaire": [],
+    "criteres": ["CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-018",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT10", "CP6.SAV14", "CP6.SFR6", "CP6.SAV9"],
+    "niveau": 2,
+    "tags": ["éco-responsabilité", "confidentialité", "impression"],
+    "type": "choix-multiple",
+    "enonce": "Quels gestes sont à la fois éco-responsables et compatibles avec la confidentialité des documents médicaux ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "N’imprimer que les documents qui doivent l’être, en recto verso." },
+      { "id": "b", "texte": "Jeter les brouillons de comptes rendus dans la corbeille ouverte de papier à recycler." },
+      { "id": "c", "texte": "Déposer les papiers contenant des données de patients dans le bac de destruction sécurisée." },
+      { "id": "d", "texte": "Envoyer les comptes rendus par messagerie sécurisée plutôt que par courrier papier quand le destinataire en dispose." },
+      { "id": "e", "texte": "Imprimer chaque compte rendu pour le relire sur papier avant de le soumettre au médecin." },
+      { "id": "f", "texte": "Éteindre ton écran et ton poste en fin de journée, selon les consignes du service informatique." }
+    ],
+    "reponses": ["a", "c", "d", "f"],
+    "explication": "Réduire les impressions, préférer l’envoi dématérialisé sécurisé et éteindre le matériel sont des gestes éco-responsables simples. Mais un papier qui contient des données de patients ne va jamais dans une corbeille de recyclage ordinaire : il passe par le bac de destruction sécurisée (broyage), dont le papier peut ensuite être recyclé. La relecture se fait à l’écran, avec la réécoute de la dictée : imprimer systématiquement gaspille du papier et multiplie les copies à détruire.",
+    "glossaire": [],
+    "criteres": [],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-019",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT1", "CP6.SFT6", "CP6.SAV15", "CP6.SFT2"],
+    "niveau": 2,
+    "tags": ["traitement de texte", "modèles", "raccourcis clavier"],
+    "type": "choix-multiple",
+    "enonce": "Quelles fonctions de tes outils t’aident à transcrire plus vite sans perdre en fiabilité ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Les modèles du service, dont les champs d’identité sont remplis automatiquement depuis le DPI." },
+      { "id": "b", "texte": "L’insertion automatique de blocs de texte pour les formules répétitives (« Je vous remercie de m’avoir adressé… »)." },
+      { "id": "c", "texte": "Un dictionnaire personnel où tu ajoutes les termes médicaux, après avoir vérifié leur orthographe." },
+      { "id": "d", "texte": "La correction automatique, acceptée sans relecture." },
+      { "id": "e", "texte": "Le copier-coller du compte rendu d’un autre patient, en changeant seulement le nom." },
+      { "id": "f", "texte": "Les raccourcis clavier (enregistrer, rechercher, remplacer, annuler)." }
+    ],
+    "reponses": ["a", "b", "c", "f"],
+    "explication": "Modèles pré-remplis, blocs de texte, dictionnaire personnel et raccourcis clavier te font gagner du temps tout en limitant les fautes de frappe et d’identité. N’ajoute un terme au dictionnaire qu’après l’avoir vérifié, sinon tu y enregistres une faute. La correction automatique ne connaît pas le contexte médical : elle doit toujours être relue. Repartir du compte rendu d’un autre patient est dangereux : il suffit d’oublier une ligne pour qu’une information d’un patient se retrouve dans le dossier d’un autre.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-020",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV11", "CP6.SFT7"],
+    "niveau": 3,
+    "tags": ["identitovigilance", "traits stricts"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)" },
+    "type": "choix-multiple",
+    "enonce": "Avant de rattacher un compte rendu à un dossier, tu contrôles l’identité du patient. Lesquels de ces éléments sont des traits stricts d’identité ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Le nom de naissance" },
+      { "id": "b", "texte": "La date de naissance" },
+      { "id": "c", "texte": "Le sexe" },
+      { "id": "d", "texte": "Le lieu de naissance" },
+      { "id": "e", "texte": "Le nom utilisé (nom d’usage, nom d’épouse)" },
+      { "id": "f", "texte": "L’adresse postale" }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "Les traits stricts sont ceux de l’état civil, qui ne changent pas au cours de la vie : nom de naissance, prénom(s) de naissance (dont le premier prénom), date de naissance, sexe et lieu de naissance. Le nom utilisé et le prénom utilisé sont des traits complémentaires : utiles pour reconnaître la personne, ils ne suffisent pas à l’identifier. L’adresse peut changer et n’est pas un trait d’identification. Un document médical se rattache toujours au bon dossier grâce aux traits stricts.",
+    "glossaire": [],
+    "criteres": ["CP6.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-021",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFR1"],
+    "niveau": 2,
+    "tags": ["alerte", "erreur", "latéralité", "médicament"],
+    "type": "choix-multiple",
+    "enonce": "Lesquelles de ces anomalies, repérées en relisant un compte rendu, dois-tu signaler au médecin au lieu de les corriger toi-même ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Le côté opéré est « droit » dans un paragraphe et « gauche » dans un autre." },
+      { "id": "b", "texte": "Le nom d’un médicament reste incompréhensible, même après réécoute." },
+      { "id": "c", "texte": "La dose d’un traitement n’est pas la même dans le corps du texte et dans la conclusion." },
+      { "id": "d", "texte": "Un résultat dicté ne correspond pas à celui du compte rendu de laboratoire présent dans le dossier." },
+      { "id": "e", "texte": "« Point à la ligne » est écrit en toutes lettres dans le texte." },
+      { "id": "f", "texte": "Un participe passé n’est pas accordé." }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "Côté, médicament, dose, résultat : ce sont des éléments de fond médical que tu ne corriges jamais seule, même si tu crois savoir quelle est la bonne version. Tu signales précisément l’anomalie au médecin (passage, nature du doute) et tu bloques la diffusion jusqu’à sa réponse. Les commandes de ponctuation écrites en toutes lettres et les fautes d’accord relèvent de la forme : tu les corriges toi-même. Signaler n’est pas reprocher : c’est sécuriser la prise en charge du patient.",
+    "glossaire": [],
+    "criteres": ["CP6.CR6"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-022",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFR8", "CP6.SFR2", "CP6.SFT1", "CP6.SAV15"],
+    "niveau": 1,
+    "tags": ["évolution des outils", "formation", "outils collaboratifs"],
+    "type": "choix-multiple",
+    "enonce": "Le CH des Quatre-Vents déploie une nouvelle version de DPI Horizon avec un module de reconnaissance vocale. Quelles attitudes sont adaptées ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Suivre la formation proposée et consulter le guide utilisateur." },
+      { "id": "b", "texte": "Signaler à ta responsable les difficultés et dysfonctionnements constatés, avec des exemples précis." },
+      { "id": "c", "texte": "Continuer à utiliser tes anciens modèles stockés sur ton poste, que tu maîtrises mieux." },
+      { "id": "d", "texte": "Partager avec l’équipe, sur l’espace collaboratif du service, les astuces validées (modèles, raccourcis)." },
+      { "id": "e", "texte": "Refuser d’utiliser le module tant qu’il n’est pas parfait." }
+    ],
+    "reponses": ["a", "b", "d"],
+    "explication": "Les outils numériques évoluent sans cesse : t’y adapter fait partie de la compétence. Formation, guide utilisateur et partage d’astuces validées avec l’équipe accélèrent la prise en main. Remonter les difficultés à ta hiérarchie, avec des exemples précis, permet de faire corriger les paramétrages. Les anciens modèles stockés sur ton poste risquent d’être obsolètes et ne profitent pas des contrôles du nouveau logiciel (identité pré-remplie, circuit de validation).",
+    "glossaire": [],
+    "criteres": ["CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-023",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV8", "CP6.SFR5", "CP6.SFR7"],
+    "niveau": 1,
+    "tags": ["secret professionnel", "secret médical"],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1110-4 ; Code pénal, art. 226-13",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "La secrétaire médicale n’est pas tenue au secret, puisque le secret médical ne concerne que le médecin.",
+    "reponse": false,
+    "explication": "Faux. Le secret couvre l’ensemble des informations concernant la personne venues à la connaissance des professionnels et des personnels des établissements et services de santé ; il s’impose à tous les professionnels intervenant dans le système de santé (art. L1110-4 du Code de la santé publique). Sa violation est punie par le Code pénal (art. 226-13). Le Code de déontologie médicale demande d’ailleurs au médecin de veiller à ce que les personnes qui l’assistent respectent ce secret. En transcrivant, tu accèdes à des informations très sensibles : tu y es pleinement soumise.",
+    "glossaire": [],
+    "criteres": [],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-024",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT13", "CP6.SAV3"],
+    "niveau": 2,
+    "tags": ["correcteur orthographique", "relecture", "homophones"],
+    "type": "vrai-faux",
+    "enonce": "Si le correcteur orthographique de ton traitement de texte ne souligne aucun mot, ton compte rendu est forcément juste.",
+    "reponse": false,
+    "explication": "Faux. Le correcteur vérifie que chaque mot existe, pas qu’il est le bon dans le contexte : « échographie du fois », « pose d’une voix veineuse » ou « hypotension » à la place d’« hypertension » ne sont pas soulignés. Il connaît mal la terminologie médicale et laisse passer de nombreuses fautes d’accord. Rien ne remplace ta relecture attentive, avec la réécoute de la dictée en cas de doute.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2", "CP6.CR7", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-025",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFO1", "CP6.SAV1"],
+    "niveau": 2,
+    "tags": ["validation", "délais", "circuit du document"],
+    "type": "vrai-faux",
+    "enonce": "Si le délai est presque dépassé, tu peux envoyer au médecin traitant un compte rendu que le médecin auteur n’a pas encore validé.",
+    "reponse": false,
+    "explication": "Faux. Aucun compte rendu ne part sans la validation du médecin auteur : il en est responsable, et une erreur non corrigée pourrait nuire au patient. Si le délai est menacé, relance le médecin et, si besoin, préviens ta hiérarchie pour trouver une solution conforme à la procédure du service. Le respect des délais ne justifie jamais de contourner le circuit de validation.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-026",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV7"],
+    "niveau": 1,
+    "tags": ["typographie", "date", "courrier"],
+    "type": "vrai-faux",
+    "enonce": "Dans un courrier, les noms de jours et de mois s’écrivent en minuscules : « Lyon, le mardi 12 janvier 2027 ».",
+    "reponse": true,
+    "explication": "Vrai. En français, les jours de la semaine et les mois sont des noms communs : ils prennent une minuscule, contrairement à l’anglais. La majuscule à « Janvier » ou « Mardi » est une faute fréquente dans les dates de courrier. Retiens aussi que les majuscules s’accentuent (« État », « À ») et qu’on met une espace avant les deux-points (« Objet : »).",
+    "glossaire": [],
+    "criteres": ["CP6.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-027",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV8", "CP6.SFR4"],
+    "niveau": 3,
+    "tags": ["partage d’informations", "droits des patients", "diffusion"],
+    "source": { "libelle": "Code de la santé publique, art. L1110-4", "url": "https://www.legifrance.gouv.fr" },
+    "type": "vrai-faux",
+    "enonce": "Un compte rendu d’hospitalisation peut être adressé aux professionnels qui participent à la prise en charge du patient, sauf si celui-ci, dûment informé, s’y est opposé.",
+    "reponse": true,
+    "explication": "Vrai. Le Code de la santé publique autorise l’échange d’informations entre professionnels qui participent tous à la prise en charge d’un patient, lorsqu’elles sont strictement nécessaires à la coordination ou à la continuité des soins. Le patient doit en être informé et peut s’y opposer : c’est l’un de ses droits. Si le dossier mentionne une opposition, signale-la au médecin avant toute diffusion, et n’envoie jamais de copie à quelqu’un qui ne participe pas à la prise en charge.",
+    "glossaire": [],
+    "criteres": [],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-028",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT11", "CP6.SFO2"],
+    "niveau": 2,
+    "tags": ["nommage", "classement"],
+    "type": "vrai-faux",
+    "enonce": "À la MSP des Tilleuls, tu peux nommer un compte rendu simplement « CR cardio » : il suffit de le ranger dans le bon dossier patient.",
+    "reponse": false,
+    "explication": "Faux. La procédure de la MSP impose un nommage normalisé : AAAA-MM-JJ_NOMNAISSANCE_Prenom_TypeDocument (par exemple 2027-01-12_LOPES_Sabrina_CR-cardiologie). Un nom vague rend le document difficile à retrouver, crée des doublons et devient dangereux s’il est déplacé ou envoyé par erreur : rien n’indique alors à quel patient il appartient. La date au format année-mois-jour permet en plus un tri chronologique automatique.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-029",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT6"],
+    "niveau": 1,
+    "tags": ["saisie", "clavier", "frappe à l’aveugle"],
+    "type": "vrai-faux",
+    "enonce": "Saisir « à l’aveugle », avec les dix doigts et les index posés sur les touches repères F et J, te permet de garder les yeux sur l’écran pendant la transcription.",
+    "reponse": true,
+    "explication": "Vrai. Les touches F et J portent un petit relief qui permet de replacer les index sans regarder le clavier. La frappe à l’aveugle avec tous les doigts augmente la vitesse et, surtout, te permet de suivre le texte à l’écran pendant que tu écoutes la dictée : tu repères aussitôt une faute de frappe ou un mot mal entendu. Elle s’acquiert par un entraînement régulier, complété par les raccourcis clavier.",
+    "glossaire": [],
+    "criteres": ["CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-030",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV6"],
+    "niveau": 1,
+    "tags": ["abréviations", "sigles"],
+    "type": "appariement",
+    "enonce": "Associe chaque abréviation, fréquente dans les dictées, à sa forme développée.",
+    "paires": [
+      { "gauche": "HTA", "droite": "hypertension artérielle" },
+      { "gauche": "ATCD", "droite": "antécédents" },
+      { "gauche": "AVC", "droite": "accident vasculaire cérébral" },
+      { "gauche": "IDM", "droite": "infarctus du myocarde" },
+      { "gauche": "BPCO", "droite": "bronchopneumopathie chronique obstructive" },
+      { "gauche": "ECG", "droite": "électrocardiogramme" }
+    ],
+    "explication": "Ces abréviations reviennent dans presque tous les courriers. Retiens l’orthographe exacte des formes développées : « infarctus » (et non « infractus »), « bronchopneumopathie » en un seul mot. Quand la consigne est de développer les abréviations (courrier au patient, correspondant d’une autre spécialité), vérifie chaque forme dans une liste de référence. En cas d’abréviation inconnue ou ambiguë, demande au médecin.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-031",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV6", "CP6.SAV4"],
+    "niveau": 2,
+    "tags": ["sigles", "abréviations"],
+    "type": "appariement",
+    "enonce": "Associe chaque sigle à sa signification.",
+    "paires": [
+      { "gauche": "NFS", "droite": "numération formule sanguine" },
+      { "gauche": "IRM", "droite": "imagerie par résonance magnétique" },
+      { "gauche": "PTH", "droite": "prothèse totale de hanche" },
+      { "gauche": "FA", "droite": "fibrillation auriculaire" },
+      { "gauche": "TVP", "droite": "thrombose veineuse profonde" },
+      { "gauche": "RAS", "droite": "rien à signaler" }
+    ],
+    "explication": "Ces sigles couvrent la biologie (NFS), l’imagerie (IRM), la chirurgie (PTH) et des pathologies courantes (FA, TVP). Attention aux sigles voisins : PTH (hanche) et PTG (genou), TVP (thrombose veineuse profonde) et EP (embolie pulmonaire). Un sigle mal développé change le contenu médical : en cas de doute, ne devine pas, demande au médecin.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-032",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV4", "CP6.SFT4"],
+    "niveau": 1,
+    "tags": ["suffixes", "terminologie"],
+    "type": "appariement",
+    "enonce": "Associe chaque suffixe médical à son sens.",
+    "paires": [
+      { "gauche": "-ite", "droite": "inflammation" },
+      { "gauche": "-algie", "droite": "douleur" },
+      { "gauche": "-ectomie", "droite": "ablation (enlever)" },
+      { "gauche": "-scopie", "droite": "examen visuel (observer)" },
+      { "gauche": "-graphie", "droite": "enregistrement, image" },
+      { "gauche": "-plastie", "droite": "réparation, reconstruction" }
+    ],
+    "explication": "Connaître les suffixes permet de comprendre et d’orthographier des termes nouveaux : gastrite (inflammation de l’estomac), lombalgie (douleur lombaire), appendicectomie (ablation de l’appendice), coloscopie (examen visuel du côlon), mammographie (image du sein), rhinoplastie (réparation du nez). Ne confonds pas -ectomie (enlever) et -tomie (inciser) : une laparotomie est une ouverture de l’abdomen, pas une ablation.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-033",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV4", "CP6.SAV5"],
+    "niveau": 2,
+    "tags": ["préfixes", "terminologie"],
+    "type": "appariement",
+    "enonce": "Associe chaque préfixe médical à son sens.",
+    "paires": [
+      { "gauche": "hyper-", "droite": "excès, au-dessus de la normale" },
+      { "gauche": "hypo-", "droite": "insuffisance, en dessous de la normale" },
+      { "gauche": "tachy-", "droite": "rapide" },
+      { "gauche": "brady-", "droite": "lent" },
+      { "gauche": "hémi-", "droite": "moitié" },
+      { "gauche": "dys-", "droite": "difficulté, anomalie" }
+    ],
+    "explication": "Les préfixes opposés sont les plus dangereux à la transcription : hypertension et hypotension, tachycardie et bradycardie, hyperglycémie et hypoglycémie. La reconnaissance vocale peut les confondre et le correcteur ne dira rien, puisque les deux mots existent. Réécoute le passage en cas de doute et signale-le au médecin si le doute persiste. Hémi- se retrouve dans hémiplégie (paralysie d’une moitié du corps), dys- dans dyspnée (difficulté à respirer).",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-034",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV4", "CP6.SFT4"],
+    "niveau": 3,
+    "tags": ["paronymes", "anatomie", "terminologie"],
+    "type": "appariement",
+    "enonce": "Ces termes se ressemblent à l’oreille. Associe chacun à sa définition.",
+    "paires": [
+      { "gauche": "iléon", "droite": "dernière partie de l’intestin grêle" },
+      { "gauche": "ilium", "droite": "partie supérieure de l’os coxal (bassin)" },
+      { "gauche": "dysphagie", "droite": "difficulté à avaler" },
+      { "gauche": "dysphasie", "droite": "trouble du langage" },
+      { "gauche": "péritoine", "droite": "membrane qui tapisse la cavité abdominale" },
+      { "gauche": "périnée", "droite": "région qui ferme le bas du bassin" }
+    ],
+    "explication": "Ces paronymes sont des pièges classiques de la transcription : un son diffère à peine, mais le sens et la région du corps changent complètement. Le contexte de la dictée (spécialité, examen, organe) t’aide à choisir : « iléon » plutôt en gastro-entérologie, « ilium » plutôt en orthopédie. Si le contexte ne suffit pas, réécoute puis demande au médecin. Une fois vérifiés, ajoute ces termes au dictionnaire de ton logiciel.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-035",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV5", "CP6.SFT4"],
+    "niveau": 2,
+    "tags": ["terminologie", "cardiologie"],
+    "type": "texte-a-trous",
+    "enonce": "Complète ce passage d’un courrier du Dr Girard, cardiologue. Indices, dans l’ordre des trous : essoufflement ; enregistrement de l’activité électrique du cœur ; échographie du cœur.",
+    "texte": "Le patient décrit une [[t1]] d’effort et des palpitations. L’[[t2]] de repos est réalisé au cabinet. Une [[t3]] est programmée.",
+    "trous": [
+      { "id": "t1", "reponses": ["dyspnée"], "choix": ["dyspnée", "dysphagie", "dysurie"] },
+      { "id": "t2", "reponses": ["électrocardiogramme"], "choix": ["électrocardiogramme", "électroencéphalogramme", "échocardiogramme"] },
+      { "id": "t3", "reponses": ["échocardiographie"], "choix": ["échocardiographie", "électrocardiographie", "échographie abdominale"] }
+    ],
+    "explication": "La dyspnée est une difficulté à respirer (essoufflement) ; la dysphagie concerne la déglutition, la dysurie la miction. L’électrocardiogramme (ECG) enregistre l’activité électrique du cœur ; l’électroencéphalogramme, celle du cerveau. L’échocardiographie est une échographie du cœur, par ultrasons : ne la confonds pas avec l’électrocardiographie. En cardiologie, ces termes reviennent dans presque tous les courriers : leur orthographe doit devenir automatique.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-036",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV3", "CP6.SAV4"],
+    "niveau": 2,
+    "tags": ["orthographe", "terminologie"],
+    "type": "texte-a-trous",
+    "enonce": "Écris correctement les termes dictés par le Dr Benali. Indices, dans l’ordre des trous : « bleu » sur la peau ; selles liquides et fréquentes ; qui concerne le foie.",
+    "texte": "À la suite de sa chute, la patiente présente une [[t1]] de la cuisse gauche. Elle signale depuis deux jours une [[t2]]. Le bilan [[t3]] est normal.",
+    "trous": [
+      { "id": "t1", "reponses": ["ecchymose"] },
+      { "id": "t2", "reponses": ["diarrhée"] },
+      { "id": "t3", "reponses": ["hépatique"] }
+    ],
+    "explication": "Ecchymose s’écrit avec « cch » et un « y » ; diarrhée avec « rrh » et « ée » ; hépatique avec un « h » et un « p » (du grec hêpar, le foie). Ces termes courants sont très souvent écorchés. Pour les mémoriser, rattache-les à leur famille : le suffixe -rrhée (écoulement) se retrouve dans diarrhée et rhinorrhée. Dans le doute, vérifie dans un dictionnaire médical de référence, jamais au jugé.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2", "CP6.CR7"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-037",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV4", "CP6.SAV5", "CP6.SAV3"],
+    "niveau": 2,
+    "tags": ["orthographe", "spécialités", "terminologie"],
+    "type": "texte-a-trous",
+    "enonce": "Choisis l’orthographe correcte de chaque terme.",
+    "texte": "Rendez-vous en [[t1]] pour un examen du fond d’œil. Patiente suivie en [[t2]] pour une polyarthrite rhumatoïde. Antécédent de [[t3]] droit drainé.",
+    "trous": [
+      { "id": "t1", "reponses": ["ophtalmologie"], "choix": ["ophtalmologie", "opthalmologie", "ophthalmologie"] },
+      { "id": "t2", "reponses": ["rhumatologie"], "choix": ["rhumatologie", "rhumathologie", "rumatologie"] },
+      { "id": "t3", "reponses": ["pneumothorax"], "choix": ["pneumothorax", "pneumothorrax", "neumothorax"] }
+    ],
+    "explication": "Ophtalmologie : « ph » puis « t » ; le grec ophthalmos a deux « h », mais le français n’en garde qu’un, et l’erreur fréquente « opthalmologie » vient de la prononciation. Rhumatologie s’écrit avec « rh » au début et sans « h » après le « t ». Pneumothorax garde le « p » muet de « pneumo » (poumon) et « thorax » s’écrit avec un seul « r ». Ces termes figurent souvent dans les en-têtes de service : une faute y est très visible.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-038",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV3"],
+    "niveau": 2,
+    "tags": ["accords", "participe passé", "grammaire"],
+    "type": "texte-a-trous",
+    "enonce": "Choisis la forme correcte dans ce courrier du Dr Ferreira à un médecin traitant.",
+    "texte": "Votre patiente, que vous m’avez [[t1]] pour une fracture du poignet, a été [[t2]] le 3 mars. Les radiographies [[t3]] ce jour montrent une bonne consolidation.",
+    "trous": [
+      { "id": "t1", "reponses": ["adressée"], "choix": ["adressé", "adressée", "adressées"] },
+      { "id": "t2", "reponses": ["opérée"], "choix": ["opéré", "opérée", "opérer"] },
+      { "id": "t3", "reponses": ["réalisées"], "choix": ["réalisé", "réalisés", "réalisées"] }
+    ],
+    "explication": "« Que vous m’avez adressée » : avec l’auxiliaire avoir, le participe s’accorde avec le complément d’objet direct placé avant (« que », mis pour « votre patiente », féminin singulier). « A été opérée » : avec être, il s’accorde avec le sujet (la patiente). « Les radiographies réalisées » : employé sans auxiliaire, il s’accorde avec le nom (féminin pluriel). Vérifie toujours le genre du patient : une erreur d’accord peut aussi révéler une confusion de dossier.",
+    "glossaire": [],
+    "criteres": ["CP6.CR7"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-039",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV3"],
+    "niveau": 3,
+    "tags": ["accords", "participe passé", "ci-joint"],
+    "type": "texte-a-trous",
+    "enonce": "Choisis la forme correcte dans ce courrier du Dr Dupuis.",
+    "texte": "Je vous remercie de m’avoir [[t1]] M. Fabre. Les douleurs qu’il a [[t2]] se sont [[t3]] après l’infiltration. [[t4]] les comptes rendus des examens.",
+    "trous": [
+      { "id": "t1", "reponses": ["adressé"], "choix": ["adressé", "adressée", "adressés"] },
+      { "id": "t2", "reponses": ["décrites"], "choix": ["décrit", "décrites", "décrits"] },
+      { "id": "t3", "reponses": ["atténuées"], "choix": ["atténué", "atténuées", "atténués"] },
+      { "id": "t4", "reponses": ["Ci-joint"], "choix": ["Ci-joint", "Ci-joints", "Ci-jointes"] }
+    ],
+    "explication": "« M’avoir adressé M. Fabre » : le complément d’objet direct est placé après le verbe, donc pas d’accord. « Les douleurs qu’il a décrites » : le COD « qu’ » (les douleurs) est placé avant, accord au féminin pluriel. « Se sont atténuées » : verbe pronominal, accord avec le sujet « les douleurs ». « Ci-joint » en tête de phrase reste invariable ; il s’accorde quand il suit le nom (« les comptes rendus ci-joints »).",
+    "glossaire": [],
+    "criteres": ["CP6.CR7"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-040",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV6"],
+    "niveau": 1,
+    "tags": ["abréviations", "développement"],
+    "type": "texte-a-trous",
+    "enonce": "Le Dr Morel a dicté des abréviations ; la consigne est de les développer dans le courrier. Écris la forme développée.",
+    "texte": "Patient de 67 ans. [[t1]] (ATCD) : [[t2]] (HTA) traitée, [[t3]] (DT2). [[t4]] (IMC) élevé.",
+    "trous": [
+      { "id": "t1", "reponses": ["Antécédents"] },
+      { "id": "t2", "reponses": ["hypertension artérielle"] },
+      { "id": "t3", "reponses": ["diabète de type 2", "diabète de type II", "diabète type 2"] },
+      { "id": "t4", "reponses": ["indice de masse corporelle"] }
+    ],
+    "explication": "ATCD = antécédents, HTA = hypertension artérielle, DT2 = diabète de type 2, IMC = indice de masse corporelle. Développer les abréviations rend le courrier lisible par tous ses destinataires, y compris le patient. Attention aux accords : « hypertension artérielle traitée » (féminin), « indice de masse corporelle élevé » (masculin). Certaines abréviations ont plusieurs sens (IRC : insuffisance rénale ou respiratoire chronique) : le contexte et, au besoin, le médecin tranchent.",
+    "glossaire": [],
+    "criteres": ["CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-041",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV7"],
+    "niveau": 1,
+    "tags": ["typographie", "abréviations de titres", "civilités"],
+    "type": "texte-a-trous",
+    "enonce": "Choisis l’abréviation correcte selon les règles typographiques françaises (indices entre parenthèses).",
+    "texte": "Copie à : [[t1]] Morel (Docteur), [[t2]] Haddad (Madame), [[t3]] Perrin (Monsieur). Rendez-vous de contrôle le [[t4]] février (premier).",
+    "trous": [
+      { "id": "t1", "reponses": ["Dr"], "choix": ["Dr", "Dr.", "Doc."] },
+      { "id": "t2", "reponses": ["Mme"], "choix": ["Mme", "Mme.", "Mde"] },
+      { "id": "t3", "reponses": ["M."], "choix": ["M.", "Mr", "Mr."] },
+      { "id": "t4", "reponses": ["1er"], "choix": ["1er", "1ier", "1e"] }
+    ],
+    "explication": "On abrège Docteur en « Dr » et Madame en « Mme », sans point : quand l’abréviation se termine par la dernière lettre du mot, on ne met pas de point. Monsieur s’abrège « M. », avec un point, car le mot est coupé après la première lettre ; « Mr » est l’abréviation anglaise. Premier s’écrit « 1er » (et première « 1re »), jamais « 1ier ». Ces détails se voient immédiatement dans un en-tête ou une liste de copies.",
+    "glossaire": [],
+    "criteres": ["CP6.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-042",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SAV3", "CP6.SFT4"],
+    "niveau": 2,
+    "tags": ["homophones", "reconnaissance vocale"],
+    "type": "texte-a-trous",
+    "enonce": "La reconnaissance vocale hésite entre des homophones. Choisis le mot juste dans ce compte rendu d’hospitalisation.",
+    "texte": "Pose d’une [[t1]] veineuse périphérique. Le [[t2]] est régulier. Échographie du [[t3]] et des voies biliaires sans anomalie. Douleur du pli de l’[[t4]] droite.",
+    "trous": [
+      { "id": "t1", "reponses": ["voie"], "choix": ["voix", "voie", "vois"] },
+      { "id": "t2", "reponses": ["pouls"], "choix": ["pouls", "pou", "poux"] },
+      { "id": "t3", "reponses": ["foie"], "choix": ["fois", "foi", "foie"] },
+      { "id": "t4", "reponses": ["aine"], "choix": ["aine", "haine"] }
+    ],
+    "explication": "Voie veineuse (le chemin, comme les voies biliaires), et non « voix » (la parole). Le pouls (battement des artères) garde son « ls » muet. Le foie est l’organe ; « fois » marque la répétition, « foi » la croyance. L’aine est le pli entre la cuisse et l’abdomen, sans « h ». Le correcteur ne signale aucune de ces erreurs, puisque chaque mot existe : c’est le contexte médical qui te guide.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CP6.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-043",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT5", "CP6.SAV7"],
+    "niveau": 2,
+    "tags": ["courrier médical", "structure", "mise en page"],
+    "type": "ordre",
+    "enonce": "Remets dans l’ordre les parties d’un courrier médical adressé par le Dr Girard à un confrère.",
+    "elements": [
+      "En-tête de la structure et du médecin (coordonnées, spécialité)",
+      "Bloc destinataire (« Docteur… », adresse)",
+      "Objet, avec l’identité du patient (nom de naissance, prénom, date de naissance)",
+      "Formule d’appel (« Cher confrère, »)",
+      "Corps du courrier, jusqu’à la conclusion",
+      "Formule de politesse et signature du médecin",
+      "Liste des copies (« Copie à : … »)"
+    ],
+    "explication": "Un courrier médical suit la logique de toute lettre professionnelle : qui écrit (en-tête), à qui (destinataire, avec le lieu et la date à proximité), à propos de quoi et de qui (objet et identité du patient), puis le message (appel, corps, conclusion) et l’engagement du médecin (politesse, signature). Les copies viennent en dernier, après la signature : elles indiquent à chaque lecteur qui d’autre a reçu le document. Le modèle de la structure fixe la mise en page exacte : respecte-le.",
+    "glossaire": [],
+    "criteres": ["CP6.CR4", "CP6.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-044",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT5", "CP6.SAV4"],
+    "niveau": 2,
+    "tags": ["compte rendu", "rubriques", "structure"],
+    "type": "ordre",
+    "enonce": "Le modèle de compte rendu de consultation suit le déroulement de la consultation. Remets ses rubriques dans l’ordre.",
+    "elements": [
+      "Motif de la consultation",
+      "Antécédents",
+      "Examen clinique",
+      "Examens complémentaires",
+      "Conclusion",
+      "Conduite à tenir"
+    ],
+    "explication": "Le compte rendu suit la démarche du médecin : pourquoi le patient vient (motif), ce qu’on sait de lui (antécédents), ce qui est constaté à l’examen (examen clinique), ce que montrent les examens (biologie, imagerie), la synthèse (conclusion) et la suite prévue (conduite à tenir : traitement, examens, prochain rendez-vous). Si le médecin revient sur une rubrique en fin de dictée (« ajoute dans les antécédents… »), tu places l’ajout sous le bon titre.",
+    "glossaire": [],
+    "criteres": ["CP6.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-045",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT3", "CP6.SFT2", "CP6.SAV10"],
+    "niveau": 2,
+    "tags": ["dictée numérique", "étapes", "circuit du document"],
+    "type": "ordre",
+    "enonce": "Remets dans l’ordre les étapes de la transcription d’une dictée numérique au CH des Quatre-Vents.",
+    "elements": [
+      "Choisir la dictée à traiter selon les priorités (sorties, urgences, échéances)",
+      "Ouvrir le dossier du patient dans DPI Horizon en contrôlant ses traits d’identité, puis le modèle adapté",
+      "Transcrire en pilotant l’écoute au pédalier",
+      "Relire en réécoutant les passages douteux, corriger la forme et signaler au médecin les erreurs de fond",
+      "Soumettre le document au médecin pour validation et signature",
+      "Diffuser le document aux destinataires et le classer dans le dossier"
+    ],
+    "explication": "Tu traites d’abord le plus urgent, puis tu sécurises l’identité avant d’écrire la moindre ligne : le modèle ouvert depuis le bon dossier reprend automatiquement l’identité vérifiée. Viennent la transcription au casque et au pédalier, puis la relecture complète. Rien n’est diffusé avant la validation du médecin ; la diffusion et le classement, tracés dans le logiciel, terminent le circuit.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CP6.CR5", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-046",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT11", "CP6.SFO2"],
+    "niveau": 1,
+    "tags": ["nommage", "classement"],
+    "type": "ordre",
+    "enonce": "À la MSP des Tilleuls, tu enregistres le compte rendu d’échocardiographie de Sabrina LOPES (nom utilisé GARNIER), réalisé le 12 janvier 2027. Remets dans l’ordre les éléments du nom de fichier, selon la procédure de nommage de la MSP.",
+    "elements": ["2027-01-12", "LOPES", "Sabrina", "CR-echocardiographie"],
+    "explication": "La procédure de la MSP impose AAAA-MM-JJ_NOMNAISSANCE_Prenom_TypeDocument, soit 2027-01-12_LOPES_Sabrina_CR-echocardiographie. La date en premier, au format année-mois-jour, permet un tri chronologique automatique. Le nom de naissance (et non le nom utilisé GARNIER) garantit le lien avec l’identité de référence. Le type de document, en fin de nom et sans accent, se lit d’un coup d’œil dans la liste des fichiers.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-047",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFO1", "CP6.SFR3", "CP6.SFR6"],
+    "niveau": 2,
+    "tags": ["transmission", "messagerie sécurisée", "compte rendu"],
+    "type": "canal",
+    "enonce": "À Imagerie Rhône Horizon, le Dr Marchand vient de valider le compte rendu d’échographie abdominale de M. Yannick Le Goff. Par quel canal le transmets-tu au médecin prescripteur, installé en ville ?",
+    "information": "Compte rendu d’échographie validé, à transmettre au médecin prescripteur",
+    "canauxProposes": ["messagerie-securisee", "email", "telephone", "note-interne"],
+    "reponses": ["messagerie-securisee"],
+    "explication": "La procédure du centre prévoit de mettre les comptes rendus à disposition du prescripteur par messagerie sécurisée de santé : ce canal garantit la confidentialité et la traçabilité de l’envoi, et le document arrive directement chez le médecin. Un courriel classique n’est pas sécurisé pour des données de santé. Le téléphone ne permet pas de transmettre un document et ne laisse pas de trace. La note interne sert aux échanges au sein de l’équipe, pas à un correspondant extérieur.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5", "CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-048",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT13", "CP6.SFR1", "CP6.SAV2", "CP6.SFT7"],
+    "niveau": 3,
+    "tags": ["reconnaissance vocale", "homophones", "identité", "alerte"],
+    "type": "mini-cas",
+    "enonce": "Texte issu de la reconnaissance vocale : que corriges-tu toi-même, que signales-tu au médecin ?",
+    "contexte": "MSP des Tilleuls. Le Dr Girard, cardiologue, a dicté un courrier pour le Dr Morel. La reconnaissance vocale a produit ce texte : « Cher confrère, je vous remercie de m’avoir adressé madame Lopes pour une dyspnée d’effort. Antécédents : hypertension artérielle, hernie de la haine opérée. Examen : pouls régulier virgule auscultation sans particularité. Traitement poursuivi : [nom de médicament introuvable dans la base de données publique des médicaments]. » Dans DPI Horizon, une seule patiente correspond : LOPES Sabrina (nom utilisé GARNIER), née le 14/03/1971, adressée par le Dr Morel.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-multiple",
+        "enonce": "Quelles corrections fais-tu toi-même, après réécoute ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "« hernie de la haine » corrigé en « hernie de l’aine »" },
+          { "id": "b", "texte": "« virgule » remplacé par le signe de ponctuation" },
+          { "id": "c", "texte": "Identité complétée depuis le DPI : Mme LOPES Sabrina, née le 14/03/1971" },
+          { "id": "d", "texte": "Médicament inconnu remplacé par le nom le plus proche dans la base" },
+          { "id": "e", "texte": "Ajout de l’année de l’opération de la hernie, puisqu’elle figure dans le dossier" }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "Tu corriges seule ce qui relève de la forme (homophone, ponctuation dictée) et tu complètes l’identité depuis le DPI, après avoir vérifié qu’il s’agit bien de la même patiente : ici une seule patiente correspond, adressée par le Dr Morel. Tu n’ajoutes rien que le médecin n’a pas dicté, même si l’information figure dans le dossier : la transcription doit correspondre à l’enregistrement. Le médicament, lui, ne se devine jamais."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Que fais-tu pour le nom du médicament ?",
+        "choix": [
+          { "id": "a", "texte": "Tu laisses un blanc et tu envoies le courrier : le Dr Morel connaît le traitement." },
+          { "id": "b", "texte": "Tu signales précisément le passage au Dr Girard et tu bloques la diffusion jusqu’à sa correction." },
+          { "id": "c", "texte": "Tu appelles la patiente pour lui demander le nom de son traitement." },
+          { "id": "d", "texte": "Tu recopies le traitement de la dernière ordonnance présente dans le dossier." }
+        ],
+        "reponse": "b",
+        "explication": "Un médicament fait partie de ce que tu ne corriges jamais seule. Tu alertes le médecin auteur en lui indiquant le passage exact, et le courrier ne part qu’après sa correction et sa validation. Interroger la patiente ou recopier une ancienne ordonnance, c’est décider à la place du médecin, avec un risque d’erreur sur le traitement."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "Le texte produit par la reconnaissance vocale correspond forcément à l’enregistrement : il est inutile de réécouter la dictée pour vérifier les passages douteux.",
+        "reponse": false,
+        "explication": "Faux. La reconnaissance vocale transcrit ce qu’elle croit entendre : homophones, termes rares déformés, mots manquants. Quand l’enregistrement est disponible, la réécoute des passages douteux est le seul moyen de garantir que le texte correspond à la dictée."
+      }
+    ],
+    "explication": "Face à un texte issu de la reconnaissance vocale, trie les anomalies : la forme (homophones, ponctuation dictée, accords, identité complétée depuis le dossier vérifié) se corrige seule ; le fond médical (médicament, dose, côté, résultat) se signale au médecin, et le document attend sa correction avant toute diffusion.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CP6.CR2", "CP6.CR3", "CP6.CR6", "CP6.CR7"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-049",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFR1", "CP6.SFO3", "CP6.SFT2"],
+    "niveau": 3,
+    "tags": ["latéralité", "alerte", "compte rendu opératoire"],
+    "type": "mini-cas",
+    "enonce": "Latéralité incohérente dans un compte rendu opératoire : comment réagis-tu ?",
+    "contexte": "CH des Quatre-Vents, service d’orthopédie. Tu transcris le compte rendu opératoire dicté par le Dr Ferreira pour M. Bastien Roche. Titre dicté : « Ostéosynthèse du poignet gauche ». Plus loin, la dictée indique : « Le membre supérieur droit est immobilisé par une attelle. » Le Dr Ferreira est au bloc toute la journée. Le compte rendu n’est pas encore validé.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Que fais-tu de cette incohérence ?",
+        "choix": [
+          { "id": "a", "texte": "Tu écris « gauche » partout : le titre fait foi." },
+          { "id": "b", "texte": "Tu transcris fidèlement, tu signales l’incohérence au Dr Ferreira et le document ne part pas avant sa correction." },
+          { "id": "c", "texte": "Tu supprimes la mention du côté dans la phrase sur l’attelle pour éviter l’erreur." },
+          { "id": "d", "texte": "Tu demandes au patient, hospitalisé dans le service, de quel côté il a été opéré." }
+        ],
+        "reponse": "b",
+        "explication": "Une latéralité incohérente est une erreur de fond potentiellement grave : seul le chirurgien sait quel côté est juste. Tu transcris ce qui a été dicté, tu signales l’incohérence en citant le passage précis et tu bloques la diffusion. Choisir un côté, le supprimer ou interroger le patient, c’est modifier un document médical sans l’accord de son auteur."
+      },
+      {
+        "id": "s2",
+        "type": "vrai-faux",
+        "enonce": "Comme la fiche de programmation du bloc indique « poignet gauche », tu peux corriger « droit » en « gauche » sans prévenir le chirurgien.",
+        "reponse": false,
+        "explication": "Faux. Même si une autre pièce du dossier semble trancher, la correction appartient au médecin auteur : c’est peut-être la fiche qui est fausse, ou la phrase qui concerne un autre geste. Tu peux en revanche mentionner cette pièce dans ton signalement pour aider le Dr Ferreira à corriger vite."
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Le Dr Ferreira opère toute la journée. Comment la préviens-tu ?",
+        "choix": [
+          { "id": "a", "texte": "Tu fais interrompre l’intervention par l’infirmière de bloc." },
+          { "id": "b", "texte": "Tu laisses le document « à valider » dans DPI Horizon, avec un commentaire précis sur l’incohérence, et tu lui envoies un message interne." },
+          { "id": "c", "texte": "Tu attends qu’elle passe au secrétariat, sans rien noter." },
+          { "id": "d", "texte": "Tu transmets le document à la cadre du service pour qu’elle tranche." }
+        ],
+        "reponse": "b",
+        "explication": "L’alerte doit être écrite, précise et tracée : un commentaire sur le document dans le logiciel métier et un message interne garantissent que le Dr Ferreira la verra avant de valider. Il ne s’agit pas d’une urgence vitale qui justifierait d’interrompre une intervention, et le document reste bloqué tant qu’il n’est pas corrigé. La cadre n’a pas à trancher un contenu médical ; tu peux en revanche l’informer si le retard de validation menace un délai."
+      }
+    ],
+    "explication": "Côté, médicament, dose, résultat : la secrétaire ne tranche jamais seule. Elle transcrit fidèlement, alerte le médecin auteur par écrit (commentaire tracé dans le logiciel métier, message interne) et bloque la diffusion jusqu’à la correction et la validation.",
+    "glossaire": [],
+    "criteres": ["CP6.CR1", "CP6.CR5", "CP6.CR6", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-050",
+    "competences": ["CP6"],
+    "couvre": ["CP6.SFT7", "CP6.SAV11", "CP6.SFR1"],
+    "niveau": 3,
+    "tags": ["identitovigilance", "identité discordante", "homonymie"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)" },
+    "type": "mini-cas",
+    "enonce": "Identité incomplète et discordante dans un compte rendu d’IRM : que fais-tu ?",
+    "contexte": "Imagerie Rhône Horizon. Le Dr Cohen a dicté : « IRM du genou droit de Mme Garnier, née le 14/03/1972. » Dans DPI Horizon, l’IRM du jour est enregistrée pour LOPES Sabrina, nom utilisé GARNIER, née le 14/03/1971 (identité vérifiée sur pièce d’identité) ; l’ordonnance jointe porte la même identité. Le DPI contient aussi une autre patiente, GARNIER Sabrine.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle identité inscris-tu dans le compte rendu ?",
+        "choix": [
+          { "id": "a", "texte": "« Mme Garnier, née le 14/03/1972 », comme dicté : la transcription doit correspondre à l’enregistrement." },
+          { "id": "b", "texte": "L’identité du DPI : LOPES Sabrina, nom utilisé GARNIER, née le 14/03/1971, reprise par le modèle depuis le dossier de l’examen." },
+          { "id": "c", "texte": "« Mme GARNIER Sabrine », l’autre patiente : son nom correspond mieux à la dictée." },
+          { "id": "d", "texte": "Seulement « Mme Garnier », sans date, pour ne pas risquer d’erreur." }
+        ],
+        "reponse": "b",
+        "explication": "L’identité d’un document vient du dossier, où elle a été vérifiée sur pièce d’identité, et non de la dictée : le médecin peut se tromper d’un chiffre en dictant. Ici, l’examen du jour, l’ordonnance et le DPI concordent : il s’agit bien de LOPES Sabrina. Le nom utilisé seul ne suffit pas, d’autant qu’une autre patiente porte un nom proche. Une identité incomplète ne permet pas de rattacher le document de façon sûre."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Que fais-tu de l’écart sur la date de naissance dictée par le Dr Cohen ?",
+        "choix": [
+          { "id": "a", "texte": "Rien : l’identité est correcte dans le compte rendu, inutile de déranger le médecin." },
+          { "id": "b", "texte": "Tu le signales au Dr Cohen, pour qu’il confirme qu’il s’agit bien de cette patiente avant de valider." },
+          { "id": "c", "texte": "Tu modifies la date de naissance dans le DPI pour qu’elle corresponde à la dictée." }
+        ],
+        "reponse": "b",
+        "explication": "Une discordance d’identité est une erreur constatée : tu en informes le médecin, car elle peut révéler une confusion entre deux patientes. Ne modifie jamais une identité vérifiée dans le DPI à partir d’une dictée : toute modification d’identité suit la procédure d’identitovigilance de la structure, sur justificatif."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "Pour retrouver la patiente dans le DPI, une recherche sur le seul nom utilisé « Garnier » suffit.",
+        "reponse": false,
+        "explication": "Faux. Un nom utilisé peut être partagé par plusieurs personnes et changer au cours de la vie. La recherche s’appuie sur les traits stricts (par exemple la date de naissance et le nom de naissance), puis tu vérifies chaque trait avant de rattacher le document. Ici, une recherche sur « Garnier » fait apparaître deux patientes différentes."
+      }
+    ],
+    "explication": "L’identité d’un compte rendu se reprend depuis le dossier vérifié (traits stricts), jamais depuis la dictée seule ; toute discordance entre la dictée et le dossier est signalée au médecin avant validation.",
+    "glossaire": [],
+    "criteres": ["CP6.CR3", "CP6.CR6"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp6-051",
+    "competences": ["CP6", "CT3"],
+    "couvre": ["CP6.SFT9", "CP6.SFR6", "CP6.SAV9", "CP6.SFR2", "CP6.SFO1"],
+    "niveau": 2,
+    "tags": ["télétravail", "sécurité", "délais", "hiérarchie"],
+    "aVerifier": true,
+    "noteVerification": "Confirmer la règle de l’article R1112-1-2 du Code de la santé publique : lettre de liaison remise au patient le jour de sa sortie.",
+    "type": "mini-cas",
+    "enonce": "Transcription à distance : sécurité et délai.",
+    "contexte": "Tu transcris à domicile les dictées du service d’orthopédie du CH des Quatre-Vents, sur l’ordinateur fourni par l’établissement et par son accès à distance sécurisé. À 15 h, une lettre de liaison urgente arrive : le patient sort à 17 h. Ta connexion devient très instable.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-multiple",
+        "enonce": "Quelles pratiques respectent la sécurité et la confidentialité en télétravail ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "Travailler uniquement sur l’ordinateur fourni et l’accès sécurisé de l’établissement." },
+          { "id": "b", "texte": "Écouter les dictées au casque, dans une pièce où personne ne voit ton écran." },
+          { "id": "c", "texte": "Verrouiller ta session dès que tu t’éloignes, même chez toi." },
+          { "id": "d", "texte": "Transférer la dictée sur ta messagerie personnelle pour l’écouter sur ton téléphone." },
+          { "id": "e", "texte": "Imprimer la lettre sur ton imprimante personnelle pour la relire au calme." }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "À distance, les règles sont les mêmes qu’au bureau : outils fournis et sécurisés par l’établissement, confidentialité de l’écoute et de l’écran, verrouillage de session. Une messagerie ou une imprimante personnelles font sortir des données de santé du cadre sécurisé ; une impression à domicile devrait en plus être détruite de façon sûre."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "La connexion coupe à 15 h 30 et ne revient pas. Que fais-tu ?",
+        "choix": [
+          { "id": "a", "texte": "Tu attends le retour de la connexion sans prévenir personne." },
+          { "id": "b", "texte": "Tu envoies le fichier audio à une collègue par courriel classique pour qu’elle termine." },
+          { "id": "c", "texte": "Tu préviens aussitôt ta responsable ou le secrétariat sur site, par téléphone, pour que la lettre de liaison soit réattribuée." },
+          { "id": "d", "texte": "Tu reportes la lettre de liaison au lendemain matin." }
+        ],
+        "reponse": "c",
+        "explication": "Le délai est en jeu : la lettre de liaison doit être prête à la sortie du patient. Prévenir immédiatement ta hiérarchie permet de réorganiser le travail : la dictée reste dans le logiciel sécurisé et une collègue sur site peut la reprendre. Un courriel classique n’est pas un canal sécurisé pour une dictée médicale, et attendre ou reporter fait courir un risque au patient."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "En cas de coupure, tu peux enregistrer le document en cours sur une clé USB personnelle, le temps que la connexion revienne.",
+        "reponse": false,
+        "explication": "Faux. Une clé USB personnelle n’est ni chiffrée ni maîtrisée par l’établissement : la perdre, c’est exposer des données de santé. Les documents restent dans les espaces sécurisés prévus ; en cas d’incident, tu suis la procédure et tu préviens ta responsable."
+      }
+    ],
+    "explication": "En télétravail, les règles de sécurité et de confidentialité restent celles du bureau, et tout incident qui menace un délai se signale aussitôt à la hiérarchie pour que le travail soit réorganisé sans sortir les données du cadre sécurisé.",
+    "glossaire": [],
+    "criteres": ["CP6.CR5", "CT3.CR2"],
+    "variables": {}
+  }
+]

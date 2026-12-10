@@ -1,0 +1,3540 @@
+[
+  {
+    "id": "gloss-prefixe-a-an",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "a(n)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui indique l’absence ou le manque de quelque chose.",
+    "definitionExamen": "Préfixe privatif d’origine grecque : « a- » devant une consonne, « an- » devant une voyelle. Exemples : apnée (arrêt de la respiration), anurie (absence d’urines), anémie (baisse du taux d’hémoglobine dans le sang).",
+    "decomposition": [
+      {
+        "morceau": "a(n)",
+        "sens": "absence, privation",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Le Dr Benali demande un rendez-vous pour M. Lefèvre, qui fait des « apnées du sommeil » : a- (absence) + -pnée (respiration), ce sont des pauses de la respiration pendant la nuit.",
+    "synonymes": [],
+    "pieges": [
+      "a(n)- (sans) ≠ anti- (contre) : apnée (sans respiration) ≠ antalgique (contre la douleur)"
+    ],
+    "lies": [
+      "gloss-suffixe-pnee",
+      "gloss-suffixe-urie",
+      "gloss-prefixe-anti"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-anti",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "anti-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « contre » : il désigne ce qui s’oppose à quelque chose.",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « contre ». Il devient « ant- » devant une voyelle : antibiotique (médicament contre les infections bactériennes), anti-inflammatoire, antalgique (contre la douleur).",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Mme Diallo appelle : la pharmacie lui réclame l’ordonnance de son antibiotique. Tu notes sa demande et tu la transmets au Dr Morel, sans donner toi-même de consigne sur le traitement.",
+    "synonymes": [],
+    "pieges": [
+      "anti- (contre) ≠ anté- (avant) : antalgique (contre la douleur) ≠ antécédent (ce qui est arrivé avant)"
+    ],
+    "lies": [
+      "gloss-suffixe-algie",
+      "gloss-prefixe-a-an"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-bi",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe",
+      "lateralite"
+    ],
+    "terme": "bi-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « deux » ou « deux fois ».",
+    "definitionExamen": "Préfixe d’origine latine signifiant « deux, double » : bilatéral (des deux côtés), biceps (muscle à deux chefs), bimensuel (deux fois par mois).",
+    "decomposition": [
+      {
+        "morceau": "bi",
+        "sens": "deux",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "L’ordonnance de M. Chevalier indique « radiographie des genoux, bilatérale » : tu enregistres un examen des deux genoux, le droit et le gauche.",
+    "synonymes": [],
+    "pieges": [
+      "bi- (deux) ≠ bio- (vie) : une biopsie est un prélèvement de tissu, pas un examen « en double »"
+    ],
+    "lies": [
+      "gloss-bilateral",
+      "gloss-lateralite"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-brady",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe",
+      "cardiovasculaire"
+    ],
+    "terme": "brady-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « lent ».",
+    "definitionExamen": "Préfixe d’origine grecque indiquant la lenteur : bradycardie (rythme cardiaque lent), bradypnée (respiration lente).",
+    "decomposition": [
+      {
+        "morceau": "brady",
+        "sens": "lent",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Dans le compte rendu d’électrocardiogramme du Dr Girard, tu lis « bradycardie » : tu comprends qu’il s’agit d’un cœur qui bat lentement et tu classes le document dans le dossier du patient, sans le commenter.",
+    "synonymes": [],
+    "pieges": [
+      "brady- (lent) ≠ tachy- (rapide) : bradycardie ≠ tachycardie"
+    ],
+    "lies": [
+      "gloss-prefixe-tachy",
+      "gloss-racine-cardio"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-tachy",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe",
+      "cardiovasculaire"
+    ],
+    "terme": "tachy-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « rapide ».",
+    "definitionExamen": "Préfixe d’origine grecque indiquant la rapidité : tachycardie (rythme cardiaque rapide), tachypnée (respiration rapide).",
+    "decomposition": [
+      {
+        "morceau": "tachy",
+        "sens": "rapide",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Un patient du Dr Girard t’appelle et dit avoir une « tachycardie » en ce moment : tu ne donnes aucun avis, tu appliques la procédure d’urgence du cabinet (avis immédiat du médecin ou appel du 15).",
+    "synonymes": [],
+    "pieges": [
+      "tachy- (rapide) ≠ brady- (lent) : tachycardie ≠ bradycardie"
+    ],
+    "lies": [
+      "gloss-prefixe-brady",
+      "gloss-racine-cardio"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-dys",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "dys-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui indique une difficulté ou un mauvais fonctionnement.",
+    "definitionExamen": "Préfixe d’origine grecque indiquant un trouble, une difficulté ou une anomalie de fonctionnement : dyspnée (difficulté à respirer), dysphagie (difficulté à avaler), dyslexie (trouble de l’apprentissage de la lecture).",
+    "decomposition": [
+      {
+        "morceau": "dys",
+        "sens": "difficulté, trouble",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "La mère de Léa Martins demande au Dr Lambert un courrier pour un bilan orthophonique : on suspecte une dyslexie, c’est-à-dire un trouble (dys-) de la lecture. Tu notes la demande pour le médecin.",
+    "synonymes": [],
+    "pieges": [
+      "dys- s’écrit avec un y : dyspnée, dysphagie (et non « dispnée »)",
+      "dys- (trouble) ≠ a(n)- (absence) : dyspnée (respiration difficile) ≠ apnée (arrêt de la respiration)"
+    ],
+    "lies": [
+      "gloss-suffixe-pnee",
+      "gloss-suffixe-phagie",
+      "gloss-prefixe-a-an"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-endo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "endo-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « à l’intérieur, dedans ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « à l’intérieur » : endoscopie (examen de l’intérieur d’un organe creux), endocarde (paroi interne du cœur), endocrinologie (spécialité des glandes qui sécrètent des hormones dans le sang).",
+    "decomposition": [
+      {
+        "morceau": "endo",
+        "sens": "à l’intérieur",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Tu prépares la convocation de Mme Fabre pour une endoscopie : tu joins la fiche de préparation remise par le service, sans modifier les consignes du médecin.",
+    "synonymes": [],
+    "pieges": [
+      "endo- (dedans) ≠ péri- (autour) : endocarde (paroi interne du cœur) ≠ péricarde (enveloppe autour du cœur)"
+    ],
+    "lies": [
+      "gloss-prefixe-peri",
+      "gloss-suffixe-scopie"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-epi",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "épi-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « sur » ou « au-dessus de ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « sur, au-dessus » : épiderme (couche superficielle de la peau), épigastre (partie haute et centrale de l’abdomen, le « creux de l’estomac »), épiglotte.",
+    "decomposition": [
+      {
+        "morceau": "épi",
+        "sens": "sur, au-dessus",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Un patient explique au téléphone qu’il a une « douleur épigastrique » : tu notes le motif tel qu’il le dit (douleur en haut du ventre) et tu le transmets au médecin, qui évalue l’urgence.",
+    "synonymes": [],
+    "pieges": [
+      "épi- (sur) ≠ hypo- (sous) : épigastre (haut du ventre) ≠ hypogastre (bas du ventre)",
+      "épi- ≠ endo- : l’épiderme est en surface, pas à l’intérieur"
+    ],
+    "lies": [
+      "gloss-epiderme",
+      "gloss-prefixe-hypo",
+      "gloss-prefixe-endo"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-hemi",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe",
+      "lateralite"
+    ],
+    "terme": "hémi-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « moitié ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « moitié, demi » : hémiplégie (paralysie d’une moitié du corps, droite ou gauche), hémicolectomie (ablation d’une moitié du côlon).",
+    "decomposition": [
+      {
+        "morceau": "hémi",
+        "sens": "moitié",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "M. Aubert, hémiplégique du côté gauche, vient en consultation : tu notes dans son dossier qu’il faut prévoir un accès adapté et un fauteuil à l’accueil.",
+    "synonymes": [],
+    "pieges": [
+      "hémi- (moitié) ≠ hém(at)o- (sang) : hémiplégie (paralysie d’une moitié du corps) ≠ hémorragie (saignement)"
+    ],
+    "lies": [
+      "gloss-racine-hemato",
+      "gloss-suffixe-plegie",
+      "gloss-lateralite"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-hyper",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "hyper-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui indique un excès, quelque chose de « trop élevé ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « au-dessus, excès » : hypertension artérielle (pression trop élevée dans les artères), hyperglycémie (taux de sucre trop élevé dans le sang), hyperthyroïdie.",
+    "decomposition": [
+      {
+        "morceau": "hyper",
+        "sens": "excès, au-dessus de la normale",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Mme Rousseau, suivie pour une hypertension artérielle, demande un rendez-vous de suivi avec le Dr Morel : tu lui proposes un créneau de consultation de suivi dans AgendaSanté.",
+    "synonymes": [],
+    "pieges": [
+      "hyper- (trop) ≠ hypo- (pas assez) : hyperglycémie (trop de sucre dans le sang) ≠ hypoglycémie (pas assez)",
+      "Au téléphone, fais répéter : « hyper » et « hypo » se confondent facilement"
+    ],
+    "lies": [
+      "gloss-prefixe-hypo",
+      "gloss-suffixe-emie",
+      "gloss-racine-glyco"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-hypo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "hypo-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui indique un manque, quelque chose de « trop bas » ou situé en dessous.",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « sous, au-dessous, insuffisance » : hypoglycémie (taux de sucre trop bas dans le sang), hypotension, hypothyroïdie, hypoderme (couche profonde de la peau, sous le derme).",
+    "decomposition": [
+      {
+        "morceau": "hypo",
+        "sens": "insuffisance, en dessous",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "La mère d’un enfant diabétique appelle en disant qu’il fait une hypoglycémie : tu ne donnes aucun conseil, tu appliques immédiatement la procédure d’urgence (transfert au médecin ou orientation vers le 15).",
+    "synonymes": [],
+    "pieges": [
+      "hypo- (pas assez) ≠ hyper- (trop) : hypoglycémie ≠ hyperglycémie",
+      "hypo- (sous) ≠ épi- (sur) : hypogastre (bas du ventre) ≠ épigastre (haut du ventre)"
+    ],
+    "lies": [
+      "gloss-prefixe-hyper",
+      "gloss-racine-glyco",
+      "gloss-prefixe-epi"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-inter",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "inter-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « entre ».",
+    "definitionExamen": "Préfixe d’origine latine signifiant « entre, parmi » : intercostal (entre les côtes), intervertébral (entre deux vertèbres), interphalangien (entre deux phalanges des doigts ou des orteils).",
+    "decomposition": [
+      {
+        "morceau": "inter",
+        "sens": "entre",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Tu saisis un compte rendu du Dr Vidal qui parle d’un « disque intervertébral » : inter- t’aide à comprendre qu’il s’agit du disque situé entre deux vertèbres.",
+    "synonymes": [],
+    "pieges": [
+      "inter- (entre) ≠ intra- (dedans) : intervertébral (entre les vertèbres) ≠ intraveineux (dans une veine)"
+    ],
+    "lies": [
+      "gloss-prefixe-intra",
+      "gloss-colonne-vertebrale"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-intra",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "intra-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « à l’intérieur de ».",
+    "definitionExamen": "Préfixe d’origine latine signifiant « au-dedans, à l’intérieur de » : intraveineux (dans une veine, IV), intramusculaire (dans un muscle, IM), intra-articulaire (dans une articulation).",
+    "decomposition": [
+      {
+        "morceau": "intra",
+        "sens": "à l’intérieur de",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Le Dr Vidal programme une infiltration intra-articulaire du genou pour Mme Kowalski : tu réserves le créneau de l’acte et tu notes bien le côté concerné.",
+    "synonymes": [],
+    "pieges": [
+      "intra- (dedans) ≠ inter- (entre)",
+      "IV = intraveineux, IM = intramusculaire : ne confonds pas les deux sigles en saisissant un courrier"
+    ],
+    "lies": [
+      "gloss-prefixe-inter",
+      "gloss-prefixe-endo",
+      "gloss-veine"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-neo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "néo-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « nouveau » ou « récent ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « nouveau » : néonatal (qui concerne le nouveau-né), néonatologie (spécialité qui prend en charge les nouveau-nés, notamment prématurés), néoplasie (formation d’un tissu nouveau, c’est-à-dire une tumeur).",
+    "decomposition": [
+      {
+        "morceau": "néo",
+        "sens": "nouveau",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Tu prends la première consultation de pédiatrie d’un bébé sorti du service de néonatologie : tu demandes aux parents d’apporter le compte rendu de sortie et le carnet de santé.",
+    "synonymes": [],
+    "pieges": [
+      "néo- (nouveau) ≠ néphr(o)- (rein) : néonatal ≠ néphrologie"
+    ],
+    "lies": [
+      "gloss-racine-pedo",
+      "gloss-racine-nephro"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-ortho",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "prefixe",
+      "specialites"
+    ],
+    "terme": "orth(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Élément qui signifie « droit » ou « correct » : il indique une correction.",
+    "definitionExamen": "Élément d’origine grecque signifiant « droit, correct » : orthopédie (correction des troubles de l’appareil locomoteur), orthodontie (correction de la position des dents), orthophonie (rééducation du langage et de la communication), orthoptie (rééducation de la vision).",
+    "decomposition": [
+      {
+        "morceau": "orth(o)",
+        "sens": "droit, correct",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Un patient demande « l’ortho » à l’accueil : tu lui fais préciser s’il s’agit d’orthopédie (Dr Dupuis ou Dr Ferreira), d’orthodontie ou d’orthophonie avant de l’orienter.",
+    "synonymes": [],
+    "pieges": [
+      "orthopédie (os et articulations) ≠ orthophonie (langage) ≠ orthoptie (vision) ≠ orthodontie (dents)"
+    ],
+    "lies": [
+      "gloss-racine-odonto",
+      "gloss-racine-pedo"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-para",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "para-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « à côté de » ou « proche de ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « à côté de, auprès de » (parfois « anormal ») : paramédical (à côté du médical : infirmier, masseur-kinésithérapeute, orthophoniste…), parathyroïdes (petites glandes situées à côté de la thyroïde), paresthésie (sensation anormale, comme des fourmillements).",
+    "decomposition": [
+      {
+        "morceau": "para",
+        "sens": "à côté de",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Tu mets à jour l’annuaire de la MSP des Tilleuls : M. Perrin (masseur-kinésithérapeute) et Mme Haddad (infirmière) relèvent des professions paramédicales ; Mme Roux, sage-femme, exerce une profession médicale.",
+    "synonymes": [],
+    "pieges": [
+      "para- (à côté) ≠ péri- (autour)",
+      "La sage-femme exerce une profession médicale, pas paramédicale"
+    ],
+    "lies": [
+      "gloss-prefixe-peri"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-peri",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "péri-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « autour de ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « autour de » : péricarde (enveloppe qui entoure le cœur), périnatal (période autour de la naissance), périarthrite (inflammation des tissus autour d’une articulation).",
+    "decomposition": [
+      {
+        "morceau": "péri",
+        "sens": "autour",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Mme Roux, sage-femme, te demande d’envoyer le dossier périnatal d’une patiente à la maternité : tu l’envoies par MessSanté Pro, la messagerie sécurisée.",
+    "synonymes": [],
+    "pieges": [
+      "péri- (autour) ≠ endo- (dedans) ≠ para- (à côté)",
+      "péri- ≠ pré- : périnatal (autour de la naissance) ≠ prénatal (avant la naissance)"
+    ],
+    "lies": [
+      "gloss-prefixe-endo",
+      "gloss-prefixe-para",
+      "gloss-prefixe-pre"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-poly",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe"
+    ],
+    "terme": "poly-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « plusieurs » ou « nombreux ».",
+    "definitionExamen": "Préfixe d’origine grecque signifiant « plusieurs, nombreux » : polyarthrite (inflammation de plusieurs articulations), polyhandicap, polymédication (prise de nombreux médicaments en même temps).",
+    "decomposition": [
+      {
+        "morceau": "poly",
+        "sens": "plusieurs",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Mme Petit, suivie pour une polyarthrite par le Dr Vidal, demande à décaler son rendez-vous : tu lui proposes un autre créneau sur une plage de rhumatologie.",
+    "synonymes": [],
+    "pieges": [
+      "poly- (plusieurs) ≠ mono- (un seul) : polyarthrite ≠ monoarthrite"
+    ],
+    "lies": [
+      "gloss-racine-arthro",
+      "gloss-suffixe-ite"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-post",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe",
+      "chirurgie"
+    ],
+    "terme": "post-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « après ».",
+    "definitionExamen": "Préfixe d’origine latine signifiant « après » : postopératoire (après une opération), post-partum (période qui suit l’accouchement), post-traumatique.",
+    "decomposition": [
+      {
+        "morceau": "post",
+        "sens": "après",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Après l’intervention de M. Leroy, tu programmes la consultation de contrôle postopératoire avec le Dr Ferreira à la date indiquée dans le compte rendu.",
+    "synonymes": [],
+    "pieges": [
+      "post- (après) ≠ pré- (avant) : postopératoire ≠ préopératoire"
+    ],
+    "lies": [
+      "gloss-prefixe-pre"
+    ]
+  },
+  {
+    "id": "gloss-prefixe-pre",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "prefixe",
+      "chirurgie"
+    ],
+    "terme": "pré-",
+    "categorie": "terminologie",
+    "definitionSimple": "Préfixe qui signifie « avant ».",
+    "definitionExamen": "Préfixe d’origine latine signifiant « avant, devant » : préopératoire (avant une opération), consultation pré-anesthésique (avant une anesthésie), prénatal (avant la naissance).",
+    "decomposition": [
+      {
+        "morceau": "pré",
+        "sens": "avant",
+        "nature": "prefixe"
+      }
+    ],
+    "exemple": "Avant l’intervention de Mme Guillot en chirurgie ambulatoire, tu programmes sa consultation pré-anesthésique avec le Dr Lemaire, avant la date du bloc et dans le délai prévu par la procédure du service.",
+    "synonymes": [],
+    "pieges": [
+      "pré- (avant) ≠ post- (après) ≠ péri- (autour)"
+    ],
+    "lies": [
+      "gloss-prefixe-post",
+      "gloss-prefixe-peri"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-ite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "pathologie"
+    ],
+    "terme": "-ite",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « inflammation ».",
+    "definitionExamen": "Suffixe d’origine grecque désignant l’inflammation d’un organe ou d’un tissu, d’origine infectieuse ou non : otite (oreille), appendicite (appendice), hépatite (foie), arthrite (articulation).",
+    "decomposition": [
+      {
+        "morceau": "ite",
+        "sens": "inflammation",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le père de Noé Bertrand demande un rendez-vous de contrôle après une otite : tu lui proposes un créneau de consultation de pédiatrie avec le Dr Lambert.",
+    "synonymes": [],
+    "pieges": [
+      "-ite (inflammation) ≠ -ose (maladie non inflammatoire, souvent liée à l’usure) : arthrite ≠ arthrose",
+      "-ite ≠ -algie : une arthralgie est une douleur articulaire, pas forcément une inflammation"
+    ],
+    "lies": [
+      "gloss-suffixe-ose",
+      "gloss-suffixe-algie"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-ose",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "pathologie"
+    ],
+    "terme": "-ose",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne une maladie sans inflammation, souvent liée à l’usure ou au vieillissement.",
+    "definitionExamen": "Suffixe d’origine grecque désignant un état ou une maladie non inflammatoire, souvent chronique ou dégénérative : arthrose (usure du cartilage des articulations), ostéoporose (fragilité des os), dermatose (maladie de la peau en général). Il peut aussi désigner un processus : thrombose (formation d’un caillot).",
+    "decomposition": [
+      {
+        "morceau": "ose",
+        "sens": "maladie non inflammatoire, état",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Colin prend rendez-vous avec le Dr Vidal pour son arthrose du genou : tu choisis un créneau de rhumatologie et tu lui demandes d’apporter ses dernières radiographies.",
+    "synonymes": [],
+    "pieges": [
+      "-ose (usure, sans inflammation) ≠ -ite (inflammation) : arthrose ≠ arthrite"
+    ],
+    "lies": [
+      "gloss-suffixe-ite",
+      "gloss-racine-arthro",
+      "gloss-racine-osteo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-ome",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "pathologie"
+    ],
+    "terme": "-ome",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne le plus souvent une tumeur, c’est-à-dire une masse de tissu qui grossit.",
+    "definitionExamen": "Suffixe d’origine grecque désignant le plus souvent une tumeur, bénigne ou maligne : lipome (tumeur bénigne de la graisse), fibrome (tumeur bénigne, fréquente dans l’utérus), mélanome (tumeur maligne de la peau).",
+    "decomposition": [
+      {
+        "morceau": "ome",
+        "sens": "tumeur",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Fontaine te demande de programmer l’ablation d’un lipome au cabinet : tu réserves un créneau de « petit acte de dermatologie » et tu notes le motif dans AgendaSanté.",
+    "synonymes": [],
+    "pieges": [
+      "-ome ne veut pas toujours dire « tumeur » : un hématome est une poche de sang sous la peau (un « bleu »)",
+      "-ome ne veut pas dire « cancer » : beaucoup de tumeurs en -ome sont bénignes (lipome, fibrome)"
+    ],
+    "lies": [
+      "gloss-racine-onco",
+      "gloss-racine-hemato"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-ectomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "chirurgie"
+    ],
+    "terme": "-ectomie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « enlever » un organe ou une partie d’organe par chirurgie.",
+    "definitionExamen": "Suffixe d’origine grecque désignant l’ablation chirurgicale, totale ou partielle, d’un organe : appendicectomie (appendice), mastectomie (sein), hystérectomie (utérus), cholécystectomie (vésicule biliaire).",
+    "decomposition": [
+      {
+        "morceau": "ectomie",
+        "sens": "ablation, action d’enlever",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu reçois par MessSanté Pro le compte rendu de l’appendicectomie de M. Hamidi : -ectomie t’indique que l’appendice a été retiré ; tu classes le document dans son dossier et tu le signales au Dr Benali.",
+    "synonymes": [],
+    "pieges": [
+      "-ectomie (enlever) ≠ -tomie (inciser, ouvrir) ≠ -stomie (créer un orifice)",
+      "Découpe bien le mot : appendic-ectomie, mast-ectomie, hystér-ectomie"
+    ],
+    "lies": [
+      "gloss-suffixe-tomie",
+      "gloss-suffixe-stomie"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-tomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "chirurgie"
+    ],
+    "terme": "-tomie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « couper, ouvrir », sans forcément enlever l’organe.",
+    "definitionExamen": "Suffixe d’origine grecque désignant une incision, une ouverture ou une section chirurgicale : laparotomie (ouverture de la paroi de l’abdomen), épisiotomie (incision du périnée lors de l’accouchement), ostéotomie (section chirurgicale d’un os, par exemple pour en corriger l’axe).",
+    "decomposition": [
+      {
+        "morceau": "tomie",
+        "sens": "incision, action de couper",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Ferreira dicte un courrier sur une « ostéotomie du tibia » : -tomie t’indique que l’os est coupé pour être corrigé, pas enlevé. Tu vérifies l’orthographe avant l’envoi.",
+    "synonymes": [],
+    "pieges": [
+      "-tomie (couper) ≠ -ectomie (enlever) : une ostéotomie coupe l’os, elle ne le retire pas",
+      "-tomie (incision) ≠ -stomie (création d’un orifice à la peau)"
+    ],
+    "lies": [
+      "gloss-suffixe-ectomie",
+      "gloss-suffixe-stomie",
+      "gloss-racine-osteo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-stomie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "chirurgie"
+    ],
+    "terme": "-stomie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne la création chirurgicale d’une ouverture (une « stomie »), souvent sur la peau.",
+    "definitionExamen": "Suffixe d’origine grecque désignant l’abouchement chirurgical d’un organe creux à la peau ou à un autre organe : colostomie (côlon abouché à la peau, avec une poche de recueil), iléostomie, trachéostomie, gastrostomie.",
+    "decomposition": [
+      {
+        "morceau": "stomie",
+        "sens": "création d’un orifice, abouchement",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Delmas, porteur d’une colostomie, demande un rendez-vous avec l’infirmière pour le suivi de sa stomie : tu réserves un créneau de soin infirmier avec Mme Haddad et tu notes le motif avec discrétion.",
+    "synonymes": [],
+    "pieges": [
+      "-stomie (orifice créé) ≠ -tomie (incision) ≠ -ectomie (ablation) : colostomie ≠ colectomie",
+      "-stomie ≠ stomat(o)- (bouche) : la stomatologie n’a rien à voir avec une poche de stomie"
+    ],
+    "lies": [
+      "gloss-suffixe-ectomie",
+      "gloss-suffixe-tomie",
+      "gloss-racine-colo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-scopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "examen"
+    ],
+    "terme": "-scopie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « regarder à l’intérieur » à l’aide d’un instrument.",
+    "definitionExamen": "Suffixe d’origine grecque désignant un examen visuel, le plus souvent de l’intérieur d’un organe ou d’une cavité avec un endoscope : coloscopie (côlon), gastroscopie (estomac), arthroscopie (articulation), cystoscopie (vessie). L’instrument se termine en -scope.",
+    "decomposition": [
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu convoques M. Boyer pour sa coloscopie : tu lui envoies la fiche de préparation fournie par le service et tu lui rappelles de prévoir un accompagnant si les consignes du service le demandent.",
+    "synonymes": [],
+    "pieges": [
+      "-scopie (on regarde avec une caméra) ≠ -graphie (on obtient une image ou un tracé) : coloscopie ≠ radiographie",
+      "-scopie (l’examen) ≠ -scope (l’instrument) : endoscopie / endoscope"
+    ],
+    "lies": [
+      "gloss-suffixe-graphie",
+      "gloss-prefixe-endo",
+      "gloss-racine-colo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-graphie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "examen",
+      "imagerie"
+    ],
+    "terme": "-graphie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne une technique pour obtenir une image ou un enregistrement.",
+    "definitionExamen": "Suffixe d’origine grecque (« écrire ») désignant une technique d’imagerie ou d’enregistrement : radiographie (rayons X), échographie (ultrasons), mammographie (seins), électrocardiographie (activité électrique du cœur).",
+    "decomposition": [
+      {
+        "morceau": "graphie",
+        "sens": "enregistrement, image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "À l’accueil d’Imagerie Rhône Horizon, Mme Simon présente une ordonnance de mammographie : tu vérifies la prescription et tu lui donnes un créneau de mammographie.",
+    "synonymes": [],
+    "pieges": [
+      "-graphie (la technique, l’examen) ≠ -gramme (le résultat, le tracé obtenu)",
+      "-graphie (image) ≠ -scopie (examen visuel direct)"
+    ],
+    "lies": [
+      "gloss-suffixe-gramme",
+      "gloss-suffixe-scopie",
+      "gloss-racine-mammo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-gramme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "examen"
+    ],
+    "terme": "-gramme",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne le résultat obtenu : un tracé, une image ou un compte rendu de mesures.",
+    "definitionExamen": "Suffixe d’origine grecque désignant le document ou le tracé obtenu par un examen : électrocardiogramme (ECG), électroencéphalogramme (EEG), hémogramme (numération formule sanguine, NFS).",
+    "decomposition": [
+      {
+        "morceau": "gramme",
+        "sens": "tracé, résultat obtenu",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Girard te demande de numériser l’électrocardiogramme de M. Weber : tu l’enregistres dans son dossier au DPI Horizon, dans la bonne rubrique.",
+    "synonymes": [],
+    "pieges": [
+      "-gramme (le résultat) ≠ -graphie (la technique) : électrocardiogramme ≠ électrocardiographie"
+    ],
+    "lies": [
+      "gloss-suffixe-graphie",
+      "gloss-racine-electro",
+      "gloss-racine-cardio"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-algie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "symptome"
+    ],
+    "terme": "-algie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « douleur ».",
+    "definitionExamen": "Suffixe d’origine grecque désignant une douleur : lombalgie (douleur du bas du dos), névralgie (douleur sur le trajet d’un nerf), myalgie (douleur musculaire), arthralgie (douleur articulaire). On le retrouve dans antalgique (médicament contre la douleur).",
+    "decomposition": [
+      {
+        "morceau": "algie",
+        "sens": "douleur",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Mercier appelle pour une lombalgie qui dure : tu lui proposes le premier créneau disponible du Dr Benali et tu notes « lombalgie » comme motif dans AgendaSanté.",
+    "synonymes": [],
+    "pieges": [
+      "-algie (douleur) ≠ -ite (inflammation) : arthralgie ≠ arthrite"
+    ],
+    "lies": [
+      "gloss-suffixe-ite",
+      "gloss-racine-neuro",
+      "gloss-racine-myo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-emie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "biologie"
+    ],
+    "terme": "-émie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui indique la présence ou le taux d’une substance dans le sang.",
+    "definitionExamen": "Suffixe d’origine grecque (« sang ») indiquant la présence ou le taux d’une substance dans le sang : glycémie (sucre), cholestérolémie (cholestérol), urémie (urée). Il se combine avec hyper- et hypo- : hyperglycémie, hypoglycémie.",
+    "decomposition": [
+      {
+        "morceau": "émie",
+        "sens": "sang, présence dans le sang",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Laurent appelle pour savoir si son résultat de glycémie est arrivé : après avoir vérifié son identité, tu lui dis seulement s’il a été reçu ; c’est le médecin qui l’interprète et le lui commente.",
+    "synonymes": [],
+    "pieges": [
+      "-émie (sang) ≠ -urie (urine) : glycémie (sucre dans le sang) ≠ glycosurie (sucre dans les urines)"
+    ],
+    "lies": [
+      "gloss-suffixe-urie",
+      "gloss-racine-glyco",
+      "gloss-prefixe-hyper"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-urie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "biologie",
+      "urinaire"
+    ],
+    "terme": "-urie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui concerne les urines.",
+    "definitionExamen": "Suffixe d’origine grecque indiquant la présence d’une substance dans les urines ou une anomalie de leur émission : hématurie (sang dans les urines), glycosurie (sucre dans les urines), protéinurie, anurie (absence d’urines), polyurie (urines abondantes).",
+    "decomposition": [
+      {
+        "morceau": "urie",
+        "sens": "urine",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu reçois le résultat d’analyse d’urine de M. Barbier portant la mention « hématurie » : tu ne le commentes pas, tu le classes dans son dossier et tu le signales au médecin selon la procédure du cabinet.",
+    "synonymes": [],
+    "pieges": [
+      "-urie (urine) ≠ -émie (sang)",
+      "-urie, en fin de mot, ≠ ur(o)-, en début de mot, qui désigne l’appareil urinaire (urologie)"
+    ],
+    "lies": [
+      "gloss-suffixe-emie",
+      "gloss-racine-uro",
+      "gloss-racine-hemato"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-pathie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "pathologie"
+    ],
+    "terme": "-pathie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « maladie », sans préciser laquelle.",
+    "definitionExamen": "Suffixe d’origine grecque désignant une maladie, une affection, au sens général : cardiopathie (maladie du cœur), neuropathie (des nerfs), myopathie (des muscles), néphropathie (des reins).",
+    "decomposition": [
+      {
+        "morceau": "pathie",
+        "sens": "maladie",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le courrier d’adressage au Dr Girard mentionne une « cardiopathie connue » : si le patient est déjà suivi par lui, tu prends une consultation de suivi en cardiologie, et non une première consultation.",
+    "synonymes": [],
+    "pieges": [
+      "-pathie (maladie) ≠ -thérapie (traitement)",
+      "Ostéopathie désigne aussi une pratique de soins manuelle : le sens dépend du mot"
+    ],
+    "lies": [
+      "gloss-suffixe-therapie",
+      "gloss-racine-cardio",
+      "gloss-racine-myo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-plastie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "chirurgie"
+    ],
+    "terme": "-plastie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « réparer » ou « reconstruire » par chirurgie.",
+    "definitionExamen": "Suffixe d’origine grecque (« modeler ») désignant une intervention de réparation, de reconstruction ou de remodelage : rhinoplastie (nez), arthroplastie (articulation, souvent par une prothèse), angioplastie (dilatation d’un vaisseau rétréci).",
+    "decomposition": [
+      {
+        "morceau": "plastie",
+        "sens": "réparation, reconstruction",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Dupuis programme une arthroplastie de la hanche pour Mme Moulin : tu prévois aussi sa consultation pré-anesthésique avant la date de l’intervention.",
+    "synonymes": [],
+    "pieges": [
+      "-plastie (réparer) ≠ -plégie (paralysie) ≠ -plasie (formation d’un tissu : dysplasie)"
+    ],
+    "lies": [
+      "gloss-suffixe-plegie",
+      "gloss-racine-arthro",
+      "gloss-racine-rhino"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-pnee",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "respiratoire",
+      "symptome"
+    ],
+    "terme": "-pnée",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui concerne la respiration.",
+    "definitionExamen": "Suffixe d’origine grecque désignant la respiration : dyspnée (respiration difficile, essoufflement), apnée (arrêt de la respiration), tachypnée (respiration rapide), bradypnée (respiration lente).",
+    "decomposition": [
+      {
+        "morceau": "pnée",
+        "sens": "respiration",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient te dit au téléphone qu’il est très essoufflé depuis ce matin (dyspnée) : tu ne poses pas de diagnostic, tu le passes immédiatement au médecin ou tu appliques la procédure d’urgence (appel du 15).",
+    "synonymes": [],
+    "pieges": [
+      "-pnée (respiration) ≠ pneum(o)- (poumon) : dyspnée ≠ pneumopathie"
+    ],
+    "lies": [
+      "gloss-prefixe-a-an",
+      "gloss-prefixe-dys",
+      "gloss-racine-pneumo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-rragie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "symptome"
+    ],
+    "terme": "-rragie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne un saignement abondant.",
+    "definitionExamen": "Suffixe d’origine grecque désignant un écoulement de sang abondant, une hémorragie : rhinorragie (saignement de nez), ménorragie (règles trop abondantes), métrorragie (saignement de l’utérus en dehors des règles).",
+    "decomposition": [
+      {
+        "morceau": "rragie",
+        "sens": "écoulement de sang abondant",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente appelle pour des saignements de nez répétés : tu notes « rhinorragies » comme motif et tu transmets au médecin, qui décide du délai du rendez-vous.",
+    "synonymes": [],
+    "pieges": [
+      "-rragie (sang) ≠ -rrhée (écoulement sans sang) : rhinorragie (saignement de nez) ≠ rhinorrhée (nez qui coule)",
+      "Orthographe : deux r, sans h dans l’usage courant (hémorragie, rhinorragie)"
+    ],
+    "lies": [
+      "gloss-suffixe-rrhee",
+      "gloss-racine-hemato",
+      "gloss-racine-rhino"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-rrhee",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "symptome"
+    ],
+    "terme": "-rrhée",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne un écoulement de liquide, sans sang.",
+    "definitionExamen": "Suffixe d’origine grecque (« couler ») désignant un écoulement : rhinorrhée (nez qui coule), otorrhée (écoulement de l’oreille), diarrhée (selles liquides). Aménorrhée désigne l’absence de règles.",
+    "decomposition": [
+      {
+        "morceau": "rrhée",
+        "sens": "écoulement (sans sang)",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En saisissant le courrier d’un ORL adressé au Dr Lambert, tu écris « otorrhée droite » : deux r, un h, et le côté bien noté.",
+    "synonymes": [],
+    "pieges": [
+      "-rrhée (écoulement) ≠ -rragie (saignement)",
+      "Orthographe : -rrhée prend deux r et un h (diarrhée, rhinorrhée)"
+    ],
+    "lies": [
+      "gloss-suffixe-rragie",
+      "gloss-racine-oto",
+      "gloss-racine-rhino"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-logie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "specialites"
+    ],
+    "terme": "-logie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « étude » ou « science de » : il sert à nommer les spécialités.",
+    "definitionExamen": "Suffixe d’origine grecque désignant une science ou une spécialité médicale : cardiologie (cœur), dermatologie (peau), pneumologie (poumons), néphrologie (reins).",
+    "decomposition": [
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Au standard de la MSP, une personne demande « la cardiologie » : tu l’orientes vers les plages de consultation du Dr Girard.",
+    "synonymes": [],
+    "pieges": [
+      "-logie (la spécialité) ≠ -logue (le spécialiste) : cardiologie ≠ cardiologue",
+      "Orthographe : ophtalmologie, avec un l après le a"
+    ],
+    "lies": [
+      "gloss-suffixe-logue",
+      "gloss-racine-cardio",
+      "gloss-racine-dermato"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-logue",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "specialites"
+    ],
+    "terme": "-logue",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui désigne le spécialiste d’une discipline.",
+    "definitionExamen": "Suffixe d’origine grecque désignant la personne spécialiste d’une science : cardiologue, dermatologue, pneumologue, psychologue. Pour l’œil, on dit ophtalmologiste ou ophtalmologue.",
+    "decomposition": [
+      {
+        "morceau": "logue",
+        "sens": "spécialiste",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu rédiges l’adresse d’un courrier : « Docteur Léa Fontaine, dermatologue ». Tu emploies -logue pour la personne et -logie pour la spécialité (« consultation de dermatologie »).",
+    "synonymes": [],
+    "pieges": [
+      "-logue (la personne) ≠ -logie (la discipline)",
+      "Un psychologue n’est pas médecin, contrairement au psychiatre"
+    ],
+    "lies": [
+      "gloss-suffixe-logie",
+      "gloss-racine-psycho"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-iatrie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "specialites"
+    ],
+    "terme": "-iatrie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « médecine, soin » ; la forme -iatre désigne le médecin.",
+    "definitionExamen": "Suffixe d’origine grecque désignant une branche de la médecine : pédiatrie (enfants), gériatrie (personnes âgées), psychiatrie (troubles psychiques). La forme -iatre désigne le médecin : pédiatre, gériatre, psychiatre.",
+    "decomposition": [
+      {
+        "morceau": "iatrie",
+        "sens": "médecine, soin",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Okafor demande un rendez-vous de pédiatrie pour sa fille : tu lui proposes un créneau sur les plages du Dr Lambert, la pédiatre de la MSP.",
+    "synonymes": [],
+    "pieges": [
+      "-iatrie (la spécialité) ≠ -iatre (le médecin) : pédiatrie ≠ pédiatre",
+      "pédiatre (enfant) ≠ podologue (pied)"
+    ],
+    "lies": [
+      "gloss-racine-pedo",
+      "gloss-racine-geronto",
+      "gloss-racine-psycho"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-therapie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "suffixe",
+      "traitement"
+    ],
+    "terme": "-thérapie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « traitement ».",
+    "definitionExamen": "Suffixe d’origine grecque désignant un traitement ou une méthode de soin : kinésithérapie (par le mouvement), radiothérapie (par des rayonnements), chimiothérapie (par des médicaments anticancéreux), psychothérapie (par la parole).",
+    "decomposition": [
+      {
+        "morceau": "thérapie",
+        "sens": "traitement",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Bertrand doit décaler sa consultation à la MSP à cause de ses séances de radiothérapie à l’hôpital : tu lui proposes un créneau qui ne tombe pas un jour de séance.",
+    "synonymes": [],
+    "pieges": [
+      "-thérapie (traiter) ≠ -pathie (maladie)",
+      "radiothérapie (traitement) ≠ radiographie (examen d’imagerie)"
+    ],
+    "lies": [
+      "gloss-suffixe-pathie",
+      "gloss-racine-radio",
+      "gloss-racine-kinesi"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-cyte",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "biologie"
+    ],
+    "terme": "-cyte",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « cellule ».",
+    "definitionExamen": "Suffixe d’origine grecque désignant une cellule : leucocyte (globule blanc), érythrocyte (globule rouge), thrombocyte (plaquette), lymphocyte.",
+    "decomposition": [
+      {
+        "morceau": "cyte",
+        "sens": "cellule",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu classes un bilan sanguin où figurent « leucocytes » et « érythrocytes » : tu sais qu’il s’agit des globules blancs et rouges, mais tu laisses le médecin interpréter les valeurs.",
+    "synonymes": [],
+    "pieges": [
+      "-cyte (cellule) ≠ cyst(o)- (vessie) : leucocyte ≠ cystite"
+    ],
+    "lies": [
+      "gloss-racine-leuco",
+      "gloss-racine-erythro",
+      "gloss-racine-thrombo"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-megalie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "pathologie"
+    ],
+    "terme": "-mégalie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui indique qu’un organe est plus gros que la normale.",
+    "definitionExamen": "Suffixe d’origine grecque (« grand ») désignant l’augmentation anormale du volume d’un organe : hépatomégalie (foie), splénomégalie (rate), cardiomégalie (cœur).",
+    "decomposition": [
+      {
+        "morceau": "mégalie",
+        "sens": "augmentation de volume",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un compte rendu d’échographie abdominale à mettre en forme, tu lis « hépatomégalie » : tu comprends « gros foie » et tu vérifies seulement l’orthographe, sans commenter le résultat.",
+    "synonymes": [],
+    "pieges": [
+      "-mégalie décrit un volume trop grand, pas une maladie précise",
+      "hépatomégalie (foie) ≠ splénomégalie (rate)"
+    ],
+    "lies": [
+      "gloss-racine-hepato",
+      "gloss-racine-cardio"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-plegie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "handicap"
+    ],
+    "terme": "-plégie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « paralysie ».",
+    "definitionExamen": "Suffixe d’origine grecque désignant une paralysie : hémiplégie (d’une moitié, droite ou gauche, du corps), paraplégie (des deux membres inférieurs), tétraplégie (des quatre membres).",
+    "decomposition": [
+      {
+        "morceau": "plégie",
+        "sens": "paralysie",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Da Silva, atteinte de paraplégie, se déplace en fauteuil roulant : avant son rendez-vous, tu vérifies que le cabinet de consultation est accessible et tu le notes dans son dossier.",
+    "synonymes": [],
+    "pieges": [
+      "-plégie (paralysie) ≠ -plastie (réparation)",
+      "hémiplégie (une moitié du corps) ≠ paraplégie (les membres inférieurs) ≠ tétraplégie (les quatre membres)"
+    ],
+    "lies": [
+      "gloss-prefixe-hemi",
+      "gloss-suffixe-plastie",
+      "gloss-membre-inferieur"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-phagie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "suffixe",
+      "digestif"
+    ],
+    "terme": "-phagie",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui concerne le fait de manger ou d’avaler.",
+    "definitionExamen": "Suffixe d’origine grecque (« manger ») désignant l’action de manger ou d’avaler : dysphagie (difficulté à avaler), aérophagie (air avalé en excès). On le retrouve dans œsophage (conduit qui mène les aliments à l’estomac).",
+    "decomposition": [
+      {
+        "morceau": "phagie",
+        "sens": "action de manger, d’avaler",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Benali adresse M. Ferrand à un gastro-entérologue pour une dysphagie : tu prépares le courrier d’adressage et tu vérifies l’orthographe du motif.",
+    "synonymes": [],
+    "pieges": [
+      "dysphagie (difficulté à avaler) ≠ dysphasie (trouble du langage)"
+    ],
+    "lies": [
+      "gloss-prefixe-dys",
+      "gloss-racine-gastro"
+    ]
+  },
+  {
+    "id": "gloss-suffixe-centese",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "suffixe",
+      "examen"
+    ],
+    "terme": "-centèse",
+    "categorie": "terminologie",
+    "definitionSimple": "Suffixe qui signifie « ponction » : on pique avec une aiguille pour prélever un liquide.",
+    "definitionExamen": "Suffixe d’origine grecque (« piquer ») désignant une ponction : amniocentèse (prélèvement de liquide amniotique pendant la grossesse), thoracentèse (ponction de liquide dans la plèvre, autour du poumon).",
+    "decomposition": [
+      {
+        "morceau": "centèse",
+        "sens": "ponction",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Roux, sage-femme, te demande d’organiser l’amniocentèse d’une patiente à la maternité : tu transmets la demande et les documents nécessaires par messagerie sécurisée.",
+    "synonymes": [],
+    "pieges": [
+      "-centèse (ponction avec une aiguille) ≠ -tomie (incision) ≠ -ectomie (ablation)"
+    ],
+    "lies": [
+      "gloss-suffixe-tomie",
+      "gloss-suffixe-ectomie"
+    ]
+  },
+  {
+    "id": "gloss-racine-cardio",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "cardiovasculaire"
+    ],
+    "terme": "cardi(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le cœur.",
+    "definitionExamen": "Racine d’origine grecque désignant le cœur : cardiologie, cardiopathie, tachycardie, électrocardiogramme, myocarde (muscle du cœur).",
+    "decomposition": [
+      {
+        "morceau": "cardi(o)",
+        "sens": "cœur",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Morel adresse M. Schmitt en cardiologie : tu réserves une première consultation de cardiologie avec le Dr Girard et tu joins le courrier d’adressage au dossier.",
+    "synonymes": [],
+    "pieges": [
+      "cardi(o)- (cœur) ≠ cardia : en gastro-entérologie, le cardia est l’entrée de l’estomac, il ne s’agit pas du cœur"
+    ],
+    "lies": [
+      "gloss-coeur",
+      "gloss-myocarde",
+      "gloss-suffixe-logie"
+    ]
+  },
+  {
+    "id": "gloss-racine-gastro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "digestif"
+    ],
+    "terme": "gastr(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’estomac.",
+    "definitionExamen": "Racine d’origine grecque désignant l’estomac (parfois le ventre) : gastroscopie, gastrite, gastralgie, gastro-entérologie (spécialité de l’appareil digestif).",
+    "decomposition": [
+      {
+        "morceau": "gastr(o)",
+        "sens": "estomac",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Garnier appelle pour sa gastroscopie : tu vérifies l’heure du rendez-vous et tu lui relis les consignes de préparation écrites par le service, sans en ajouter.",
+    "synonymes": [],
+    "pieges": [
+      "Dans le langage courant, « la gastro » désigne la gastro-entérite ; en terminologie, gastr(o)- désigne seulement l’estomac",
+      "gastr(o)- (estomac) ≠ entér(o)- (intestin)"
+    ],
+    "lies": [
+      "gloss-estomac",
+      "gloss-racine-entero",
+      "gloss-suffixe-scopie"
+    ]
+  },
+  {
+    "id": "gloss-racine-hepato",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "digestif"
+    ],
+    "terme": "hépat(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le foie.",
+    "definitionExamen": "Racine d’origine grecque désignant le foie : hépatite (inflammation du foie), hépatologie, hépatomégalie, hépatique.",
+    "decomposition": [
+      {
+        "morceau": "hépat(o)",
+        "sens": "foie",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu reçois le résultat de sérologie d’hépatite de Mme Brun : tu le classes dans son dossier et tu ne le communiques pas au téléphone, c’est le médecin qui s’en charge.",
+    "synonymes": [],
+    "pieges": [
+      "hépat(o)- (foie) ≠ hémat(o)- (sang) : hépatome (tumeur du foie) ≠ hématome (poche de sang)"
+    ],
+    "lies": [
+      "gloss-foie",
+      "gloss-racine-hemato",
+      "gloss-suffixe-megalie"
+    ]
+  },
+  {
+    "id": "gloss-racine-nephro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "urinaire"
+    ],
+    "terme": "néphr(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le rein.",
+    "definitionExamen": "Racine d’origine grecque désignant le rein : néphrologie, néphrologue, néphrectomie, néphropathie. Le latin donne l’adjectif rénal (insuffisance rénale).",
+    "decomposition": [
+      {
+        "morceau": "néphr(o)",
+        "sens": "rein",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "M. Lopez, suivi en néphrologie, doit apporter ses derniers bilans à sa consultation : tu le lui rappelles en confirmant son rendez-vous.",
+    "synonymes": [
+      "rén- (latin)"
+    ],
+    "pieges": [
+      "néphr(o)- (rein) ≠ neur(o)- (nerf) : néphrologie ≠ neurologie",
+      "néphrologue (médecin des maladies des reins) ≠ urologue (chirurgien de l’appareil urinaire)"
+    ],
+    "lies": [
+      "gloss-rein",
+      "gloss-racine-neuro",
+      "gloss-racine-uro"
+    ]
+  },
+  {
+    "id": "gloss-racine-pneumo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "respiratoire"
+    ],
+    "terme": "pneum(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le poumon (et parfois l’air).",
+    "definitionExamen": "Racine d’origine grecque désignant le poumon ou l’air : pneumologie (spécialité des poumons et des voies respiratoires), pneumopathie (maladie du poumon), pneumothorax (présence d’air dans la plèvre, l’enveloppe du poumon).",
+    "decomposition": [
+      {
+        "morceau": "pneum(o)",
+        "sens": "poumon, air",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Benali adresse Mme Carpentier à un pneumologue : tu prépares le courrier d’adressage et tu y joins le compte rendu de sa dernière radiographie du thorax.",
+    "synonymes": [],
+    "pieges": [
+      "pneum(o)- (poumon) ≠ -pnée (respiration) : pneumopathie ≠ dyspnée"
+    ],
+    "lies": [
+      "gloss-poumon",
+      "gloss-suffixe-pnee",
+      "gloss-thorax"
+    ]
+  },
+  {
+    "id": "gloss-racine-dermato",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "peau"
+    ],
+    "terme": "derm(at)o-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la peau.",
+    "definitionExamen": "Racine d’origine grecque désignant la peau, sous la forme derm(o)- ou dermat(o)- : dermatologie, dermatose, dermatite, épiderme, hypoderme.",
+    "decomposition": [
+      {
+        "morceau": "derm(at)o",
+        "sens": "peau",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Une patiente veut faire contrôler un grain de beauté : tu lui proposes une consultation de dermatologie avec le Dr Fontaine, sans commenter ce qu’elle décrit.",
+    "synonymes": [],
+    "pieges": [
+      "épiderme (couche de surface) ≠ hypoderme (couche profonde) : les deux contiennent derm-"
+    ],
+    "lies": [
+      "gloss-peau",
+      "gloss-epiderme",
+      "gloss-suffixe-logie"
+    ]
+  },
+  {
+    "id": "gloss-racine-osteo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "locomoteur"
+    ],
+    "terme": "osté(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’os.",
+    "definitionExamen": "Racine d’origine grecque désignant l’os : ostéoporose (fragilité des os), ostéite (inflammation de l’os), ostéosynthèse (fixation chirurgicale d’une fracture par vis, plaques ou clous), ostéotomie.",
+    "decomposition": [
+      {
+        "morceau": "osté(o)",
+        "sens": "os",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Dupuis programme le retrait du matériel d’ostéosynthèse de M. Leroy : tu réserves l’intervention en chirurgie ambulatoire et la consultation pré-anesthésique qui doit la précéder.",
+    "synonymes": [],
+    "pieges": [
+      "osté(o)- (os) ≠ arthr(o)- (articulation)",
+      "L’ostéopathe pratique l’ostéopathie, une méthode de soins manuelle : ce n’est pas une maladie des os"
+    ],
+    "lies": [
+      "gloss-os",
+      "gloss-racine-arthro",
+      "gloss-suffixe-ose"
+    ]
+  },
+  {
+    "id": "gloss-racine-arthro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "locomoteur"
+    ],
+    "terme": "arthr(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’articulation.",
+    "definitionExamen": "Racine d’origine grecque désignant l’articulation : arthrose, arthrite, arthralgie, arthroscopie, arthroplastie.",
+    "decomposition": [
+      {
+        "morceau": "arthr(o)",
+        "sens": "articulation",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Ferreira prévoit une arthroscopie du genou gauche pour Mme Kowalski : en saisissant la demande, tu vérifies que le côté (gauche) est le même que sur la prescription.",
+    "synonymes": [],
+    "pieges": [
+      "arthrite (inflammation) ≠ arthrose (usure)",
+      "arthr(o)- (articulation) ≠ artéri(o)- (artère) : arthrite ≠ artérite"
+    ],
+    "lies": [
+      "gloss-articulation",
+      "gloss-suffixe-ite",
+      "gloss-suffixe-ose"
+    ]
+  },
+  {
+    "id": "gloss-racine-ophtalmo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "vision",
+      "specialites"
+    ],
+    "terme": "ophtalm(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’œil.",
+    "definitionExamen": "Racine d’origine grecque désignant l’œil : ophtalmologie, ophtalmologiste (ou ophtalmologue), ophtalmique. Le latin donne oculaire.",
+    "decomposition": [
+      {
+        "morceau": "ophtalm(o)",
+        "sens": "œil",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un patient demande un rendez-vous chez « l’ophtalmo » : la MSP n’a pas d’ophtalmologiste, tu lui expliques poliment qu’il doit contacter directement un cabinet d’ophtalmologie.",
+    "synonymes": [
+      "ocul- (latin)"
+    ],
+    "pieges": [
+      "Orthographe : ophtalmologie, avec le l après le a (et non « ophtamologie »)",
+      "ophtalmologiste (médecin) ≠ orthoptiste (rééducation de la vision) ≠ opticien (lunettes)"
+    ],
+    "lies": [
+      "gloss-oeil",
+      "gloss-suffixe-logie",
+      "gloss-prefixe-ortho"
+    ]
+  },
+  {
+    "id": "gloss-racine-oto",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "orl"
+    ],
+    "terme": "ot(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’oreille.",
+    "definitionExamen": "Racine d’origine grecque désignant l’oreille : otite, otoscope (instrument pour regarder dans l’oreille), otorrhée, oto-rhino-laryngologie (ORL : oreilles, nez, gorge).",
+    "decomposition": [
+      {
+        "morceau": "ot(o)",
+        "sens": "oreille",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Morel adresse M. Weber à un ORL : tu lui expliques qu’il s’agit de l’oto-rhino-laryngologiste, le médecin des oreilles, du nez et de la gorge.",
+    "synonymes": [],
+    "pieges": [
+      "ot(o)- (oreille) ≠ osté(o)- (os)",
+      "ORL = ot(o)- (oreille) + rhin(o)- (nez) + laryng(o)- (larynx, gorge)"
+    ],
+    "lies": [
+      "gloss-oreille",
+      "gloss-racine-rhino",
+      "gloss-racine-laryngo"
+    ]
+  },
+  {
+    "id": "gloss-racine-rhino",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "orl"
+    ],
+    "terme": "rhin(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le nez.",
+    "definitionExamen": "Racine d’origine grecque désignant le nez : rhinite (inflammation de la muqueuse du nez), rhinopharyngite (nez et gorge, le « rhume »), rhinoplastie, rhinorragie.",
+    "decomposition": [
+      {
+        "morceau": "rhin(o)",
+        "sens": "nez",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le père de Lina Benoît appelle pour une rhinopharyngite : tu lui proposes une consultation de pédiatrie avec le Dr Lambert selon les créneaux disponibles.",
+    "synonymes": [],
+    "pieges": [
+      "rhinorragie (saignement de nez) ≠ rhinorrhée (nez qui coule)"
+    ],
+    "lies": [
+      "gloss-suffixe-rragie",
+      "gloss-suffixe-rrhee",
+      "gloss-racine-oto"
+    ]
+  },
+  {
+    "id": "gloss-racine-laryngo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "orl"
+    ],
+    "terme": "laryng(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le larynx, l’organe de la voix.",
+    "definitionExamen": "Racine d’origine grecque désignant le larynx, organe de la voix situé dans le cou, qui contient les cordes vocales : laryngite, laryngoscopie, laryngectomie.",
+    "decomposition": [
+      {
+        "morceau": "laryng(o)",
+        "sens": "larynx",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "En saisissant un compte rendu d’ORL, tu écris « laryngite » : tu sais qu’il s’agit d’une inflammation du larynx, là où se trouvent les cordes vocales.",
+    "synonymes": [],
+    "pieges": [
+      "larynx (cordes vocales, voix) ≠ pharynx (arrière-gorge, carrefour de l’air et des aliments)",
+      "Orthographe : laryng- s’écrit avec un y"
+    ],
+    "lies": [
+      "gloss-racine-pharyngo",
+      "gloss-racine-oto",
+      "gloss-suffixe-ite"
+    ]
+  },
+  {
+    "id": "gloss-racine-pharyngo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "orl"
+    ],
+    "terme": "pharyng(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le pharynx, le fond de la gorge.",
+    "definitionExamen": "Racine d’origine grecque désignant le pharynx, conduit situé au fond de la gorge, où se croisent le passage de l’air et celui des aliments : pharyngite, rhinopharyngite.",
+    "decomposition": [
+      {
+        "morceau": "pharyng(o)",
+        "sens": "pharynx",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Une maman parle au téléphone d’une « rhino » de son fils : tu fais préciser qu’il s’agit d’une rhinopharyngite (nez et gorge) et tu notes le motif dans AgendaSanté.",
+    "synonymes": [],
+    "pieges": [
+      "pharynx (gorge) ≠ larynx (cordes vocales)",
+      "pharyng(o)- (gorge) ≠ pharmac(o)- (médicament)"
+    ],
+    "lies": [
+      "gloss-racine-laryngo",
+      "gloss-racine-rhino"
+    ]
+  },
+  {
+    "id": "gloss-racine-neuro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "nerveux"
+    ],
+    "terme": "neur(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne les nerfs et le système nerveux.",
+    "definitionExamen": "Racine d’origine grecque désignant le nerf et le système nerveux, aussi sous la forme névr- : neurologie (maladies du système nerveux), neurologue, neuropathie, névralgie (douleur sur le trajet d’un nerf).",
+    "decomposition": [
+      {
+        "morceau": "neur(o)",
+        "sens": "nerf, système nerveux",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Benali adresse Mme Rolland à un neurologue pour des migraines : tu prépares le courrier d’adressage et tu vérifies les coordonnées du spécialiste.",
+    "synonymes": [],
+    "pieges": [
+      "neur(o)- (nerf) ≠ néphr(o)- (rein)",
+      "neurologue (maladies du système nerveux) ≠ psychiatre (troubles psychiques)"
+    ],
+    "lies": [
+      "gloss-racine-nephro",
+      "gloss-racine-psycho",
+      "gloss-systeme-nerveux"
+    ]
+  },
+  {
+    "id": "gloss-racine-hemato",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "sang"
+    ],
+    "terme": "hém(at)o-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le sang.",
+    "definitionExamen": "Racine d’origine grecque désignant le sang, sous la forme hém(o)- ou hémat(o)- : hématologie, hémorragie, hématome, hématurie, hémogramme.",
+    "decomposition": [
+      {
+        "morceau": "hém(at)o",
+        "sens": "sang",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Bertrand a rendez-vous avec l’hématologue de l’hôpital : en confirmant le rendez-vous, tu lui rappelles d’apporter les résultats de sa dernière prise de sang.",
+    "synonymes": [],
+    "pieges": [
+      "hém(at)o- (sang) ≠ hémi- (moitié) ≠ hépat(o)- (foie)",
+      "hématome (poche de sang) ≠ hépatome (tumeur du foie)"
+    ],
+    "lies": [
+      "gloss-prefixe-hemi",
+      "gloss-racine-hepato",
+      "gloss-suffixe-rragie"
+    ]
+  },
+  {
+    "id": "gloss-racine-cysto",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "urinaire"
+    ],
+    "terme": "cyst(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la vessie (et plus largement une poche).",
+    "definitionExamen": "Racine d’origine grecque désignant la vessie ou une poche : cystite (inflammation de la vessie), cystoscopie (examen de l’intérieur de la vessie). Elle désigne la vésicule biliaire dans cholécystectomie (cholé- : bile).",
+    "decomposition": [
+      {
+        "morceau": "cyst(o)",
+        "sens": "vessie, poche",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Traoré appelle pour une cystite : tu lui proposes un créneau d’urgence du jour avec le Dr Morel, selon les consignes du cabinet pour ce motif.",
+    "synonymes": [],
+    "pieges": [
+      "cyst(o)- (vessie) ≠ -cyte (cellule) : cystite ≠ leucocyte",
+      "Le mot « kyste » vient de la même racine (poche) mais ne désigne pas la vessie"
+    ],
+    "lies": [
+      "gloss-vessie",
+      "gloss-suffixe-cyte",
+      "gloss-suffixe-scopie"
+    ]
+  },
+  {
+    "id": "gloss-racine-colo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "digestif"
+    ],
+    "terme": "col(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le côlon, la principale partie du gros intestin.",
+    "definitionExamen": "Racine d’origine grecque désignant le côlon, principale partie du gros intestin : coloscopie, colite (inflammation du côlon), colectomie, colostomie.",
+    "decomposition": [
+      {
+        "morceau": "col(o)",
+        "sens": "côlon",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu programmes la coloscopie de M. Boyer : tu envoies la convocation et la fiche de préparation du service, puis tu notes l’envoi dans son dossier.",
+    "synonymes": [],
+    "pieges": [
+      "L’organe s’écrit « côlon », avec un accent circonflexe",
+      "colectomie (ablation du côlon) ≠ colostomie (côlon abouché à la peau)",
+      "col(o)- ≠ « col » (partie rétrécie d’un organe : col du fémur, col de l’utérus)"
+    ],
+    "lies": [
+      "gloss-intestin",
+      "gloss-suffixe-scopie",
+      "gloss-suffixe-stomie"
+    ]
+  },
+  {
+    "id": "gloss-racine-entero",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "digestif"
+    ],
+    "terme": "entér(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’intestin.",
+    "definitionExamen": "Racine d’origine grecque désignant l’intestin, en particulier l’intestin grêle : entérite, gastro-entérite (estomac et intestin), gastro-entérologie.",
+    "decomposition": [
+      {
+        "morceau": "entér(o)",
+        "sens": "intestin",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Benali adresse M. Ferrand en gastro-entérologie : en rédigeant le courrier, tu écris le mot avec ses deux racines, gastro- (estomac) et entéro- (intestin), reliées par un trait d’union.",
+    "synonymes": [],
+    "pieges": [
+      "entér(o)- (intestin) ≠ gastr(o)- (estomac)"
+    ],
+    "lies": [
+      "gloss-racine-gastro",
+      "gloss-intestin",
+      "gloss-racine-colo"
+    ]
+  },
+  {
+    "id": "gloss-racine-mammo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "gynecologie",
+      "imagerie"
+    ],
+    "terme": "mamm(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine latine qui désigne le sein.",
+    "definitionExamen": "Racine d’origine latine désignant le sein : mammographie (radiographie des seins), glande mammaire.",
+    "decomposition": [
+      {
+        "morceau": "mamm(o)",
+        "sens": "sein",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Simon a reçu une invitation au dépistage organisé du cancer du sein : tu lui proposes un créneau de mammographie à Imagerie Rhône Horizon et tu lui demandes d’apporter l’invitation et ses anciens clichés.",
+    "synonymes": [],
+    "pieges": [
+      "mamm(o)- (latin) et mast(o)- (grec) désignent tous deux le sein : mammographie, mastectomie"
+    ],
+    "lies": [
+      "gloss-racine-masto",
+      "gloss-sein",
+      "gloss-suffixe-graphie"
+    ]
+  },
+  {
+    "id": "gloss-racine-masto",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "gynecologie"
+    ],
+    "terme": "mast(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine grecque qui désigne le sein.",
+    "definitionExamen": "Racine d’origine grecque désignant le sein : mastectomie (ablation du sein), mastopathie (affection du sein), mastite (inflammation du sein).",
+    "decomposition": [
+      {
+        "morceau": "mast(o)",
+        "sens": "sein",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu saisis le compte rendu de la mastectomie de Mme Perret : tu vérifies l’orthographe (mast-ectomie) et le côté opéré, sein droit ou sein gauche.",
+    "synonymes": [],
+    "pieges": [
+      "La mastoïdite (inflammation d’un os situé derrière l’oreille) ne concerne pas le sein, même si le mot vient de la même racine"
+    ],
+    "lies": [
+      "gloss-racine-mammo",
+      "gloss-sein",
+      "gloss-suffixe-ectomie"
+    ]
+  },
+  {
+    "id": "gloss-racine-hystero",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "gynecologie"
+    ],
+    "terme": "hystér(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’utérus.",
+    "definitionExamen": "Racine d’origine grecque désignant l’utérus : hystérectomie (ablation de l’utérus), hystéroscopie (examen de l’intérieur de l’utérus), hystérographie. Le latin donne utérin ; le grec métr(o)- se retrouve dans endomètre.",
+    "decomposition": [
+      {
+        "morceau": "hystér(o)",
+        "sens": "utérus",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Perret appelle au sujet de son hystéroscopie : tu vérifies son rendez-vous et tu lui relis les consignes du service, sans y ajouter de conseil.",
+    "synonymes": [],
+    "pieges": [
+      "hystérectomie (ablation de l’utérus) ≠ hystéroscopie (examen de l’utérus)"
+    ],
+    "lies": [
+      "gloss-uterus",
+      "gloss-suffixe-ectomie",
+      "gloss-suffixe-scopie"
+    ]
+  },
+  {
+    "id": "gloss-racine-phlebo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "cardiovasculaire"
+    ],
+    "terme": "phléb(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la veine.",
+    "definitionExamen": "Racine d’origine grecque désignant la veine : phlébite (inflammation d’une veine, le plus souvent liée à un caillot), phlébologie (spécialité des veines). Le latin donne veineux et intraveineux.",
+    "decomposition": [
+      {
+        "morceau": "phléb(o)",
+        "sens": "veine",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "M. Guillot appelle en disant qu’il craint une phlébite : tu ne poses aucun diagnostic, tu transmets immédiatement l’appel au médecin, qui évalue l’urgence.",
+    "synonymes": [],
+    "pieges": [
+      "phléb(o)- (veine) ≠ artéri(o)- (artère) ≠ angi(o)- (tout vaisseau)"
+    ],
+    "lies": [
+      "gloss-veine",
+      "gloss-racine-thrombo",
+      "gloss-racine-angio"
+    ]
+  },
+  {
+    "id": "gloss-racine-angio",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "cardiovasculaire"
+    ],
+    "terme": "angi(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne les vaisseaux sanguins.",
+    "definitionExamen": "Racine d’origine grecque désignant les vaisseaux (sanguins ou lymphatiques) : angiologie (médecine vasculaire), angiographie (imagerie des vaisseaux), angioplastie (dilatation d’un vaisseau rétréci).",
+    "decomposition": [
+      {
+        "morceau": "angi(o)",
+        "sens": "vaisseau",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Girard te demande de joindre le compte rendu d’angioplastie de M. Schmitt à son dossier : tu le classes dans la rubrique des comptes rendus du DPI Horizon.",
+    "synonymes": [],
+    "pieges": [
+      "L’angine (infection de la gorge) ne vient pas de angi(o)- : elle n’a rien à voir avec les vaisseaux",
+      "angi(o)- (tout vaisseau) ≠ phléb(o)- (veine) ≠ artéri(o)- (artère)"
+    ],
+    "lies": [
+      "gloss-racine-phlebo",
+      "gloss-racine-arterio",
+      "gloss-suffixe-plastie"
+    ]
+  },
+  {
+    "id": "gloss-racine-arterio",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "cardiovasculaire"
+    ],
+    "terme": "artéri(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne les artères.",
+    "definitionExamen": "Racine désignant l’artère, vaisseau qui conduit le sang du cœur vers les organes : artériel, artériographie (imagerie des artères), artériosclérose, hypertension artérielle.",
+    "decomposition": [
+      {
+        "morceau": "artéri(o)",
+        "sens": "artère",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Girard demande une artériographie à l’hôpital pour M. Schmitt : tu transmets la demande avec son dernier courrier et tu notes la date de l’examen dans son dossier.",
+    "synonymes": [],
+    "pieges": [
+      "artère (part du cœur) ≠ veine (revient au cœur)",
+      "artéri(o)- ≠ arthr(o)- (articulation) : artérite ≠ arthrite"
+    ],
+    "lies": [
+      "gloss-artere",
+      "gloss-racine-phlebo",
+      "gloss-racine-arthro"
+    ]
+  },
+  {
+    "id": "gloss-racine-cephalo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "nerveux"
+    ],
+    "terme": "céphal(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la tête.",
+    "definitionExamen": "Racine d’origine grecque désignant la tête : céphalée (mal de tête), encéphale (ensemble des organes nerveux contenus dans le crâne), électroencéphalogramme (EEG).",
+    "decomposition": [
+      {
+        "morceau": "céphal(o)",
+        "sens": "tête",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "M. Aubert appelle pour des céphalées inhabituelles : tu notes le motif et tu le transmets au médecin, qui décide du délai du rendez-vous.",
+    "synonymes": [],
+    "pieges": [
+      "encéphale (tout le contenu nerveux du crâne) ≠ cerveau (une partie de l’encéphale)"
+    ],
+    "lies": [
+      "gloss-encephale",
+      "gloss-cerveau",
+      "gloss-racine-electro"
+    ]
+  },
+  {
+    "id": "gloss-racine-myo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "locomoteur"
+    ],
+    "terme": "my(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le muscle.",
+    "definitionExamen": "Racine d’origine grecque désignant le muscle : myalgie (douleur musculaire), myopathie (maladie du muscle), myocarde (muscle du cœur).",
+    "decomposition": [
+      {
+        "morceau": "my(o)",
+        "sens": "muscle",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu saisis un compte rendu d’hospitalisation qui mentionne un « infarctus du myocarde » : my(o)- (muscle) et -carde (cœur) t’indiquent qu’il s’agit du muscle du cœur.",
+    "synonymes": [],
+    "pieges": [
+      "La myopie (trouble de la vue) ne vient pas de my(o)- (muscle)"
+    ],
+    "lies": [
+      "gloss-myocarde",
+      "gloss-muscle",
+      "gloss-racine-cardio"
+    ]
+  },
+  {
+    "id": "gloss-racine-gyneco",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "gynecologie",
+      "specialites"
+    ],
+    "terme": "gynéc(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la femme.",
+    "definitionExamen": "Racine d’origine grecque désignant la femme : gynécologie (spécialité de l’appareil génital féminin), gynécologue, gynécologique.",
+    "decomposition": [
+      {
+        "morceau": "gynéc(o)",
+        "sens": "femme",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Une patiente demande un suivi gynécologique à la MSP : tu lui proposes une consultation avec Mme Roux, sage-femme, qui peut assurer le suivi gynécologique de prévention.",
+    "synonymes": [],
+    "pieges": [
+      "gynécologie (appareil génital féminin) ≠ obstétrique (grossesse et accouchement) : beaucoup de médecins sont « gynécologues-obstétriciens »"
+    ],
+    "lies": [
+      "gloss-racine-hystero",
+      "gloss-racine-mammo"
+    ]
+  },
+  {
+    "id": "gloss-racine-pedo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "pediatrie",
+      "specialites"
+    ],
+    "terme": "péd(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’enfant.",
+    "definitionExamen": "Racine d’origine grecque désignant l’enfant : pédiatrie, pédiatre, pédopsychiatrie (psychiatrie de l’enfant). On la retrouve dans orthopédie.",
+    "decomposition": [
+      {
+        "morceau": "péd(o)",
+        "sens": "enfant",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un père cherche une consultation de pédopsychiatrie pour son fils : la MSP n’en propose pas, tu lui indiques qu’il peut en parler au Dr Lambert, la pédiatre, qui pourra l’orienter.",
+    "synonymes": [],
+    "pieges": [
+      "péd(o)- (enfant) ≠ pédi-/pod- (pied) : pédiatre (enfant) ≠ pédicure et podologue (pied)"
+    ],
+    "lies": [
+      "gloss-suffixe-iatrie",
+      "gloss-prefixe-ortho",
+      "gloss-racine-psycho"
+    ]
+  },
+  {
+    "id": "gloss-racine-geronto",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "specialites"
+    ],
+    "terme": "géront(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la personne âgée.",
+    "definitionExamen": "Racine d’origine grecque désignant la personne âgée, aussi sous la forme gér- : gérontologie (étude du vieillissement), gériatrie (médecine des personnes âgées), gériatre.",
+    "decomposition": [
+      {
+        "morceau": "géront(o)",
+        "sens": "vieillard, personne âgée",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Morel adresse Mme Moulin en consultation de gériatrie : tu rédiges le courrier d’adressage et tu donnes l’heure du rendez-vous à sa fille, qui l’accompagne, avec l’accord de la patiente.",
+    "synonymes": [],
+    "pieges": [
+      "gériatrie (médecine des personnes âgées) ≠ gérontologie (étude du vieillissement sous tous ses aspects)"
+    ],
+    "lies": [
+      "gloss-suffixe-iatrie",
+      "gloss-racine-pedo"
+    ]
+  },
+  {
+    "id": "gloss-racine-psycho",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "specialites"
+    ],
+    "terme": "psych(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’esprit, le psychisme.",
+    "definitionExamen": "Racine d’origine grecque désignant l’esprit, le psychisme : psychiatrie (médecine des troubles psychiques), psychologue, psychothérapie, psychomoteur.",
+    "decomposition": [
+      {
+        "morceau": "psych(o)",
+        "sens": "esprit, psychisme",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un patient demande « un psy » : tu lui fais préciser s’il cherche un psychiatre (médecin) ou un psychologue, puis tu l’orientes selon ce que son médecin traitant a indiqué.",
+    "synonymes": [],
+    "pieges": [
+      "psychiatre (médecin, peut prescrire des médicaments) ≠ psychologue (non médecin, ne prescrit pas)"
+    ],
+    "lies": [
+      "gloss-suffixe-iatrie",
+      "gloss-suffixe-logue",
+      "gloss-racine-neuro"
+    ]
+  },
+  {
+    "id": "gloss-racine-glyco",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "biologie"
+    ],
+    "terme": "glyc(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le sucre.",
+    "definitionExamen": "Racine d’origine grecque (« doux ») désignant le sucre : glycémie (taux de sucre dans le sang), hyperglycémie, hypoglycémie, glycosurie (sucre dans les urines).",
+    "decomposition": [
+      {
+        "morceau": "glyc(o)",
+        "sens": "sucre",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Morel prescrit une glycémie à jeun à Mme Laurent : tu lui réserves un créneau de prélèvement sanguin avec Mme Haddad, en début de matinée.",
+    "synonymes": [],
+    "pieges": [
+      "hyperglycémie (trop de sucre) ≠ hypoglycémie (pas assez)",
+      "glycémie (dans le sang) ≠ glycosurie (dans les urines)"
+    ],
+    "lies": [
+      "gloss-suffixe-emie",
+      "gloss-prefixe-hyper",
+      "gloss-prefixe-hypo"
+    ]
+  },
+  {
+    "id": "gloss-racine-leuco",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "biologie",
+      "sang"
+    ],
+    "terme": "leuc(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui signifie « blanc ».",
+    "definitionExamen": "Racine d’origine grecque signifiant « blanc » : leucocyte (globule blanc), leucémie (maladie maligne des cellules du sang).",
+    "decomposition": [
+      {
+        "morceau": "leuc(o)",
+        "sens": "blanc",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le laboratoire t’appelle pour signaler un résultat anormal des leucocytes de M. Weber : tu notes le message mot pour mot et tu le transmets immédiatement au médecin.",
+    "synonymes": [],
+    "pieges": [
+      "leuc(o)- (blanc) ≠ érythr(o)- (rouge) : leucocyte (globule blanc) ≠ érythrocyte (globule rouge)"
+    ],
+    "lies": [
+      "gloss-racine-erythro",
+      "gloss-suffixe-cyte"
+    ]
+  },
+  {
+    "id": "gloss-racine-erythro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "biologie",
+      "sang"
+    ],
+    "terme": "érythr(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui signifie « rouge ».",
+    "definitionExamen": "Racine d’origine grecque signifiant « rouge » : érythrocyte (globule rouge, aussi appelé hématie), érythème (rougeur de la peau).",
+    "decomposition": [
+      {
+        "morceau": "érythr(o)",
+        "sens": "rouge",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "En saisissant un courrier du Dr Fontaine, tu lis « érythème du visage » : érythr(o)- (rouge) t’indique une rougeur de la peau.",
+    "synonymes": [],
+    "pieges": [
+      "érythr(o)- (rouge) ≠ leuc(o)- (blanc)"
+    ],
+    "lies": [
+      "gloss-racine-leuco",
+      "gloss-suffixe-cyte",
+      "gloss-racine-dermato"
+    ]
+  },
+  {
+    "id": "gloss-racine-thrombo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "cardiovasculaire",
+      "sang"
+    ],
+    "terme": "thromb(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne le caillot de sang.",
+    "definitionExamen": "Racine d’origine grecque désignant le caillot : thrombose (formation d’un caillot dans un vaisseau), thrombocyte (plaquette sanguine, qui participe à la coagulation), thrombophlébite.",
+    "decomposition": [
+      {
+        "morceau": "thromb(o)",
+        "sens": "caillot",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Tu reçois la lettre de sortie de Mme Brun, hospitalisée pour une thrombose veineuse : tu la classes dans son dossier et tu la signales à son médecin traitant.",
+    "synonymes": [],
+    "pieges": [
+      "thrombose (formation d’un caillot) ≠ embolie (caillot qui a migré et bouche un vaisseau à distance)"
+    ],
+    "lies": [
+      "gloss-racine-phlebo",
+      "gloss-suffixe-cyte"
+    ]
+  },
+  {
+    "id": "gloss-racine-uro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "urinaire",
+      "specialites"
+    ],
+    "terme": "ur(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’urine et l’appareil urinaire.",
+    "definitionExamen": "Racine d’origine grecque désignant l’urine et l’appareil urinaire : urologie (chirurgie de l’appareil urinaire et de l’appareil génital masculin), urologue, urographie.",
+    "decomposition": [
+      {
+        "morceau": "ur(o)",
+        "sens": "urine, appareil urinaire",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Benali adresse M. Barbier à un urologue : tu prépares le courrier d’adressage et tu y joins le résultat de son dernier examen d’urine.",
+    "synonymes": [],
+    "pieges": [
+      "urologue (chirurgien de l’appareil urinaire) ≠ néphrologue (médecin des maladies des reins)",
+      "ur(o)-, en début de mot, ≠ -urie, en fin de mot"
+    ],
+    "lies": [
+      "gloss-suffixe-urie",
+      "gloss-racine-nephro",
+      "gloss-appareil-urinaire"
+    ]
+  },
+  {
+    "id": "gloss-racine-stomato",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "specialites"
+    ],
+    "terme": "stomat(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la bouche.",
+    "definitionExamen": "Racine d’origine grecque désignant la bouche : stomatologie (spécialité médicale de la bouche et des mâchoires), stomatite (inflammation de la muqueuse de la bouche).",
+    "decomposition": [
+      {
+        "morceau": "stomat(o)",
+        "sens": "bouche",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un patient demande un rendez-vous en « stomato » pour une dent de sagesse : tu lui indiques que la MSP n’a pas de stomatologue et qu’il peut contacter un cabinet de stomatologie ou son chirurgien-dentiste.",
+    "synonymes": [],
+    "pieges": [
+      "stomat(o)- (bouche) ≠ -stomie (orifice créé par chirurgie)",
+      "stomat(o)- ne concerne pas l’estomac, qui se dit gastr(o)-"
+    ],
+    "lies": [
+      "gloss-suffixe-stomie",
+      "gloss-racine-odonto",
+      "gloss-racine-gastro"
+    ]
+  },
+  {
+    "id": "gloss-racine-odonto",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "specialites"
+    ],
+    "terme": "odont(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la dent.",
+    "definitionExamen": "Racine d’origine grecque désignant la dent : odontologie (médecine bucco-dentaire, exercée par le chirurgien-dentiste), orthodontie (correction de la position des dents), orthodontiste.",
+    "decomposition": [
+      {
+        "morceau": "odont(o)",
+        "sens": "dent",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Au CH des Quatre-Vents, une personne cherche le service d’odontologie : tu lui expliques qu’il s’agit des soins dentaires et tu lui indiques le bon secrétariat.",
+    "synonymes": [],
+    "pieges": [
+      "odont(o)- (dent) ≠ ot(o)- (oreille)"
+    ],
+    "lies": [
+      "gloss-prefixe-ortho",
+      "gloss-racine-stomato"
+    ]
+  },
+  {
+    "id": "gloss-racine-onco",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "specialites"
+    ],
+    "terme": "onc(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne la tumeur ; l’oncologie est la spécialité des cancers.",
+    "definitionExamen": "Racine d’origine grecque désignant une masse, une tumeur : oncologie (spécialité des cancers, aussi appelée cancérologie), oncologue, onco-hématologie.",
+    "decomposition": [
+      {
+        "morceau": "onc(o)",
+        "sens": "tumeur, masse",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Au CH des Quatre-Vents, tu organises une réunion de concertation pluridisciplinaire (RCP) d’oncologie : tu rassembles la liste des dossiers et tu envoies l’invitation aux spécialistes concernés.",
+    "synonymes": [
+      "cancér(o)- (latin)"
+    ],
+    "pieges": [
+      "onc(o)- (la spécialité des cancers) ≠ -ome (tumeur, souvent bénigne : lipome, fibrome)",
+      "Avec un patient, tu reprends les mots du médecin sans en ajouter : ce n’est pas à toi d’annoncer un diagnostic"
+    ],
+    "lies": [
+      "gloss-suffixe-ome",
+      "gloss-suffixe-logie"
+    ]
+  },
+  {
+    "id": "gloss-racine-electro",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "racine",
+      "examen"
+    ],
+    "terme": "électr(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne l’électricité ; en médecine, l’activité électrique d’un organe.",
+    "definitionExamen": "Racine désignant l’électricité et, en médecine, l’enregistrement de l’activité électrique d’un organe : électrocardiogramme (ECG, cœur), électroencéphalogramme (EEG, cerveau), électromyogramme (EMG, muscles).",
+    "decomposition": [
+      {
+        "morceau": "électr(o)",
+        "sens": "électricité",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Girard demande un électrocardiogramme pour M. Weber : tu réserves le créneau d’acte technique « électrocardiogramme » dans AgendaSanté.",
+    "synonymes": [],
+    "pieges": [
+      "ECG (cœur) ≠ EEG (cerveau) ≠ EMG (muscles)"
+    ],
+    "lies": [
+      "gloss-suffixe-gramme",
+      "gloss-racine-cardio",
+      "gloss-racine-cephalo"
+    ]
+  },
+  {
+    "id": "gloss-racine-radio",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "imagerie"
+    ],
+    "terme": "radi(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Racine qui désigne les rayons, en particulier les rayons X.",
+    "definitionExamen": "Racine d’origine latine désignant le rayon et les rayonnements, en particulier les rayons X : radiologie, radiographie (image par rayons X), radiothérapie (traitement par rayonnements).",
+    "decomposition": [
+      {
+        "morceau": "radi(o)",
+        "sens": "rayon, rayonnement",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Au CH des Quatre-Vents, tu programmes la radiographie de contrôle de M. Leroy juste avant sa consultation d’orthopédie, pour que le Dr Dupuis dispose des images.",
+    "synonymes": [],
+    "pieges": [
+      "radiographie (examen) ≠ radiothérapie (traitement)",
+      "Le radiologue (médecin) ≠ le manipulateur en électroradiologie médicale (qui réalise les clichés)"
+    ],
+    "lies": [
+      "gloss-suffixe-graphie",
+      "gloss-suffixe-therapie",
+      "gloss-racine-echo"
+    ]
+  },
+  {
+    "id": "gloss-racine-echo",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "imagerie"
+    ],
+    "terme": "éch(o)-",
+    "categorie": "terminologie",
+    "definitionSimple": "Élément qui désigne le son renvoyé : en médecine, les ultrasons.",
+    "definitionExamen": "Élément d’origine grecque désignant le son renvoyé, utilisé en médecine pour l’imagerie par ultrasons : échographie, échocardiographie (échographie du cœur), échographe (appareil).",
+    "decomposition": [
+      {
+        "morceau": "éch(o)",
+        "sens": "son renvoyé, ultrasons",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Okafor appelle Imagerie Rhône Horizon pour une échographie pelvienne : tu lui donnes un créneau et tu lui transmets les consignes de préparation du cabinet.",
+    "synonymes": [],
+    "pieges": [
+      "L’échographie utilise des ultrasons, pas des rayons X : ne la confonds pas avec la radiographie"
+    ],
+    "lies": [
+      "gloss-suffixe-graphie",
+      "gloss-racine-radio"
+    ]
+  },
+  {
+    "id": "gloss-racine-kinesi",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "racine",
+      "traitement"
+    ],
+    "terme": "kinési-",
+    "categorie": "terminologie",
+    "definitionSimple": "Élément qui désigne le mouvement.",
+    "definitionExamen": "Élément d’origine grecque désignant le mouvement : kinésithérapie (soins par le mouvement, les massages et la rééducation), masseur-kinésithérapeute, dyskinésie (trouble des mouvements).",
+    "decomposition": [
+      {
+        "morceau": "kinési",
+        "sens": "mouvement",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "M. Renaud apporte une prescription de séances de kinésithérapie après une entorse : tu planifies la série de séances avec M. Perrin, masseur-kinésithérapeute de la MSP.",
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : kinésithérapie (k, é, h), en abrégé « kiné »"
+    ],
+    "lies": [
+      "gloss-suffixe-therapie",
+      "gloss-appareil-locomoteur"
+    ]
+  }
+]

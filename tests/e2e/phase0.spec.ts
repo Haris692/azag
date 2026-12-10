@@ -6,8 +6,8 @@ test.describe('socle (phase 0)', () => {
   test('tableau de bord', async ({ page }) => {
     const erreurs = await ouvrir(page, '/')
     await expect(page).toHaveTitle('SAMA Trainer')
-    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bienvenue sur SAMA Trainer')
-    await expect(page.getByText('Ton titre en bref')).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Tableau de bord')
+    await expect(page.getByText('Maîtrise par compétence')).toBeVisible()
     expect(erreurs).toEqual([])
   })
 
@@ -57,8 +57,8 @@ test.describe('socle (phase 0)', () => {
   })
 
   test('module à venir et page introuvable', async ({ page }) => {
-    await ouvrir(page, '/glossaire')
-    await expect(page.getByText(/Phase 1 · bientôt disponible/)).toBeVisible()
+    await ouvrir(page, '/agenda')
+    await expect(page.getByText(/Phase 2 · bientôt disponible/)).toBeVisible()
     await ouvrir(page, '/nimporte-quoi')
     await expect(page.getByRole('heading', { level: 1 })).toHaveText('Page introuvable')
   })

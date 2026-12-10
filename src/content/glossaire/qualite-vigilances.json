@@ -1,0 +1,666 @@
+[
+  {
+    "id": "gloss-vigilance-sanitaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "vigilances",
+      "sécurité sanitaire"
+    ],
+    "terme": "Vigilance sanitaire",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Système de surveillance qui repère, déclare et analyse les incidents et les effets indésirables liés aux produits de santé ou aux soins.",
+    "definitionExamen": "Ensemble des dispositifs de surveillance des risques liés aux produits de santé et aux soins : pharmacovigilance (médicaments), matériovigilance (dispositifs médicaux), réactovigilance (dispositifs de diagnostic in vitro), hémovigilance (produits sanguins), identitovigilance (identification des patients)… Chaque vigilance repose sur la déclaration des incidents par les professionnels, et parfois par les patients.",
+    "decomposition": [],
+    "exemple": "Une patiente signale à l’accueil qu’elle a eu une réaction après un médicament : tu notes précisément ses propos et tu transmets immédiatement l’information au médecin, sans donner d’avis.",
+    "synonymes": [],
+    "pieges": [
+      "« -vigilance » signifie surveillance : le début du mot indique ce qui est surveillé."
+    ],
+    "lies": [
+      "gloss-pharmacovigilance",
+      "gloss-materiovigilance",
+      "gloss-hemovigilance"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    }
+  },
+  {
+    "id": "gloss-pharmacovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "vigilances",
+      "médicaments",
+      "effet indésirable"
+    ],
+    "terme": "Pharmacovigilance",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Surveillance des effets indésirables des médicaments, pour protéger les patients.",
+    "definitionExamen": "Surveillance, évaluation et prévention du risque d’effet indésirable résultant de l’utilisation des médicaments. Les professionnels de santé déclarent les effets indésirables au centre régional de pharmacovigilance ; les patients et les associations peuvent aussi les déclarer, notamment sur le portail de signalement des événements sanitaires indésirables. L’ANSM pilote le dispositif national.",
+    "decomposition": [
+      {
+        "morceau": "pharmac",
+        "sens": "médicament",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "vigilance",
+        "sens": "surveillance",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Robin appelle pour dire qu’il a des démangeaisons depuis son nouveau traitement : tu ne lui conseilles ni d’arrêter ni de continuer, tu transmets aussitôt le message au médecin, qui jugera de la conduite à tenir et d’une éventuelle déclaration.",
+    "synonymes": [],
+    "pieges": [
+      "La secrétaire ne juge pas s’il s’agit d’un effet indésirable : elle transmet sans attendre au médecin, ou oriente vers le 15 si la situation paraît grave.",
+      "Pharmacovigilance (médicaments) ≠ matériovigilance (dispositifs médicaux)."
+    ],
+    "lies": [
+      "gloss-vigilance-sanitaire",
+      "gloss-agence-nationale-de-securite-du-medicament",
+      "gloss-evenement-indesirable"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    }
+  },
+  {
+    "id": "gloss-materiovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-definition-de-la-materiovigilance-et-des-dispositifs-medicaux",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "vigilances",
+      "dispositifs médicaux"
+    ],
+    "terme": "Matériovigilance",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Surveillance des incidents liés aux dispositifs médicaux (seringues, pansements, prothèses, appareils, logiciels…).",
+    "definitionExamen": "Surveillance des incidents ou des risques d’incidents résultant de l’utilisation des dispositifs médicaux après leur mise sur le marché. Tout incident grave doit être signalé sans délai à l’ANSM ; dans un établissement de santé, un correspondant local de matériovigilance recueille les signalements.",
+    "decomposition": [
+      {
+        "morceau": "matéri",
+        "sens": "matériel",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "vigilance",
+        "sens": "surveillance",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une infirmière te signale qu’un lot de seringues présente des défauts : tu l’aides à retrouver la procédure de signalement de matériovigilance de l’établissement et tu notes les références du lot.",
+    "synonymes": [],
+    "pieges": [
+      "Matériovigilance (dispositifs médicaux) ≠ pharmacovigilance (médicaments).",
+      "Un logiciel peut être un dispositif médical : la matériovigilance ne concerne pas que des objets."
+    ],
+    "lies": [
+      "gloss-dispositif-medical",
+      "gloss-vigilance-sanitaire",
+      "gloss-agence-nationale-de-securite-du-medicament"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    }
+  },
+  {
+    "id": "gloss-dispositif-medical",
+    "competences": [
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-definition-de-la-materiovigilance-et-des-dispositifs-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "dispositifs médicaux",
+      "matériovigilance"
+    ],
+    "terme": "Dispositif médical",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Instrument, appareil, matériel ou logiciel utilisé à des fins médicales, qui n’agit pas comme un médicament.",
+    "definitionExamen": "Tout instrument, appareil, équipement, logiciel, implant, réactif ou matériel destiné par le fabricant à être utilisé chez l’homme à des fins médicales (diagnostic, prévention, contrôle, traitement, compensation d’un handicap…), dont l’action principale n’est pas obtenue par des moyens pharmacologiques, immunologiques ou métaboliques. Il porte un marquage CE et relève de la matériovigilance.",
+    "decomposition": [],
+    "exemple": "Lors de la programmation d’une prothèse de hanche au CH des Quatre-Vents, tu vois apparaître dans le dossier la référence de l’implant : comme tout dispositif médical implantable, il est tracé pour pouvoir prévenir le patient en cas d’alerte.",
+    "abreviation": "DM",
+    "anglais": {
+      "terme": "medical device"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Un dispositif médical n’est pas un médicament : la seringue est un DM, le produit injecté est un médicament."
+    ],
+    "lies": [
+      "gloss-materiovigilance",
+      "gloss-tracabilite"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    }
+  },
+  {
+    "id": "gloss-hemovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "vigilances",
+      "transfusion",
+      "sang"
+    ],
+    "terme": "Hémovigilance",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Surveillance de toute la chaîne de la transfusion sanguine, du donneur au receveur.",
+    "definitionExamen": "Ensemble des procédures de surveillance et d’alerte qui couvrent toute la chaîne transfusionnelle, de la collecte du sang jusqu’au suivi des receveurs : recueil des effets indésirables chez les donneurs et les receveurs, des incidents graves, et traçabilité des produits sanguins. Elle associe l’ANSM, l’Établissement français du sang et les correspondants d’hémovigilance des établissements.",
+    "decomposition": [
+      {
+        "morceau": "hém",
+        "sens": "sang",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "vigilance",
+        "sens": "surveillance",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Après une transfusion, le service te demande de classer la fiche de traçabilité du produit sanguin : tu vérifies l’identité du patient et tu la ranges dans le bon dossier, car ce document doit pouvoir être retrouvé.",
+    "synonymes": [],
+    "pieges": [
+      "hém(o)- = sang : hémovigilance (transfusion) ≠ pharmacovigilance (médicaments)."
+    ],
+    "lies": [
+      "gloss-vigilance-sanitaire",
+      "gloss-tracabilite",
+      "gloss-transfusion-sanguine"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    }
+  },
+  {
+    "id": "gloss-reactovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-definition-de-la-materiovigilance-et-des-dispositifs-medicaux",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 3,
+    "tags": [
+      "vigilances",
+      "laboratoire",
+      "diagnostic in vitro"
+    ],
+    "terme": "Réactovigilance",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Surveillance des incidents liés aux réactifs et aux automates de laboratoire (dispositifs de diagnostic in vitro).",
+    "definitionExamen": "Surveillance des incidents et des risques d’incidents résultant de l’utilisation des dispositifs médicaux de diagnostic in vitro (réactifs, automates, autotests…), par exemple un résultat erroné dû à un réactif défectueux. Les incidents sont signalés à l’ANSM.",
+    "decomposition": [
+      {
+        "morceau": "réact",
+        "sens": "réactif",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "vigilance",
+        "sens": "surveillance",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un laboratoire informe la MSP qu’un lot de réactifs a pu fausser des résultats : à la demande du médecin, tu retrouves dans le logiciel les patients concernés pour qu’ils soient recontactés.",
+    "synonymes": [],
+    "pieges": [
+      "Réactovigilance (diagnostic in vitro) ≠ matériovigilance (autres dispositifs médicaux)."
+    ],
+    "lies": [
+      "gloss-materiovigilance",
+      "gloss-vigilance-sanitaire"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    }
+  },
+  {
+    "id": "gloss-evenement-indesirable",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:tracer-pour-faciliter-l-acces-a-l-information"
+    ],
+    "niveau": 2,
+    "tags": [
+      "qualité",
+      "gestion des risques",
+      "EIGS"
+    ],
+    "terme": "Événement indésirable",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Événement non souhaité, survenu lors d’une prise en charge, qui a causé ou aurait pu causer un dommage.",
+    "definitionExamen": "Situation qui s’écarte des résultats attendus et qui est, ou pourrait être, source de dommage pour un patient, un professionnel ou l’organisation. Lorsqu’il est inattendu et entraîne le décès, la mise en jeu du pronostic vital ou un probable déficit fonctionnel permanent, on parle d’événement indésirable grave associé aux soins (EIGS), à déclarer à l’agence régionale de santé.",
+    "decomposition": [],
+    "exemple": "Deux patients portant le même nom ont été convoqués au même créneau et l’un a failli passer le mauvais examen : même sans conséquence, c’est un événement indésirable que tu déclares selon la procédure.",
+    "abreviation": "EI",
+    "synonymes": [],
+    "pieges": [
+      "Un « presque accident » (erreur rattrapée à temps) se déclare aussi : il permet d’éviter que l’erreur se reproduise."
+    ],
+    "lies": [
+      "gloss-declaration-evenement-indesirable",
+      "gloss-retour-experience"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé",
+      "url": "https://www.has-sante.fr"
+    }
+  },
+  {
+    "id": "gloss-declaration-evenement-indesirable",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:tracer-pour-faciliter-l-acces-a-l-information",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:communiquer-avec-la-hierarchie"
+    ],
+    "niveau": 2,
+    "tags": [
+      "qualité",
+      "signalement",
+      "gestion des risques"
+    ],
+    "terme": "Déclaration d’événement indésirable",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Fait de signaler par écrit, avec l’outil de la structure, un incident ou un risque pour qu’il soit analysé et corrigé.",
+    "definitionExamen": "Démarche par laquelle un professionnel décrit de façon factuelle un événement indésirable (ce qui s’est passé, où, quand, conséquences, mesures immédiates) dans l’outil de signalement de la structure. Elle s’inscrit dans une culture non punitive : le but est de comprendre les causes et d’améliorer l’organisation, pas de chercher un coupable.",
+    "decomposition": [],
+    "exemple": "Un compte rendu a été envoyé par erreur à un autre médecin que le médecin traitant : tu préviens ta responsable, tu remplis la fiche d’événement indésirable en décrivant les faits sans jugement et tu proposes une mesure (vérifier le destinataire avant l’envoi). La structure examine aussi s’il s’agit d’une violation de données personnelles.",
+    "synonymes": [
+      "signalement d’événement indésirable",
+      "fiche d’événement indésirable (FEI)"
+    ],
+    "pieges": [
+      "Déclarer n’est pas dénoncer : on décrit des faits, pas des personnes."
+    ],
+    "lies": [
+      "gloss-evenement-indesirable",
+      "gloss-retour-experience",
+      "gloss-tracabilite"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé",
+      "url": "https://www.has-sante.fr"
+    }
+  },
+  {
+    "id": "gloss-retour-experience",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 3,
+    "tags": [
+      "qualité",
+      "analyse",
+      "gestion des risques"
+    ],
+    "terme": "Retour d’expérience",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Analyse en équipe d’un incident pour en comprendre les causes et éviter qu’il se reproduise.",
+    "definitionExamen": "Démarche collective d’analyse des événements indésirables déclarés : recherche des causes (organisation, communication, matériel, procédure…), choix d’actions correctives, suivi de leur mise en œuvre et partage des enseignements. Elle peut être conduite en comité (CREX) ou, pour les équipes médicales, lors de revues de morbidité et de mortalité (RMM).",
+    "decomposition": [],
+    "exemple": "Après plusieurs erreurs de convocation, l’équipe de la MSP organise un retour d’expérience : tu expliques comment tu procèdes et l’équipe décide d’ajouter une étape de vérification à la procédure.",
+    "abreviation": "REX",
+    "synonymes": [
+      "comité de retour d’expérience (CREX)"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-declaration-evenement-indesirable",
+      "gloss-demarche-qualite"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé",
+      "url": "https://www.has-sante.fr"
+    }
+  },
+  {
+    "id": "gloss-certification-has",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "HAS",
+      "qualité",
+      "établissement de santé"
+    ],
+    "terme": "Certification des établissements de santé",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Évaluation obligatoire et régulière de la qualité et de la sécurité des soins d’un hôpital ou d’une clinique, menée par la Haute Autorité de santé.",
+    "definitionExamen": "Procédure d’évaluation externe, obligatoire pour tous les établissements de santé publics et privés, conduite périodiquement par des experts-visiteurs mandatés par la Haute Autorité de santé (HAS). Elle évalue la qualité et la sécurité des soins à partir d’un référentiel (respect des droits des patients, coordination des équipes, gestion des risques…) ; ses résultats sont publics.",
+    "decomposition": [],
+    "exemple": "Pendant la visite de certification du CH des Quatre-Vents, un expert-visiteur te demande comment tu vérifies l’identité d’un patient à l’accueil : tu expliques la procédure que tu appliques au quotidien.",
+    "synonymes": [
+      "certification HAS"
+    ],
+    "pieges": [
+      "La certification concerne les établissements de santé, pas les cabinets libéraux.",
+      "Certification (de l’établissement) ≠ accréditation (démarche de certains médecins exerçant une spécialité à risque)."
+    ],
+    "lies": [
+      "gloss-demarche-qualite",
+      "gloss-evenement-indesirable"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé",
+      "url": "https://www.has-sante.fr"
+    }
+  },
+  {
+    "id": "gloss-demarche-qualite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "qualité",
+      "amélioration continue",
+      "PDCA"
+    ],
+    "terme": "Démarche qualité",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Façon de travailler qui cherche à améliorer en continu le service rendu aux patients.",
+    "definitionExamen": "Démarche d’amélioration continue de la qualité et de la sécurité, souvent représentée par la roue de Deming (PDCA) : planifier (Plan), mettre en œuvre (Do), vérifier les résultats (Check), ajuster et améliorer (Act). Elle s’appuie sur des procédures écrites, des indicateurs, l’écoute des patients et la déclaration des événements indésirables.",
+    "decomposition": [],
+    "exemple": "Les patients se plaignent de ne pas joindre le secrétariat le matin : l’équipe compte les appels manqués, réorganise les plages téléphoniques, puis vérifie quelques semaines plus tard si la situation s’est améliorée.",
+    "synonymes": [],
+    "pieges": [
+      "La qualité n’est pas réservée aux soignants : l’accueil, le téléphone et la gestion des rendez-vous en font partie."
+    ],
+    "lies": [
+      "gloss-procedure",
+      "gloss-certification-has",
+      "gloss-retour-experience"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé",
+      "url": "https://www.has-sante.fr"
+    }
+  },
+  {
+    "id": "gloss-procedure",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:appliquer-la-procedure-d-accueil-en-vigueur",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "qualité",
+      "procédure",
+      "organisation"
+    ],
+    "terme": "Procédure",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Document écrit qui décrit qui fait quoi, quand et comment pour une activité, afin que tout le monde travaille de la même façon.",
+    "definitionExamen": "Manière spécifiée d’accomplir une activité, formalisée par écrit : objet, champ d’application, responsabilités, étapes, documents associés. Validée et datée, elle est mise à jour régulièrement ; son application est un critère d’évaluation (« les procédures en vigueur sont appliquées »).",
+    "decomposition": [],
+    "exemple": "La procédure d’accueil de la MSP des Tilleuls prévoit de faire décliner l’identité du patient avec des questions ouvertes : tu l’appliques même avec un patient que tu crois reconnaître.",
+    "synonymes": [],
+    "pieges": [
+      "Procédure (organisation : qui fait quoi) ≠ protocole (conduite détaillée, souvent de soins) ≠ mode opératoire (gestes d’une tâche précise)."
+    ],
+    "lies": [
+      "gloss-protocole",
+      "gloss-demarche-qualite",
+      "gloss-tracabilite"
+    ]
+  },
+  {
+    "id": "gloss-protocole",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "qualité",
+      "protocole",
+      "consignes"
+    ],
+    "terme": "Protocole",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Document qui décrit étape par étape la conduite à tenir dans une situation précise, souvent un soin ou un examen.",
+    "definitionExamen": "Description précise et validée des actions à réaliser dans une situation donnée (préparation à un examen, soin, conduite à tenir en cas d’urgence), établie par les professionnels compétents. La secrétaire transmet au patient les consignes issues des protocoles, sans les modifier ni les interpréter.",
+    "decomposition": [],
+    "exemple": "Pour un scanner avec injection, tu remets au patient les consignes de préparation prévues par le protocole d’Imagerie Rhône Horizon et tu vérifies qu’il a rempli le questionnaire, sans répondre toi-même aux questions médicales.",
+    "synonymes": [],
+    "pieges": [
+      "« Protocole de soins » désigne aussi le formulaire d’ALD rempli par le médecin traitant : même mot, autre sens."
+    ],
+    "lies": [
+      "gloss-procedure",
+      "gloss-protocole-de-soins"
+    ]
+  },
+  {
+    "id": "gloss-tracabilite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:tracer-pour-faciliter-l-acces-a-l-information"
+    ],
+    "niveau": 1,
+    "tags": [
+      "traçabilité",
+      "qualité",
+      "organisation"
+    ],
+    "terme": "Traçabilité",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Possibilité de retrouver, grâce à des traces écrites ou informatiques, qui a fait quoi, quand et comment.",
+    "definitionExamen": "Capacité à reconstituer l’historique d’une action, d’un document ou d’un produit grâce aux informations enregistrées (date, heure, auteur, contenu, destinataire, numéro de lot…). Au secrétariat, elle concerne les appels, les rendez-vous, les envois de documents et les demandes des patients ; elle facilite la continuité du travail et sécurise la prise en charge.",
+    "decomposition": [],
+    "exemple": "Tu déplaces le rendez-vous de M. Faure à sa demande : tu notes dans AgendaSanté la date de l’appel, le motif du changement et tes initiales, pour que tes collègues retrouvent l’information.",
+    "synonymes": [],
+    "pieges": [
+      "Ce qui n’est pas tracé est considéré comme non fait."
+    ],
+    "lies": [
+      "gloss-procedure",
+      "gloss-declaration-evenement-indesirable"
+    ]
+  },
+  {
+    "id": "gloss-infection-associee-aux-soins",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT2"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "hygiène",
+      "infection",
+      "prévention"
+    ],
+    "terme": "Infection associée aux soins",
+    "categorie": "qualite-vigilances",
+    "definitionSimple": "Infection qu’un patient attrape pendant ou après un soin, et qu’il n’avait pas avant.",
+    "definitionExamen": "Infection qui survient au cours ou au décours d’une prise en charge (diagnostique, thérapeutique, préventive ou éducative) et qui n’était ni présente ni en incubation au début de celle-ci. Lorsqu’elle est contractée dans un établissement de santé, on parle d’infection nosocomiale. Sa prévention repose notamment sur l’hygiène des mains, les précautions standard et l’entretien des locaux et du matériel.",
+    "decomposition": [],
+    "exemple": "À l’accueil, tu utilises la solution hydroalcoolique après avoir manipulé les cartes et les documents des patients, tu nettoies régulièrement le comptoir et tu proposes un masque à un patient qui tousse, selon les consignes de la structure.",
+    "abreviation": "IAS",
+    "synonymes": [
+      "infection nosocomiale (en établissement de santé)"
+    ],
+    "pieges": [
+      "Infection nosocomiale = infection associée aux soins contractée dans un établissement de santé : toutes les IAS ne sont pas nosocomiales."
+    ],
+    "lies": [
+      "gloss-procedure",
+      "gloss-demarche-qualite"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — Infections associées aux soins",
+      "url": "https://sante.gouv.fr"
+    }
+  }
+]

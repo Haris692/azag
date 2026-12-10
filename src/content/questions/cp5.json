@@ -1,0 +1,1296 @@
+[
+  {
+    "id": "q-cp5-001",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT8", "CP5.SAV13"],
+    "niveau": 1,
+    "tags": ["identitovigilance", "nom de naissance", "DPI Horizon"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)", "url": "https://esante.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "Au CH des Quatre-Vents, tu ouvres le dossier de Mme Sylvie Rocher pour sa première consultation d’orthopédie. Sur sa carte nationale d’identité, tu lis : « Nom : BENALI — Nom d’usage : ép. ROCHER — Prénoms : Sylvie, Marie ». Que saisis-tu dans le champ « nom de naissance » de DPI Horizon ?",
+    "choix": [
+      { "id": "a", "texte": "ROCHER, puisque c’est le nom qu’elle utilise au quotidien" },
+      { "id": "b", "texte": "BENALI" },
+      { "id": "c", "texte": "BENALI-ROCHER, pour retrouver facilement les deux noms" },
+      { "id": "d", "texte": "ROCHER, en ajoutant « née BENALI » dans un commentaire" }
+    ],
+    "reponse": "b",
+    "explication": "Le nom de naissance est un trait strict de l’identité : c’est le nom inscrit à l’état civil à la naissance, ici BENALI. ROCHER est le nom d’usage (nom utilisé) : tu le saisis dans le champ prévu, sans l’employer comme nom de naissance. Fabriquer « BENALI-ROCHER » crée une identité qui n’existe sur aucun document et favorise les doublons. Réflexe : recopie les traits stricts exactement comme sur la pièce d’identité, champ par champ.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CP5.CR4", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-002",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT14", "CP5.SFT8", "CP5.SAV13"],
+    "niveau": 1,
+    "tags": ["identitovigilance", "carte Vitale", "pièce d’identité"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)", "url": "https://esante.gouv.fr" },
+    "type": "vrai-faux",
+    "enonce": "À l’accueil du CH des Quatre-Vents, la carte Vitale suffit pour valider l’identité d’un patient, au même titre qu’une carte nationale d’identité ou un passeport.",
+    "reponse": false,
+    "explication": "Faux. La carte Vitale atteste des droits à l’Assurance maladie : ce n’est pas un titre d’identité, même quand elle porte une photo. Pour valider une identité, le Référentiel national d’identitovigilance exige un document d’identité à haut niveau de confiance, comme la carte nationale d’identité ou le passeport. Réflexe : tu lis la carte Vitale pour les droits, et tu contrôles une pièce d’identité pour l’identité.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CP5.CR3", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-003",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV13", "CP5.SFT8", "CP5.SAV5", "CP5.SFT5"],
+    "niveau": 2,
+    "tags": ["identitovigilance", "INS", "statut de l’identité"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé (INS)", "url": "https://esante.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "M. Gérard Lambert vient pour une consultation d’orthopédie. Tu as contrôlé sa carte nationale d’identité, puis tu as récupéré et vérifié son INS (identité nationale de santé) grâce au téléservice INSi. Quel statut prend son identité dans DPI Horizon ?",
+    "choix": [
+      { "id": "a", "texte": "Identité provisoire" },
+      { "id": "b", "texte": "Identité récupérée" },
+      { "id": "c", "texte": "Identité validée" },
+      { "id": "d", "texte": "Identité qualifiée" }
+    ],
+    "reponse": "d",
+    "explication": "Le RNIV distingue quatre statuts. Provisoire : ni pièce d’identité contrôlée, ni INS récupérée. Récupérée : INS obtenue par le téléservice INSi, sans contrôle d’une pièce d’identité. Validée : pièce d’identité à haut niveau de confiance contrôlée, sans INS récupérée. Qualifiée : les deux conditions sont réunies, comme pour M. Lambert ; seule une identité qualifiée permet d’utiliser l’INS pour référencer et échanger les données de santé.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-004",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT8", "CP5.SAV13", "CP5.SFT13", "CP5.SAV1"],
+    "niveau": 2,
+    "tags": ["identitovigilance", "doublon", "DPI Horizon"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)", "url": "https://esante.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "En recherchant Mme Fatoumata Diallo dans DPI Horizon, tu trouves deux dossiers : « DIALLO Fatoumata, née le 03/07/1984 » et « DIALO Fatoumata, née le 03/07/1984 », chacun contenant des comptes rendus. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu fusionnes toi-même les deux dossiers en gardant l’orthographe correcte" },
+      { "id": "b", "texte": "Tu supprimes le dossier mal orthographié pour éviter la confusion" },
+      { "id": "c", "texte": "Tu signales le doublon potentiel à la cellule d’identitovigilance selon la procédure, et tu travailles dans le dossier dont l’identité correspond à sa pièce d’identité" },
+      { "id": "d", "texte": "Tu ne fais rien : la date de naissance identique suffit à relier les deux dossiers" }
+    ],
+    "reponse": "c",
+    "explication": "Deux dossiers pour une même personne, c’est un doublon : les informations médicales sont éparpillées et un médecin peut passer à côté d’un résultat. La fusion est une opération à risque (si ce ne sont pas la même personne, tu mélanges deux dossiers) : elle est réservée aux personnes habilitées, en général la cellule d’identitovigilance. Supprimer un dossier ferait perdre des documents. Réflexe : vérifie l’identité sur la pièce d’identité, signale et trace le doublon, sans le corriger seule.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CP5.CR1", "CT2.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-005",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV13", "CP5.SFT8"],
+    "niveau": 1,
+    "tags": ["identitovigilance", "traits stricts"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)", "url": "https://esante.gouv.fr" },
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : parmi ces informations, lesquelles sont des traits stricts de l’identité selon le Référentiel national d’identitovigilance ?",
+    "choix": [
+      { "id": "a", "texte": "Le nom de naissance" },
+      { "id": "b", "texte": "Le premier prénom de naissance" },
+      { "id": "c", "texte": "Le nom utilisé (nom d’usage)" },
+      { "id": "d", "texte": "La date de naissance" },
+      { "id": "e", "texte": "Le numéro de téléphone" },
+      { "id": "f", "texte": "Le lieu de naissance" }
+    ],
+    "reponses": ["a", "b", "d", "f"],
+    "explication": "Les traits stricts viennent de l’état civil et ne changent pas au cours de la vie : nom de naissance, prénoms de naissance dont le premier prénom, date de naissance, sexe et lieu de naissance. Le nom utilisé, le prénom utilisé, l’adresse ou le téléphone sont des traits complémentaires : utiles, mais ils peuvent changer. Réflexe : c’est sur les traits stricts que tu recherches un patient et que tu contrôles chaque document avant de le classer.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-006",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV13", "CP5.SFT8", "CP5.SFT1", "CP5.SFT4"],
+    "niveau": 2,
+    "tags": ["identitovigilance", "homonymes", "accueil"],
+    "type": "vrai-faux",
+    "enonce": "Deux patients qui s’appellent tous les deux Kevin Martin sont attendus le même matin en consultation d’orthopédie : leur demander leur nom et leur prénom à l’accueil suffit pour ne pas les confondre.",
+    "reponse": false,
+    "explication": "Faux. Avec des homonymes, le nom et le prénom ne permettent pas de distinguer les personnes : fais décliner aussi la date de naissance (et, si besoin, le lieu de naissance), en posant des questions ouvertes. Contrôle la pièce d’identité et vérifie l’identité sur chaque document avant de le remettre ou de le classer. Si DPI Horizon permet de signaler une homonymie, utilise ce signalement pour alerter tes collègues.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-007",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT1", "CP5.SFT4", "CP5.SAV19", "CP5.SFT8"],
+    "niveau": 1,
+    "tags": ["identitovigilance", "questions ouvertes", "accueil"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : M. Yannick Le Goff se présente au CH pour sa radiographie de contrôle. Quelles formulations respectent les règles d’identitovigilance ?",
+    "choix": [
+      { "id": "a", "texte": "« Pouvez-vous me donner votre nom de naissance et votre prénom ? »" },
+      { "id": "b", "texte": "« Vous êtes bien M. Le Goff, né le 2 février 1958 ? »" },
+      { "id": "c", "texte": "« Quelle est votre date de naissance ? »" },
+      { "id": "d", "texte": "« C’est pour M. Le Goff, la radio de 10 h, c’est ça ? »" },
+      { "id": "e", "texte": "« Donnez-moi juste votre carte Vitale, ça suffira. »" }
+    ],
+    "reponses": ["a", "c"],
+    "explication": "Le patient doit décliner lui-même son identité, en réponse à des questions ouvertes. Une question fermée (« Vous êtes bien… ? ») invite à répondre « oui » sans réfléchir : un patient distrait, anxieux ou malentendant peut confirmer une identité qui n’est pas la sienne. La carte Vitale ne prouve pas l’identité. Réflexe : questions ouvertes d’abord, puis contrôle avec la pièce d’identité et le dossier.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-008",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO7", "CP5.SFT8", "CP5.SFO6", "CP5.SFR3"],
+    "niveau": 3,
+    "tags": ["identitovigilance", "document reçu", "messagerie sécurisée"],
+    "type": "choix-unique",
+    "enonce": "Tu reçois par messagerie sécurisée un compte rendu d’IRM concernant « M. Bernard SCHMITT, né le 12/09/1949 ». Dans DPI Horizon, le seul M. Bernard Schmitt suivi dans le service est né le 21/09/1949. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu classes le compte rendu dans son dossier : l’écart de date est sûrement une faute de frappe" },
+      { "id": "b", "texte": "Tu ne le classes pas : tu le mets en attente selon la procédure, tu contactes l’expéditeur pour vérifier l’identité du patient et tu traces ta démarche" },
+      { "id": "c", "texte": "Tu corriges la date de naissance dans DPI Horizon pour qu’elle corresponde au compte rendu" },
+      { "id": "d", "texte": "Tu supprimes le message, puisque ce patient n’est pas connu du service" }
+    ],
+    "reponse": "b",
+    "explication": "Un document n’est rattaché à un dossier que si tous les traits stricts concordent. Une inversion de chiffres peut être une faute de frappe… ou concerner un autre patient : tu ne peux pas trancher seule. Modifier l’identité dans le DPI à partir d’un document reçu est interdit : l’identité ne se corrige que sur pièce d’identité. Supprimer le message priverait un autre patient de son résultat. Réflexe : mise en attente, vérification auprès de l’expéditeur, traçabilité.",
+    "glossaire": [],
+    "criteres": ["CP5.CR3", "CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-009",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFO7", "CP5.SFR10"],
+    "niveau": 2,
+    "tags": ["vérification", "document reçu", "compte rendu"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : le service d’orthopédie reçoit par courrier le compte rendu d’une échographie de l’épaule réalisée en ville par M. Mehdi Haddad avant sa consultation. Avant de le numériser et de le classer, que vérifies-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Que le nom de naissance, le prénom et la date de naissance concordent avec le dossier" },
+      { "id": "b", "texte": "Que la date de l’examen et le nom du médecin signataire figurent sur le document" },
+      { "id": "c", "texte": "Que toutes les pages sont présentes et lisibles" },
+      { "id": "d", "texte": "Que le résultat est normal, pour décider s’il faut alerter le chirurgien" },
+      { "id": "e", "texte": "Que l’examen a bien été remboursé par l’Assurance maladie" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Vérifier un document transmis, c’est contrôler qu’il concerne le bon patient, qu’il est daté, identifié (signataire), complet et lisible. L’interprétation du résultat appartient au médecin : tu ne juges jamais si un résultat est normal, tu le mets à sa disposition selon la procédure. Le remboursement n’a rien à voir avec le classement médical. Réflexe : un document incomplet ou illisible se signale à l’expéditeur avant d’être classé.",
+    "glossaire": [],
+    "criteres": ["CP5.CR3", "CP5.CR5"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-010",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFO1", "CP5.SFT5", "CP5.SAV16", "CP5.SAV3"],
+    "niveau": 1,
+    "tags": ["classement", "DPI Horizon", "onglets"],
+    "type": "appariement",
+    "enonce": "Dans DPI Horizon, le dossier d’un patient d’orthopédie comporte notamment les onglets « Administratif », « Courriers », « Comptes rendus » (consultations, interventions, hospitalisations), « Imagerie » et « Biologie ». Associe chaque document reçu à l’onglet où tu le classes.",
+    "paires": [
+      { "gauche": "Attestation de droits à l’Assurance maladie", "droite": "Administratif" },
+      { "gauche": "Compte rendu de la radiographie du genou", "droite": "Imagerie" },
+      { "gauche": "Résultats du bilan sanguin préopératoire", "droite": "Biologie" },
+      { "gauche": "Courrier d’adressage du médecin traitant", "droite": "Courriers" },
+      { "gauche": "Compte rendu opératoire rédigé par le chirurgien", "droite": "Comptes rendus" }
+    ],
+    "explication": "Un document bien classé est retrouvé en quelques secondes par le médecin, l’anesthésiste ou l’infirmière. Les documents administratifs (droits, identité) sont séparés des documents médicaux ; parmi ceux-ci, l’imagerie et la biologie ont leur onglet, les courriers échangés avec les confrères aussi. Réflexe : en cas de doute sur l’onglet, applique la procédure de classement du service ou demande à ta responsable plutôt que de classer au hasard.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-011",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFO1", "CP5.SAV16", "CP5.SAV6", "CP5.SFT5"],
+    "niveau": 2,
+    "tags": ["classement", "DPI Horizon", "personne de confiance"],
+    "type": "appariement",
+    "enonce": "Dans DPI Horizon, tu disposes notamment des onglets « Administratif », « Anesthésie », « RCP », « Prescriptions » et « Consentements et directives » (personne de confiance, directives anticipées, consentements). Associe chaque document à l’onglet où tu le classes.",
+    "paires": [
+      { "gauche": "Compte rendu de la consultation pré-anesthésique", "droite": "Anesthésie" },
+      { "gauche": "Fiche RCP et synthèse validée de la réunion", "droite": "RCP" },
+      { "gauche": "Formulaire de désignation de la personne de confiance", "droite": "Consentements et directives" },
+      { "gauche": "Copie de l’ordonnance remise à la sortie", "droite": "Prescriptions" },
+      { "gauche": "Copie de la carte de complémentaire santé", "droite": "Administratif" }
+    ],
+    "explication": "La personne de confiance relève des choix du patient sur sa prise en charge : son formulaire va avec les consentements et directives, même s’il est recueilli au moment de l’admission. La carte de complémentaire santé concerne la prise en charge financière : onglet Administratif. Le compte rendu de la consultation pré-anesthésique doit être retrouvé facilement par l’équipe le jour de l’intervention. Réflexe : classe selon la nature du document, pas selon le moment où tu l’as reçu.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-012",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFO1", "CP5.SFT6", "CP5.SAV16", "CP5.SAV3"],
+    "niveau": 3,
+    "tags": ["classement", "DPI Horizon", "pièges"],
+    "type": "appariement",
+    "enonce": "DPI Horizon comporte les onglets « Administratif », « Courriers » (courriers reçus et envoyés, lettres de liaison), « Comptes rendus » (consultations, interventions, hospitalisations), « Imagerie », « Anesthésie » et « Prescriptions ». Associe chaque document à l’onglet où tu le classes.",
+    "paires": [
+      { "gauche": "Compte rendu d’une IRM réalisée dans un centre d’imagerie de ville", "droite": "Imagerie" },
+      { "gauche": "Réponse du Dr Vidal, rhumatologue, à la demande d’avis du chirurgien", "droite": "Courriers" },
+      { "gauche": "Copie de la prescription médicale de transport signée", "droite": "Prescriptions" },
+      { "gauche": "Questionnaire d’anesthésie rempli par le patient", "droite": "Anesthésie" },
+      { "gauche": "Compte rendu d’hospitalisation d’une autre clinique, apporté par le patient", "droite": "Comptes rendus" },
+      { "gauche": "Attestation de complémentaire santé solidaire (C2S)", "droite": "Administratif" }
+    ],
+    "explication": "Les pièges : un compte rendu d’IRM reste un document d’imagerie, même s’il s’appelle « compte rendu » ; la réponse d’un confrère à une demande d’avis est un courrier ; la prescription de transport est une prescription, même si tu as complété sa partie administrative. Le questionnaire d’anesthésie, rempli par le patient, sert à l’anesthésiste. Réflexe : demande-toi qui cherchera ce document, et dans quel onglet il ira le chercher.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-013",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV7", "CP5.SAV9", "CP5.SAV14", "CP5.SAV2", "CP5.SAV25"],
+    "niveau": 3,
+    "tags": ["lois", "droits des patients", "système de santé"],
+    "source": { "libelle": "Légifrance — textes officiels", "url": "https://www.legifrance.gouv.fr" },
+    "type": "appariement",
+    "enonce": "Associe chaque texte à l’un de ses apports pour la prise en charge des patients.",
+    "paires": [
+      { "gauche": "Loi du 6 janvier 1978 « Informatique et libertés »", "droite": "Création de la CNIL et protection des données personnelles" },
+      { "gauche": "Loi du 4 mars 2002 relative aux droits des malades", "droite": "Accès direct du patient à son dossier médical et désignation d’une personne de confiance" },
+      { "gauche": "Loi du 11 février 2005 pour l’égalité des droits et des chances", "droite": "Droits et accessibilité pour les personnes handicapées" },
+      { "gauche": "Loi « Hôpital, patients, santé et territoires » (HPST) de 2009", "droite": "Création des agences régionales de santé (ARS)" },
+      { "gauche": "Règlement général sur la protection des données (RGPD)", "droite": "Règles européennes de protection des données, applicables depuis 2018" }
+    ],
+    "explication": "Ces textes encadrent ton travail au quotidien. La loi de 1978 a créé la CNIL ; le RGPD l’a complétée au niveau européen (les données de santé y sont des données sensibles). La loi du 4 mars 2002, dite « loi Kouchner », a notamment ouvert l’accès direct au dossier médical et créé la personne de confiance. La loi de 2005 pose le principe d’accessibilité pour les personnes handicapées, et la loi HPST a créé les ARS, qui pilotent la santé en région. Réflexe : quand un patient invoque un droit, oriente-le selon la procédure de ta structure.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-014",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV1", "CP5.SAV2", "CP5.SAV6"],
+    "niveau": 1,
+    "tags": ["parcours patient", "RCP", "hospitalisation programmée"],
+    "type": "ordre",
+    "enonce": "M. Jean-Luc Arnaud est adressé au CH des Quatre-Vents par son médecin traitant pour une douleur chronique de l’épaule. Remets les étapes de son parcours dans l’ordre.",
+    "elements": [
+      "Première consultation d’orthopédie avec le Dr Dupuis, avec le courrier du médecin traitant",
+      "Examens d’imagerie prescrits par le chirurgien",
+      "Consultation d’avis spécialisé en rhumatologie avec le Dr Vidal",
+      "Présentation du dossier en réunion de concertation pluridisciplinaire (RCP)",
+      "Hospitalisation programmée pour l’intervention",
+      "Sortie avec remise de la lettre de liaison",
+      "Consultation de suivi post-opératoire"
+    ],
+    "explication": "Un parcours programmé suit une logique : on consulte, on réalise les examens qui documentent la situation, on recueille l’avis d’un autre spécialiste si besoin, puis l’équipe pluridisciplinaire propose une stratégie en RCP avant toute intervention. Après l’hospitalisation viennent la sortie (lettre de liaison) et le suivi. Réflexe : à chaque étape, vérifie que les documents de l’étape précédente sont dans le dossier avant de programmer la suivante.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR5"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-015",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV1", "CP5.SFO2"],
+    "niveau": 2,
+    "tags": ["programmation opératoire", "procédure", "CH des Quatre-Vents"],
+    "type": "ordre",
+    "enonce": "Selon la procédure de programmation opératoire du CH des Quatre-Vents, remets dans l’ordre les rendez-vous de Mme Chantal Petit, opérée du genou en chirurgie ambulatoire.",
+    "elements": [
+      "Consultation du chirurgien, qui valide l’indication et le créneau de bloc",
+      "Consultation pré-anesthésique",
+      "Pré-admission au bureau des admissions",
+      "Intervention en chirurgie ambulatoire",
+      "Radiographie de contrôle",
+      "Consultation de contrôle post-opératoire"
+    ],
+    "explication": "La procédure interne (fictive) du CH fixe cet ordre : le créneau de bloc n’est réservé qu’après validation du chirurgien ; la consultation pré-anesthésique a lieu au moins 3 jours ouvrés avant l’intervention ; la pré-admission est faite au plus tard 8 jours avant. Après l’intervention, la radiographie de contrôle précède toujours la consultation post-opératoire, le même jour, pour que le chirurgien dispose des clichés. Réflexe : programme les rendez-vous en chaîne et vérifie chaque délai avant de confirmer au patient.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-016",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT8", "CP5.SFT13", "CP5.SFT5", "CP5.SFT14", "CP5.SFT1"],
+    "niveau": 2,
+    "tags": ["pré-admission", "identitovigilance", "saisie"],
+    "type": "ordre",
+    "enonce": "Tu remplaces une collègue au bureau des admissions du CH des Quatre-Vents. Mme Rose Delacroix vient faire sa pré-admission avant son intervention. Remets les étapes dans l’ordre.",
+    "elements": [
+      "Lui faire décliner son identité, puis contrôler sa pièce d’identité",
+      "Rechercher la patiente dans DPI Horizon à partir des traits stricts, pour vérifier qu’elle n’a pas déjà un dossier",
+      "Créer ou mettre à jour son identité, puis interroger le téléservice INSi",
+      "Enregistrer sa couverture sociale, la personne à prévenir et la personne de confiance",
+      "Relire les informations saisies avant de valider",
+      "Lui remettre le récapitulatif de sa pré-admission et les consignes pour le jour de l’intervention"
+    ],
+    "explication": "L’identité passe avant tout : elle est vérifiée sur pièce d’identité avant toute création ou modification dans DPI Horizon. La recherche préalable évite de créer un doublon si la patiente est déjà venue. Viennent ensuite les informations administratives, puis une relecture : une erreur dans une date ou un numéro se propage à tous les documents. Réflexe : tu ne remets les documents qu’après avoir vérifié ta saisie.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR2", "CP5.CR4", "CT2.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-017",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFO2", "CP5.SFO7", "CP5.SAV7"],
+    "niveau": 3,
+    "tags": ["sortie", "lettre de liaison", "rendez-vous de contrôle"],
+    "source": { "libelle": "Code de la santé publique — lettre de liaison à la sortie d’un établissement de santé", "url": "https://www.legifrance.gouv.fr" },
+    "type": "ordre",
+    "enonce": "Le Dr Dupuis a prévu la sortie de M. Gérard Lambert demain, après une intervention de l’épaule. Remets dans l’ordre les étapes que suit le secrétariat pour préparer cette sortie.",
+    "elements": [
+      "Programmer les rendez-vous de suivi prescrits : radiographie de contrôle puis consultation post-opératoire, le même jour",
+      "Préparer les documents de sortie (lettre de liaison, ordonnances, convocations) et les soumettre au médecin pour validation et signature",
+      "Vérifier les documents signés : bon patient, pages complètes, signature présente",
+      "Le jour de la sortie, veiller à la remise des documents au patient et adresser la lettre de liaison au médecin traitant par messagerie sécurisée",
+      "Contrôler que le dossier du séjour est complet dans DPI Horizon et relancer les pièces manquantes"
+    ],
+    "explication": "Les convocations ne peuvent être préparées qu’une fois les rendez-vous pris, et les documents ne sont remis qu’après validation, signature et vérification. La lettre de liaison est remise au patient à sa sortie et adressée le même jour au médecin traitant, de préférence par messagerie sécurisée. Enfin, le dossier du séjour doit être complet (compte rendu opératoire, lettre de liaison…) : c’est la condition d’un suivi de qualité. Réflexe : rien ne sort du service sans vérification de l’identité et de la signature.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR3", "CP5.CR5"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-018",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFT12", "CP5.SFO1", "CP5.SFO7", "CP5.SFO6"],
+    "niveau": 2,
+    "tags": ["courrier entrant", "numérisation", "classement"],
+    "type": "ordre",
+    "enonce": "Un compte rendu de consultation arrive au secrétariat d’orthopédie par courrier postal. Remets dans l’ordre les étapes de son traitement.",
+    "elements": [
+      "Réceptionner le document et noter sa date de réception",
+      "Contrôler l’identité du patient (traits stricts) par rapport au dossier",
+      "Vérifier que le document est complet, lisible et signé",
+      "Numériser le document et contrôler la qualité du fichier obtenu",
+      "Nommer le fichier selon la convention de la structure et le classer dans le bon onglet de DPI Horizon",
+      "Signaler au médecin concerné qu’un nouveau document est disponible"
+    ],
+    "explication": "La date de réception permet de suivre les délais. L’identité se contrôle en premier : si le document ne concerne pas un patient du service, inutile d’aller plus loin. Un document incomplet ou non signé se signale à l’expéditeur avant numérisation. Après numérisation, vérifie que toutes les pages sont lisibles et dans le bon sens, puis classe et préviens le médecin. Réflexe : chaque étape laisse une trace (date, nom du fichier, onglet).",
+    "glossaire": [],
+    "criteres": ["CP5.CR3", "CP5.CR5", "CP5.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-019",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV6", "CP5.SFO2", "CP5.SAV1"],
+    "niveau": 2,
+    "tags": ["RCP", "procédure", "délais"],
+    "type": "ordre",
+    "enonce": "Le Dr Ferreira souhaite que le dossier d’un patient soit discuté à la RCP du CH des Quatre-Vents. Remets les étapes dans l’ordre.",
+    "elements": [
+      "Le médecin référent demande l’inscription du dossier à la RCP",
+      "Le secrétariat complète la fiche RCP et rassemble les pièces : comptes rendus, imageries, résultats",
+      "Le dossier complet est transmis au secrétariat de la RCP au plus tard le mardi à 12 h",
+      "Le dossier est discuté en RCP le jeudi à 14 h, en salle de staff",
+      "La synthèse validée est versée dans DPI Horizon et adressée au médecin traitant par messagerie sécurisée"
+    ],
+    "explication": "C’est le médecin référent qui inscrit le patient : le secrétariat ne décide pas de l’inscription. Ton rôle est de préparer un dossier complet et de le transmettre dans le délai (mardi 12 h), sinon le dossier risque de ne pas être discuté. Après la réunion, la synthèse validée devient une pièce du dossier et doit parvenir au médecin traitant pour la continuité des soins. Réflexe : tiens une liste des dossiers inscrits et des pièces encore attendues.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR5", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-020",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV6", "CP5.SAV1", "CP5.SFR10"],
+    "niveau": 2,
+    "tags": ["RCP", "procédure", "synthèse"],
+    "type": "texte-a-trous",
+    "enonce": "Complète la procédure d’organisation de la RCP du CH des Quatre-Vents.",
+    "texte": "Un dossier est inscrit à la RCP par le [[t1]]. Le secrétariat complète la [[t2]] et rassemble les pièces. Le dossier complet doit parvenir au secrétariat de la RCP au plus tard le [[t3]] à 12 h. Après la réunion, la synthèse validée est versée dans DPI Horizon et adressée au [[t4]] par messagerie sécurisée.",
+    "trous": [
+      { "id": "t1", "reponses": ["médecin référent"], "choix": ["médecin référent", "secrétariat médical", "cadre de santé", "patient"] },
+      { "id": "t2", "reponses": ["fiche RCP"], "choix": ["fiche RCP", "lettre de liaison", "fiche de pré-admission", "feuille de soins"] },
+      { "id": "t3", "reponses": ["mardi"], "choix": ["lundi", "mardi", "mercredi", "jeudi"] },
+      { "id": "t4", "reponses": ["médecin traitant"], "choix": ["médecin traitant", "bureau des admissions", "service des archives", "patient"] }
+    ],
+    "explication": "La RCP réunit chaque jeudi plusieurs spécialistes (orthopédie, rhumatologie, radiologie, oncologie en visioconférence) pour proposer une stratégie de prise en charge. L’inscription relève du médecin référent ; la préparation du dossier et le respect du délai relèvent du secrétariat. La synthèse est un document médical : elle est transmise au médecin traitant par messagerie sécurisée, et c’est le médecin qui en parle au patient. Réflexe : un dossier incomplet le mardi matin se signale tout de suite au médecin référent.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-021",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV18", "CP5.SAV9", "CP5.SFR7", "CP5.SAV7"],
+    "niveau": 3,
+    "tags": ["conservation", "accès au dossier", "droits des patients"],
+    "source": { "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210" },
+    "type": "texte-a-trous",
+    "enonce": "Complète ces règles sur la conservation du dossier médical et son accès par le patient.",
+    "texte": "Dans un établissement de santé, le dossier médical est conservé pendant {{reg:conservation.dossier-medical-etablissement}} à compter du [[t1]]. Un patient peut demander directement la communication de son dossier : elle intervient au plus tôt après un délai de réflexion de {{reg:acces-dossier.delai-reflexion}}, et au plus tard dans un délai de {{reg:acces-dossier.delai-max}} si les informations datent de moins de {{reg:acces-dossier.seuil-anciennete}}. Au CH des Quatre-Vents, toute demande écrite est enregistrée avec sa date de réception et transmise au service des [[t2]].",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": ["dernier séjour ou de la dernière consultation externe"],
+        "choix": ["dernier séjour ou de la dernière consultation externe", "premier séjour du patient", "décès du patient", "dernier courrier reçu"]
+      },
+      { "id": "t2", "reponses": ["relations avec les usagers"], "choix": ["relations avec les usagers", "admissions", "imagerie", "anesthésie"] }
+    ],
+    "explication": "La durée de conservation court à partir du dernier passage du patient (séjour ou consultation externe), pas du premier ; des règles particulières existent, notamment pour les mineurs et en cas de décès. L’accès direct au dossier est un droit du patient depuis la loi du 4 mars 2002 ; pour des informations de plus de {{reg:acces-dossier.seuil-anciennete}}, le délai maximal passe à {{reg:acces-dossier.delai-max-ancien}}. Le secrétariat n’envoie rien lui-même : il enregistre la demande et la transmet au service compétent. Réflexe : note la date de réception le jour même, car les délais courent à partir de la demande.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-022",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT11", "CP5.SFT10", "CP5.SAV22"],
+    "niveau": 2,
+    "tags": ["anglais", "retranscription", "e-mail"],
+    "type": "texte-a-trous",
+    "enonce": "Au téléphone, Mr. Liam O’Connor, un patient irlandais de passage à Lyon, te donne ses coordonnées en anglais. Il épelle son nom « O, apostrophe, C, O, double N, O, R », puis dicte son e-mail « liam dot oconnor at mail dot example » et son numéro de portable « plus four four, seven seven double oh, nine double oh, one two three ». Complète sa fiche.",
+    "texte": "Nom : O’[[t1]] — E-mail : liam[[t2]]oconnor[[t3]]mail.example — Portable : +44 7700 [[t4]] 123",
+    "trous": [
+      { "id": "t1", "reponses": ["CONNOR"], "choix": ["CONNOR", "CONOR", "CONNER", "KONNOR"] },
+      { "id": "t2", "reponses": ["."], "choix": [".", "@", "-", "_"] },
+      { "id": "t3", "reponses": ["@"], "choix": ["@", ".", "-", "_"] },
+      { "id": "t4", "reponses": ["900"], "choix": ["900", "990", "9200", "090"] }
+    ],
+    "explication": "En anglais, « double N » signifie deux N et « double oh » deux zéros : le chiffre 0 se dit souvent « oh ». Dans une adresse e-mail, « dot » est le point et « at » l’arobase (@) ; « underscore » serait le tiret bas, « hyphen » ou « dash » le tiret. Réflexe : relis à voix haute ce que tu as noté (« Can I read it back to you? ») pour faire confirmer l’orthographe avant d’enregistrer.",
+    "glossaire": [],
+    "criteres": ["CP5.CR4", "CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-023",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT10", "CP5.SAV22"],
+    "niveau": 1,
+    "tags": ["anglais", "identification", "accueil"],
+    "type": "choix-unique",
+    "enonce": "Un patient anglophone se présente à l’accueil des consultations d’orthopédie. Quelle phrase utilises-tu pour lui demander d’épeler son nom de famille ?",
+    "choix": [
+      { "id": "a", "texte": "« Could you spell your surname, please? »" },
+      { "id": "b", "texte": "« Could you tell me your first name, please? »" },
+      { "id": "c", "texte": "« What is your nickname, please? »" },
+      { "id": "d", "texte": "« Could you sign here, please? »" }
+    ],
+    "reponse": "a",
+    "explication": "« To spell » veut dire épeler et « surname » (ou « last name ») le nom de famille. « First name » est le prénom, « nickname » un surnom et « to sign » signifie signer. Pour l’identitovigilance, demande aussi le nom de naissance (« What was your surname at birth? ») et la date de naissance (« What is your date of birth? »), puis relis ce que tu as noté.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-024",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV23", "CP5.SFT6", "CP5.SFO1"],
+    "niveau": 2,
+    "tags": ["anglais", "terminologie", "compte rendu de sortie"],
+    "type": "choix-unique",
+    "enonce": "Mrs. Hannah Whitfield, patiente britannique, te remet un document intitulé « Discharge summary — Orthopaedic surgery ». De quoi s’agit-il ?",
+    "choix": [
+      { "id": "a", "texte": "D’une ordonnance de kinésithérapie" },
+      { "id": "b", "texte": "D’un compte rendu de sortie d’hospitalisation en chirurgie orthopédique" },
+      { "id": "c", "texte": "D’une facture d’hospitalisation" },
+      { "id": "d", "texte": "D’une demande de rendez-vous de suivi" }
+    ],
+    "reponse": "b",
+    "explication": "« Discharge » désigne la sortie d’hospitalisation et « summary » un résumé : c’est l’équivalent d’un compte rendu (ou d’une lettre) de sortie. « Orthopaedic surgery » signifie chirurgie orthopédique. Tu le numérises et tu le classes avec les comptes rendus d’hospitalisation, après avoir vérifié l’identité de la patiente. Tu ne traduis pas toi-même le contenu médical : si le médecin a besoin d’une traduction, c’est lui qui décide comment l’obtenir.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-025",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV23", "CP5.SAV22", "CP5.SFT4"],
+    "niveau": 2,
+    "tags": ["anglais", "rendez-vous de contrôle", "téléphone"],
+    "type": "choix-unique",
+    "enonce": "Mr. Daniel McAllister appelle le secrétariat : « I’d like to book a follow-up appointment after my knee surgery. My GP told me I need an X-ray first. » Que demande-t-il ?",
+    "choix": [
+      { "id": "a", "texte": "Un rendez-vous de contrôle après son opération du genou, avec une radiographie avant, comme l’a indiqué son médecin généraliste" },
+      { "id": "b", "texte": "Une première consultation pour une opération du genou prescrite par son médecin généraliste" },
+      { "id": "c", "texte": "Une séance de kinésithérapie du genou et une échographie demandées par son chirurgien" },
+      { "id": "d", "texte": "L’annulation de son intervention du genou, sur conseil de son médecin généraliste" }
+    ],
+    "reponse": "a",
+    "explication": "« Follow-up appointment » = rendez-vous de suivi ou de contrôle ; « knee surgery » = opération du genou ; « GP » (general practitioner) = médecin généraliste, souvent le médecin traitant ; « X-ray » = radiographie. Au CH des Quatre-Vents, la radiographie de contrôle se programme avant la consultation post-opératoire, le même jour. Réflexe : reformule en anglais simple pour confirmer (« So, you need an X-ray and then a follow-up appointment, is that right? »).",
+    "glossaire": [],
+    "criteres": ["CP5.CR4", "CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-026",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT15", "CP5.SFT14"],
+    "niveau": 2,
+    "tags": ["Cerfa", "prescription médicale de transport", "partie administrative"],
+    "source": { "libelle": "ameli.fr — Transports sanitaires et prescription médicale de transport", "url": "https://www.ameli.fr" },
+    "type": "choix-unique",
+    "enonce": "Le Dr Ferreira a prescrit un transport assis professionnalisé pour le retour à domicile de M. Mehdi Haddad après son intervention. Sur le formulaire Cerfa de prescription médicale de transport, que peux-tu compléter toi-même ?",
+    "choix": [
+      { "id": "a", "texte": "La partie administrative : identité du patient et informations d’assurance maladie, à partir des données vérifiées du dossier" },
+      { "id": "b", "texte": "Le mode de transport, en choisissant le plus confortable pour le patient" },
+      { "id": "c", "texte": "La signature du prescripteur, si le Dr Ferreira est au bloc" },
+      { "id": "d", "texte": "Le motif médical du transport, d’après le compte rendu opératoire" }
+    ],
+    "reponse": "a",
+    "explication": "Tu peux préparer la partie administrative du formulaire (identité, numéro d’immatriculation, organisme d’affiliation), à condition de recopier des données vérifiées. Le choix du mode de transport et sa justification sont des décisions médicales : elles appartiennent au prescripteur, qui date et signe. Signer à la place d’un médecin est une faute grave, quelle que soit l’urgence. Réflexe : relis l’identité et le numéro avant de présenter le formulaire au médecin.",
+    "glossaire": [],
+    "criteres": ["CP5.CR4", "CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-027",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFT15", "CP5.SFO2"],
+    "niveau": 1,
+    "tags": ["prescription médicale de transport", "sortie"],
+    "source": { "libelle": "ameli.fr — Transports sanitaires et prescription médicale de transport", "url": "https://www.ameli.fr" },
+    "type": "vrai-faux",
+    "enonce": "Sauf situation d’urgence, la prescription médicale de transport doit être établie avant le transport du patient.",
+    "reponse": true,
+    "explication": "Vrai. La prescription médicale de transport est établie avant le trajet ; seule l’urgence permet de la régulariser après coup. Elle conditionne la prise en charge du transport par l’Assurance maladie. Réflexe : dès qu’une sortie est programmée, vérifie si un transport a été prescrit et prépare la partie administrative du formulaire à temps pour la signature du médecin.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-028",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV17", "CP5.SFR3", "CP5.SFO5"],
+    "niveau": 2,
+    "tags": ["matériovigilance", "dispositif médical", "ANSM"],
+    "source": { "libelle": "ANSM — Matériovigilance", "url": "https://ansm.sante.fr" },
+    "type": "choix-unique",
+    "enonce": "Lors de sa consultation post-opératoire, Mme Chantal Petit te raconte que l’attelle de genou fournie à sa sortie s’est cassée net dans l’escalier ; elle n’a pas été blessée et elle a apporté l’attelle. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu lui conseilles d’en acheter une autre en pharmacie et tu jettes l’attelle cassée" },
+      { "id": "b", "texte": "Tu en informes le chirurgien et, selon la procédure, tu fais remonter l’incident au correspondant local de matériovigilance, qui le signalera à l’ANSM si nécessaire ; tu conserves l’attelle avec ses références" },
+      { "id": "c", "texte": "Tu renvoies l’attelle au fabricant pour obtenir un remplacement" },
+      { "id": "d", "texte": "Tu ne fais rien : il n’y a pas eu de blessure" }
+    ],
+    "reponse": "b",
+    "explication": "Une attelle est un dispositif médical : un incident ou un risque d’incident lié à son utilisation relève de la matériovigilance, même sans blessure. Dans un établissement, c’est le correspondant local de matériovigilance qui analyse l’incident et le déclare à l’ANSM (Agence nationale de sécurité du médicament et des produits de santé). Garde le dispositif et ses références (marque, numéro de lot) : sans lui, l’enquête est impossible, d’où l’erreur de le jeter ou de le renvoyer. Ce n’est pas à toi de conseiller un autre matériel : c’est le chirurgien qui décide.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-029",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV17", "CP5.SAV3"],
+    "niveau": 1,
+    "tags": ["matériovigilance", "dispositif médical", "vigilances"],
+    "source": { "libelle": "ANSM — Dispositifs médicaux et matériovigilance", "url": "https://ansm.sante.fr" },
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : parmi ces produits utilisés en orthopédie, lesquels sont des dispositifs médicaux, concernés par la matériovigilance ?",
+    "choix": [
+      { "id": "a", "texte": "Une prothèse totale de hanche" },
+      { "id": "b", "texte": "Une paire de béquilles" },
+      { "id": "c", "texte": "Un médicament antalgique prescrit à la sortie" },
+      { "id": "d", "texte": "Un pansement" },
+      { "id": "e", "texte": "Un concentré de globules rouges transfusé" },
+      { "id": "f", "texte": "Un fauteuil roulant" }
+    ],
+    "reponses": ["a", "b", "d", "f"],
+    "explication": "Un dispositif médical est un instrument, un appareil ou un matériel destiné à un usage médical, qui n’agit pas comme un médicament : prothèse, béquilles, pansement, fauteuil roulant, attelle… Leurs incidents relèvent de la matériovigilance. Un médicament relève de la pharmacovigilance, et un produit sanguin de l’hémovigilance. Réflexe : quel que soit le produit, tu transmets le signalement au bon interlocuteur selon la procédure, sans évaluer toi-même la gravité.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-030",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO4", "CP5.SFO5", "CP5.SAV1"],
+    "niveau": 2,
+    "tags": ["urgence", "limite de responsabilité", "alerte"],
+    "type": "choix-unique",
+    "enonce": "Dans la salle d’attente des consultations d’orthopédie, un accompagnant s’effondre et ne répond plus. Tu es seule au secrétariat. Quelle est la bonne réaction ?",
+    "choix": [
+      { "id": "a", "texte": "Tu attends qu’un médecin passe dans le couloir pour le lui signaler" },
+      { "id": "b", "texte": "Tu donnes l’alerte immédiatement selon la procédure d’urgence de l’établissement (numéro d’urgence interne, à défaut le 15), tu fais venir un soignant du service et tu restes près de la personne en éloignant les autres patients" },
+      { "id": "c", "texte": "Tu l’assois sur une chaise et tu lui donnes un verre d’eau sucrée" },
+      { "id": "d", "texte": "Tu cherches d’abord son identité et ses antécédents dans DPI Horizon" }
+    ],
+    "reponse": "b",
+    "explication": "Face à une urgence vitale, la priorité est l’alerte immédiate, selon la procédure de l’établissement : c’est ce qui fait gagner du temps, et c’est ce qu’on attend de toi. Tu ne fais pas d’acte de soin (boisson, déplacement de la personne) ; tu ne pratiques les gestes de premiers secours que si tu y es formée. Chercher le dossier retarde l’alerte. Réflexe : connais à l’avance le numéro d’urgence interne et l’emplacement du défibrillateur.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-031",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO3", "CP5.SFO2", "CP5.SFT1", "CP5.SFR4"],
+    "niveau": 3,
+    "tags": ["priorités", "RCP", "organisation"],
+    "type": "choix-unique",
+    "enonce": "Mardi, 11 h, secrétariat d’orthopédie. Il te reste : (1) le dossier RCP d’un patient du Dr Ferreira à transmettre avant 12 h, auquel il manque le compte rendu d’IRM que le centre d’imagerie vient de t’envoyer ; (2) une pile de comptes rendus reçus la veille à classer ; (3) un patient au guichet qui demande la confirmation écrite de son rendez-vous de contrôle. Comment t’organises-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu classes d’abord la pile de la veille, puis tu t’occupes du dossier RCP" },
+      { "id": "b", "texte": "Tu réponds rapidement au patient présent (demande courte), tu complètes et transmets le dossier RCP avant 12 h, puis tu classes les comptes rendus" },
+      { "id": "c", "texte": "Tu transmets tout de suite le dossier RCP sans le compte rendu d’IRM, pour être sûre de respecter l’heure" },
+      { "id": "d", "texte": "Tu demandes au patient de revenir après 12 h et tu termines tout le reste" }
+    ],
+    "reponse": "b",
+    "explication": "Une demande courte d’un patient présent se traite tout de suite : le faire attendre une heure serait disproportionné. Le dossier RCP a une échéance ferme (mardi 12 h) et la pièce manquante est disponible : tu le complètes avant de l’envoyer, car un dossier incomplet risque de ne pas être discuté. Le classement de la veille est important mais peut attendre midi, à condition d’être fait dans la journée. Réflexe : classe tes tâches selon l’urgence et l’échéance, et préviens ta responsable si tu ne peux pas tout tenir.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR5", "CT2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-032",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SFT13", "CP5.SFO2", "CP5.SFO6", "CP5.SFR3"],
+    "niveau": 2,
+    "tags": ["relance", "résultats manquants", "traçabilité"],
+    "type": "choix-unique",
+    "enonce": "Mme Odile Ferrand est opérée jeudi. Ce mardi, le bilan sanguin préopératoire demandé par l’anesthésiste n’apparaît toujours pas dans DPI Horizon. Que fais-tu en premier ?",
+    "choix": [
+      { "id": "a", "texte": "Tu annules l’intervention et tu préviens la patiente" },
+      { "id": "b", "texte": "Tu vérifies d’abord qu’il n’est pas arrivé ailleurs (messagerie sécurisée, documents en attente de classement, autre dossier), puis tu relances le laboratoire, tu informes l’anesthésiste et tu traces ta relance" },
+      { "id": "c", "texte": "Tu demandes à la patiente de te lire ses résultats au téléphone pour les saisir" },
+      { "id": "d", "texte": "Tu attends jeudi : le laboratoire finira bien par l’envoyer" }
+    ],
+    "reponse": "b",
+    "explication": "Un document « manquant » est parfois simplement mal classé ou en attente dans une boîte de réception : commence par chercher. S’il n’est pas arrivé, relance l’expéditeur et préviens le médecin concerné, car c’est lui qui décidera de la suite : l’annulation n’est jamais ta décision. Saisir des résultats dictés par une patiente n’est pas fiable et ne remplace pas le document du laboratoire. Réflexe : note la date, l’heure et l’interlocuteur de chaque relance.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-033",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFR8", "CP5.SFR10", "CP5.SFR1", "CP5.SFT3", "CP5.SAV12"],
+    "niveau": 1,
+    "tags": ["secret médical", "téléphone", "famille"],
+    "source": { "libelle": "Code de la santé publique, art. L1110-4 (secret des informations)", "url": "https://www.legifrance.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "Une personne appelle le secrétariat d’orthopédie : « Je suis la fille de M. Lambert, il a été opéré hier. Comment s’est passée l’opération ? » Que réponds-tu ?",
+    "choix": [
+      { "id": "a", "texte": "« Je regarde le compte rendu opératoire et je vous lis ce qui est écrit. »" },
+      { "id": "b", "texte": "« Je ne peux pas donner d’informations médicales par téléphone. Je transmets votre demande au médecin du service, qui vous rappellera dans le respect de ce que votre père a souhaité. »" },
+      { "id": "c", "texte": "« Je n’ai pas le droit de vous parler. Au revoir. »" },
+      { "id": "d", "texte": "« Je peux juste vous dire qu’il est en chambre 12 et que tout va bien. »" }
+    ],
+    "reponse": "b",
+    "explication": "Les informations médicales sont couvertes par le secret : tu ne les communiques ni par téléphone ni à la famille, et tu ne peux pas vérifier l’identité de ton interlocuteur. Seul le médecin donne des nouvelles, en respectant la volonté du patient. Même « tout va bien » ou le numéro de chambre sont des informations sur le patient. Reste courtoise : un refus sec abîme la relation alors que tu peux proposer une solution.",
+    "glossaire": [],
+    "criteres": ["CT2.CR4", "CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-034",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV8", "CP5.SFR8", "CP5.SAV7"],
+    "niveau": 1,
+    "tags": ["secret professionnel", "loi"],
+    "source": { "libelle": "Code de la santé publique, art. L1110-4 ; Code pénal, art. 226-13", "url": "https://www.legifrance.gouv.fr" },
+    "type": "vrai-faux",
+    "enonce": "Le secret professionnel ne concerne que les médecins et les soignants : la secrétaire médicale n’y est pas tenue.",
+    "reponse": false,
+    "explication": "Faux. Le Code de la santé publique (article L1110-4) impose le secret à tous les professionnels qui interviennent dans le système de santé et au personnel des établissements : tout ce que tu apprends sur un patient dans ton travail est couvert. Sa violation est punie par le Code pénal (article 226-13). Réflexe : ne parle jamais d’un patient hors du cadre professionnel, même sans citer son nom, dès lors qu’on pourrait le reconnaître.",
+    "glossaire": [],
+    "criteres": ["CT2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-035",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT7", "CP5.SAV15", "CP5.SAV26"],
+    "niveau": 1,
+    "tags": ["sécurité informatique", "mot de passe", "hameçonnage"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : quelles pratiques respectent les règles de sécurité informatique au secrétariat ?",
+    "choix": [
+      { "id": "a", "texte": "Verrouiller ta session dès que tu quittes ton poste, même quelques minutes" },
+      { "id": "b", "texte": "Noter ton mot de passe sur un post-it collé sous le clavier" },
+      { "id": "c", "texte": "Utiliser uniquement tes propres identifiants, sans les prêter à une collègue" },
+      { "id": "d", "texte": "Brancher sur ton poste la clé USB qu’un patient te tend, sans passer par la procédure prévue" },
+      { "id": "e", "texte": "Signaler au service informatique un courriel qui te demande tes identifiants, sans cliquer sur le lien" },
+      { "id": "f", "texte": "Envoyer un compte rendu depuis ta messagerie personnelle quand la messagerie sécurisée est lente" }
+    ],
+    "reponses": ["a", "c", "e"],
+    "explication": "Une session ouverte permet à n’importe qui de consulter des dossiers sous ton nom, et des identifiants prêtés rendent la traçabilité impossible. Une clé USB inconnue peut contenir un logiciel malveillant, et un courriel qui réclame tes identifiants est une tentative d’hameçonnage. Les données de santé ne passent jamais par une messagerie personnelle. Réflexe : en cas de doute, tu ne cliques pas, tu ne branches pas, tu signales.",
+    "glossaire": [],
+    "criteres": ["CT2.CR4", "CT2.CR1", "CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-036",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT9", "CP5.SAV14", "CP5.SFR4", "CP5.SAV26"],
+    "niveau": 2,
+    "tags": ["RGPD", "données de santé", "outils autorisés"],
+    "source": { "libelle": "CNIL — Données de santé", "url": "https://www.cnil.fr" },
+    "type": "choix-unique",
+    "enonce": "Une collègue te propose de créer un tableur sur un service de stockage en ligne grand public, avec les noms, les dates de naissance et les motifs d’intervention des patients de la semaine, « pour gagner du temps ». Que lui réponds-tu ?",
+    "choix": [
+      { "id": "a", "texte": "« Bonne idée, à condition de protéger le fichier par un mot de passe. »" },
+      { "id": "b", "texte": "« Ce n’est pas possible : ce sont des données de santé, qui ne se traitent qu’avec les outils prévus et sécurisés par l’établissement. Si un outil nous manque, parlons-en à la cadre ou au délégué à la protection des données. »" },
+      { "id": "c", "texte": "« D’accord, si on supprime le fichier à la fin de l’année. »" },
+      { "id": "d", "texte": "« D’accord, si seuls les médecins du service y ont accès. »" }
+    ],
+    "reponse": "b",
+    "explication": "Les données de santé sont des données sensibles au sens du RGPD : leur traitement doit avoir une finalité définie, être sécurisé et être prévu par l’établissement, qui en est responsable. Un service grand public n’offre pas ces garanties, même avec un mot de passe ou un accès limité. La bonne démarche est de faire remonter le besoin à ta hiérarchie ou au délégué à la protection des données (DPO). Réflexe : aucun fichier « parallèle » de patients en dehors des logiciels autorisés.",
+    "glossaire": [],
+    "criteres": ["CT2.CR4", "CT2.CR1", "CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-037",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV14", "CP5.SAV18", "CP5.SFR7", "CP5.SFT9"],
+    "niveau": 3,
+    "tags": ["RGPD", "droit à l’effacement", "conservation"],
+    "source": { "libelle": "CNIL — Droits des personnes sur leurs données", "url": "https://www.cnil.fr" },
+    "type": "vrai-faux",
+    "enonce": "Au titre du RGPD, un patient peut exiger que le CH des Quatre-Vents efface immédiatement son dossier médical.",
+    "reponse": false,
+    "explication": "Faux. Le droit à l’effacement prévu par le RGPD a des limites : il ne s’applique pas lorsque la conservation des données répond à une obligation légale. Or l’établissement doit conserver le dossier médical pendant {{reg:conservation.dossier-medical-etablissement}} à compter du dernier séjour ou de la dernière consultation externe. Le patient garde d’autres droits, comme l’accès à son dossier ou la rectification d’une donnée administrative erronée. Réflexe : tu ne réponds pas seule, tu transmets la demande selon la procédure (relations avec les usagers, délégué à la protection des données).",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-038",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV18", "CP5.SFO1"],
+    "niveau": 2,
+    "tags": ["conservation", "archivage", "dossier médical"],
+    "source": { "libelle": "Code de la santé publique, art. R1112-7 (conservation du dossier médical)", "url": "https://www.legifrance.gouv.fr" },
+    "type": "vrai-faux",
+    "enonce": "Une fois le patient sorti et la lettre de liaison envoyée, le secrétariat peut détruire les documents papier du séjour pour libérer de la place dans le service.",
+    "reponse": false,
+    "explication": "Faux. Le dossier médical d’un établissement de santé est conservé pendant {{reg:conservation.dossier-medical-etablissement}} à compter du dernier séjour ou de la dernière consultation externe, avec des règles particulières pour certains patients (mineurs, personnes décédées). Les documents papier ne sont jamais détruits à l’initiative du secrétariat : ils sont archivés selon la procédure, au CH des Quatre-Vents en lien avec le service des archives médicales. Réflexe : en cas de doute sur un document, tu demandes avant de jeter.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-039",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV9", "CP5.SFR7", "CP5.SAV7", "CP5.SFO6"],
+    "niveau": 3,
+    "tags": ["accès au dossier", "droits des patients", "procédure"],
+    "source": { "libelle": "Service-Public.fr — Dossier médical (F12210)", "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210" },
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : M. Gérard Lambert te remet au guichet une lettre dans laquelle il demande la copie de son dossier médical. Que fais-tu, selon la procédure du CH des Quatre-Vents ?",
+    "choix": [
+      { "id": "a", "texte": "Tu enregistres la demande avec sa date de réception" },
+      { "id": "b", "texte": "Tu transmets la demande au service des relations avec les usagers" },
+      { "id": "c", "texte": "Tu l’informes de la procédure, des délais et des pièces à fournir" },
+      { "id": "d", "texte": "Tu photocopies son dossier et tu le lui remets aussitôt" },
+      { "id": "e", "texte": "Tu lui expliques que seul son médecin traitant peut recevoir son dossier" },
+      { "id": "f", "texte": "Tu parcours son dossier pour lui résumer les points importants" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Depuis la loi du 4 mars 2002, le patient peut accéder directement à son dossier, sans passer obligatoirement par un médecin. La communication intervient au plus tôt après {{reg:acces-dossier.delai-reflexion}} et au plus tard dans un délai de {{reg:acces-dossier.delai-max}} ({{reg:acces-dossier.delai-max-ancien}} pour des informations de plus de {{reg:acces-dossier.seuil-anciennete}}) : la date de réception compte. Le secrétariat ne communique aucune information médicale lui-même : il enregistre, transmet et informe. Réflexe : un justificatif d’identité sera demandé, pour que le dossier ne soit remis qu’à la bonne personne.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2", "CT2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-040",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV11", "CP5.SFR1", "CP5.SFT1"],
+    "niveau": 2,
+    "tags": ["charte Marianne", "accueil", "service public"],
+    "aVerifier": true,
+    "noteVerification": "Confirmer que les engagements de la charte (référentiel) Marianne sont bien prolongés par le programme « Services publics + », et la liste des engagements cités.",
+    "type": "choix-unique",
+    "enonce": "Ta formatrice évoque la charte Marianne, que l’on rencontre notamment dans les hôpitaux publics. Sur quoi porte-t-elle principalement ?",
+    "choix": [
+      { "id": "a", "texte": "Sur la qualité de l’accueil des usagers des services publics : accueil courtois, accessibilité, réponses compréhensibles dans un délai annoncé, traitement des réclamations" },
+      { "id": "b", "texte": "Sur les droits de la personne hospitalisée : consentement, accès au dossier, personne de confiance" },
+      { "id": "c", "texte": "Sur la protection des données personnelles de santé" },
+      { "id": "d", "texte": "Sur la sécurité des dispositifs médicaux" }
+    ],
+    "reponse": "a",
+    "explication": "La charte Marianne fixe des engagements d’accueil pour les services publics : faciliter l’accès, accueillir avec courtoisie, répondre de façon compréhensible et dans un délai annoncé, traiter les réclamations et recueillir l’avis des usagers. Les droits des patients relèvent de la charte de la personne hospitalisée, et les données personnelles du RGPD. Ses engagements sont aujourd’hui prolongés par le programme « Services publics + ». Réflexe : au guichet comme au téléphone, tu es la première image du service public.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-041",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV10", "CP5.SAV9", "CP5.SFR7"],
+    "niveau": 1,
+    "tags": ["charte de la personne hospitalisée", "droits des patients"],
+    "source": { "libelle": "Charte de la personne hospitalisée (circulaire du 2 mars 2006)", "url": "https://sante.gouv.fr" },
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : quels principes figurent dans la charte de la personne hospitalisée ?",
+    "choix": [
+      { "id": "a", "texte": "Le consentement libre et éclairé du patient aux actes médicaux" },
+      { "id": "b", "texte": "Le respect de l’intimité, de la vie privée et de la confidentialité des informations" },
+      { "id": "c", "texte": "L’accès du patient aux informations de santé le concernant" },
+      { "id": "d", "texte": "L’obligation pour le patient d’accepter tous les soins proposés" },
+      { "id": "e", "texte": "La possibilité d’exprimer des observations et de faire une réclamation" },
+      { "id": "f", "texte": "Le choix de la personne de confiance par le secrétariat" }
+    ],
+    "reponses": ["a", "b", "c", "e"],
+    "explication": "La charte de la personne hospitalisée résume les droits des patients dans les établissements de santé : information, consentement libre et éclairé, respect de la vie privée et de la confidentialité, accès au dossier, droit de réclamation… Un patient peut refuser un soin : il n’a pas l’obligation d’accepter. C’est le patient lui-même qui désigne sa personne de confiance, par écrit. Réflexe : un résumé de la charte est affiché dans l’établissement ; oriente le patient vers lui ou vers le livret d’accueil quand il s’interroge sur ses droits.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-042",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV24", "CP5.SAV25", "CP5.SFR2", "CP5.SFR5"],
+    "niveau": 1,
+    "tags": ["handicap", "malentendant", "accessibilité"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : M. Yannick Le Goff, malentendant, vient au guichet prendre rendez-vous pour sa radiographie de contrôle. Quelles attitudes facilitent la communication ?",
+    "choix": [
+      { "id": "a", "texte": "Te placer face à lui, dans un endroit éclairé, et articuler sans crier" },
+      { "id": "b", "texte": "Lui remettre par écrit les informations importantes : date, heure, lieu, consignes" },
+      { "id": "c", "texte": "T’adresser plutôt à son accompagnant, ce sera plus rapide" },
+      { "id": "d", "texte": "Utiliser la boucle magnétique de l’accueil, si l’établissement en est équipé" },
+      { "id": "e", "texte": "Parler vite pour ne pas faire attendre les autres patients" }
+    ],
+    "reponses": ["a", "b", "d"],
+    "explication": "Un patient malentendant lit souvent sur les lèvres : il doit voir ton visage. L’écrit sécurise les informations essentielles, et la boucle magnétique transmet le son directement à certains appareils auditifs. S’adresser à l’accompagnant plutôt qu’au patient le prive de son autonomie et peut porter atteinte à la confidentialité. Réflexe : demande au patient ce qui l’aide le plus, puis vérifie qu’il a bien compris son rendez-vous.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-043",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV24", "CP5.SAV25", "CP5.SFR2", "CP5.SFR5", "CP5.SAV19"],
+    "niveau": 2,
+    "tags": ["handicap", "FALC", "accessibilité"],
+    "type": "choix-unique",
+    "enonce": "Mme Aurélie Martin, qui vit avec une déficience intellectuelle, a du mal à comprendre les longues consignes écrites remises avant son intervention. De quel type de handicap s’agit-il et quelle adaptation proposes-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Un handicap mental : tu lui proposes des consignes en « facile à lire et à comprendre » (FALC), avec des phrases courtes et des pictogrammes, et tu vérifies sa compréhension en lui demandant de reformuler" },
+      { "id": "b", "texte": "Un handicap moteur : tu lui proposes un fauteuil roulant pour se déplacer dans le service" },
+      { "id": "c", "texte": "Un handicap psychique : tu lui demandes de revenir accompagnée d’un médecin" },
+      { "id": "d", "texte": "Un handicap auditif : tu lui répètes les consignes plus fort" }
+    ],
+    "reponse": "a",
+    "explication": "La déficience intellectuelle correspond au handicap mental ; le handicap psychique, lui, est la conséquence d’une maladie psychique et n’affecte pas forcément la compréhension. Le FALC est une méthode d’écriture simple qui rend l’information accessible à tous. Lui demander de reformuler avec ses mots permet de vérifier, sans la mettre en difficulté, qu’elle a compris. Réflexe : adapte la forme du message, jamais son contenu, et adresse-toi d’abord à la personne elle-même.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-044",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV20", "CP5.SFT4", "CP5.SFR1", "CP5.SFR6", "CP5.SFR4", "CP5.SAV19", "CP5.SFR9"],
+    "niveau": 2,
+    "tags": ["gestion de conflit", "écoute active", "confidentialité"],
+    "type": "choix-unique",
+    "enonce": "Au guichet, M. Bernard Schmitt s’énerve : son intervention a été déplacée et il accuse le secrétariat de l’avoir « oublié ». D’autres patients attendent derrière lui. Quelle attitude adoptes-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu lui réponds fermement, sur le même ton, pour qu’il comprenne qu’il exagère" },
+      { "id": "b", "texte": "Tu l’écoutes sans l’interrompre, tu reformules sa demande, tu lui proposes de poursuivre à l’écart, tu vérifies son dossier et tu lui donnes une réponse précise ou un délai ; si la tension persiste, tu fais appel à ta responsable" },
+      { "id": "c", "texte": "Tu lui expliques devant les autres patients que c’est le chirurgien qui a décidé du report" },
+      { "id": "d", "texte": "Tu lui demandes de revenir un autre jour, quand il sera calmé" }
+    ],
+    "reponse": "b",
+    "explication": "Un patient en colère a d’abord besoin d’être entendu : l’écoute active et la reformulation font souvent baisser la tension. Poursuivre à l’écart protège la confidentialité et évite de donner le conflit en spectacle. Rejeter la faute sur un collègue ou renvoyer le patient aggrave la situation sans la régler. Réflexe : reste calme et factuelle, et passe le relais à ta hiérarchie si tu ne parviens pas à apaiser la situation seule.",
+    "glossaire": [],
+    "criteres": ["CT2.CR4", "CP5.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-045",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV21", "CP5.SFO3", "CP5.SFR4", "CP5.SFT3"],
+    "niveau": 2,
+    "tags": ["gestion du stress", "priorités", "organisation"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : fin de matinée chargée au secrétariat. Le téléphone sonne sans arrêt, trois patients attendent au guichet et le Dr Dupuis te réclame un dossier urgent. Quelles stratégies t’aident à gérer ce pic de stress ?",
+    "choix": [
+      { "id": "a", "texte": "Prendre quelques secondes pour respirer avant d’agir" },
+      { "id": "b", "texte": "Hiérarchiser les demandes selon leur urgence et traiter une demande à la fois" },
+      { "id": "c", "texte": "Noter les demandes en attente (rappels, messages) pour ne rien oublier" },
+      { "id": "d", "texte": "Demander l’aide d’une collègue ou prévenir ta responsable si la charge dépasse tes capacités" },
+      { "id": "e", "texte": "Répondre à tout en même temps : téléphone, guichet et dossier" },
+      { "id": "f", "texte": "Laisser sonner le téléphone toute la matinée, sans messagerie vocale" }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "Le stress se gère d’abord par une courte pause (respiration) qui évite de réagir dans la précipitation. Hiérarchiser et traiter une chose à la fois réduit les erreurs, en particulier sur l’identité des patients. Noter les demandes en attente libère l’esprit, et demander de l’aide n’est pas un aveu de faiblesse : c’est une façon de garantir la qualité du service. Tout faire en même temps, ou laisser sonner sans messagerie, multiplie les oublis et les mécontentements.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-046",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV5", "CP5.SAV3", "CP5.SAV4", "CP5.SFT6"],
+    "niveau": 1,
+    "tags": ["sigles", "vocabulaire médical", "orthopédie"],
+    "type": "appariement",
+    "enonce": "Associe chaque sigle, fréquent dans le service d’orthopédie, à sa signification.",
+    "paires": [
+      { "gauche": "PTG", "droite": "Prothèse totale de genou" },
+      { "gauche": "PTH", "droite": "Prothèse totale de hanche" },
+      { "gauche": "PR", "droite": "Polyarthrite rhumatoïde" },
+      { "gauche": "RCP", "droite": "Réunion de concertation pluridisciplinaire" },
+      { "gauche": "INS", "droite": "Identité nationale de santé" },
+      { "gauche": "IRM", "droite": "Imagerie par résonance magnétique" }
+    ],
+    "explication": "Les sigles font gagner du temps, mais une erreur de lecture peut conduire à un mauvais classement ou à une mauvaise programmation : PTG et PTH ne concernent pas la même articulation. La polyarthrite rhumatoïde est une maladie inflammatoire chronique des articulations, suivie en rhumatologie. Réflexe : en cas de doute sur un sigle, vérifie dans le lexique du service ou demande au médecin ; n’en invente jamais dans un document.",
+    "glossaire": [],
+    "criteres": ["CP5.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-047",
+    "competences": ["CP5"],
+    "couvre": ["CP5.SAV3", "CP5.SFT6", "CP5.SFO1"],
+    "niveau": 2,
+    "tags": ["vocabulaire médical", "imagerie", "classement"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : parmi ces termes, lesquels désignent un examen d’imagerie, dont le compte rendu se classe dans l’onglet « Imagerie » de DPI Horizon ?",
+    "choix": [
+      { "id": "a", "texte": "Arthroscopie" },
+      { "id": "b", "texte": "IRM" },
+      { "id": "c", "texte": "Tomodensitométrie (scanner)" },
+      { "id": "d", "texte": "Radiographie" },
+      { "id": "e", "texte": "Arthrodèse" },
+      { "id": "f", "texte": "Échographie" }
+    ],
+    "reponses": ["b", "c", "d", "f"],
+    "explication": "L’IRM, le scanner (tomodensitométrie), la radiographie et l’échographie sont des examens d’imagerie. L’arthroscopie (« arthro- » : articulation, « -scopie » : regarder) est un geste réalisé au bloc avec une caméra introduite dans l’articulation : son compte rendu est un compte rendu opératoire. L’arthrodèse (« -dèse » : fixer) est une intervention qui bloque une articulation. Réflexe : décompose le mot (racine, suffixe) pour comprendre de quel type de document il s’agit.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-048",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT12", "CP5.SFO1", "CP5.SFT7", "CP5.SFO7"],
+    "niveau": 1,
+    "tags": ["numérisation", "document original", "classement"],
+    "type": "choix-unique",
+    "enonce": "Mme Fatoumata Diallo te confie l’original du compte rendu d’une opération réalisée il y a quelques années dans un autre hôpital. Comment procèdes-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu le numérises, tu vérifies que le fichier est complet et lisible, tu le nommes et le classes dans son dossier DPI Horizon, puis tu lui rends l’original" },
+      { "id": "b", "texte": "Tu gardes l’original dans le dossier papier du service, sans le numériser" },
+      { "id": "c", "texte": "Tu le photographies avec ton téléphone personnel pour aller plus vite" },
+      { "id": "d", "texte": "Tu le numérises puis tu jettes l’original pour éviter les doublons" }
+    ],
+    "reponse": "a",
+    "explication": "Le document appartient à la patiente : tu en gardes une copie numérique dans le dossier et tu lui rends l’original. Avant de le rendre, vérifie que toutes les pages sont numérisées, lisibles et dans le bon sens, et que l’identité correspond au dossier. Un téléphone personnel n’est pas un outil sécurisé pour des données de santé. Réflexe : numériser, contrôler, nommer, classer, puis restituer.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CP5.CR3", "CT2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-049",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO6", "CP5.SFT12", "CP5.SFO1", "CP5.SFT8"],
+    "niveau": 2,
+    "tags": ["nommage", "numérisation", "MSP des Tilleuls"],
+    "type": "choix-unique",
+    "enonce": "À la MSP des Tilleuls, tu numérises le compte rendu de cardiologie de Mme Sylvie Rocher (nom de naissance : BENALI), daté du 14 janvier 2027. La procédure impose le format AAAA-MM-JJ_NOMNAISSANCE_Prenom_TypeDocument. Quel nom de fichier est correct ?",
+    "choix": [
+      { "id": "a", "texte": "2027-01-14_BENALI_Sylvie_CR-cardiologie" },
+      { "id": "b", "texte": "14-01-2027_ROCHER_Sylvie_CR-cardiologie" },
+      { "id": "c", "texte": "2027-01-14_ROCHER_Sylvie_CR-cardiologie" },
+      { "id": "d", "texte": "CR cardio Mme Rocher janvier" }
+    ],
+    "reponse": "a",
+    "explication": "La convention impose la date « à l’envers » (année, mois, jour), ce qui permet de trier les fichiers par ordre chronologique, puis le nom de naissance, trait strict de l’identité, et non le nom d’usage. Un nommage libre rend la recherche presque impossible et favorise les erreurs de rattachement. Réflexe : un fichier bien nommé se retrouve sans l’ouvrir, par toi comme par tes collègues.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR4", "CP5.CR2", "CT2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-050",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO2", "CP5.SAV6", "CP5.SFT2", "CP5.SAV26"],
+    "niveau": 1,
+    "tags": ["canal", "RCP", "messagerie sécurisée"],
+    "type": "canal",
+    "enonce": "Par quel canal transmets-tu cette information ?",
+    "information": "La synthèse validée de la RCP de jeudi concernant Mme Sylvie Rocher, à adresser au Dr Claire Morel, son médecin traitant à la MSP des Tilleuls.",
+    "canauxProposes": ["email", "messagerie-securisee", "courrier", "telephone"],
+    "reponses": ["messagerie-securisee"],
+    "explication": "La procédure du CH prévoit l’envoi de la synthèse validée par messagerie sécurisée de santé : c’est rapide, tracé et conforme au secret. Un courriel classique n’est pas sécurisé pour des données de santé ; le téléphone ne laisse pas de trace écrite et le courrier postal retarde l’information. Réflexe : la synthèse est aussi versée dans DPI Horizon, pour que toute l’équipe du CH y ait accès.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR2", "CT2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-051",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT5", "CP5.SAV16", "CP5.SFO6", "CP5.SAV1"],
+    "niveau": 2,
+    "tags": ["canal", "DPI Horizon", "anesthésie"],
+    "type": "canal",
+    "enonce": "Par quel canal rends-tu cette information disponible ?",
+    "information": "Le compte rendu de la consultation pré-anesthésique de Mme Odile Ferrand, que le chirurgien et l’équipe du service doivent pouvoir consulter le jour de l’intervention.",
+    "canauxProposes": ["dpi", "email", "note-interne", "remise-en-main-propre"],
+    "reponses": ["dpi"],
+    "explication": "Le dossier patient informatisé est l’outil partagé de l’équipe : un compte rendu classé dans DPI Horizon est accessible à toutes les personnes habilitées, au bon moment, avec une traçabilité des accès. Un courriel ou une note interne disperse l’information hors du dossier, et un document papier remis en main propre peut se perdre. Réflexe : un document médical a sa place dans le dossier, pas dans une boîte de messagerie.",
+    "glossaire": [],
+    "criteres": ["CP5.CR5", "CT2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-052",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO5", "CP5.SFR3", "CP5.SFO6", "CP5.SAV1"],
+    "niveau": 3,
+    "tags": ["imprévu", "bloc opératoire", "traçabilité"],
+    "type": "choix-unique",
+    "enonce": "Mercredi, 7 h 45. Le cadre de bloc t’informe que la salle 4 est fermée toute la journée à la suite d’une panne. Trois patientes du Dr Ferreira y sont programmées ce matin. Que fais-tu en premier ?",
+    "choix": [
+      { "id": "a", "texte": "Tu appelles tout de suite les trois patientes pour annuler leur intervention" },
+      { "id": "b", "texte": "Tu préviens le Dr Ferreira et tu attends sa décision (report ou autre solution avec le bloc) avant de contacter les patientes ; ensuite, tu traces chaque modification et tu informes le bureau des admissions" },
+      { "id": "c", "texte": "Tu programmes les patientes en salle 3, puisque le Dr Dupuis n’y opère que le mardi et le jeudi" },
+      { "id": "d", "texte": "Tu attends l’arrivée des patientes pour les informer sur place" }
+    ],
+    "reponse": "b",
+    "explication": "Face à un imprévu, la décision médicale et l’organisation du bloc appartiennent au chirurgien et au cadre de bloc : ton rôle est d’informer vite, puis d’appliquer et de tracer. Annuler ou déplacer de ta propre initiative peut créer des erreurs en chaîne (anesthésie, admissions, transports). Attendre l’arrivée des patientes leur ferait subir un déplacement inutile, parfois à jeun. Réflexe : informer, recevoir la consigne, l’appliquer, tracer, prévenir tous les interlocuteurs concernés.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CT2.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-053",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT3", "CP5.SFT2", "CP5.SFT7", "CP5.SAV26", "CP5.SFR9", "CP5.SAV12"],
+    "niveau": 1,
+    "tags": ["canal", "messagerie sécurisée", "confidentialité"],
+    "type": "canal",
+    "enonce": "Par quel canal transmets-tu ce document ?",
+    "information": "Le compte rendu d’IRM d’un patient, que le Dr Dupuis, en déplacement, te demande de lui envoyer pour donner un avis rapide.",
+    "canauxProposes": ["messagerie-securisee", "email", "telephone"],
+    "reponses": ["messagerie-securisee"],
+    "explication": "Un compte rendu médical s’envoie par messagerie sécurisée de santé (MessSanté Pro au CH), qui garantit la confidentialité et la traçabilité ; il peut aussi être consulté à distance dans le DPI si l’établissement le permet. Un courriel classique, ou une photo envoyée par une messagerie instantanée grand public, expose les données de santé. Lire le compte rendu au téléphone est source d’erreurs et risqué pour la confidentialité si d’autres personnes entendent. Réflexe : même pour un médecin pressé, tu utilises les outils sécurisés.",
+    "glossaire": [],
+    "criteres": ["CT2.CR4", "CT2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-054",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT14", "CP5.SFO7", "CP5.SFT8"],
+    "niveau": 2,
+    "tags": ["documents administratifs", "validité", "pré-admission"],
+    "type": "choix-multiple",
+    "enonce": "Plusieurs réponses : lors de la pré-admission de M. Mehdi Haddad, quelles vérifications fais-tu sur les documents administratifs qu’il présente ?",
+    "choix": [
+      { "id": "a", "texte": "La carte de complémentaire santé est valide à la date prévue de l’intervention" },
+      { "id": "b", "texte": "Les traits d’identité de la pièce d’identité correspondent à ceux que tu saisis" },
+      { "id": "c", "texte": "La photo de la pièce d’identité correspond bien à la personne présente" },
+      { "id": "d", "texte": "Le montant de ses cotisations à la complémentaire" },
+      { "id": "e", "texte": "Le diagnostic qui justifie l’intervention" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Vérifier un document administratif, c’est contrôler qu’il appartient bien au patient (identité, photo) et qu’il est valide pour la période concernée : une carte de complémentaire qui expire avant l’intervention posera un problème de prise en charge. Les cotisations ne te regardent pas, et le diagnostic ne fait pas partie des vérifications administratives. Réflexe : en cas d’anomalie (document périmé, nom différent), signale-la avant de valider l’admission, sans modifier l’identité de ta propre initiative.",
+    "glossaire": [],
+    "criteres": ["CP5.CR3", "CP5.CR2", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-055",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFT8", "CP5.SFT13", "CP5.SFT12", "CP5.SAV4", "CP5.SAV3", "CP5.SAV13"],
+    "niveau": 2,
+    "tags": ["fil rouge Rocher", "constitution du dossier", "identitovigilance"],
+    "type": "mini-cas",
+    "enonce": "Fil rouge Rocher (1/4) — Constitution du dossier. Lis la situation, puis réponds aux questions.",
+    "contexte": "Mme Sylvie Rocher, née Benali le 14 mai 1961, est adressée par son médecin traitant, le Dr Claire Morel (MSP des Tilleuls), au Dr Inès Ferreira, chirurgienne orthopédiste au CH des Quatre-Vents, pour une « gonarthrose droite ». Elle est déjà suivie au CH par le Dr Hélène Vidal, rhumatologue, pour une polyarthrite rhumatoïde. Pour sa première consultation d’orthopédie, elle se présente avec sa carte nationale d’identité, sa carte Vitale, sa carte de complémentaire santé, le courrier du Dr Morel et un CD de radiographies accompagné de son compte rendu.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Avant d’enregistrer sa venue, que fais-tu ?",
+        "choix": [
+          { "id": "a", "texte": "Tu crées un nouveau dossier d’orthopédie : c’est un autre service que la rhumatologie" },
+          { "id": "b", "texte": "Après contrôle de sa carte d’identité, tu recherches son dossier existant dans DPI Horizon à partir des traits stricts (nom de naissance BENALI, prénom, date de naissance) et tu mets à jour ce qui a changé" },
+          { "id": "c", "texte": "Tu recherches son dossier uniquement avec le nom ROCHER" },
+          { "id": "d", "texte": "Tu demandes au Dr Vidal de t’envoyer son dossier de rhumatologie par courriel" }
+        ],
+        "reponse": "b",
+        "explication": "Au CH, une patiente a un seul dossier, quel que soit le service : créer un nouveau dossier fabriquerait un doublon. La recherche se fait sur les traits stricts, dont le nom de naissance ; chercher seulement avec le nom d’usage risque de ne pas trouver le dossier existant. Le dossier de rhumatologie est déjà dans DPI Horizon : inutile de passer par un courriel, qui de plus n’est pas sécurisé."
+      },
+      {
+        "id": "s2",
+        "type": "choix-multiple",
+        "enonce": "Plusieurs réponses : quels éléments numérises-tu ou enregistres-tu dans son dossier ?",
+        "choix": [
+          { "id": "a", "texte": "Le courrier du Dr Morel" },
+          { "id": "b", "texte": "Le compte rendu des radiographies" },
+          { "id": "c", "texte": "Les informations de sa carte de complémentaire santé" },
+          { "id": "d", "texte": "Sa carte Vitale, que tu gardes au dossier jusqu’à l’intervention" },
+          { "id": "e", "texte": "Une remarque personnelle sur son humeur à l’accueil" }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "Le courrier d’adressage et le compte rendu d’imagerie sont des pièces médicales du dossier ; les informations de la complémentaire servent à la prise en charge administrative. La carte Vitale est rendue à la patiente après lecture : on ne conserve jamais ses cartes. Une remarque personnelle n’a pas sa place dans un dossier, qui doit rester factuel et que la patiente peut consulter."
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Sur le courrier du Dr Morel, tu lis « gonarthrose droite ». Que signifie ce terme ?",
+        "choix": [
+          { "id": "a", "texte": "Arthrose du genou droit" },
+          { "id": "b", "texte": "Arthrose de la hanche droite" },
+          { "id": "c", "texte": "Inflammation de l’épaule droite" },
+          { "id": "d", "texte": "Fracture du genou droit" }
+        ],
+        "reponse": "a",
+        "explication": "« Gon- » désigne le genou, « arthr- » l’articulation et « -ose » une atteinte non inflammatoire, dégénérative. L’arthrose de la hanche se dit coxarthrose. Connaître ces termes t’aide à classer et à programmer correctement, sans jamais interpréter le dossier."
+      }
+    ],
+    "explication": "Ce premier épisode du fil rouge rappelle les réflexes de la constitution d’un dossier : une seule identité par patient (recherche sur les traits stricts), des documents vérifiés et classés, et un vocabulaire médical compris pour éviter les erreurs de classement.",
+    "glossaire": [],
+    "criteres": ["CP5.CR2", "CP5.CR4", "CP5.CR5", "CT2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-056",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV6", "CP5.SFO2", "CP5.SFR3", "CP5.SFT13", "CP5.SFR10", "CP5.SFO6"],
+    "niveau": 3,
+    "tags": ["fil rouge Rocher", "RCP", "relance"],
+    "type": "mini-cas",
+    "enonce": "Fil rouge Rocher (2/4) — Avis spécialisé et RCP. Lis la situation, puis réponds aux questions.",
+    "contexte": "Après la consultation, le Dr Ferreira souhaite que le dossier de Mme Sylvie Rocher (née Benali) soit discuté à la RCP d’orthopédie-rhumatologie de jeudi, pour décider avec le Dr Vidal de la meilleure stratégie avant une éventuelle prothèse totale de genou (PTG). Nous sommes lundi, 9 h. Dans DPI Horizon, tu trouves le courrier du Dr Morel, le compte rendu de consultation du Dr Ferreira et celui des radiographies ; le dernier compte rendu de consultation du Dr Vidal n’y figure pas.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Que fais-tu pour la pièce manquante ?",
+        "choix": [
+          { "id": "a", "texte": "Tu envoies le dossier sans le compte rendu du Dr Vidal, puisqu’elle sera présente à la RCP" },
+          { "id": "b", "texte": "Tu vérifies qu’il n’est pas en attente de classement ou classé ailleurs dans DPI Horizon, puis tu le demandes au secrétariat de rhumatologie pour l’avoir avant mardi 12 h, et tu traces ta demande" },
+          { "id": "c", "texte": "Tu demandes à Mme Rocher d’apporter ses derniers comptes rendus jeudi" },
+          { "id": "d", "texte": "Tu reportes le dossier à la RCP de la semaine suivante" }
+        ],
+        "reponse": "b",
+        "explication": "Le délai (mardi 12 h) te laisse le temps d’agir : cherche d’abord dans le DPI, puis demande la pièce au bon interlocuteur et garde une trace de ta demande. La patiente n’assiste pas à la RCP, et ce n’est pas à elle de compléter le dossier. Reporter le dossier est une décision du médecin référent, pas du secrétariat."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Mardi, 11 h 30 : le compte rendu n’est toujours pas arrivé malgré ta relance. Que fais-tu ?",
+        "choix": [
+          { "id": "a", "texte": "Tu transmets le dossier incomplet sans rien signaler" },
+          { "id": "b", "texte": "Tu préviens le Dr Ferreira, médecin référent, pour qu’elle décide : transmettre le dossier en signalant la pièce manquante, ou le reporter" },
+          { "id": "c", "texte": "Tu retires toi-même le dossier de l’ordre du jour" },
+          { "id": "d", "texte": "Tu rédiges un résumé du suivi rhumatologique à partir des ordonnances du dossier" }
+        ],
+        "reponse": "b",
+        "explication": "Quand une échéance ne peut pas être tenue, tu informes la personne qui décide avant l’échéance, pas après. Rédiger un résumé médical n’est pas de ta compétence : ce serait interpréter le dossier. Réflexe : informer, puis appliquer la décision et la tracer."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "Dès réception de la synthèse de la RCP, c’est au secrétariat d’annoncer par téléphone à Mme Rocher la décision prise.",
+        "reponse": false,
+        "explication": "Faux. La RCP émet une proposition de prise en charge : c’est le médecin qui l’explique à la patiente et recueille son avis, car la décision se prend avec elle. Le secrétariat peut organiser le rendez-vous, mais ne communique pas lui-même d’information médicale."
+      }
+    ],
+    "explication": "La RCP repose sur un dossier complet, transmis dans les délais. Le secrétariat rassemble, relance, alerte et trace ; les décisions (inscription, report, information de la patiente) restent médicales.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR5", "CT2.CR1", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-057",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SAV1", "CP5.SFT14", "CP5.SFR5", "CP5.SFT5", "CP5.SFR6"],
+    "niveau": 3,
+    "tags": ["fil rouge Rocher", "programmation opératoire", "pré-admission"],
+    "type": "mini-cas",
+    "enonce": "Fil rouge Rocher (3/4) — Programmation et pré-admission. Lis la situation, puis réponds aux questions.",
+    "contexte": "La RCP a proposé une prothèse totale de genou droite, et Mme Rocher a donné son accord au Dr Ferreira. Nous sommes le lundi 1er février 2027. Le Dr Ferreira te demande de programmer l’intervention, en hospitalisation complète, à la première date possible en mars. Elle opère le lundi et le mercredi (salle 4) et sera absente du 1er au 12 mars 2027. Le 1er mars 2027 est un lundi.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle date de bloc proposes-tu au Dr Ferreira ?",
+        "choix": [
+          { "id": "a", "texte": "Lundi 8 mars 2027" },
+          { "id": "b", "texte": "Mercredi 3 mars 2027" },
+          { "id": "c", "texte": "Lundi 15 mars 2027" },
+          { "id": "d", "texte": "Mardi 16 mars 2027" }
+        ],
+        "reponse": "c",
+        "explication": "Du 1er au 12 mars, le Dr Ferreira est absente : le 3 et le 8 mars sont exclus. Le mardi 16 n’est pas l’un de ses jours de bloc. Le premier jour possible est donc le lundi 15 mars, réservé seulement après validation de la chirurgienne, comme le prévoit la procédure."
+      },
+      {
+        "id": "s2",
+        "type": "choix-multiple",
+        "enonce": "Plusieurs réponses : pour la pré-admission, quelles pièces demandes-tu à Mme Rocher ?",
+        "choix": [
+          { "id": "a", "texte": "Sa pièce d’identité" },
+          { "id": "b", "texte": "Sa carte Vitale ou son attestation de droits" },
+          { "id": "c", "texte": "Le formulaire de désignation de la personne de confiance" },
+          { "id": "d", "texte": "Son dernier avis d’imposition" },
+          { "id": "e", "texte": "Les résultats de ses examens sanguins, à remettre au bureau des admissions" }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "La procédure d’admission du CH demande la pièce d’identité, la carte Vitale ou l’attestation de droits, la carte de complémentaire santé, le formulaire de personne de confiance et les coordonnées de la personne à prévenir. L’avis d’imposition n’est pas demandé, et les résultats médicaux ne transitent pas par le bureau des admissions : ils vont au dossier médical, pour l’anesthésiste."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "Mme Rocher souhaite une chambre particulière : tu peux lui confirmer oralement que sa complémentaire la remboursera entièrement.",
+        "reponse": false,
+        "explication": "Faux. La procédure du CH prévoit une demande écrite de la patiente et une information sur le tarif journalier de la chambre particulière et sur sa prise en charge éventuelle par la complémentaire. Tu ne connais pas son contrat : c’est à elle de se renseigner auprès de sa complémentaire. Promettre un remboursement l’exposerait à un reste à charge imprévu."
+      }
+    ],
+    "explication": "Programmer une intervention, c’est croiser les disponibilités du praticien, la procédure de programmation et les pièces du dossier d’admission, puis informer la patiente de façon exacte, sans promesse que tu ne peux pas tenir.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR4", "CT2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp5-058",
+    "competences": ["CP5", "CT2"],
+    "couvre": ["CP5.SFO2", "CP5.SFT15", "CP5.SAV7", "CP5.SFT5", "CP5.SFO7"],
+    "niveau": 2,
+    "tags": ["fil rouge Rocher", "sortie", "suivi"],
+    "source": { "libelle": "Code de la santé publique — lettre de liaison à la sortie d’un établissement de santé", "url": "https://www.legifrance.gouv.fr" },
+    "type": "mini-cas",
+    "enonce": "Fil rouge Rocher (4/4) — Sortie et suivi. Lis la situation, puis réponds aux questions.",
+    "contexte": "Mme Rocher a été opérée le lundi 15 mars 2027 ; sa sortie est prévue le vendredi 19 mars. Le Dr Ferreira a prescrit une radiographie de contrôle et une consultation post-opératoire dans six semaines, ainsi qu’un transport assis professionnalisé pour le retour à domicile.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Comment programmes-tu ses rendez-vous de contrôle ?",
+        "choix": [
+          { "id": "a", "texte": "La radiographie de contrôle puis la consultation post-opératoire, le même jour" },
+          { "id": "b", "texte": "La consultation d’abord, puis la radiographie si le chirurgien la juge utile" },
+          { "id": "c", "texte": "La radiographie et la consultation à deux dates différentes, pour éviter l’attente" },
+          { "id": "d", "texte": "La consultation seulement : la patiente fera la radiographie en ville quand elle le pourra" }
+        ],
+        "reponse": "a",
+        "explication": "Selon la procédure du CH, la radiographie de contrôle précède toujours la consultation post-opératoire, le même jour : le chirurgien dispose ainsi des clichés pendant la consultation. Remets à la patiente une convocation claire avec les deux horaires et la consigne de se présenter au secrétariat d’imagerie avec la prescription."
+      },
+      {
+        "id": "s2",
+        "type": "canal",
+        "enonce": "Par quel canal lui transmets-tu ce document ?",
+        "information": "La prescription médicale de transport signée par le Dr Ferreira, nécessaire au retour à domicile de Mme Rocher le jour de sa sortie.",
+        "canauxProposes": ["remise-en-main-propre", "courrier", "email", "mon-espace-sante"],
+        "reponses": ["remise-en-main-propre"],
+        "explication": "La patiente en a besoin le jour même pour son transport : tu la lui remets en main propre avec ses autres documents de sortie, après avoir vérifié l’identité et la signature. Un envoi postal arriverait trop tard, un courriel n’est pas sécurisé, et les autres canaux ne garantissent pas qu’elle l’ait en main au moment de partir."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "La lettre de liaison est remise à Mme Rocher le jour de sa sortie et adressée le même jour à son médecin traitant, le Dr Morel.",
+        "reponse": true,
+        "explication": "Vrai. Le Code de la santé publique prévoit que la lettre de liaison, rédigée par le médecin, soit remise au patient à sa sortie et adressée le même jour au médecin traitant, par exemple par messagerie sécurisée. Elle assure la continuité des soins entre l’hôpital et la ville."
+      },
+      {
+        "id": "s4",
+        "type": "choix-unique",
+        "enonce": "Six semaines plus tard, à la consultation post-opératoire, Mme Rocher t’annonce qu’elle a déménagé. Que fais-tu ?",
+        "choix": [
+          { "id": "a", "texte": "Tu mets à jour son adresse dans DPI Horizon en la lui faisant épeler, puis tu relis ta saisie avec elle ; ses traits stricts, eux, ne changent pas" },
+          { "id": "b", "texte": "Tu notes la nouvelle adresse sur un post-it que tu colles sur sa pochette papier" },
+          { "id": "c", "texte": "Tu crées un nouveau dossier à sa nouvelle adresse" },
+          { "id": "d", "texte": "Tu ne modifies rien : l’adresse enregistrée à la pré-admission fait foi" }
+        ],
+        "reponse": "a",
+        "explication": "À chaque venue, tu vérifies les données administratives et tu mets à jour celles qui ont changé : c’est ce qui garantit l’envoi des convocations et des courriers au bon endroit. L’adresse est un trait complémentaire, mis à jour sur déclaration de la patiente, alors que les traits stricts ne se modifient que sur pièce d’identité. Un post-it se perd, et un nouveau dossier créerait un doublon."
+      }
+    ],
+    "explication": "La sortie et le suivi prolongent le dossier : rendez-vous dans le bon ordre, documents remis au bon moment par le bon canal, lettre de liaison transmise et données administratives tenues à jour.",
+    "glossaire": [],
+    "criteres": ["CP5.CR1", "CP5.CR4", "CP5.CR5", "CT2.CR2"],
+    "variables": {}
+  }
+]

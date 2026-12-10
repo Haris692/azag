@@ -1,0 +1,1154 @@
+[
+  {
+    "id": "gloss-admission",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:verifier-la-validite-des-documents-administratifs",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "admission",
+      "accueil"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Déroulement d’une hospitalisation et prise en charge (F200)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+    },
+    "terme": "Admission",
+    "categorie": "hopital",
+    "definitionSimple": "Ensemble des formalités administratives réalisées à l’arrivée d’un patient dans un établissement de santé.",
+    "definitionExamen": "Étape qui enregistre l’entrée du patient : vérification de l’identité sur une pièce d’identité, création ou mise à jour du dossier administratif, recueil des droits (carte Vitale ou attestation, complémentaire), information sur la personne de confiance, recueil de la personne à prévenir et ouverture du séjour dans le système d’information.",
+    "decomposition": [],
+    "exemple": "Au bureau des admissions du CH des Quatre-Vents, tu contrôles la pièce d’identité de Mme Marchetti avant de créer son séjour dans DPI Horizon.",
+    "anglais": {
+      "terme": "admission",
+      "exemple": "Please go to the admissions office on the ground floor."
+    },
+    "synonymes": [
+      "entrée"
+    ],
+    "pieges": [
+      "Admission (entrée administrative pour un séjour) ≠ consultation externe : un patient vu en consultation n’est pas « admis » en hospitalisation."
+    ],
+    "lies": [
+      "gloss-pre-admission",
+      "gloss-bureau-des-entrees"
+    ]
+  },
+  {
+    "id": "gloss-pre-admission",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "admission",
+      "programmation"
+    ],
+    "terme": "Pré-admission",
+    "categorie": "hopital",
+    "definitionSimple": "Formalités administratives faites avant une hospitalisation programmée.",
+    "definitionExamen": "Démarche anticipée, réalisée avant une hospitalisation ou une intervention programmée, qui permet de constituer le dossier administratif (identité, droits, complémentaire, personne de confiance, chambre particulière…) afin que l’entrée le jour prévu soit rapide.",
+    "decomposition": [],
+    "exemple": "Selon la procédure du CH des Quatre-Vents, tu rappelles à M. Lefort de faire sa pré-admission au bureau des admissions au plus tard huit jours avant son intervention.",
+    "synonymes": [
+      "préadmission"
+    ],
+    "pieges": [
+      "La pré-admission ne dispense pas de vérifier l’identité du patient le jour de son entrée."
+    ],
+    "lies": [
+      "gloss-admission",
+      "gloss-bureau-des-entrees"
+    ]
+  },
+  {
+    "id": "gloss-bureau-des-entrees",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "admission",
+      "facturation"
+    ],
+    "terme": "Bureau des entrées",
+    "categorie": "hopital",
+    "definitionSimple": "Service administratif de l’hôpital qui gère les admissions, les sorties et la facturation des séjours.",
+    "definitionExamen": "Service chargé de l’accueil administratif des patients : admissions et pré-admissions, recueil des droits AMO et AMC, demandes de prise en charge aux complémentaires, facturation des séjours et des consultations externes, délivrance des bulletins de situation.",
+    "decomposition": [],
+    "exemple": "Le secrétariat d’orthopédie du CH des Quatre-Vents transmet au bureau des entrées la liste des patients opérés jeudi pour préparer leurs dossiers.",
+    "synonymes": [
+      "bureau des admissions",
+      "service des admissions"
+    ],
+    "pieges": [
+      "Le bureau des entrées gère l’administratif ; les questions médicales relèvent du service de soins."
+    ],
+    "lies": [
+      "gloss-admission",
+      "gloss-bulletin-de-situation"
+    ]
+  },
+  {
+    "id": "gloss-hospitalisation-complete",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "hospitalisation"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Déroulement d’une hospitalisation et prise en charge (F200)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+    },
+    "terme": "Hospitalisation complète",
+    "categorie": "hopital",
+    "definitionSimple": "Séjour à l’hôpital qui comprend au moins une nuit.",
+    "definitionExamen": "Mode de prise en charge dans lequel le patient est hébergé dans l’établissement au moins une nuit. Le forfait journalier est dû pour chaque jour, y compris le jour de sortie ; la participation forfaitaire n’est pas due pendant le séjour.",
+    "decomposition": [],
+    "exemple": "M. Lefort sera hospitalisé plusieurs jours après son intervention : il s’agit d’une hospitalisation complète, tu l’informes qu’un forfait journalier sera dû pour chaque jour.",
+    "synonymes": [
+      "hospitalisation conventionnelle"
+    ],
+    "pieges": [
+      "Hospitalisation complète (avec nuit) ≠ hospitalisation de jour (sans nuit)."
+    ],
+    "lies": [
+      "gloss-hospitalisation-de-jour",
+      "gloss-forfait-journalier-hospitalier"
+    ]
+  },
+  {
+    "id": "gloss-hospitalisation-de-jour",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "hospitalisation",
+      "HDJ"
+    ],
+    "terme": "Hospitalisation de jour",
+    "categorie": "hopital",
+    "definitionSimple": "Prise en charge à l’hôpital sur une seule journée, sans nuit sur place.",
+    "definitionExamen": "Hospitalisation à temps partiel : le patient vient pour la journée recevoir des soins, des examens ou un traitement (bilan, chimiothérapie, perfusion…), puis rentre chez lui le jour même. Le forfait journalier ne s’applique pas.",
+    "decomposition": [],
+    "exemple": "Mme Diallo vient en hôpital de jour pour un bilan : tu lui confirmes l’heure d’arrivée et tu lui rappelles de venir accompagnée si le service l’a demandé.",
+    "abreviation": "HDJ",
+    "synonymes": [
+      "hôpital de jour"
+    ],
+    "pieges": [
+      "Hôpital de jour (soins, bilans, traitements) ≠ chirurgie ambulatoire (intervention chirurgicale)."
+    ],
+    "lies": [
+      "gloss-hospitalisation-complete",
+      "gloss-prise-en-charge-ambulatoire"
+    ]
+  },
+  {
+    "id": "gloss-prise-en-charge-ambulatoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ambulatoire",
+      "hospitalisation"
+    ],
+    "terme": "Prise en charge ambulatoire",
+    "categorie": "hopital",
+    "definitionSimple": "Prise en charge sans nuit à l’hôpital : le patient rentre chez lui le jour même.",
+    "definitionExamen": "Se dit des soins réalisés sans hébergement de nuit : soins de ville, consultations externes, hospitalisation de jour en médecine, chirurgie ambulatoire. À l’hôpital, l’ambulatoire impose une organisation précise des horaires d’arrivée, des consignes à transmettre et du retour à domicile (accompagnant, appel de suivi selon le service).",
+    "decomposition": [],
+    "exemple": "Le Dr Ferreira programme une intervention en ambulatoire : tu donnes au patient son heure d’arrivée, tu lui rappelles qu’il devra être raccompagné et tu lui remets les consignes écrites du service.",
+    "anglais": {
+      "terme": "day case (outpatient care)",
+      "exemple": "You will go home the same day."
+    },
+    "synonymes": [
+      "ambulatoire",
+      "hospitalisation ambulatoire"
+    ],
+    "pieges": [
+      "« Ambulatoire » ne veut pas dire « en ambulance » : cela signifie sans nuit à l’hôpital.",
+      "Prise en charge ambulatoire ≠ hospitalisation complète (au moins une nuit)."
+    ],
+    "lies": [
+      "gloss-hospitalisation-de-jour",
+      "gloss-hospitalisation-complete"
+    ]
+  },
+  {
+    "id": "gloss-hospitalisation-a-domicile",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "HAD",
+      "domicile"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Hospitalisation à domicile",
+    "categorie": "hopital",
+    "definitionSimple": "Hospitalisation organisée au domicile du patient, pour des soins aussi importants qu’à l’hôpital.",
+    "definitionExamen": "Établissement de santé à part entière qui assure, au domicile du patient (y compris en EHPAD), des soins médicaux et paramédicaux complexes et coordonnés, sur prescription médicale, pour une période limitée et révisable.",
+    "decomposition": [],
+    "exemple": "À sa sortie du CH, une patiente poursuit ses soins en HAD : tu transmets à l’équipe d’HAD les documents prévus par la procédure (lettre de liaison, ordonnances).",
+    "abreviation": "HAD",
+    "synonymes": [],
+    "pieges": [
+      "HAD (hospitalisation, soins complexes) ≠ soins infirmiers à domicile réalisés en ville."
+    ],
+    "lies": [
+      "gloss-transfert",
+      "gloss-lettre-de-liaison"
+    ]
+  },
+  {
+    "id": "gloss-forfait-journalier-hospitalier",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-calculs-arithmetiques-de-base"
+    ],
+    "niveau": 2,
+    "tags": [
+      "hospitalisation",
+      "reste à charge",
+      "calcul"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Forfait hospitalier et forfait patient urgences au 1er mars 2026 (A18830)",
+      "url": "https://www.service-public.gouv.fr/particuliers/actualites/A18830"
+    },
+    "terme": "Forfait journalier hospitalier",
+    "categorie": "hopital",
+    "definitionSimple": "Participation du patient aux frais d’hébergement et de repas pendant une hospitalisation.",
+    "definitionExamen": "Somme due pour chaque journée d’hospitalisation complète, y compris le jour de sortie : {{reg:hospitalisation.forfait-journalier}} en hôpital ou en clinique, {{reg:hospitalisation.forfait-journalier-psychiatrie}} en service psychiatrique. Il n’est pas remboursé par l’Assurance maladie mais peut être pris en charge par la complémentaire (un contrat responsable doit le couvrir). Certaines personnes en sont exonérées (C2S, AME, fin de grossesse, accident du travail…).",
+    "decomposition": [],
+    "exemple": "M. Lefort est entré le mardi et sort le vendredi : le forfait journalier est dû pour quatre jours, car le jour de sortie compte.",
+    "synonymes": [
+      "forfait hospitalier"
+    ],
+    "pieges": [
+      "Forfait journalier (hospitalisation complète) ≠ forfait patient urgences (passage aux urgences sans hospitalisation).",
+      "Il n’est pas dû en hospitalisation de jour."
+    ],
+    "lies": [
+      "gloss-hospitalisation-complete",
+      "gloss-forfait-patient-urgences",
+      "gloss-chambre-particuliere"
+    ]
+  },
+  {
+    "id": "gloss-chambre-particuliere",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "hospitalisation",
+      "confort"
+    ],
+    "terme": "Chambre particulière",
+    "categorie": "hopital",
+    "definitionSimple": "Chambre individuelle demandée par le patient pour son confort, facturée en supplément.",
+    "definitionExamen": "Chambre seule attribuée à la demande du patient. Son supplément journalier n’est pas remboursé par l’Assurance maladie ; la complémentaire peut le prendre en charge selon le contrat. Lorsque l’isolement est prescrit pour une raison médicale, le supplément ne peut pas être facturé au patient.",
+    "decomposition": [],
+    "exemple": "Selon la procédure du CH des Quatre-Vents, tu fais signer à Mme Marchetti sa demande écrite de chambre particulière et tu l’informes du tarif journalier et de sa prise en charge éventuelle par sa complémentaire.",
+    "synonymes": [
+      "chambre individuelle"
+    ],
+    "pieges": [
+      "Chambre particulière (confort, à la demande) ≠ isolement médical (prescrit, non facturé au patient)."
+    ],
+    "lies": [
+      "gloss-forfait-journalier-hospitalier",
+      "gloss-demande-de-prise-en-charge"
+    ]
+  },
+  {
+    "id": "gloss-reunion-de-concertation-pluridisciplinaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-des-reunions-de-concertation-pluridisciplinaire",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RCP",
+      "organisation",
+      "cancérologie"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé — has-sante.fr",
+      "url": "https://www.has-sante.fr"
+    },
+    "terme": "Réunion de concertation pluridisciplinaire",
+    "categorie": "hopital",
+    "definitionSimple": "Réunion de médecins de spécialités différentes qui discutent ensemble du dossier d’un patient pour proposer la meilleure prise en charge.",
+    "definitionExamen": "Réunion régulière de professionnels de différentes spécialités qui examinent des dossiers de patients et proposent une stratégie de prise en charge ; la proposition est tracée dans une fiche RCP versée au dossier. Elle est obligatoire pour tout patient atteint de cancer. Le secrétariat inscrit les dossiers, rassemble les pièces, convoque les participants et diffuse la synthèse validée.",
+    "decomposition": [],
+    "exemple": "Le Dr Vidal inscrit un dossier à la RCP du jeudi : tu complètes la fiche RCP et tu transmets le dossier complet au secrétariat de la RCP au plus tard le mardi à 12 h, comme le prévoit la procédure.",
+    "abreviation": "RCP",
+    "synonymes": [],
+    "pieges": [
+      "La RCP formule une proposition ; la décision est ensuite discutée avec le patient par son médecin.",
+      "RCP ≠ réunion de service : elle porte sur des dossiers de patients précis."
+    ],
+    "lies": [
+      "gloss-dossier-patient-informatise",
+      "gloss-lettre-de-liaison"
+    ]
+  },
+  {
+    "id": "gloss-lettre-de-liaison",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sortie",
+      "courrier",
+      "continuité des soins"
+    ],
+    "source": {
+      "libelle": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "terme": "Lettre de liaison",
+    "categorie": "hopital",
+    "definitionSimple": "Courrier remis au patient à sa sortie d’hôpital et adressé à son médecin traitant, qui résume les informations utiles pour la suite des soins.",
+    "definitionExamen": "Document prévu par le code de la santé publique, rédigé par le médecin de l’établissement et remis au patient le jour de sa sortie ; il est aussi transmis au médecin traitant et, le cas échéant, au médecin qui a adressé le patient. Il contient les éléments utiles à la continuité des soins (motif de l’hospitalisation, synthèse, traitements, suites à donner).",
+    "decomposition": [],
+    "exemple": "Au départ de M. Lefort, tu vérifies que la lettre de liaison signée par le Dr Dupuis lui a été remise et qu’elle a été envoyée à son médecin traitant par messagerie sécurisée.",
+    "synonymes": [
+      "lettre de liaison à la sortie"
+    ],
+    "pieges": [
+      "Lettre de liaison (remise le jour de la sortie, synthèse) ≠ compte rendu d’hospitalisation (document plus détaillé)."
+    ],
+    "lies": [
+      "gloss-transfert",
+      "gloss-medecine-de-ville"
+    ]
+  },
+  {
+    "id": "gloss-bulletin-de-situation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sortie",
+      "documents"
+    ],
+    "terme": "Bulletin de situation",
+    "categorie": "hopital",
+    "definitionSimple": "Document délivré par l’hôpital qui atteste des dates d’hospitalisation d’un patient.",
+    "definitionExamen": "Justificatif administratif délivré par le bureau des entrées, qui indique les dates d’entrée et de sortie (ou la présence en cours). Le patient l’adresse à son employeur, à sa caisse ou à sa complémentaire ; il ne contient aucune information médicale.",
+    "decomposition": [],
+    "exemple": "M. Lefort te demande un justificatif pour son employeur : tu lui remets un bulletin de situation, qui mentionne les dates du séjour sans aucune information médicale.",
+    "synonymes": [
+      "bulletin d’hospitalisation",
+      "attestation d’hospitalisation"
+    ],
+    "pieges": [
+      "Le bulletin de situation ne mentionne jamais le motif médical de l’hospitalisation."
+    ],
+    "lies": [
+      "gloss-bureau-des-entrees",
+      "gloss-admission"
+    ]
+  },
+  {
+    "id": "gloss-sortie-contre-avis-medical",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-droits-des-patients"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sortie",
+      "droits des patients"
+    ],
+    "terme": "Sortie contre avis médical",
+    "categorie": "hopital",
+    "definitionSimple": "Départ de l’hôpital décidé par le patient alors que le médecin estime qu’il devrait rester.",
+    "definitionExamen": "Un patient majeur peut quitter l’établissement contre l’avis du médecin, après avoir été informé des risques. Il signe alors une attestation qui le constate ; s’il refuse de signer, un document interne en garde la trace. Les formalités de sortie restent à accomplir.",
+    "decomposition": [],
+    "exemple": "Un patient du service d’orthopédie veut partir alors que le médecin s’y oppose : tu préviens immédiatement le médecin, qui l’informe des risques, et tu prépares l’attestation prévue par la procédure.",
+    "synonymes": [],
+    "pieges": [
+      "Ce n’est pas au secrétariat d’autoriser ou de refuser la sortie : seul le médecin informe le patient des risques."
+    ],
+    "lies": [
+      "gloss-bulletin-de-situation",
+      "gloss-consentement-libre-et-eclaire"
+    ]
+  },
+  {
+    "id": "gloss-transfert",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "transfert",
+      "parcours"
+    ],
+    "terme": "Transfert",
+    "categorie": "hopital",
+    "definitionSimple": "Déplacement d’un patient hospitalisé vers un autre établissement de santé.",
+    "definitionExamen": "Changement d’établissement au cours d’une prise en charge (vers un CHU, un service de soins médicaux et de réadaptation, un autre hôpital…), décidé par le médecin. Il implique la transmission des documents médicaux et administratifs, l’organisation du transport et la clôture du séjour dans l’établissement d’origine.",
+    "decomposition": [],
+    "exemple": "M. Lefort est transféré dans un service de soins médicaux et de réadaptation : tu prépares le dossier de transfert et la prescription médicale de transport, et tu préviens la personne à prévenir.",
+    "synonymes": [],
+    "pieges": [
+      "Transfert (vers un autre établissement) ≠ mutation (changement de service dans le même établissement)."
+    ],
+    "lies": [
+      "gloss-soins-medicaux-et-de-readaptation",
+      "gloss-prescription-medicale-de-transport",
+      "gloss-personne-a-prevenir"
+    ]
+  },
+  {
+    "id": "gloss-pmsi",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-de-base-de-la-tarification-a-l-activite",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "PMSI",
+      "codage",
+      "financement"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "terme": "Programme de médicalisation des systèmes d’information",
+    "categorie": "hopital",
+    "definitionSimple": "Système qui recueille de façon standardisée les informations médicales et administratives de chaque séjour hospitalier.",
+    "definitionExamen": "Recueil d’informations obligatoire pour tous les établissements de santé, publics et privés : pour chaque séjour, les diagnostics (codés selon la CIM-10) et les actes (codés selon la CCAM) sont résumés dans un résumé de sortie standardisé, anonymisé avant transmission. Le PMSI sert à mesurer l’activité, à financer les établissements (T2A) et à planifier l’offre de soins.",
+    "decomposition": [],
+    "exemple": "Au CH des Quatre-Vents, tu vérifies que tous les comptes rendus opératoires sont dans DPI Horizon : le DIM en a besoin pour coder les séjours dans le PMSI.",
+    "abreviation": "PMSI",
+    "synonymes": [],
+    "pieges": [
+      "PMSI (recueil de l’activité) ≠ T2A (financement calculé à partir de ce recueil)."
+    ],
+    "lies": [
+      "gloss-tarification-a-l-activite",
+      "gloss-resume-de-sortie-standardise",
+      "gloss-departement-d-information-medicale"
+    ]
+  },
+  {
+    "id": "gloss-tarification-a-l-activite",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-tarification-a-l-activite",
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "T2A",
+      "financement"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "terme": "Tarification à l’activité",
+    "categorie": "hopital",
+    "definitionSimple": "Mode de financement des hôpitaux et cliniques selon le nombre et le type de séjours réalisés.",
+    "definitionExamen": "Mode de financement des établissements de santé introduit à partir de 2004 : une partie de leurs recettes dépend de l’activité réalisée, mesurée par le PMSI. Chaque séjour est classé dans un groupe homogène de malades (GHM), auquel correspond un tarif (GHS). La T2A coexiste avec d’autres financements (dotations, financement à la qualité) et fait l’objet de réformes.",
+    "decomposition": [],
+    "exemple": "Le DIM du CH des Quatre-Vents te relance quand un compte rendu manque : sans lui, le séjour ne peut pas être codé ni facturé dans le cadre de la T2A.",
+    "abreviation": "T2A",
+    "synonymes": [],
+    "pieges": [
+      "T2A (financement de l’établissement) ≠ somme payée par le patient (ticket modérateur, forfait journalier)."
+    ],
+    "lies": [
+      "gloss-pmsi",
+      "gloss-groupe-homogene-de-malades",
+      "gloss-groupe-homogene-de-sejours"
+    ]
+  },
+  {
+    "id": "gloss-groupe-homogene-de-malades",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-tarification-a-l-activite",
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "GHM",
+      "T2A",
+      "PMSI"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "terme": "Groupe homogène de malades",
+    "categorie": "hopital",
+    "definitionSimple": "Catégorie dans laquelle on classe un séjour hospitalier selon les diagnostics et les actes réalisés.",
+    "definitionExamen": "Classification médico-économique : à partir du résumé de sortie standardisé (diagnostics, actes, âge, durée de séjour…), un logiciel de « groupage » classe chaque séjour dans un GHM, qui réunit des séjours proches sur le plan médical et du coût. À chaque GHM correspondent un ou plusieurs GHS, porteurs du tarif.",
+    "decomposition": [],
+    "exemple": "Le DIM explique que le séjour de M. Lefort a été classé dans un GHM de chirurgie orthopédique : ce classement découle des codes saisis, pas d’un choix du secrétariat.",
+    "abreviation": "GHM",
+    "synonymes": [],
+    "pieges": [
+      "GHM (classement médical du séjour) ≠ GHS (tarif associé)."
+    ],
+    "lies": [
+      "gloss-groupe-homogene-de-sejours",
+      "gloss-tarification-a-l-activite"
+    ]
+  },
+  {
+    "id": "gloss-groupe-homogene-de-sejours",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-de-la-tarification-a-l-activite",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "GHS",
+      "T2A"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "terme": "Groupe homogène de séjours",
+    "categorie": "hopital",
+    "definitionSimple": "Tarif versé à l’établissement pour un séjour classé dans un GHM donné.",
+    "definitionExamen": "Unité de tarification de la T2A : chaque GHS correspond à un GHM et porte un tarif national, différent pour le secteur public et le secteur privé ; des suppléments peuvent s’y ajouter.",
+    "decomposition": [],
+    "exemple": "En réunion, la cadre administrative présente le nombre de séjours facturés par GHS pour expliquer les recettes du service d’orthopédie.",
+    "abreviation": "GHS",
+    "synonymes": [],
+    "pieges": [
+      "Le tarif du GHS est payé à l’établissement : ce n’est pas ce que règle le patient."
+    ],
+    "lies": [
+      "gloss-groupe-homogene-de-malades",
+      "gloss-tarification-a-l-activite"
+    ]
+  },
+  {
+    "id": "gloss-resume-de-sortie-standardise",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "RSS",
+      "RUM",
+      "PMSI"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "terme": "Résumé de sortie standardisé",
+    "categorie": "hopital",
+    "definitionSimple": "Résumé codé de chaque séjour hospitalier, produit pour le PMSI.",
+    "definitionExamen": "Ensemble des résumés d’unité médicale (RUM) d’un séjour : un RUM est produit pour chaque unité médicale où le patient a séjourné. Il contient des informations administratives et médicales codées (diagnostics en CIM-10, actes en CCAM) et est anonymisé avant transmission.",
+    "decomposition": [],
+    "exemple": "Un patient a séjourné en orthopédie puis en réanimation : deux RUM sont produits, qui forment ensemble le RSS de son séjour.",
+    "abreviation": "RSS",
+    "synonymes": [],
+    "pieges": [
+      "RUM (une unité médicale) ≠ RSS (l’ensemble du séjour)."
+    ],
+    "lies": [
+      "gloss-pmsi",
+      "gloss-codage"
+    ]
+  },
+  {
+    "id": "gloss-codage",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-de-base-de-la-nomenclature-generale-des-actes-professionnels-et-du-codage-des-actes-medicaux",
+      "cle:connaissance-de-base-de-la-tarification-a-l-activite"
+    ],
+    "niveau": 2,
+    "tags": [
+      "codage",
+      "PMSI"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "terme": "Codage",
+    "categorie": "hopital",
+    "definitionSimple": "Traduction en codes officiels des diagnostics et des actes d’un séjour ou d’une consultation.",
+    "definitionExamen": "Opération qui consiste à attribuer des codes normalisés : diagnostics selon la CIM-10, actes selon la CCAM (ou la NGAP pour certains actes). À l’hôpital, il est réalisé par les médecins ou par des techniciens de l’information médicale sous la responsabilité du DIM, à partir du dossier ; il conditionne la facturation.",
+    "decomposition": [],
+    "exemple": "Pour faciliter le codage, tu veilles à ce que les comptes rendus soient complets, validés et classés dans le bon séjour de DPI Horizon.",
+    "synonymes": [
+      "codage médical"
+    ],
+    "pieges": [
+      "Le secrétariat ne choisit jamais un code diagnostic : il fournit des documents complets et bien classés."
+    ],
+    "lies": [
+      "gloss-classification-internationale-des-maladies",
+      "gloss-classification-commune-des-actes-medicaux",
+      "gloss-departement-d-information-medicale"
+    ]
+  },
+  {
+    "id": "gloss-classification-internationale-des-maladies",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "CIM-10",
+      "codage"
+    ],
+    "source": {
+      "libelle": "Agence technique de l’information sur l’hospitalisation (ATIH)",
+      "url": "https://www.atih.sante.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier la version de la CIM utilisée en France pour le PMSI à la date de la session (CIM-10 ou passage à la CIM-11).",
+    "terme": "Classification internationale des maladies",
+    "categorie": "hopital",
+    "definitionSimple": "Classification de l’Organisation mondiale de la santé qui attribue un code à chaque maladie ou problème de santé.",
+    "definitionExamen": "Classification publiée par l’Organisation mondiale de la santé (OMS). En France, sa 10e révision (CIM-10) sert notamment à coder les diagnostics dans le PMSI. L’OMS a adopté une 11e révision (CIM-11), dont l’usage en France n’est pas encore généralisé.",
+    "decomposition": [],
+    "exemple": "Dans le résumé de séjour, le diagnostic principal apparaît sous forme d’un code CIM-10 : tu ne le modifies jamais, il relève du médecin et du DIM.",
+    "abreviation": "CIM-10",
+    "synonymes": [
+      "CIM"
+    ],
+    "pieges": [
+      "CIM (diagnostics) ≠ CCAM (actes)."
+    ],
+    "lies": [
+      "gloss-codage",
+      "gloss-classification-commune-des-actes-medicaux"
+    ]
+  },
+  {
+    "id": "gloss-departement-d-information-medicale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-programme-de-medicalisation-des-systemes-d-information",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "DIM",
+      "PMSI"
+    ],
+    "terme": "Département d’information médicale",
+    "categorie": "hopital",
+    "definitionSimple": "Service de l’hôpital qui gère les informations médicales des séjours, notamment pour le PMSI.",
+    "definitionExamen": "Structure dirigée par un médecin, chargée d’organiser le recueil, le contrôle et l’analyse des données médicales (PMSI), de veiller à la qualité du codage et à la confidentialité de ces informations. Selon les établissements, elle intervient aussi dans la gestion et l’archivage du dossier patient.",
+    "decomposition": [],
+    "exemple": "Le DIM du CH des Quatre-Vents signale trois séjours non codés faute de compte rendu : tu relances le secrétariat médical concerné.",
+    "abreviation": "DIM",
+    "synonymes": [],
+    "pieges": [
+      "DIM (information médicale) ≠ DSI (direction des systèmes d’information, l’informatique)."
+    ],
+    "lies": [
+      "gloss-pmsi",
+      "gloss-codage"
+    ]
+  },
+  {
+    "id": "gloss-dossier-patient-informatise",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-mesures-de-securite-et-de-confidentialite-pour-l-acces-au-dossier-patient-informatise",
+      "cle:connaissance-d-un-logiciel-metier",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "DPI",
+      "logiciel",
+      "dossier"
+    ],
+    "terme": "Dossier patient informatisé",
+    "categorie": "hopital",
+    "definitionSimple": "Version numérique du dossier d’un patient dans un établissement ou une structure de santé.",
+    "definitionExamen": "Logiciel qui rassemble, pour chaque patient, les informations administratives, médicales et paramédicales produites lors de ses prises en charge dans la structure (comptes rendus, prescriptions, résultats, courriers). L’accès est personnel, tracé et limité selon le profil de chaque utilisateur.",
+    "decomposition": [],
+    "exemple": "Dans DPI Horizon, tu accèdes au dossier administratif de Mme Marchetti avec ton identifiant personnel : chaque consultation de dossier est tracée.",
+    "abreviation": "DPI",
+    "synonymes": [
+      "dossier patient informatisé (DPI)"
+    ],
+    "pieges": [
+      "DPI (dossier interne à la structure) ≠ DMP (dossier médical partagé, dans Mon espace santé).",
+      "Ne partage jamais tes identifiants : les accès sont tracés à ton nom."
+    ],
+    "lies": [
+      "gloss-identifiant-permanent-du-patient",
+      "gloss-lettre-de-liaison"
+    ]
+  },
+  {
+    "id": "gloss-personne-de-confiance",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:connaissance-de-la-charte-de-la-personne-hospitalisee",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits des patients",
+      "admission"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Personne de confiance",
+    "categorie": "hopital",
+    "definitionSimple": "Personne choisie par le patient pour l’accompagner dans ses démarches de santé et être consultée s’il ne peut plus s’exprimer.",
+    "definitionExamen": "Personne majeure (proche, parent, médecin traitant…) désignée par écrit par le patient majeur, la désignation étant cosignée par la personne choisie. Elle peut accompagner le patient aux entretiens médicaux et l’aider dans ses décisions ; si le patient ne peut plus exprimer sa volonté, elle est consultée en priorité et témoigne de ses volontés. La désignation est proposée lors de chaque hospitalisation et peut être révoquée à tout moment.",
+    "decomposition": [],
+    "exemple": "Lors de la pré-admission, tu remets à M. Lefort le formulaire de désignation de la personne de confiance et tu lui précises qu’il doit être signé par lui et par la personne choisie.",
+    "synonymes": [],
+    "pieges": [
+      "Personne de confiance (rôle dans les décisions de santé, désignée par écrit) ≠ personne à prévenir (simple contact pratique)."
+    ],
+    "lies": [
+      "gloss-personne-a-prevenir",
+      "gloss-consentement-libre-et-eclaire"
+    ]
+  },
+  {
+    "id": "gloss-personne-a-prevenir",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "admission",
+      "contact"
+    ],
+    "terme": "Personne à prévenir",
+    "categorie": "hopital",
+    "definitionSimple": "Proche que l’établissement contacte pour des raisons pratiques (arrivée, transfert, sortie, événement grave).",
+    "definitionExamen": "Personne dont le patient donne les coordonnées pour qu’elle soit prévenue en cas de besoin. Elle n’a pas de rôle dans les décisions médicales et n’a pas accès aux informations médicales du seul fait de cette désignation. Elle peut être la même personne que la personne de confiance, mais les deux désignations sont distinctes.",
+    "decomposition": [],
+    "exemple": "À l’admission de Mme Marchetti, tu enregistres sa fille comme personne à prévenir et tu vérifies avec elle le numéro de téléphone.",
+    "synonymes": [
+      "personne à contacter"
+    ],
+    "pieges": [
+      "Ne communique pas d’information médicale à la personne à prévenir : cette désignation ne lui en donne pas le droit."
+    ],
+    "lies": [
+      "gloss-personne-de-confiance",
+      "gloss-admission"
+    ]
+  },
+  {
+    "id": "gloss-bracelet-d-identification",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "sécurité des soins"
+    ],
+    "terme": "Bracelet d’identification",
+    "categorie": "hopital",
+    "definitionSimple": "Bracelet porté par le patient hospitalisé, qui indique son identité pour éviter les erreurs.",
+    "definitionExamen": "Dispositif posé au poignet (ou à la cheville) du patient, après l’avoir informé et avec son accord, dès son admission. Il reprend les traits d’identité du dossier (nom de naissance, premier prénom de naissance, date de naissance, sexe…) et permet de vérifier l’identité avant chaque acte à risque.",
+    "decomposition": [],
+    "exemple": "À l’accueil du service d’ambulatoire, tu imprimes le bracelet d’identification de M. Lefort depuis DPI Horizon et tu lui fais relire les informations avant la pose par l’infirmière.",
+    "synonymes": [
+      "bracelet d’identité"
+    ],
+    "pieges": [
+      "Le bracelet ne remplace pas la question d’identité : on continue à demander au patient de décliner son identité."
+    ],
+    "lies": [
+      "gloss-identitovigilance",
+      "gloss-traits-stricts"
+    ]
+  },
+  {
+    "id": "gloss-consentement-libre-et-eclaire",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-droits-des-patients",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-de-la-charte-de-la-personne-hospitalisee"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits des patients",
+      "loi du 4 mars 2002"
+    ],
+    "source": {
+      "libelle": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "terme": "Consentement libre et éclairé",
+    "categorie": "hopital",
+    "definitionSimple": "Accord donné par le patient à un acte ou à un soin, après avoir reçu une information claire.",
+    "definitionExamen": "Principe du code de la santé publique (renforcé par la loi du 4 mars 2002) : aucun acte médical ni traitement ne peut être pratiqué sans le consentement libre et éclairé de la personne, qui peut le retirer à tout moment. L’information est délivrée par le professionnel de santé lors d’un entretien individuel ; le secrétariat peut gérer les formulaires mais n’informe pas sur les risques médicaux.",
+    "decomposition": [],
+    "exemple": "Une patiente te demande les risques de son intervention avant de signer le formulaire de consentement : tu lui expliques que c’est au chirurgien de l’informer et tu proposes de lui transmettre sa question.",
+    "synonymes": [
+      "consentement éclairé"
+    ],
+    "pieges": [
+      "La secrétaire ne recueille pas le consentement à la place du médecin et ne donne aucune information médicale."
+    ],
+    "lies": [
+      "gloss-personne-de-confiance",
+      "gloss-sortie-contre-avis-medical"
+    ]
+  },
+  {
+    "id": "gloss-commission-medicale-d-etablissement",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "CME",
+      "gouvernance"
+    ],
+    "terme": "Commission médicale d’établissement",
+    "categorie": "hopital",
+    "definitionSimple": "Instance qui représente les médecins d’un hôpital public.",
+    "definitionExamen": "Instance de représentation des personnels médicaux, pharmaceutiques et odontologiques d’un établissement public de santé. Elle participe à l’élaboration du projet médical et de la politique de qualité et de sécurité des soins ; son président est vice-président du directoire.",
+    "decomposition": [],
+    "exemple": "Ta cadre te demande de réserver la salle et de diffuser l’ordre du jour de la prochaine réunion de la CME du CH des Quatre-Vents.",
+    "abreviation": "CME",
+    "synonymes": [],
+    "pieges": [
+      "CME (instance médicale de l’hôpital) ≠ Ordre des médecins (instance professionnelle nationale)."
+    ],
+    "lies": [
+      "gloss-etablissement-public-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-consultation-externe",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "consultation",
+      "facturation"
+    ],
+    "terme": "Consultation externe",
+    "categorie": "hopital",
+    "definitionSimple": "Consultation d’un médecin hospitalier pour un patient qui n’est pas hospitalisé.",
+    "definitionExamen": "Activité réalisée à l’hôpital pour des patients venant de l’extérieur, sans hospitalisation (consultations, certains actes et examens). Elle est facturée selon des règles proches de celles de la médecine de ville (tarifs, ticket modérateur, participation forfaitaire) et gérée administrativement par le bureau des entrées ou le secrétariat du service.",
+    "decomposition": [],
+    "exemple": "M. Lefort revient en consultation chez le Dr Dupuis après son intervention : tu l’enregistres comme consultant externe, pas comme patient hospitalisé.",
+    "synonymes": [
+      "consultation hospitalière"
+    ],
+    "pieges": [
+      "Consultation externe ≠ hospitalisation de jour : il n’y a pas de séjour hospitalier."
+    ],
+    "lies": [
+      "gloss-bureau-des-entrees",
+      "gloss-hospitalisation-de-jour"
+    ]
+  },
+  {
+    "id": "gloss-soins-medicaux-et-de-readaptation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "SMR",
+      "SSR",
+      "réadaptation"
+    ],
+    "terme": "Soins médicaux et de réadaptation",
+    "categorie": "hopital",
+    "definitionSimple": "Séjour de soins et de rééducation après une hospitalisation, pour aider le patient à retrouver son autonomie.",
+    "definitionExamen": "Activité de soins, anciennement appelée soins de suite et de réadaptation (SSR), qui prend en charge, après la phase aiguë d’une maladie ou d’une intervention, des patients nécessitant des soins médicaux, de la rééducation et de la réadaptation avant le retour à domicile ou une autre orientation.",
+    "decomposition": [],
+    "exemple": "Après sa prothèse de genou, Mme Marchetti part en SMR : tu transmets au centre la lettre de liaison et les documents demandés pour son admission.",
+    "abreviation": "SMR",
+    "synonymes": [
+      "soins de suite et de réadaptation (ancien nom)",
+      "SSR"
+    ],
+    "pieges": [
+      "On rencontre encore souvent le sigle SSR : il désigne la même activité que SMR."
+    ],
+    "lies": [
+      "gloss-transfert",
+      "gloss-etablissement-d-hebergement-pour-personnes-agees-dependantes"
+    ]
+  }
+]

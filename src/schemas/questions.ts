@@ -25,6 +25,11 @@ const coeurQuestion = {
   glossaire: z.array(idSchema).default([]),
   /** Critères de performance évalués par la question. */
   criteres: z.array(critereIdSchema).default([]),
+  /**
+   * Données chiffrées du cas (tarif pratiqué, nombre de jours…), citées dans les textes par
+   * « {{var:nom}} » et dans les formules par leur nom. Jamais de valeur réglementaire ici.
+   */
+  variables: z.record(z.string().regex(/^[a-z][a-zA-Z0-9]*$/), z.number()).default({}),
 }
 
 const choixUnique = z.object({
@@ -73,7 +78,6 @@ const ordre = z.object({
 const calcul = z.object({
   type: z.literal('calcul'),
   ...coeurQuestion,
-  variables: z.record(z.string().regex(/^[a-z][a-zA-Z0-9]*$/), z.number()).default({}),
   formule: z.string().min(1),
   unite: z.enum(['EUR', 'pourcentage', 'jours', 'nombre']),
   tolerance: z.number().min(0).default(0.01),
@@ -119,8 +123,10 @@ const corps = z.discriminatedUnion('type', [
   miniCas,
 ])
 
-export const questionSchema = z.intersection(baseContenuSchema, corps).superRefine((q, ctx) => {
-  const err = (message: string) => ctx.addIssue({ code: 'custom', message: `${q.id} : ${message}` })
+type Corps = z.infer<typeof corps>
+
+/** Cohérence interne d'une question (réponses présentes parmi les choix, trous dans le texte…). */
+function verifierCorps(q: Corps | SousQuestion, err: (message: string) => void) {
   const verifierChoix = (choix: { id: string }[], reponses: string[]) => {
     const ids = new Set(choix.map((c) => c.id))
     if (ids.size !== choix.length) err('identifiants de choix en double')
@@ -131,10 +137,29 @@ export const questionSchema = z.intersection(baseContenuSchema, corps).superRefi
   if (q.type === 'texte-a-trous') {
     for (const t of q.trous)
       if (!q.texte.includes(`[[${t.id}]]`)) err(`trou [[${t.id}]] absent du texte`)
+    const trous = [...q.texte.matchAll(/\[\[([^\]]+)\]\]/g)].map((m) => m[1])
+    for (const t of trous) if (!q.trous.some((x) => x.id === t)) err(`trou [[${t}]] sans réponse`)
   }
   if (q.type === 'canal') {
     for (const r of q.reponses) if (!q.canauxProposes.includes(r)) err(`canal « ${r} » non proposé`)
   }
+  if (q.type === 'ordre' && new Set(q.elements).size !== q.elements.length)
+    err('éléments à ordonner en double')
+  if (q.type === 'appariement') {
+    if (new Set(q.paires.map((p) => p.gauche)).size !== q.paires.length)
+      err('appariement : éléments de gauche en double')
+    if (new Set(q.paires.map((p) => p.droite)).size !== q.paires.length)
+      err('appariement : éléments de droite en double')
+  }
+  if (q.type === 'mini-cas') {
+    const ids = q.questions.map((s) => s.id)
+    if (new Set(ids).size !== ids.length) err('mini-cas : identifiants de sous-questions en double')
+    for (const sq of q.questions) verifierCorps(sq, (m) => err(`sous-question ${sq.id} : ${m}`))
+  }
+}
+
+export const questionSchema = z.intersection(baseContenuSchema, corps).superRefine((q, ctx) => {
+  verifierCorps(q, (message) => ctx.addIssue({ code: 'custom', message: `${q.id} : ${message}` }))
 })
 export type Question = z.infer<typeof questionSchema>
 export type TypeQuestion = Question['type']

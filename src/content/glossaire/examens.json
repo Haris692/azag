@@ -1,0 +1,1741 @@
+[
+  {
+    "id": "gloss-a-jeun",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "preparation"
+    ],
+    "terme": "À jeun",
+    "categorie": "examens",
+    "definitionSimple": "Sans avoir mangé (et parfois sans avoir bu) pendant un certain temps avant un examen.",
+    "definitionExamen": "Se dit d’une personne qui n’a rien mangé, et parfois rien bu, pendant une durée déterminée avant un examen ou une intervention. La durée et ce qui reste autorisé sont fixés par les consignes du service ou du laboratoire, jamais par le secrétariat.",
+    "decomposition": [],
+    "exemple": "Quand plusieurs examens sont prescrits le même jour, tu programmes d’abord ceux qui demandent d’être à jeun, selon la procédure d’Imagerie Rhône Horizon.",
+    "anglais": {
+      "terme": "fasting (nothing to eat before the test)",
+      "exemple": "Please do not eat before the test: follow the instructions we sent you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "La consigne « à jeun » ne s’invente pas : tu transmets mot pour mot les consignes écrites du service ou du laboratoire.",
+      "Orthographe : à jeun (sans accent sur le u)."
+    ],
+    "lies": [
+      "gloss-prise-de-sang",
+      "gloss-echographie"
+    ]
+  },
+  {
+    "id": "gloss-imagerie-medicale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "imagerie"
+    ],
+    "terme": "Imagerie médicale",
+    "categorie": "examens",
+    "definitionSimple": "Ensemble des techniques qui donnent des images de l’intérieur du corps.",
+    "definitionExamen": "Ensemble des techniques produisant des images du corps pour le diagnostic ou le suivi : radiographie, échographie, scanner, IRM, médecine nucléaire (scintigraphie, TEP). Certaines utilisent des rayons X (radiographie, scanner, mammographie), d’autres non (échographie, IRM).",
+    "decomposition": [],
+    "exemple": "Avant de programmer un examen à Imagerie Rhône Horizon, tu demandes toujours l’ordonnance : type d’examen, région à explorer, prescripteur et caractère urgent.",
+    "anglais": {
+      "terme": "medical imaging (scans)",
+      "exemple": "Do you have your prescription for the scan?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Rayons X : radiographie, scanner, mammographie ; sans rayons X : échographie, IRM."
+    ],
+    "lies": [
+      "gloss-radiographie",
+      "gloss-echographie",
+      "gloss-imagerie-par-resonance-magnetique"
+    ]
+  },
+  {
+    "id": "gloss-produit-de-contraste",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "imagerie"
+    ],
+    "terme": "Produit de contraste",
+    "categorie": "examens",
+    "definitionSimple": "Produit injecté ou avalé qui rend certains organes plus visibles sur les images.",
+    "definitionExamen": "Substance administrée (par injection, par la bouche ou par voie rectale) pour améliorer la visibilité des vaisseaux ou des organes : produit iodé pour la radiologie et le scanner, produit à base de gadolinium pour l’IRM. Un questionnaire préalable recherche notamment une allergie connue.",
+    "decomposition": [],
+    "exemple": "Pour un scanner avec injection, tu vérifies que le questionnaire a été rempli et tu signales toute réponse « oui » au radiologue, selon la procédure d’Imagerie Rhône Horizon.",
+    "anglais": {
+      "terme": "contrast agent (dye)",
+      "exemple": "Are you allergic to contrast dye?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Produit de contraste iodé (scanner, radiologie) ≠ gadolinium (IRM)."
+    ],
+    "lies": [
+      "gloss-tomodensitometrie",
+      "gloss-imagerie-par-resonance-magnetique",
+      "gloss-allergie"
+    ]
+  },
+  {
+    "id": "gloss-prise-de-sang",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "biologie"
+    ],
+    "terme": "Prise de sang",
+    "categorie": "examens",
+    "definitionSimple": "Prélèvement de sang dans une veine, en général au pli du coude, pour faire des analyses.",
+    "definitionExamen": "Prélèvement de sang veineux réalisé par un professionnel habilité (infirmier, technicien de laboratoire, biologiste…) pour des analyses biologiques prescrites. Certaines analyses demandent d’être à jeun : la consigne est donnée par l’ordonnance ou le laboratoire.",
+    "decomposition": [],
+    "exemple": "Une patiente demande un rendez-vous de prélèvement sanguin avec Mme Haddad : tu lui demandes d’apporter l’ordonnance et de ne venir à jeun que si l’ordonnance ou le laboratoire le précise.",
+    "anglais": {
+      "terme": "blood test",
+      "exemple": "Please bring your prescription for the blood test."
+    },
+    "synonymes": [
+      "prélèvement sanguin",
+      "bilan sanguin",
+      "« bilan » (langage courant)"
+    ],
+    "pieges": [
+      "Tu ne communiques et n’interprètes aucun résultat au téléphone : tu proposes un rappel par le médecin."
+    ],
+    "lies": [
+      "gloss-a-jeun",
+      "gloss-numeration-formule-sanguine",
+      "gloss-glycemie"
+    ]
+  },
+  {
+    "id": "gloss-numeration-formule-sanguine",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "biologie"
+    ],
+    "terme": "Numération formule sanguine",
+    "categorie": "examens",
+    "definitionSimple": "Analyse de sang qui compte les globules rouges, les globules blancs et les plaquettes.",
+    "definitionExamen": "Analyse sanguine qui dénombre les cellules du sang (globules rouges, globules blancs, plaquettes) et mesure notamment le taux d’hémoglobine. C’est l’un des examens biologiques les plus prescrits.",
+    "decomposition": [],
+    "exemple": "Sur une ordonnance, tu lis « NFS, plaquettes » : tu sais qu’il s’agit d’une prise de sang et tu programmes un prélèvement sanguin.",
+    "abreviation": "NFS",
+    "anglais": {
+      "terme": "complete blood count (CBC)",
+      "exemple": "Your blood count test is on Monday at 8 a.m."
+    },
+    "synonymes": [
+      "hémogramme",
+      "NFP (numération formule plaquettes)"
+    ],
+    "pieges": [
+      "NFS, NFP et hémogramme désignent la même analyse."
+    ],
+    "lies": [
+      "gloss-prise-de-sang",
+      "gloss-anemie"
+    ]
+  },
+  {
+    "id": "gloss-glycemie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "biologie"
+    ],
+    "terme": "Glycémie",
+    "categorie": "examens",
+    "definitionSimple": "Taux de sucre (glucose) dans le sang.",
+    "definitionExamen": "Concentration de glucose dans le sang. Elle est mesurée au laboratoire par une prise de sang (par exemple glycémie à jeun) ou par une goutte de sang prélevée au bout du doigt (glycémie capillaire).",
+    "decomposition": [
+      {
+        "morceau": "glyc",
+        "sens": "sucre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "émie",
+        "sens": "dans le sang",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une ordonnance porte « glycémie à jeun » : tu programmes le prélèvement en début de matinée et tu rappelles au patient de suivre les consignes du laboratoire.",
+    "anglais": {
+      "terme": "blood sugar (blood glucose)",
+      "exemple": "This blood sugar test must be done before breakfast."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Hyperglycémie (trop de sucre) ≠ hypoglycémie (pas assez).",
+      "-émie (dans le sang) ≠ -urie (dans les urines) : glycémie ≠ glycosurie."
+    ],
+    "lies": [
+      "gloss-diabete",
+      "gloss-hyperglycemie",
+      "gloss-prise-de-sang"
+    ]
+  },
+  {
+    "id": "gloss-bilan-lipidique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "biologie"
+    ],
+    "terme": "Bilan lipidique",
+    "categorie": "examens",
+    "definitionSimple": "Analyse de sang qui mesure le cholestérol et les triglycérides.",
+    "definitionExamen": "Dosage sanguin des graisses (lipides) : cholestérol total, HDL-cholestérol, LDL-cholestérol et triglycérides. Il sert notamment à évaluer le risque cardiovasculaire ; le laboratoire précise s’il faut être à jeun.",
+    "decomposition": [],
+    "exemple": "Le Dr Girard prescrit un bilan lipidique avant la prochaine consultation : tu programmes le prélèvement quelques jours avant le rendez-vous de cardiologie, pour que les résultats soient disponibles.",
+    "anglais": {
+      "terme": "cholesterol test (lipid profile)",
+      "exemple": "Please have your cholesterol test a few days before your appointment."
+    },
+    "synonymes": [
+      "EAL (exploration d’une anomalie lipidique)"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-hypercholesterolemie",
+      "gloss-prise-de-sang"
+    ]
+  },
+  {
+    "id": "gloss-examen-cytobacteriologique-des-urines",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "biologie",
+      "urologie"
+    ],
+    "terme": "Examen cytobactériologique des urines",
+    "categorie": "examens",
+    "definitionSimple": "Analyse d’urine qui recherche une infection urinaire et le microbe en cause.",
+    "definitionExamen": "Analyse au laboratoire d’un échantillon d’urine pour rechercher une infection : examen des cellules au microscope, culture et identification des bactéries et, si besoin, antibiogramme. Le recueil suit des règles d’hygiène précises données par le laboratoire.",
+    "decomposition": [],
+    "exemple": "Une patiente dépose un flacon d’urine pour un ECBU : tu vérifies l’étiquetage (nom de naissance, prénom, date de naissance, date et heure du recueil) avant de le transmettre au laboratoire.",
+    "abreviation": "ECBU",
+    "anglais": {
+      "terme": "urine test (urine culture)",
+      "exemple": "Please write the time you collected the sample on the label."
+    },
+    "synonymes": [],
+    "pieges": [
+      "ECBU (analyse complète au laboratoire) ≠ bandelette urinaire (test rapide au cabinet)."
+    ],
+    "lies": [
+      "gloss-cystite"
+    ]
+  },
+  {
+    "id": "gloss-frottis-cervico-uterin",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "gynecologie",
+      "depistage"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé — dépistage du cancer du col de l’utérus",
+      "url": "https://www.has-sante.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier auprès de la HAS / de l’INCa les modalités actuelles du dépistage du cancer du col (répartition examen cytologique / test HPV selon l’âge).",
+    "terme": "Frottis cervico-utérin",
+    "categorie": "examens",
+    "definitionSimple": "Prélèvement de cellules du col de l’utérus pour dépister le cancer du col.",
+    "definitionExamen": "Prélèvement de cellules du col de l’utérus, réalisé notamment par un médecin ou une sage-femme, dans le cadre du dépistage du cancer du col de l’utérus. Selon l’âge, le prélèvement est analysé au microscope (examen cytologique) ou sert à rechercher des papillomavirus humains (test HPV).",
+    "decomposition": [],
+    "exemple": "Une patiente appelle pour « faire son frottis » : tu lui proposes une consultation avec Mme Roux, sage-femme, et tu notes le motif dans AgendaSanté.",
+    "abreviation": "FCU",
+    "anglais": {
+      "terme": "smear test (Pap smear)",
+      "exemple": "You can have your smear test with our midwife."
+    },
+    "synonymes": [
+      "frottis",
+      "frottis du col de l’utérus"
+    ],
+    "pieges": [
+      "« Cervical » peut désigner le cou (vertèbres cervicales) ou le col de l’utérus : le contexte compte."
+    ],
+    "lies": [
+      "gloss-biopsie"
+    ]
+  },
+  {
+    "id": "gloss-electrocardiogramme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "cardiologie"
+    ],
+    "terme": "Électrocardiogramme",
+    "categorie": "examens",
+    "definitionSimple": "Enregistrement de l’activité électrique du cœur grâce à des électrodes posées sur la peau.",
+    "definitionExamen": "Examen indolore et rapide qui enregistre l’activité électrique du cœur grâce à des électrodes collées sur la poitrine, les poignets et les chevilles. Le tracé obtenu est interprété par le médecin.",
+    "decomposition": [
+      {
+        "morceau": "électr",
+        "sens": "électricité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "cardi",
+        "sens": "cœur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "gramme",
+        "sens": "tracé, enregistrement obtenu",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Au cabinet du Dr Girard, tu programmes un ECG sur le créneau « Électrocardiogramme (acte technique) » prévu dans AgendaSanté, et non sur une consultation.",
+    "abreviation": "ECG",
+    "anglais": {
+      "terme": "ECG (electrocardiogram; US: EKG)",
+      "exemple": "Your ECG is booked for Tuesday at 10 a.m."
+    },
+    "synonymes": [],
+    "pieges": [
+      "ECG (cœur) ≠ EEG (cerveau) ≠ EMG (muscles et nerfs).",
+      "-gramme = le tracé obtenu ; -graphie = la technique d’enregistrement."
+    ],
+    "lies": [
+      "gloss-holter",
+      "gloss-epreuve-d-effort",
+      "gloss-electroencephalogramme"
+    ]
+  },
+  {
+    "id": "gloss-holter",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "cardiologie"
+    ],
+    "terme": "Holter",
+    "categorie": "examens",
+    "definitionSimple": "Petit appareil porté sur soi qui enregistre en continu le rythme du cœur ou la tension.",
+    "definitionExamen": "Enregistrement ambulatoire de longue durée, du nom de son inventeur : le Holter ECG enregistre l’activité électrique du cœur, le Holter tensionnel (MAPA, mesure ambulatoire de la pression artérielle) mesure la tension à intervalles réguliers. Le patient garde ses activités habituelles.",
+    "decomposition": [],
+    "exemple": "Pour un Holter, tu prévois deux rendez-vous : la pose de l’appareil, puis son retrait à la fin de l’enregistrement, à la date indiquée par le cardiologue.",
+    "anglais": {
+      "terme": "Holter monitor",
+      "exemple": "Please come back tomorrow at the same time to remove the monitor."
+    },
+    "synonymes": [
+      "Holter ECG",
+      "Holter tensionnel (MAPA)"
+    ],
+    "pieges": [
+      "Holter ECG (rythme cardiaque) ≠ Holter tensionnel ou MAPA (pression artérielle) : vérifie l’ordonnance."
+    ],
+    "lies": [
+      "gloss-electrocardiogramme",
+      "gloss-arythmie"
+    ]
+  },
+  {
+    "id": "gloss-epreuve-d-effort",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "cardiologie"
+    ],
+    "terme": "Épreuve d’effort",
+    "categorie": "examens",
+    "definitionSimple": "Examen du cœur pendant un effort physique, sur un vélo ou un tapis de marche.",
+    "definitionExamen": "Enregistrement de l’électrocardiogramme et de la pression artérielle pendant un effort progressif (bicyclette ou tapis roulant), sous surveillance médicale, pour rechercher notamment une insuffisance coronaire.",
+    "decomposition": [],
+    "exemple": "Pour une épreuve d’effort, tu rappelles au patient d’apporter une tenue et des chaussures de sport si c’est indiqué dans les consignes remises par le service.",
+    "anglais": {
+      "terme": "exercise stress test",
+      "exemple": "Please bring sports clothes and trainers."
+    },
+    "synonymes": [
+      "test d’effort",
+      "ECG d’effort"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-electrocardiogramme",
+      "gloss-angor"
+    ]
+  },
+  {
+    "id": "gloss-echocardiographie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "cardiologie",
+      "imagerie"
+    ],
+    "terme": "Échocardiographie",
+    "categorie": "examens",
+    "definitionSimple": "Échographie du cœur, qui montre en images son fonctionnement.",
+    "definitionExamen": "Échographie du cœur : technique d’imagerie par ultrasons qui permet d’observer les cavités, les valves et la contraction du cœur. Elle est le plus souvent réalisée à travers la paroi du thorax (échographie transthoracique, ETT).",
+    "decomposition": [
+      {
+        "morceau": "écho",
+        "sens": "écho (ultrasons renvoyés)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "cardi",
+        "sens": "cœur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "graphie",
+        "sens": "technique d’enregistrement d’une image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Girard demande une échocardiographie : tu la programmes sur le créneau « Échocardiographie (acte technique) » de 30 minutes dans AgendaSanté.",
+    "anglais": {
+      "terme": "echocardiogram (heart ultrasound)",
+      "exemple": "Your heart ultrasound is with Dr Girard on Wednesday."
+    },
+    "synonymes": [
+      "écho cardiaque",
+      "ETT (échographie transthoracique)"
+    ],
+    "pieges": [
+      "Échocardiographie (ultrasons, image du cœur) ≠ électrocardiogramme (activité électrique du cœur)."
+    ],
+    "lies": [
+      "gloss-echographie",
+      "gloss-electrocardiogramme",
+      "gloss-insuffisance-cardiaque"
+    ]
+  },
+  {
+    "id": "gloss-coronarographie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "examen",
+      "cardiologie",
+      "imagerie"
+    ],
+    "terme": "Coronarographie",
+    "categorie": "examens",
+    "definitionSimple": "Radiographie des artères du cœur après injection d’un produit de contraste.",
+    "definitionExamen": "Examen radiologique des artères coronaires après injection d’un produit de contraste iodé par un cathéter introduit dans une artère (poignet ou pli de l’aine). Réalisé à l’hôpital, il peut être suivi dans le même temps d’une angioplastie.",
+    "decomposition": [
+      {
+        "morceau": "coronar",
+        "sens": "artères coronaires (en couronne autour du cœur)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "graphie",
+        "sens": "technique d’enregistrement d’une image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Girard adresse un patient au CH pour une coronarographie : tu envoies le courrier par messagerie sécurisée et tu remets au patient les consignes transmises par le service.",
+    "anglais": {
+      "terme": "coronary angiogram",
+      "exemple": "The hospital will send you the instructions for the procedure."
+    },
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-angioplastie",
+      "gloss-produit-de-contraste",
+      "gloss-angor"
+    ]
+  },
+  {
+    "id": "gloss-radiographie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "imagerie"
+    ],
+    "terme": "Radiographie",
+    "categorie": "examens",
+    "definitionSimple": "Image d’une partie du corps obtenue avec des rayons X.",
+    "definitionExamen": "Technique d’imagerie utilisant les rayons X pour obtenir une image, surtout des os et des poumons. Avant l’examen, on demande aux patientes si elles sont ou peuvent être enceintes.",
+    "decomposition": [
+      {
+        "morceau": "radi",
+        "sens": "rayon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "graphie",
+        "sens": "technique d’enregistrement d’une image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Au CH des Quatre-Vents, tu programmes la radiographie de contrôle avant la consultation post-opératoire, le même jour.",
+    "anglais": {
+      "terme": "X-ray",
+      "exemple": "You need an X-ray before your appointment."
+    },
+    "synonymes": [
+      "« radio » (langage courant)",
+      "cliché"
+    ],
+    "pieges": [
+      "Radiographie (examen) ≠ radiothérapie (traitement par rayons) ≠ radiologie (spécialité médicale de l’imagerie)."
+    ],
+    "lies": [
+      "gloss-radiotherapie",
+      "gloss-imagerie-medicale",
+      "gloss-tomodensitometrie"
+    ]
+  },
+  {
+    "id": "gloss-echographie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "imagerie"
+    ],
+    "terme": "Échographie",
+    "categorie": "examens",
+    "definitionSimple": "Examen d’imagerie qui utilise des ultrasons pour voir l’intérieur du corps.",
+    "definitionExamen": "Technique d’imagerie utilisant des ultrasons, sans rayons X : une sonde posée sur la peau avec un gel transmet l’image en temps réel. La préparation dépend de la région explorée (certaines échographies demandent d’être à jeun, d’autres d’avoir la vessie pleine) : le secrétariat transmet les consignes du service.",
+    "decomposition": [
+      {
+        "morceau": "écho",
+        "sens": "écho (ultrasons renvoyés)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "graphie",
+        "sens": "technique d’enregistrement d’une image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour une échographie pelvienne ou abdominale, tu envoies au patient par SMS les consignes de préparation propres à ce type d’échographie, puis le rappel la veille.",
+    "anglais": {
+      "terme": "ultrasound scan",
+      "exemple": "Please read the instructions for your ultrasound scan carefully."
+    },
+    "synonymes": [
+      "« écho » (langage courant)"
+    ],
+    "pieges": [
+      "Échographie (ultrasons, sans rayons X) ≠ radiographie (rayons X)."
+    ],
+    "lies": [
+      "gloss-echocardiographie",
+      "gloss-doppler",
+      "gloss-a-jeun"
+    ]
+  },
+  {
+    "id": "gloss-doppler",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "imagerie",
+      "vasculaire"
+    ],
+    "terme": "Doppler",
+    "categorie": "examens",
+    "definitionSimple": "Échographie qui étudie la circulation du sang dans les vaisseaux.",
+    "definitionExamen": "Technique d’échographie qui mesure la vitesse et la direction de la circulation du sang dans les artères et les veines (effet Doppler). On parle d’écho-doppler veineux ou artériel.",
+    "decomposition": [],
+    "exemple": "Une ordonnance porte « écho-doppler veineux des membres inférieurs, urgent » : tu notes le caractère urgent et tu cherches un créneau rapide auprès du centre d’imagerie.",
+    "anglais": {
+      "terme": "Doppler ultrasound",
+      "exemple": "Your leg ultrasound is booked for this afternoon."
+    },
+    "synonymes": [
+      "écho-doppler",
+      "échographie-doppler"
+    ],
+    "pieges": [
+      "Doppler veineux (veines) ≠ doppler artériel (artères) : vérifie l’ordonnance."
+    ],
+    "lies": [
+      "gloss-echographie",
+      "gloss-phlebite"
+    ]
+  },
+  {
+    "id": "gloss-tomodensitometrie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "imagerie"
+    ],
+    "terme": "Tomodensitométrie",
+    "categorie": "examens",
+    "definitionSimple": "Le scanner : examen qui donne des images du corps en coupes grâce aux rayons X.",
+    "definitionExamen": "Technique d’imagerie utilisant les rayons X et un traitement informatique pour obtenir des images du corps en coupes. Elle peut être réalisée avec ou sans injection d’un produit de contraste iodé.",
+    "decomposition": [
+      {
+        "morceau": "tom",
+        "sens": "coupe, tranche",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "densit",
+        "sens": "densité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "métrie",
+        "sens": "mesure",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour un scanner avec injection, tu vérifies que le questionnaire a été rempli et tu signales toute réponse « oui » au radiologue avant l’examen, selon la procédure d’Imagerie Rhône Horizon.",
+    "abreviation": "TDM",
+    "anglais": {
+      "terme": "CT scan",
+      "exemple": "Is your CT scan with or without injection?"
+    },
+    "synonymes": [
+      "scanner",
+      "scanographie"
+    ],
+    "pieges": [
+      "Scanner (rayons X) ≠ IRM (champ magnétique, sans rayons X).",
+      "Tomodensitométrie (scanner) ≠ densitométrie osseuse (mesure de la solidité des os)."
+    ],
+    "lies": [
+      "gloss-imagerie-par-resonance-magnetique",
+      "gloss-produit-de-contraste",
+      "gloss-densitometrie-osseuse"
+    ]
+  },
+  {
+    "id": "gloss-imagerie-par-resonance-magnetique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "imagerie"
+    ],
+    "terme": "Imagerie par résonance magnétique",
+    "categorie": "examens",
+    "definitionSimple": "Examen d’imagerie qui utilise un aimant puissant, sans rayons X, pour obtenir des images précises du corps.",
+    "definitionExamen": "Technique d’imagerie en coupes fondée sur un champ magnétique intense et des ondes radio, sans rayons X ; elle est très utile pour le cerveau, la moelle épinière et les articulations. Un questionnaire de sécurité recherche les contre-indications (stimulateur cardiaque, implants, éclats métalliques…).",
+    "decomposition": [],
+    "exemple": "Un patient porteur d’un stimulateur cardiaque appelle pour son IRM : tu vérifies que le questionnaire de sécurité a été rempli et tu signales sa réponse au radiologue avant de confirmer l’examen.",
+    "abreviation": "IRM",
+    "anglais": {
+      "terme": "MRI scan",
+      "exemple": "Do you have a pacemaker or any metal in your body?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "IRM (aimant, pas de rayons X) ≠ scanner (rayons X).",
+      "IRM (imagerie) ≠ IDM (infarctus du myocarde)."
+    ],
+    "lies": [
+      "gloss-tomodensitometrie",
+      "gloss-produit-de-contraste",
+      "gloss-imagerie-medicale"
+    ]
+  },
+  {
+    "id": "gloss-mammographie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "imagerie",
+      "depistage"
+    ],
+    "terme": "Mammographie",
+    "categorie": "examens",
+    "definitionSimple": "Radiographie des seins.",
+    "definitionExamen": "Radiographie des seins utilisée pour le dépistage et le diagnostic du cancer du sein. Elle est notamment réalisée dans le cadre du dépistage organisé, sur invitation adressée aux femmes concernées.",
+    "decomposition": [
+      {
+        "morceau": "mamm",
+        "sens": "sein",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "graphie",
+        "sens": "technique d’enregistrement d’une image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente se présente avec son courrier d’invitation au dépistage organisé : tu programmes la mammographie et tu lui demandes d’apporter ses clichés et comptes rendus précédents.",
+    "anglais": {
+      "terme": "mammogram",
+      "exemple": "Please bring your previous mammograms."
+    },
+    "synonymes": [],
+    "pieges": [
+      "mamm- (latin) et mast- (grec) désignent tous deux le sein : mammographie, mastectomie."
+    ],
+    "lies": [
+      "gloss-echographie",
+      "gloss-cancer"
+    ]
+  },
+  {
+    "id": "gloss-scintigraphie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "imagerie",
+      "medecine-nucleaire"
+    ],
+    "terme": "Scintigraphie",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui utilise un produit faiblement radioactif pour observer le fonctionnement d’un organe.",
+    "definitionExamen": "Examen de médecine nucléaire : un traceur faiblement radioactif est administré, puis sa répartition dans l’organe est enregistrée par une caméra spéciale. Il étudie le fonctionnement d’un organe (os, thyroïde, cœur, poumons…).",
+    "decomposition": [
+      {
+        "morceau": "scint",
+        "sens": "étincelle, scintillation",
+        "nature": "racine"
+      },
+      {
+        "morceau": "i",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "graphie",
+        "sens": "technique d’enregistrement d’une image",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour une scintigraphie osseuse, tu préviens le patient que l’examen peut se dérouler en deux temps (injection, puis images plus tard dans la journée), selon les consignes remises par le service.",
+    "anglais": {
+      "terme": "nuclear medicine scan (scintigraphy)",
+      "exemple": "The scan is done in two parts on the same day."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Scintigraphie (fonctionnement d’un organe, médecine nucléaire) ≠ radiographie (image anatomique aux rayons X)."
+    ],
+    "lies": [
+      "gloss-tomographie-par-emission-de-positons",
+      "gloss-hyperthyroidie"
+    ]
+  },
+  {
+    "id": "gloss-tomographie-par-emission-de-positons",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 3,
+    "tags": [
+      "examen",
+      "imagerie",
+      "medecine-nucleaire"
+    ],
+    "terme": "Tomographie par émission de positons",
+    "categorie": "examens",
+    "definitionSimple": "Examen de médecine nucléaire qui montre l’activité des cellules dans tout le corps, très utilisé pour les cancers.",
+    "definitionExamen": "Examen d’imagerie de médecine nucléaire utilisant un traceur radioactif (le plus souvent un sucre marqué), généralement couplé à un scanner (TEP-TDM). Il est très utilisé en cancérologie pour le bilan et le suivi.",
+    "decomposition": [],
+    "exemple": "Le service de médecine nucléaire t’envoie les consignes de préparation du TEP-scan : tu les transmets telles quelles au patient, sans les modifier ni les résumer.",
+    "abreviation": "TEP",
+    "anglais": {
+      "terme": "PET scan",
+      "exemple": "Here are the instructions from the nuclear medicine department."
+    },
+    "synonymes": [
+      "TEP-scan",
+      "PET-scan",
+      "TEP-TDM"
+    ],
+    "pieges": [
+      "TEP (médecine nucléaire) ≠ TDM (scanner) : le TEP est souvent couplé à un scanner, d’où « TEP-TDM »."
+    ],
+    "lies": [
+      "gloss-scintigraphie",
+      "gloss-tomodensitometrie",
+      "gloss-cancer"
+    ]
+  },
+  {
+    "id": "gloss-densitometrie-osseuse",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "imagerie",
+      "rhumatologie"
+    ],
+    "terme": "Densitométrie osseuse",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui mesure la solidité des os.",
+    "definitionExamen": "Examen radiologique à très faible dose de rayons X qui mesure la densité minérale des os, le plus souvent à la hanche et à la colonne lombaire, pour dépister et suivre l’ostéoporose.",
+    "decomposition": [
+      {
+        "morceau": "densit",
+        "sens": "densité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "métrie",
+        "sens": "mesure",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "oss",
+        "sens": "os",
+        "nature": "racine"
+      },
+      {
+        "morceau": "euse",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Vidal prescrit une densitométrie osseuse : tu orientes la patiente vers un centre qui la réalise et tu lui demandes d’apporter ses examens antérieurs.",
+    "anglais": {
+      "terme": "bone density scan",
+      "exemple": "Please bring your previous bone density results."
+    },
+    "synonymes": [
+      "ostéodensitométrie"
+    ],
+    "pieges": [
+      "Densitométrie osseuse (solidité des os) ≠ tomodensitométrie (scanner)."
+    ],
+    "lies": [
+      "gloss-osteoporose",
+      "gloss-tomodensitometrie"
+    ]
+  },
+  {
+    "id": "gloss-endoscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "endoscopie"
+    ],
+    "terme": "Endoscopie",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui permet de regarder l’intérieur d’un organe creux avec une petite caméra.",
+    "definitionExamen": "Exploration visuelle de l’intérieur d’un organe creux ou d’une cavité à l’aide d’un endoscope (tube muni d’une caméra et d’une source de lumière), introduit par un orifice naturel ou par une petite incision. Elle permet aussi des prélèvements (biopsies).",
+    "decomposition": [
+      {
+        "morceau": "endo",
+        "sens": "à l’intérieur",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu reçois une demande d’endoscopie : tu vérifies de quel organe il s’agit (estomac, côlon, vessie…) pour orienter le patient vers le bon service.",
+    "anglais": {
+      "terme": "endoscopy",
+      "exemple": "Which part of the body is the endoscopy for?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "endo- (dedans) ≠ exo- (dehors).",
+      "-scopie (regarder) ≠ -graphie (enregistrer une image)."
+    ],
+    "lies": [
+      "gloss-gastroscopie",
+      "gloss-coloscopie",
+      "gloss-fibroscopie"
+    ]
+  },
+  {
+    "id": "gloss-fibroscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "endoscopie"
+    ],
+    "terme": "Fibroscopie",
+    "categorie": "examens",
+    "definitionSimple": "Endoscopie réalisée avec un tube souple.",
+    "definitionExamen": "Endoscopie réalisée avec un fibroscope, tube souple contenant des fibres optiques ; on précise l’organe exploré (fibroscopie bronchique, gastrique…). Dans le langage courant, « fibroscopie » désigne souvent la gastroscopie.",
+    "decomposition": [
+      {
+        "morceau": "fibr",
+        "sens": "fibre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient dit avoir « une fibro » à programmer : tu lui demandes son ordonnance pour savoir s’il s’agit d’une fibroscopie bronchique ou gastrique.",
+    "anglais": {
+      "terme": "flexible endoscopy",
+      "exemple": "May I see your prescription for the endoscopy?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Fibro » sans précision : vérifie toujours l’organe sur l’ordonnance."
+    ],
+    "lies": [
+      "gloss-endoscopie",
+      "gloss-gastroscopie"
+    ]
+  },
+  {
+    "id": "gloss-gastroscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "endoscopie",
+      "digestif"
+    ],
+    "terme": "Gastroscopie",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui permet de regarder l’intérieur de l’estomac avec une petite caméra.",
+    "definitionExamen": "Endoscopie digestive haute : exploration visuelle de l’œsophage, de l’estomac et du duodénum à l’aide d’un endoscope introduit par la bouche.",
+    "decomposition": [
+      {
+        "morceau": "gastr",
+        "sens": "estomac",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Garnier appelle pour sa gastroscopie : tu vérifies son rendez-vous et tu lui rappelles de suivre les consignes de préparation remises par le service.",
+    "abreviation": "FOGD",
+    "anglais": {
+      "terme": "gastroscopy",
+      "exemple": "Your gastroscopy is scheduled for Monday at 9 a.m."
+    },
+    "synonymes": [
+      "fibroscopie gastrique",
+      "endoscopie digestive haute",
+      "FOGD (fibroscopie œso-gastro-duodénale)"
+    ],
+    "pieges": [
+      "-scopie (regarder) ≠ -tomie (couper) ≠ -ectomie (enlever)."
+    ],
+    "lies": [
+      "gloss-endoscopie",
+      "gloss-fibroscopie",
+      "gloss-coloscopie"
+    ]
+  },
+  {
+    "id": "gloss-coloscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "endoscopie",
+      "digestif"
+    ],
+    "terme": "Coloscopie",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui permet de regarder l’intérieur du côlon avec une petite caméra.",
+    "definitionExamen": "Endoscopie du côlon (gros intestin), l’endoscope étant introduit par l’anus ; elle est souvent réalisée sous anesthésie générale. Elle nécessite une préparation intestinale (régime et produit de lavage) dont les consignes sont remises par le service.",
+    "decomposition": [
+      {
+        "morceau": "col",
+        "sens": "côlon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Pour une coloscopie, tu t’assures que le patient a bien reçu le document de préparation et que la consultation pré-anesthésique est programmée avant l’examen.",
+    "anglais": {
+      "terme": "colonoscopy",
+      "exemple": "Did you receive the preparation instructions for your colonoscopy?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "col- = côlon, ≠ « col » de l’utérus ou du fémur.",
+      "Coloscopie (côlon) ≠ colposcopie (col de l’utérus)."
+    ],
+    "lies": [
+      "gloss-endoscopie",
+      "gloss-consultation-pre-anesthesique",
+      "gloss-biopsie"
+    ]
+  },
+  {
+    "id": "gloss-cystoscopie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "endoscopie",
+      "urologie"
+    ],
+    "terme": "Cystoscopie",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui permet de regarder l’intérieur de la vessie avec une petite caméra.",
+    "definitionExamen": "Endoscopie de la vessie réalisée par les voies naturelles (urètre), à l’aide d’un cystoscope souple ou rigide.",
+    "decomposition": [
+      {
+        "morceau": "cyst",
+        "sens": "vessie",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "scopie",
+        "sens": "examen visuel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le secrétariat d’urologie te demande d’envoyer l’ECBU récent du patient avant sa cystoscopie : tu le joins au dossier par messagerie sécurisée.",
+    "anglais": {
+      "terme": "cystoscopy (bladder camera test)",
+      "exemple": "Please bring your recent urine test results."
+    },
+    "synonymes": [],
+    "pieges": [
+      "cyst- = vessie : cystoscopie, cystite."
+    ],
+    "lies": [
+      "gloss-cystite",
+      "gloss-endoscopie",
+      "gloss-examen-cytobacteriologique-des-urines"
+    ]
+  },
+  {
+    "id": "gloss-biopsie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "examen",
+      "prelevement"
+    ],
+    "terme": "Biopsie",
+    "categorie": "examens",
+    "definitionSimple": "Prélèvement d’un petit morceau de tissu pour l’analyser au microscope.",
+    "definitionExamen": "Prélèvement d’un fragment de tissu ou d’organe, réalisé au cours d’une endoscopie, d’une intervention ou à l’aiguille, pour analyse au microscope (examen anatomopathologique).",
+    "decomposition": [
+      {
+        "morceau": "bi",
+        "sens": "vie, vivant (bio-)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "opsie",
+        "sens": "vue, examen",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient appelle pour connaître le résultat de sa biopsie : tu ne donnes aucune information et tu proposes qu’il soit rappelé par le médecin ou qu’un rendez-vous soit pris.",
+    "anglais": {
+      "terme": "biopsy",
+      "exemple": "The doctor will give you the results in person."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Biopsie (prélèvement sur une personne vivante) ≠ autopsie (examen après le décès)."
+    ],
+    "lies": [
+      "gloss-endoscopie",
+      "gloss-tumeur"
+    ]
+  },
+  {
+    "id": "gloss-electroencephalogramme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "neurologie"
+    ],
+    "terme": "Électroencéphalogramme",
+    "categorie": "examens",
+    "definitionSimple": "Enregistrement de l’activité électrique du cerveau.",
+    "definitionExamen": "Examen indolore qui enregistre l’activité électrique du cerveau grâce à des électrodes posées sur le cuir chevelu. Il est notamment utilisé dans le bilan de l’épilepsie ; les consignes de préparation sont remises par le service.",
+    "decomposition": [
+      {
+        "morceau": "électr",
+        "sens": "électricité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "encéphal",
+        "sens": "encéphale (cerveau)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "gramme",
+        "sens": "tracé, enregistrement obtenu",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu tapes une demande d’EEG : tu écris le mot en entier sans faute (électro-encéphalo-gramme) et tu ajoutes le sigle EEG entre parenthèses.",
+    "abreviation": "EEG",
+    "anglais": {
+      "terme": "EEG (brain wave test)",
+      "exemple": "Your EEG is booked in the neurology department."
+    },
+    "synonymes": [],
+    "pieges": [
+      "EEG (cerveau) ≠ ECG (cœur) ≠ EMG (muscles et nerfs)."
+    ],
+    "lies": [
+      "gloss-epilepsie",
+      "gloss-electrocardiogramme",
+      "gloss-electromyogramme"
+    ]
+  },
+  {
+    "id": "gloss-electromyogramme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "neurologie"
+    ],
+    "terme": "Électromyogramme",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui étudie le fonctionnement des nerfs et des muscles.",
+    "definitionExamen": "Examen qui enregistre l’activité électrique des muscles et mesure la conduction des nerfs, à l’aide d’électrodes de surface ou de fines aiguilles. Il aide par exemple au bilan d’un syndrome du canal carpien.",
+    "decomposition": [
+      {
+        "morceau": "électr",
+        "sens": "électricité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "my",
+        "sens": "muscle",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "gramme",
+        "sens": "tracé, enregistrement obtenu",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient demande si l’EMG fait mal : tu ne réponds pas à la place du médecin ; tu lui transmets la fiche d’information du service et tu lui indiques que le médecin lui expliquera le déroulement.",
+    "abreviation": "EMG",
+    "anglais": {
+      "terme": "EMG (nerve and muscle test)",
+      "exemple": "The doctor will explain how the test works."
+    },
+    "synonymes": [
+      "électroneuromyogramme (ENMG)"
+    ],
+    "pieges": [
+      "my(o)- = muscle (électromyogramme, myocarde) ≠ myél(o)- = moelle."
+    ],
+    "lies": [
+      "gloss-electroencephalogramme",
+      "gloss-electrocardiogramme"
+    ]
+  },
+  {
+    "id": "gloss-spirometrie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "respiratoire"
+    ],
+    "terme": "Spirométrie",
+    "categorie": "examens",
+    "definitionSimple": "Examen qui mesure le souffle : la quantité d’air et la vitesse à laquelle on souffle.",
+    "definitionExamen": "Mesure des volumes d’air mobilisés et des débits respiratoires : le patient souffle dans un embout relié à un appareil. C’est l’examen de base des explorations fonctionnelles respiratoires (EFR), utilisé notamment dans l’asthme et la BPCO.",
+    "decomposition": [
+      {
+        "morceau": "spir",
+        "sens": "respirer",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "métrie",
+        "sens": "mesure",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le pneumologue demande une spirométrie avant sa consultation : tu programmes l’examen juste avant le rendez-vous, selon l’organisation prévue par le service.",
+    "anglais": {
+      "terme": "spirometry (breathing test)",
+      "exemple": "You will have a breathing test before seeing the doctor."
+    },
+    "synonymes": [
+      "EFR (explorations fonctionnelles respiratoires), dont elle fait partie"
+    ],
+    "pieges": [
+      "-métrie (mesure) ≠ -graphie (image) ≠ -scopie (regarder)."
+    ],
+    "lies": [
+      "gloss-asthme",
+      "gloss-bronchopneumopathie-chronique-obstructive"
+    ]
+  },
+  {
+    "id": "gloss-audiogramme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "orl"
+    ],
+    "terme": "Audiogramme",
+    "categorie": "examens",
+    "definitionSimple": "Résultat d’un test de l’audition qui montre ce que la personne entend.",
+    "definitionExamen": "Courbe obtenue lors d’un examen de l’audition (audiométrie) réalisé en cabine avec un casque : elle indique le seuil d’audition pour différentes fréquences, pour chaque oreille.",
+    "decomposition": [
+      {
+        "morceau": "audi",
+        "sens": "entendre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "gramme",
+        "sens": "tracé, enregistrement obtenu",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le médecin ORL demande l’audiogramme récent d’un patient : tu le retrouves dans le dossier et tu le joins au courrier.",
+    "anglais": {
+      "terme": "hearing test (audiogram)",
+      "exemple": "Please bring your last hearing test."
+    },
+    "synonymes": [
+      "audiométrie (l’examen qui produit l’audiogramme)"
+    ],
+    "pieges": [
+      "-métrie = la mesure, -gramme = le résultat : l’audiométrie produit un audiogramme."
+    ],
+    "lies": [
+      "gloss-otite"
+    ]
+  },
+  {
+    "id": "gloss-fond-d-oeil",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "examen",
+      "ophtalmologie"
+    ],
+    "terme": "Fond d’œil",
+    "categorie": "examens",
+    "definitionSimple": "Examen de l’arrière de l’œil : rétine, vaisseaux et nerf optique.",
+    "definitionExamen": "Examen de la rétine, de ses vaisseaux et du nerf optique à travers la pupille, souvent après dilatation de la pupille par des gouttes (collyre). Il est notamment utilisé dans le suivi du diabète et de l’hypertension artérielle.",
+    "decomposition": [],
+    "exemple": "Pour un fond d’œil avec dilatation, tu transmets au patient les consignes remises par le service, notamment les précautions pour le retour à domicile.",
+    "abreviation": "FO",
+    "anglais": {
+      "terme": "eye examination with dilating drops (fundus examination)",
+      "exemple": "Your eyesight may be blurred afterwards: please read the instructions."
+    },
+    "synonymes": [
+      "examen du fond d’œil"
+    ],
+    "pieges": [],
+    "lies": [
+      "gloss-glaucome",
+      "gloss-diabete"
+    ]
+  }
+]

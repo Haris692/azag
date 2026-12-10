@@ -10,6 +10,13 @@ const PageCompetence = lazy(() => import('@/modules/referentiel/PageCompetence')
 const PageCouverture = lazy(() => import('@/modules/couverture/PageCouverture'))
 const PageReglementaire = lazy(() => import('@/modules/reglementaire/PageReglementaire'))
 const PageParametres = lazy(() => import('@/modules/parametres/PageParametres'))
+const PageGlossaire = lazy(() => import('@/modules/glossaire/PageGlossaire'))
+const PageTerme = lazy(() => import('@/modules/glossaire/PageTerme'))
+const PageJeux = lazy(() => import('@/modules/glossaire/jeux/PageJeux'))
+const PageJeu = lazy(() => import('@/modules/glossaire/jeux/PageJeu'))
+const PageFlashcards = lazy(() => import('@/modules/flashcards/PageFlashcards'))
+const PageQcm = lazy(() => import('@/modules/qcm/PageQcm'))
+const PageErreurs = lazy(() => import('@/modules/erreurs/PageErreurs'))
 const PageBientot = lazy(() =>
   import('@/modules/bientot/PageBientot').then((m) => ({ default: m.PageBientot })),
 )
@@ -21,6 +28,10 @@ const PAGES: Record<string, RouteObject['element']> = {
   couverture: <PageCouverture />,
   reglementaire: <PageReglementaire />,
   parametres: <PageParametres />,
+  glossaire: <PageGlossaire />,
+  flashcards: <PageFlashcards />,
+  qcm: <PageQcm />,
+  erreurs: <PageErreurs />,
 }
 
 const routesModules: RouteObject[] = MODULES.map((m) => {
@@ -36,6 +47,9 @@ export const routes: RouteObject[] = [
     children: [
       ...routesModules,
       { path: 'referentiel/:id', element: <PageCompetence /> },
+      { path: 'glossaire/terme/:id', element: <PageTerme /> },
+      { path: 'glossaire/jeux', element: <PageJeux /> },
+      { path: 'glossaire/jeux/:jeu', element: <PageJeu /> },
       { path: '*', element: <PageIntrouvable /> },
     ],
   },

@@ -1,0 +1,3461 @@
+[
+  {
+    "id": "q-cp3-001",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV14",
+      "CP3.SFT7"
+    ],
+    "niveau": 1,
+    "tags": [
+      "remboursement",
+      "part AMO",
+      "parcours de soins"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "M. Hugo Ferrand, 42 ans, consulte le Dr Morel, son médecin traitant (médecin généraliste, secteur 1), à la MSP des Tilleuls. Quel montant l’Assurance maladie lui rembourse-t-elle pour cette consultation ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-consultation / 100 - reg:reste-a-charge.participation-forfaitaire.montant",
+    "unite": "EUR",
+    "etapes": [
+      "Base de remboursement : tarif conventionnel de la consultation, soit {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Dans le parcours de soins, l’Assurance maladie prend en charge {{reg:remboursement.taux-amo-consultation}} de cette base.",
+      "On retire la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}} : M. Ferrand est majeur et n’en est pas exonéré."
+    ],
+    "explication": "Le remboursement de l’Assurance maladie se calcule toujours sur la base de remboursement, multipliée par le taux de prise en charge. M. Ferrand consulte son médecin traitant : il est dans le parcours de soins coordonnés, donc au taux normal de {{reg:remboursement.taux-amo-consultation}}. La participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}} est ensuite déduite. Pièges fréquents : oublier cette déduction, ou la retirer de la base avant d’appliquer le taux.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-002",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV6"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ticket modérateur",
+      "remboursement"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "Mme Agathe Rolland, 29 ans, consulte le Dr Benali, son médecin traitant (généraliste, secteur 1). Quel est le montant du ticket modérateur de cette consultation ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 * (100 - reg:remboursement.taux-amo-consultation) / 100",
+    "unite": "EUR",
+    "etapes": [
+      "Base de remboursement : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "L’Assurance maladie prend en charge {{reg:remboursement.taux-amo-consultation}} de la base (avant participation forfaitaire).",
+      "Ticket modérateur = base − part prise en charge par l’Assurance maladie, c’est-à-dire la part de la base qui reste non couverte."
+    ],
+    "explication": "Le ticket modérateur (TM) est la partie de la base de remboursement que l’Assurance maladie ne prend pas en charge. Il ne comprend ni la participation forfaitaire, ni un éventuel dépassement d’honoraires. C’est souvent lui que rembourse la complémentaire santé : savoir le calculer t’aide à expliquer une facture au patient.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-003",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV14",
+      "CP3.SFR6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "reste à charge",
+      "sans complémentaire"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "M. Thierry Navarro, 55 ans, sans complémentaire santé, consulte le Dr Morel, son médecin traitant (généraliste, secteur 1). Il règle la consultation sans tiers payant. Une fois remboursé par l’Assurance maladie, quelle somme reste finalement à sa charge ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 - (reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-consultation / 100 - reg:reste-a-charge.participation-forfaitaire.montant)",
+    "unite": "EUR",
+    "etapes": [
+      "M. Navarro paie au cabinet le tarif de la consultation : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "L’Assurance maladie lui rembourse {{reg:tarifs.consultation-generaliste-secteur1}} × {{reg:remboursement.taux-amo-consultation}}, moins la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}}.",
+      "Reste à charge = montant payé − remboursement de l’Assurance maladie (il correspond au ticket modérateur + la participation forfaitaire)."
+    ],
+    "explication": "Sans complémentaire, le patient garde à sa charge le ticket modérateur et la participation forfaitaire. Le reste à charge se calcule toujours de la même façon : ce que le patient a payé, moins ce qui lui est remboursé. Tu peux ainsi répondre précisément au patient qui demande « combien cela va vraiment me coûter ? », sans donner d’estimation au hasard.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3",
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-004",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SAV12",
+      "CP3.SFT7"
+    ],
+    "niveau": 2,
+    "tags": [
+      "hors parcours",
+      "médecin traitant",
+      "remboursement"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "Mme Léonie Barbier, 35 ans, a déclaré comme médecin traitant un généraliste d’un autre quartier de Lyon. Pour gagner du temps, elle consulte le Dr Benali (généraliste, secteur 1) sans être adressée par son médecin traitant ; il ne s’agit ni d’une urgence, ni d’une consultation loin de son domicile. Quel montant l’Assurance maladie lui rembourse-t-elle ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-hors-parcours / 100 - reg:reste-a-charge.participation-forfaitaire.montant",
+    "unite": "EUR",
+    "etapes": [
+      "Base de remboursement : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Hors parcours de soins coordonnés, le taux de prise en charge est minoré : {{reg:remboursement.taux-amo-hors-parcours}}.",
+      "On retire la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}}."
+    ],
+    "explication": "Mme Barbier consulte un autre généraliste que son médecin traitant, sans être adressée, hors urgence et sans être en déplacement : elle est hors parcours de soins coordonnés. Le taux de remboursement passe de {{reg:remboursement.taux-amo-consultation}} à {{reg:remboursement.taux-amo-hors-parcours}}, puis la participation forfaitaire est déduite. Une complémentaire responsable ne rembourse pas cette majoration du ticket modérateur. Dans la FSE, la situation de parcours doit être renseignée exactement : c’est une information à recueillir auprès de la patiente.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-005",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SAV12",
+      "CP3.SAV5"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ALD",
+      "affection de longue durée",
+      "participation forfaitaire"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "M. Gérard Lemoine, 67 ans, est en affection de longue durée (ALD) pour un diabète. Il consulte le Dr Morel, son médecin traitant (généraliste, secteur 1), qui t’indique que la consultation est en rapport avec l’ALD. Quel montant l’Assurance maladie rembourse-t-elle ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-ald / 100 - reg:reste-a-charge.participation-forfaitaire.montant",
+    "unite": "EUR",
+    "etapes": [
+      "Base de remboursement : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Soins en rapport avec l’ALD : prise en charge à {{reg:remboursement.taux-amo-ald}} de la base.",
+      "La participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}} reste due : on la déduit."
+    ],
+    "explication": "Pour les soins en rapport avec une ALD, l’Assurance maladie prend en charge l’intégralité de la base de remboursement, dans la limite des tarifs conventionnels. Mais l’ALD n’exonère pas de la participation forfaitaire : seuls les mineurs, les femmes enceintes à partir du 6e mois, les bénéficiaires de la C2S et de l’AME en sont dispensés. C’est le médecin qui indique si la consultation est en rapport avec l’ALD ; tu le reportes dans la FSE.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-006",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SAV12"
+    ],
+    "niveau": 2,
+    "tags": [
+      "mineur",
+      "exonération",
+      "participation forfaitaire"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "Inès Lopez, 12 ans, accompagnée de sa mère, vient en consultation simple chez le Dr Benali, son médecin traitant (généraliste, secteur 1). Quel montant l’Assurance maladie rembourse-t-elle ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-consultation / 100",
+    "unite": "EUR",
+    "etapes": [
+      "Base de remboursement : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Taux du parcours de soins : {{reg:remboursement.taux-amo-consultation}}.",
+      "Inès est mineure : aucune participation forfaitaire à déduire."
+    ],
+    "explication": "Les mineurs sont exonérés de la participation forfaitaire : la part de l’Assurance maladie est donc simplement la base multipliée par le taux. Retiens aussi que les enfants de moins de 16 ans ne subissent pas de minoration hors parcours de soins. Au moment de facturer, vérifie toujours l’âge du bénéficiaire des soins, et pas seulement celui de l’assuré dont il dépend.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-007",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFO1",
+      "CP3.SAV12",
+      "CP3.SFT7"
+    ],
+    "niveau": 3,
+    "tags": [
+      "tiers payant",
+      "encaissement",
+      "ticket modérateur"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "Mme Fatou Sow, 38 ans, consulte le Dr Morel, son médecin traitant (généraliste, secteur 1). Le Dr Morel lui applique le tiers payant sur la part obligatoire uniquement : l’Assurance maladie lui versera directement sa part. Quel montant encaisses-tu auprès de Mme Sow ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 - reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-consultation / 100",
+    "unite": "EUR",
+    "etapes": [
+      "Tarif de la consultation : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Avec le tiers payant sur la part obligatoire, l’Assurance maladie paie directement au Dr Morel {{reg:tarifs.consultation-generaliste-secteur1}} × {{reg:remboursement.taux-amo-consultation}}.",
+      "Mme Sow ne règle que la différence, c’est-à-dire le ticket modérateur ; la participation forfaitaire n’est pas encaissée au comptoir."
+    ],
+    "explication": "Le tiers payant dispense le patient d’avancer la part prise en charge par l’Assurance maladie : sans tiers payant complémentaire, tu n’encaisses que le ticket modérateur. La participation forfaitaire n’est pas réclamée au comptoir : l’Assurance maladie la récupère plus tard, en général en la déduisant de remboursements ultérieurs. Erreur classique : l’encaisser en plus, la patiente la paierait alors deux fois.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4",
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-008",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SAV12",
+      "CP3.SFR6"
+    ],
+    "niveau": 3,
+    "tags": [
+      "dépassement d’honoraires",
+      "secteur 2",
+      "reste à charge"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "aVerifier": true,
+    "noteVerification": "La base de remboursement d’une consultation en secteur 2 hors OPTAM est marquée « à vérifier » dans reglementaire.json : confirmer sur ameli.fr qu’elle s’applique à une consultation de dermatologue.",
+    "type": "calcul",
+    "enonce": "Mme Clara Joly, 45 ans, sans complémentaire santé, est adressée par son médecin traitant au Dr Fontaine, dermatologue de la MSP (secteur 2, non adhérente à l’OPTAM), qui pratique un tarif de {{var:tarif}} €. Quel montant reste à la charge de Mme Joly après le remboursement de l’Assurance maladie ?",
+    "variables": {
+      "tarif": 55
+    },
+    "formule": "tarif - (reg:tarifs.base-remboursement-secteur2-non-optam * reg:remboursement.taux-amo-consultation / 100 - reg:reste-a-charge.participation-forfaitaire.montant)",
+    "unite": "EUR",
+    "etapes": [
+      "Mme Joly paie le tarif pratiqué : {{var:tarif}} €.",
+      "Le Dr Fontaine n’adhère pas à l’OPTAM : la base de remboursement est de {{reg:tarifs.base-remboursement-secteur2-non-optam}}.",
+      "Part de l’Assurance maladie : {{reg:tarifs.base-remboursement-secteur2-non-optam}} × {{reg:remboursement.taux-amo-consultation}}, moins la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}}.",
+      "Reste à charge = tarif payé − part de l’Assurance maladie."
+    ],
+    "explication": "L’Assurance maladie rembourse toujours sur la base de remboursement, jamais sur le tarif pratiqué : le dépassement d’honoraires (tarif − base) n’est jamais remboursé par elle. Chez un médecin de secteur 2 non adhérent à l’OPTAM, la base est de plus inférieure à celle du secteur 1, ce qui alourdit le reste à charge. Sans complémentaire, Mme Joly garde le dépassement, le ticket modérateur et la participation forfaitaire. Informer le patient des tarifs avant la consultation évite bien des contestations.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-009",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV14"
+    ],
+    "niveau": 2,
+    "tags": [
+      "forfait journalier",
+      "hospitalisation"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Hospitalisation : déroulement et prise en charge (F200)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+    },
+    "type": "calcul",
+    "enonce": "M. René Dumont, 79 ans, est hospitalisé dans le service de chirurgie orthopédique du CH des Quatre-Vents. Il entre le mardi 9 mars 2027 et sort le samedi 13 mars 2027. Il ne bénéficie d’aucune exonération. Quel est le montant total du forfait journalier hospitalier pour ce séjour ?",
+    "variables": {
+      "nbJours": 5
+    },
+    "formule": "nbJours * reg:hospitalisation.forfait-journalier",
+    "unite": "EUR",
+    "etapes": [
+      "Le forfait est dû chaque jour, jour de sortie compris : du mardi au samedi, cela fait {{var:nbJours}} jours.",
+      "Montant total : {{var:nbJours}} × {{reg:hospitalisation.forfait-journalier}}."
+    ],
+    "explication": "Le forfait journalier hospitalier correspond aux frais d’hébergement et de repas ; il est dû pour chaque jour d’hospitalisation, y compris le jour de sortie. Il n’est pas remboursé par l’Assurance maladie : il reste à la charge du patient ou de sa complémentaire, sauf exonération (C2S, AME, fin de grossesse, nouveau-né, accident du travail…). Erreur fréquente : compter les nuits au lieu des jours.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-010",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFO1",
+      "CP3.SAV12",
+      "CP3.SAV13"
+    ],
+    "niveau": 1,
+    "tags": [
+      "rendu de monnaie",
+      "espèces",
+      "encaissement"
+    ],
+    "type": "calcul",
+    "enonce": "Mme Hélène Brunet vient de consulter le Dr Morel (généraliste, secteur 1), sans tiers payant. Elle règle la consultation au tarif conventionnel avec un billet de {{var:billet}} €. Combien d’argent dois-tu lui rendre ?",
+    "variables": {
+      "billet": 50
+    },
+    "formule": "billet - reg:tarifs.consultation-generaliste-secteur1",
+    "unite": "EUR",
+    "etapes": [
+      "Montant dû : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Rendu de monnaie = somme reçue − montant dû = {{var:billet}} € − {{reg:tarifs.consultation-generaliste-secteur1}}."
+    ],
+    "explication": "Annonce le montant dû, puis la somme reçue (« sur {{var:billet}} € »), et compte la monnaie à voix haute en la rendant : c’est la méthode la plus sûre pour éviter erreurs et contestations. Laisse le billet reçu en vue sur le comptoir jusqu’à la fin du rendu, puis range-le. Enregistre l’encaissement en espèces dans FactuVital pour que l’état de caisse soit juste le soir.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-011",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFO1",
+      "CP3.SAV12",
+      "CP3.SFT7"
+    ],
+    "niveau": 2,
+    "tags": [
+      "encaissement",
+      "tiers payant",
+      "journal de caisse"
+    ],
+    "type": "calcul",
+    "enonce": "Vendredi après-midi, le Dr Benali (généraliste, secteur 1) a reçu des patients adultes, tous dans le parcours de soins, pour des consultations au tarif conventionnel : {{var:nbPaiementDirect}} ont réglé la totalité de la consultation, {{var:nbTiersPayantAmo}} ont bénéficié du tiers payant sur la part obligatoire seulement et {{var:nbTiersPayantIntegral}} du tiers payant intégral (parts obligatoire et complémentaire). Quel montant total as-tu encaissé auprès de ces patients ?",
+    "variables": {
+      "nbPaiementDirect": 6,
+      "nbTiersPayantAmo": 3,
+      "nbTiersPayantIntegral": 2
+    },
+    "formule": "nbPaiementDirect * reg:tarifs.consultation-generaliste-secteur1 + nbTiersPayantAmo * (reg:tarifs.consultation-generaliste-secteur1 - reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-consultation / 100)",
+    "unite": "EUR",
+    "etapes": [
+      "Paiement direct : {{var:nbPaiementDirect}} × {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Tiers payant sur la part obligatoire : chaque patient règle le ticket modérateur, soit {{reg:tarifs.consultation-generaliste-secteur1}} − ({{reg:tarifs.consultation-generaliste-secteur1}} × {{reg:remboursement.taux-amo-consultation}}) ; on multiplie par {{var:nbTiersPayantAmo}}.",
+      "Tiers payant intégral : rien à encaisser.",
+      "On additionne les montants."
+    ],
+    "explication": "Pour contrôler ta caisse, sépare les encaissements selon le mode de prise en charge. En tiers payant sur la part obligatoire, le patient ne règle que le ticket modérateur ; en tiers payant intégral, il ne règle rien au comptoir : l’Assurance maladie et la complémentaire paieront le praticien après télétransmission. Les montants attendus des organismes se suivent ensuite grâce aux retours NOEMIE.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-012",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFO1",
+      "CP3.SFO4",
+      "CP3.SAV12"
+    ],
+    "niveau": 2,
+    "tags": [
+      "état de caisse",
+      "fond de caisse",
+      "écart"
+    ],
+    "type": "calcul",
+    "enonce": "À la MSP des Tilleuls, le fond de caisse de l’accueil était ce matin de {{var:fondCaisse}} €. D’après le journal de caisse de FactuVital, les encaissements en espèces de la journée s’élèvent à {{var:especesEncaissees}} €. Ce soir, tu comptes {{var:especesComptees}} € en espèces dans la caisse. Quel montant manque-t-il ?",
+    "variables": {
+      "fondCaisse": 100,
+      "especesEncaissees": 150,
+      "especesComptees": 240
+    },
+    "formule": "fondCaisse + especesEncaissees - especesComptees",
+    "unite": "EUR",
+    "etapes": [
+      "Montant théorique en caisse = fond de caisse + espèces encaissées = {{var:fondCaisse}} € + {{var:especesEncaissees}} €.",
+      "Écart = montant théorique − montant compté ({{var:especesComptees}} €)."
+    ],
+    "explication": "L’état de caisse compare le montant théorique (fond de caisse + encaissements enregistrés) au montant réellement compté. N’oublie pas le fond de caisse : c’est l’erreur la plus fréquente. Un écart ne se « corrige » jamais avec ton argent ni en modifiant le logiciel : tu recomptes, tu cherches l’origine (erreur de rendu, encaissement non saisi), puis tu notes l’écart et tu le signales à ta hiérarchie.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-013",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV14"
+    ],
+    "niveau": 3,
+    "tags": [
+      "participation forfaitaire",
+      "plafond",
+      "imagerie"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "Au centre Imagerie Rhône Horizon, M. Bernard Fabre, 58 ans, passe dans la même journée {{var:nbActes}} examens de radiologie, tous réalisés et facturés séparément par le Dr Marchand. Quel montant total de participation forfaitaire sera retenu pour cette journée ?",
+    "variables": {
+      "nbActes": 5
+    },
+    "formule": "min(nbActes * reg:reste-a-charge.participation-forfaitaire.montant, reg:reste-a-charge.participation-forfaitaire.plafond-journalier)",
+    "unite": "EUR",
+    "etapes": [
+      "Sans plafond : {{var:nbActes}} × {{reg:reste-a-charge.participation-forfaitaire.montant}}.",
+      "Plafond journalier pour un même professionnel : {{reg:reste-a-charge.participation-forfaitaire.plafond-journalier}} (soit quatre participations).",
+      "On retient le plus petit des deux montants."
+    ],
+    "explication": "La participation forfaitaire s’applique aux consultations et actes des médecins, aux examens de radiologie et aux analyses de biologie, avec un double plafond : par jour et par professionnel, et par an ({{reg:reste-a-charge.participation-forfaitaire.plafond-annuel}}). Ici, le plafond journalier est atteint. Ce n’est pas toi qui la retiens : l’Assurance maladie la déduit de ses remboursements. Mais tu dois pouvoir l’expliquer au patient surpris par son relevé.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-014",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV14"
+    ],
+    "niveau": 3,
+    "tags": [
+      "franchise médicale",
+      "transport sanitaire",
+      "plafond"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "calcul",
+    "enonce": "Mme Nicole Vasseur, 70 ans, sans exonération, effectue dans la même journée {{var:nbTransports}} trajets en taxi conventionné prescrits par son médecin : de son domicile au CH des Quatre-Vents, du CH au centre Imagerie Rhône Horizon, puis retour à domicile. Quel montant total de franchise médicale l’Assurance maladie retiendra-t-elle pour ces transports ?",
+    "variables": {
+      "nbTransports": 3
+    },
+    "formule": "min(nbTransports * reg:reste-a-charge.franchise.transport, reg:reste-a-charge.franchise.transport-plafond-journalier)",
+    "unite": "EUR",
+    "etapes": [
+      "Franchise par transport : {{reg:reste-a-charge.franchise.transport}} ; sans plafond, on aurait {{var:nbTransports}} × {{reg:reste-a-charge.franchise.transport}}.",
+      "Plafond journalier des franchises sur les transports : {{reg:reste-a-charge.franchise.transport-plafond-journalier}}.",
+      "On retient le plus petit des deux montants."
+    ],
+    "explication": "Les franchises médicales s’appliquent aux boîtes de médicaments, aux actes paramédicaux et aux transports sanitaires, avec des plafonds journaliers et un plafond annuel ({{reg:reste-a-charge.franchise.plafond-annuel}}). Elles ne sont pas payées au comptoir : l’Assurance maladie les déduit de ses remboursements. Les mineurs, les femmes enceintes à partir du 6e mois et les bénéficiaires de la C2S ou de l’AME en sont exonérés.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-015",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV10",
+      "CP3.SAV12"
+    ],
+    "niveau": 2,
+    "tags": [
+      "Alsace-Moselle",
+      "régime local",
+      "remboursement"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Taux du régime local (valeur réglementaire marquée à vérifier) et maintien de la participation forfaitaire pour ses bénéficiaires : à confirmer sur ameli.fr.",
+    "type": "calcul",
+    "enonce": "Pendant un stage dans un cabinet médical de Metz, tu reçois M. Lucas Weber, 46 ans, salarié d’une entreprise mosellane et bénéficiaire du régime local d’Alsace-Moselle. Il consulte son médecin traitant (généraliste, secteur 1). Quel montant lui rembourse l’Assurance maladie (régime général et régime local) ?",
+    "variables": {},
+    "formule": "reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-alsace-moselle-consultation / 100 - reg:reste-a-charge.participation-forfaitaire.montant",
+    "unite": "EUR",
+    "etapes": [
+      "Base de remboursement : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+      "Taux pour un bénéficiaire du régime local : {{reg:remboursement.taux-amo-alsace-moselle-consultation}}.",
+      "On déduit la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}}."
+    ],
+    "explication": "Le régime local d’Alsace-Moselle complète obligatoirement le régime général pour les assurés qui y ont droit (notamment les salariés d’entreprises du Bas-Rhin, du Haut-Rhin et de la Moselle) : le taux de remboursement est plus élevé. La participation forfaitaire reste déduite. Le régime local figure dans les droits de l’assuré (carte Vitale, attestation) et doit être correctement repris dans la FSE.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-016",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SAV14"
+    ],
+    "niveau": 2,
+    "tags": [
+      "hospitalisation",
+      "frais de séjour",
+      "part AMO"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Hospitalisation : déroulement et prise en charge (F200)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+    },
+    "type": "calcul",
+    "enonce": "Au bureau des admissions du CH des Quatre-Vents, tu prépares la facture du séjour de Mme Paulette Rivière, 72 ans, hospitalisée quatre jours en service de médecine. Les frais de séjour s’élèvent à {{var:fraisSejour}} €. Aucun acte atteignant le seuil des actes lourds n’a été réalisé et Mme Rivière n’a pas d’exonération. Quelle part de ces frais de séjour l’Assurance maladie prend-elle en charge (hors forfait journalier) ?",
+    "variables": {
+      "fraisSejour": 2400
+    },
+    "formule": "fraisSejour * reg:remboursement.taux-amo-hospitalisation / 100",
+    "unite": "EUR",
+    "etapes": [
+      "Taux de prise en charge des frais d’hospitalisation : {{reg:remboursement.taux-amo-hospitalisation}}.",
+      "Part de l’Assurance maladie = {{var:fraisSejour}} € × {{reg:remboursement.taux-amo-hospitalisation}}."
+    ],
+    "explication": "Pour une hospitalisation, l’Assurance maladie prend en charge les frais de séjour au taux de {{reg:remboursement.taux-amo-hospitalisation}} ; le ticket modérateur restant revient au patient ou à sa complémentaire, tout comme le forfait journalier. Cas particuliers à connaître : prise en charge intégrale à partir du {{reg:hospitalisation.prise-en-charge-integrale-jour}}e jour d’hospitalisation consécutif, pour les soins liés à une ALD, en maternité ou en accident du travail ; forfait de {{reg:reste-a-charge.forfait-actes-lourds.montant}} à la place du ticket modérateur si un acte d’un tarif au moins égal à {{reg:reste-a-charge.forfait-actes-lourds.seuil}} est réalisé.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-017",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFT11",
+      "CP3.SAV20",
+      "CP3.SFT16"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "pièce d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Laure Vincent vient pour la première fois à la MSP des Tilleuls. Selon les règles d’identitovigilance, quel document te permet de vérifier son identité ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Sa carte Vitale"
+      },
+      {
+        "id": "b",
+        "texte": "Sa carte nationale d’identité"
+      },
+      {
+        "id": "c",
+        "texte": "Sa carte de complémentaire santé"
+      },
+      {
+        "id": "d",
+        "texte": "Son attestation de droits à l’Assurance maladie"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "Seul un titre d’identité à haut niveau de confiance (carte nationale d’identité, passeport, titre de séjour) permet de contrôler l’identité déclinée par la patiente. La carte Vitale, la carte de complémentaire et l’attestation de droits prouvent des droits à une prise en charge, pas une identité : elles ne comportent pas tous les traits stricts. Réflexe : identité déclinée par la patiente, puis comparée à la pièce d’identité, avant toute création de dossier.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-018",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SAV20",
+      "CP3.SFT11"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "traits stricts"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Parmi ces informations, lesquelles sont des traits d’identité stricts ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Nom de naissance"
+      },
+      {
+        "id": "b",
+        "texte": "Date de naissance"
+      },
+      {
+        "id": "c",
+        "texte": "Lieu de naissance"
+      },
+      {
+        "id": "d",
+        "texte": "Sexe"
+      },
+      {
+        "id": "e",
+        "texte": "Nom utilisé (nom d’usage, par exemple nom d’épouse)"
+      },
+      {
+        "id": "f",
+        "texte": "Numéro de téléphone"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "variables": {},
+    "explication": "Les traits stricts sont ceux de l’état civil : nom de naissance, prénom(s) de naissance, date de naissance, sexe et lieu de naissance. Ils se recopient tels qu’ils figurent sur la pièce d’identité et servent à identifier le patient sans ambiguïté. Le nom utilisé et le téléphone sont des traits complémentaires : utiles, mais ils peuvent changer (mariage, déménagement). Piège classique : enregistrer le nom d’épouse à la place du nom de naissance, ce qui crée des doublons.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-019",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SAV20",
+      "CP3.SFT11",
+      "CP3.SFT5"
+    ],
+    "niveau": 3,
+    "tags": [
+      "identitovigilance",
+      "INS",
+      "statut d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "M. Bastien Leroux décline son identité ; tu la compares à son passeport, qui concorde. Tu interroges ensuite le téléservice INSi depuis DPI Horizon : l’identité renvoyée est identique. Quel est le statut de son identité dans le dossier ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Identité provisoire"
+      },
+      {
+        "id": "b",
+        "texte": "Identité récupérée"
+      },
+      {
+        "id": "c",
+        "texte": "Identité validée"
+      },
+      {
+        "id": "d",
+        "texte": "Identité qualifiée"
+      }
+    ],
+    "reponse": "d",
+    "variables": {},
+    "explication": "L’identité qualifiée réunit deux conditions : l’INS a été récupérée et vérifiée par le téléservice INSi, et l’identité a été contrôlée sur une pièce à haut niveau de confiance. Avec seulement le contrôle de la pièce, elle serait « validée » ; avec seulement l’appel à INSi, « récupérée » ; sans l’un ni l’autre, « provisoire ». Seule une identité qualifiée permet d’utiliser l’INS pour référencer et échanger les données de santé.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-020",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SAV20",
+      "CP3.SAV6"
+    ],
+    "niveau": 1,
+    "tags": [
+      "INS",
+      "INSi",
+      "identitovigilance"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "texte-a-trous",
+    "enonce": "Complète la description de l’identité nationale de santé (INS).",
+    "texte": "L’INS est composée du [[t1]] INS (le NIR ou le NIA de la personne) et de cinq traits [[t2]] : nom de naissance, prénom(s) de naissance, date de naissance, sexe et lieu de naissance. Elle est récupérée et vérifiée grâce au téléservice [[t3]], accessible depuis le logiciel métier.",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": [
+          "matricule"
+        ],
+        "choix": [
+          "matricule",
+          "code",
+          "numéro de lot"
+        ]
+      },
+      {
+        "id": "t2",
+        "reponses": [
+          "stricts"
+        ],
+        "choix": [
+          "stricts",
+          "complémentaires",
+          "facultatifs"
+        ]
+      },
+      {
+        "id": "t3",
+        "reponses": [
+          "INSi"
+        ],
+        "choix": [
+          "INSi",
+          "ADRi",
+          "NOEMIE"
+        ]
+      }
+    ],
+    "variables": {},
+    "explication": "L’INS associe un matricule (le NIR, ou le NIA pour une personne en cours d’immatriculation) aux traits stricts de l’état civil. Le téléservice INSi permet de la récupérer, à partir de la carte Vitale ou des traits d’identité, puis de la vérifier. Ne le confonds pas avec ADRi, qui sert à consulter les droits à l’Assurance maladie, ni avec NOEMIE, qui désigne les retours des caisses après télétransmission.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-021",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFT1",
+      "CP3.SFT11",
+      "CP3.SFT5",
+      "CP3.SFT14",
+      "CP3.SFO2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "dossier administratif",
+      "première consultation",
+      "identitovigilance"
+    ],
+    "type": "ordre",
+    "enonce": "Un nouveau patient arrive à l’accueil de la MSP des Tilleuls pour une première consultation. Remets dans l’ordre les étapes de la constitution de son dossier administratif.",
+    "elements": [
+      "Saluer le patient et lui faire décliner son identité (nom de naissance, prénom, date de naissance) par des questions ouvertes.",
+      "Contrôler sa pièce d’identité et la comparer à l’identité déclinée.",
+      "Rechercher dans DPI Horizon s’il existe déjà un dossier à son nom, pour éviter un doublon.",
+      "Créer le dossier en recopiant les traits stricts tels qu’ils figurent sur la pièce d’identité.",
+      "Lire la carte Vitale et vérifier les droits à l’Assurance maladie et à la complémentaire.",
+      "Numériser les documents, les nommer selon la convention, les rattacher au dossier et rendre les originaux."
+    ],
+    "variables": {},
+    "explication": "On part toujours de l’identité : déclinée par le patient, puis contrôlée sur une pièce d’identité. On cherche ensuite un éventuel dossier existant avant toute création, car un doublon disperse ou mélange les informations. Une fois le dossier créé avec les traits stricts, on enregistre la couverture sociale, puis on numérise et classe les justificatifs. Rendre les originaux tout de suite évite de garder des documents personnels au comptoir.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1",
+      "CP3.CR2",
+      "CP3.CR3",
+      "CT2.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-022",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT1",
+      "CP3.SFT16",
+      "CP3.SAV1",
+      "CP3.SAV21"
+    ],
+    "niveau": 1,
+    "tags": [
+      "documents",
+      "première consultation",
+      "accueil"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Pour une première consultation à la MSP des Tilleuls, quels documents administratifs demandes-tu au patient ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Sa pièce d’identité"
+      },
+      {
+        "id": "b",
+        "texte": "Sa carte Vitale ou l’appli carte Vitale (à défaut, une attestation de droits)"
+      },
+      {
+        "id": "c",
+        "texte": "Sa carte de complémentaire santé"
+      },
+      {
+        "id": "d",
+        "texte": "Son dernier avis d’imposition"
+      },
+      {
+        "id": "e",
+        "texte": "Un relevé d’identité bancaire"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "La consigne de la MSP pour une première consultation est claire : carte Vitale (ou appli carte Vitale), pièce d’identité et carte de complémentaire santé, ainsi que les derniers comptes rendus ou ordonnances pour le médecin. L’avis d’imposition et le relevé d’identité bancaire n’ont aucune utilité pour la prise en charge : les demander irait contre le principe de minimisation des données. Rappeler ces documents dès la prise de rendez-vous fait gagner du temps à l’accueil.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3",
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-023",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT16",
+      "CP3.SAV16"
+    ],
+    "niveau": 2,
+    "tags": [
+      "complémentaire santé",
+      "tiers payant",
+      "validité"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Mme Yasmine Belkacem présente sa carte de complémentaire santé pour bénéficier du tiers payant. Que vérifies-tu ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La période de validité couvre la date des soins"
+      },
+      {
+        "id": "b",
+        "texte": "Son nom figure parmi les bénéficiaires de la carte"
+      },
+      {
+        "id": "c",
+        "texte": "Le numéro de l’organisme complémentaire et les prestations ouvertes au tiers payant"
+      },
+      {
+        "id": "d",
+        "texte": "Le montant de sa cotisation mensuelle"
+      },
+      {
+        "id": "e",
+        "texte": "Le motif de sa consultation, pour vérifier qu’il est bien couvert"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "Une carte de complémentaire n’est utilisable que si elle est valide à la date des soins et si la patiente y figure comme bénéficiaire (une carte familiale liste plusieurs personnes). Le numéro de l’organisme et les prestations ouvertes au tiers payant te disent si et comment facturer la part complémentaire. La cotisation ne te regarde pas, et le motif de consultation est une information médicale qui n’a pas à être confrontée à la carte. Une carte périmée est une cause fréquente de rejet : en cas de doute, demande l’attestation à jour.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-024",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT6",
+      "CP3.SAV11",
+      "CP3.SFT15",
+      "CP3.SFT16"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits",
+      "carte Vitale",
+      "ADRi"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Pour connaître les droits à l’Assurance maladie obligatoire d’un patient au moment de la facturation, quelles sources sont fiables ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La lecture de sa carte Vitale"
+      },
+      {
+        "id": "b",
+        "texte": "Son appli carte Vitale, si FactuVital est compatible"
+      },
+      {
+        "id": "c",
+        "texte": "Son attestation de droits à jour"
+      },
+      {
+        "id": "d",
+        "texte": "La consultation des droits en ligne (service ADRi) depuis FactuVital"
+      },
+      {
+        "id": "e",
+        "texte": "Sa carte de complémentaire santé"
+      },
+      {
+        "id": "f",
+        "texte": "Sa pièce d’identité"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "variables": {},
+    "explication": "La carte Vitale (physique ou appli), l’attestation de droits et le service en ligne ADRi renseignent la situation de l’assuré auprès de l’Assurance maladie obligatoire ; ADRi a l’avantage de donner les droits à jour, même si la carte n’a pas été actualisée. La carte de complémentaire ne concerne que l’organisme complémentaire, et la pièce d’identité prouve l’identité, pas les droits. Des droits vérifiés au moment de la FSE, ce sont autant de rejets en moins.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-025",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SAV20",
+      "CP3.SFT16",
+      "CP3.SAV11"
+    ],
+    "niveau": 1,
+    "tags": [
+      "carte Vitale",
+      "identitovigilance"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) et identité nationale de santé — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "La carte Vitale est une pièce d’identité : elle suffit pour vérifier l’identité d’un patient.",
+    "reponse": false,
+    "variables": {},
+    "explication": "Faux. La carte Vitale atteste des droits à l’Assurance maladie ; elle ne comporte pas tous les traits stricts et ne prouve pas l’identité de la personne qui la présente. Elle sert à facturer et peut aider à interroger le téléservice INSi, mais le contrôle de l’identité se fait sur un titre d’identité (carte nationale d’identité, passeport, titre de séjour). Réflexe : la carte Vitale pour les droits, la pièce d’identité pour l’identité.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-026",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT6",
+      "CP3.SAV11",
+      "CP3.SAV6"
+    ],
+    "niveau": 1,
+    "tags": [
+      "CPS",
+      "SESAM-Vitale",
+      "lecteur de cartes"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Dans le système SESAM-Vitale, quelle carte permet au praticien de s’authentifier et de signer électroniquement les feuilles de soins électroniques (FSE) ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La carte Vitale du patient"
+      },
+      {
+        "id": "b",
+        "texte": "La carte de professionnel de santé (CPS)"
+      },
+      {
+        "id": "c",
+        "texte": "La carte bancaire de la structure"
+      },
+      {
+        "id": "d",
+        "texte": "La carte de complémentaire santé du patient"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "La carte de professionnel de santé (CPS) identifie le praticien et lui permet de signer la FSE ; la carte Vitale (ou l’appli carte Vitale) identifie l’assuré et ses droits. Les deux sont lues par le lecteur relié à FactuVital. La CPS est personnelle : son code ne se communique pas et elle ne doit pas rester dans un lecteur sans surveillance. La FSE engage le praticien : c’est sa CPS qui la signe, même quand le secrétariat la prépare.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5"
+    ]
+  },
+  {
+    "id": "q-cp3-027",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT6",
+      "CP3.SFT7",
+      "CP3.SFT8",
+      "CP3.SFO3"
+    ],
+    "niveau": 2,
+    "tags": [
+      "FSE",
+      "facturation",
+      "FactuVital"
+    ],
+    "type": "ordre",
+    "enonce": "M. Olivier Masson sort de sa consultation avec le Dr Morel. Remets dans l’ordre les étapes de la facturation avec FactuVital.",
+    "elements": [
+      "Vérifier que la CPS du Dr Morel est active dans le lecteur.",
+      "Lire la carte Vitale (ou l’appli carte Vitale) de M. Masson.",
+      "Sélectionner le bénéficiaire des soins et contrôler ses droits.",
+      "Saisir les actes indiqués par le Dr Morel et la situation du patient (parcours de soins, ALD, tiers payant…).",
+      "Valider et sécuriser la FSE.",
+      "Encaisser la somme due par le patient et lui remettre un justificatif s’il le souhaite.",
+      "Télétransmettre le lot de FSE et contrôler l’accusé de réception logique (ARL)."
+    ],
+    "variables": {},
+    "explication": "La FSE se construit dans cet ordre : cartes (CPS puis carte Vitale), bénéficiaire et droits, actes, sécurisation, encaissement, puis télétransmission. Les actes sont ceux indiqués par le praticien : ce n’est pas au secrétariat de les choisir. La télétransmission se fait régulièrement, de préférence chaque jour, pour respecter les délais réglementaires de transmission ; l’accusé de réception logique (ARL) confirme que la caisse a bien reçu le lot.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4",
+      "CP3.CR5"
+    ]
+  },
+  {
+    "id": "q-cp3-028",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT7",
+      "CP3.SAV11"
+    ],
+    "niveau": 2,
+    "tags": [
+      "mode dégradé",
+      "FSE",
+      "carte Vitale absente"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Confirmer sur ameli.fr l’obligation actuelle d’adresser une feuille de soins papier (duplicata) à la caisse pour une FSE en mode dégradé, compte tenu des évolutions liées à ADRi et à l’appli carte Vitale.",
+    "type": "choix-unique",
+    "enonce": "Dans FactuVital, que signifie établir une FSE « en mode dégradé » ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Établir la FSE sans la carte Vitale du patient (absente ou illisible), à partir de ses données administratives"
+      },
+      {
+        "id": "b",
+        "texte": "Établir la FSE sans la CPS du praticien"
+      },
+      {
+        "id": "c",
+        "texte": "Remplir une feuille de soins papier à la place de la FSE"
+      },
+      {
+        "id": "d",
+        "texte": "Envoyer la FSE par courriel au lieu de la télétransmettre"
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "Le mode dégradé permet de facturer électroniquement quand la carte Vitale ne peut pas être lue (oubliée, défectueuse) : tu saisis les données de l’assuré, de préférence vérifiées avec ADRi ou une attestation de droits. La CPS du praticien reste indispensable pour signer. En principe, une feuille de soins papier doit alors être adressée à la caisse en parallèle : suis la procédure de ta structure. La feuille de soins papier seule est une autre solution, utilisée par exemple en cas de panne du système.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5"
+    ]
+  },
+  {
+    "id": "q-cp3-029",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT7",
+      "CP3.SAV6",
+      "CP3.SAV11"
+    ],
+    "niveau": 2,
+    "tags": [
+      "FSE",
+      "ARL",
+      "NOEMIE"
+    ],
+    "type": "texte-a-trous",
+    "enonce": "Complète la description du circuit de la feuille de soins électronique.",
+    "texte": "La FSE est signée électroniquement grâce à la [[t1]] du praticien, puis télétransmise par lots. Pour chaque lot, la caisse renvoie d’abord un [[t2]], qui confirme la bonne réception. Les retours [[t3]] indiquent ensuite les paiements et les rejets : tu les rapproches de tes factures.",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": [
+          "CPS"
+        ],
+        "choix": [
+          "CPS",
+          "carte Vitale",
+          "carte bancaire"
+        ]
+      },
+      {
+        "id": "t2",
+        "reponses": [
+          "ARL"
+        ],
+        "choix": [
+          "ARL",
+          "INS",
+          "RIB"
+        ]
+      },
+      {
+        "id": "t3",
+        "reponses": [
+          "NOEMIE"
+        ],
+        "choix": [
+          "NOEMIE",
+          "INSi",
+          "PMSI"
+        ]
+      }
+    ],
+    "variables": {},
+    "explication": "Le circuit SESAM-Vitale se lit en trois temps : signature avec la CPS, accusé de réception logique (ARL) pour chaque lot, puis retours NOEMIE (norme ouverte d’échanges entre la maladie et les intervenants extérieurs) facture par facture. Un ARL positif ne veut pas dire que la facture est payée : seul le retour NOEMIE de paiement le confirme. Ne confonds pas avec INSi (identité) ou le PMSI (activité hospitalière).",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5",
+      "CP3.CR6"
+    ]
+  },
+  {
+    "id": "q-cp3-030",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT7",
+      "CP3.SAV23",
+      "CP3.SFO3"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ARL",
+      "télétransmission",
+      "lot"
+    ],
+    "type": "choix-unique",
+    "enonce": "Ce matin, FactuVital affiche un ARL négatif pour le lot de FSE télétransmis hier soir. Que signifie-t-il ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Toutes les FSE du lot ont été payées"
+      },
+      {
+        "id": "b",
+        "texte": "La caisse n’a pas accepté le lot : il n’est pas pris en compte et doit être renvoyé"
+      },
+      {
+        "id": "c",
+        "texte": "Un des patients du lot n’a plus de droits ouverts"
+      },
+      {
+        "id": "d",
+        "texte": "La complémentaire a refusé le tiers payant"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "L’accusé de réception logique porte sur le lot entier : négatif, il signifie que la caisse n’a pas pu le traiter (problème technique ou de format), donc aucune FSE du lot n’est prise en compte. Il faut identifier la cause, souvent indiquée par le logiciel, puis renvoyer le lot sans attendre pour ne pas dépasser les délais. Les droits d’un patient ou un refus de la complémentaire apparaissent, eux, dans les retours NOEMIE, facture par facture.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5"
+    ]
+  },
+  {
+    "id": "q-cp3-031",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT15",
+      "CP3.SFO4",
+      "CP3.SFR5",
+      "CP3.SAV23"
+    ],
+    "niveau": 3,
+    "tags": [
+      "NOEMIE",
+      "rejet",
+      "refacturation"
+    ],
+    "type": "ordre",
+    "enonce": "Remets dans l’ordre les étapes du traitement d’un rejet signalé par un retour NOEMIE.",
+    "elements": [
+      "Ouvrir dans FactuVital les retours NOEMIE reçus et repérer les factures rejetées.",
+      "Lire le code et le libellé du motif de rejet de chaque facture.",
+      "Rechercher la cause : droits du patient (ADRi), identité saisie, caisse, actes facturés.",
+      "Corriger le dossier ou la facture à partir d’informations vérifiées.",
+      "Refacturer à l’organisme concerné.",
+      "Noter le traitement du rejet et contrôler le paiement au retour NOEMIE suivant."
+    ],
+    "variables": {},
+    "explication": "Un rejet se traite méthodiquement : lire le motif, chercher la cause réelle, corriger à partir d’une source fiable, refacturer, puis suivre jusqu’au paiement. Renvoyer une facture sans rien corriger produit le même rejet. La traçabilité (qui a corrigé quoi, et quand) permet à un collègue de reprendre le dossier et évite les doubles facturations. Si le motif reste incompris, contacte la caisse avec le numéro de facture et le code du rejet.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR6"
+    ]
+  },
+  {
+    "id": "q-cp3-032",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT15",
+      "CP3.SFT16",
+      "CP3.SAV11"
+    ],
+    "niveau": 2,
+    "tags": [
+      "NOEMIE",
+      "rejet",
+      "NIR"
+    ],
+    "type": "choix-unique",
+    "enonce": "Un retour NOEMIE rejette la FSE de Mme Chantal Perret avec le motif « assuré inconnu ». Quelle est ta première action ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Supprimer la facture dans FactuVital"
+      },
+      {
+        "id": "b",
+        "texte": "Renvoyer la même FSE sans modification"
+      },
+      {
+        "id": "c",
+        "texte": "Comparer le NIR et l’identité saisis avec son dossier et ses justificatifs, puis consulter ses droits"
+      },
+      {
+        "id": "d",
+        "texte": "Appeler Mme Perret pour lui demander de régler la totalité de la consultation"
+      }
+    ],
+    "reponse": "c",
+    "variables": {},
+    "explication": "« Assuré inconnu » signale souvent une erreur de saisie (NIR, date de naissance, rang du bénéficiaire) ou une caisse mal renseignée. Tu compares donc les données de la facture avec les justificatifs et tu consultes ses droits (ADRi) avant de corriger. Supprimer la facture ferait perdre la trace de l’acte ; la renvoyer telle quelle produirait le même rejet ; réclamer la totalité à la patiente sans vérification n’est pas justifié.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR6",
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-033",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFR3",
+      "CP3.SFT2",
+      "CP3.SAV31"
+    ],
+    "niveau": 2,
+    "tags": [
+      "NOEMIE",
+      "praticien",
+      "message interne"
+    ],
+    "type": "canal",
+    "enonce": "Quel canal choisis-tu pour transmettre cette information au Dr Benali ?",
+    "information": "Un retour NOEMIE indique le rejet d’une FSE du Dr Benali pour une incohérence sur l’acte facturé. Tu dois lui demander de confirmer la cotation de l’acte ; ce n’est pas urgent et il est en consultation toute la matinée.",
+    "canauxProposes": [
+      "note-interne",
+      "telephone",
+      "email",
+      "courrier"
+    ],
+    "reponses": [
+      "note-interne"
+    ],
+    "variables": {},
+    "explication": "La procédure de la MSP prévoit d’informer les praticiens par message interne MessSanté Pro : l’information est tracée, elle ne dérange pas la consultation et le médecin la traitera entre deux patients. Le téléphone interromprait une consultation pour une demande non urgente. Un courriel classique n’est pas adapté à des données de patients, et le courrier est inutilement lent pour un collègue de la même structure. C’est au praticien de confirmer la cotation : tu corrigeras ensuite la facture.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR6",
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-034",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFR12",
+      "CP3.SFT5",
+      "CP3.SAV23",
+      "CP3.SFR4",
+      "CP3.SFT10",
+      "CP3.SAV22"
+    ],
+    "niveau": 2,
+    "tags": [
+      "mise à jour",
+      "logiciel",
+      "télétransmission"
+    ],
+    "type": "choix-unique",
+    "enonce": "FactuVital affiche un message : une mise à jour obligatoire doit être installée avant la fin du mois pour intégrer une évolution de la réglementation SESAM-Vitale. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu ignores le message tant que les FSE partent sans erreur"
+      },
+      {
+        "id": "b",
+        "texte": "Tu préviens ta hiérarchie, tu fais planifier l’installation selon la procédure et tu prends connaissance des nouveautés avant de facturer"
+      },
+      {
+        "id": "c",
+        "texte": "Tu télécharges une version gratuite du logiciel sur un site non officiel"
+      },
+      {
+        "id": "d",
+        "texte": "Tu désactives les mises à jour pour garder tes habitudes"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "Les logiciels de télétransmission évoluent avec la réglementation (nouveaux tarifs, nouvelles règles de facturation, sécurité) : une version non à jour peut provoquer des rejets, voire empêcher de télétransmettre. S’adapter, c’est anticiper l’installation avec ta hiérarchie, lire les notes de version et contrôler les premières FSE produites. Ne télécharge jamais un logiciel en dehors des canaux prévus par la structure : c’est un risque majeur pour la sécurité des données.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5",
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-035",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SAV1",
+      "CP3.SFR3",
+      "CP3.SAV7"
+    ],
+    "niveau": 1,
+    "tags": [
+      "cotation",
+      "rôle du secrétariat"
+    ],
+    "type": "vrai-faux",
+    "enonce": "À l’accueil, c’est à toi de choisir la cotation des actes à facturer, à partir du motif de consultation noté dans l’agenda.",
+    "reponse": false,
+    "variables": {},
+    "explication": "Faux. La cotation (codes NGAP ou CCAM) relève du praticien qui a réalisé l’acte : lui seul sait ce qui a été fait pendant la consultation. Tu saisis dans FactuVital les actes qu’il t’indique et, en cas de doute ou d’incohérence, tu lui poses la question plutôt que de deviner. Le motif noté dans l’agenda n’est qu’une indication donnée à la prise de rendez-vous.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1",
+      "CT2.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-036",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV7",
+      "CP3.SFT9"
+    ],
+    "niveau": 2,
+    "tags": [
+      "NGAP",
+      "CCAM",
+      "cotation"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Quelle affirmation sur les nomenclatures d’actes est juste ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La NGAP code les actes par une lettre clé et un coefficient ; la CCAM code les actes techniques médicaux avec des codes de sept caractères (quatre lettres et trois chiffres)."
+      },
+      {
+        "id": "b",
+        "texte": "La CCAM code les actes par une lettre clé et un coefficient ; la NGAP utilise des codes de sept caractères."
+      },
+      {
+        "id": "c",
+        "texte": "La CCAM ne concerne que les actes des infirmiers et des masseurs-kinésithérapeutes."
+      },
+      {
+        "id": "d",
+        "texte": "La NGAP a été entièrement remplacée par la CCAM : elle n’est plus utilisée."
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "La NGAP (nomenclature générale des actes professionnels) sert notamment pour les consultations et les actes des auxiliaires médicaux (infirmiers, masseurs-kinésithérapeutes…) : une lettre clé suivie d’un coefficient. La CCAM (classification commune des actes médicaux) code les actes techniques réalisés par les médecins, par exemple un électrocardiogramme ou une radiographie. Les deux coexistent. Le choix du code revient au praticien ; toi, tu dois savoir les reconnaître pour saisir et contrôler une facture.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-037",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV8",
+      "CP3.SAV9",
+      "CP3.SAV6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "PMSI",
+      "hôpital",
+      "T2A"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la Santé",
+      "url": "https://sante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Au CH des Quatre-Vents, à quoi sert le PMSI ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "À décrire l’activité médicale de l’hôpital, séjour par séjour, à partir de données médico-administratives codées"
+      },
+      {
+        "id": "b",
+        "texte": "À calculer le remboursement de chaque patient par sa complémentaire"
+      },
+      {
+        "id": "c",
+        "texte": "À gérer l’agenda des consultations externes"
+      },
+      {
+        "id": "d",
+        "texte": "À transmettre les dossiers médicaux complets à l’ARS"
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "Le PMSI (programme de médicalisation des systèmes d’information) recueille pour chaque séjour des informations standardisées : diagnostics codés avec la CIM-10, actes codés en CCAM, durée, modes d’entrée et de sortie. Ces résumés, anonymisés avant transmission, classent les séjours en groupes homogènes de malades (GHM) et servent de base au financement par la T2A. Les dossiers médicaux, eux, ne sont jamais transmis à l’ARS. Le secrétariat contribue à la fiabilité du PMSI en enregistrant correctement l’identité et les dates de séjour.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-038",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV9",
+      "CP3.SAV8"
+    ],
+    "niveau": 2,
+    "tags": [
+      "T2A",
+      "financement",
+      "hôpital"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la Santé",
+      "url": "https://sante.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "Avec la tarification à l’activité (T2A), les ressources d’un hôpital dépendent en partie du nombre et de la nature des séjours qu’il réalise, décrits grâce au PMSI.",
+    "reponse": true,
+    "variables": {},
+    "explication": "Vrai. En médecine, chirurgie et obstétrique, les établissements de santé publics et privés sont financés en grande partie selon leur activité : chaque séjour, classé dans un groupe homogène de malades, correspond à un tarif. Un séjour mal renseigné (identité, dates, informations manquantes) peut donc être mal financé. D’autres financements existent à côté, par exemple pour les missions d’intérêt général.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-039",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SFR6"
+    ],
+    "niveau": 1,
+    "tags": [
+      "parcours de soins",
+      "accès direct"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "choix-unique",
+    "enonce": "M. Yanis Delorme, 34 ans, a déclaré le Dr Morel comme médecin traitant. Il prend directement rendez-vous chez un ophtalmologue pour renouveler ses lunettes, sans passer par elle. Comment est-il considéré ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Hors parcours de soins : il sera moins bien remboursé"
+      },
+      {
+        "id": "b",
+        "texte": "Dans le parcours de soins : l’ophtalmologie fait partie des spécialités en accès direct"
+      },
+      {
+        "id": "c",
+        "texte": "Hors parcours, sauf si l’ophtalmologue est en secteur 1"
+      },
+      {
+        "id": "d",
+        "texte": "Il ne sera pas remboursé du tout"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "Certaines spécialités sont en accès direct : on peut les consulter sans être adressé par son médecin traitant, sans pénalité. C’est le cas de l’ophtalmologie, de la gynécologie, de la psychiatrie pour les 16-25 ans et des soins dentaires. Le secteur du médecin n’a rien à voir avec le parcours de soins : il joue sur les dépassements d’honoraires, pas sur le taux de remboursement. Connaître ces exceptions t’évite d’annoncer à tort une pénalité à un patient.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-040",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SFR6",
+      "CP3.SAV6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "OPTAM",
+      "secteur 2",
+      "dépassement d’honoraires"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "type": "choix-unique",
+    "enonce": "Une patiente adressée par son médecin traitant demande pourquoi le Dr Girard, cardiologue de la MSP (secteur 2, adhérent à l’OPTAM), facture plus que le tarif de base. Quelle explication est juste ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "En secteur 2, il peut pratiquer des dépassements d’honoraires ; en adhérant à l’OPTAM, il s’est engagé à les limiter, et la patiente est mieux remboursée qu’auprès d’un médecin non adhérent."
+      },
+      {
+        "id": "b",
+        "texte": "L’OPTAM l’autorise à fixer librement ses honoraires, sans limite et sans remboursement de l’Assurance maladie."
+      },
+      {
+        "id": "c",
+        "texte": "Grâce à l’OPTAM, le dépassement est intégralement remboursé par l’Assurance maladie."
+      },
+      {
+        "id": "d",
+        "texte": "L’OPTAM est réservé aux médecins non conventionnés (secteur 3)."
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "Le secteur 2 autorise des dépassements d’honoraires « avec tact et mesure ». L’OPTAM (option de pratique tarifaire maîtrisée) est un engagement du médecin à modérer ces dépassements ; en contrepartie, ses patients sont remboursés sur une base plus favorable et les complémentaires responsables peuvent mieux prendre en charge le dépassement. Le dépassement lui-même n’est jamais remboursé par l’Assurance maladie. Le secteur 3 (non conventionné) est très rare et presque pas remboursé.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-041",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SFR8",
+      "CP3.SAV10"
+    ],
+    "niveau": 3,
+    "tags": [
+      "C2S",
+      "secteur 2",
+      "tiers payant"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Amina Diallo, bénéficiaire de la complémentaire santé solidaire (C2S), consulte le Dr Fontaine (dermatologue, secteur 2) sur adressage de son médecin traitant. Elle n’a formulé aucune exigence particulière. Comment factures-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Au tarif habituel du Dr Fontaine, dépassement compris, avec tiers payant sur la part obligatoire seulement"
+      },
+      {
+        "id": "b",
+        "texte": "Au tarif conventionnel, sans dépassement d’honoraires, en tiers payant intégral : elle n’avance pas de frais"
+      },
+      {
+        "id": "c",
+        "texte": "Au tarif conventionnel, mais elle avance les frais puis se fait rembourser"
+      },
+      {
+        "id": "d",
+        "texte": "Uniquement la participation forfaitaire, à régler au comptoir"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "Les bénéficiaires de la C2S ont droit au tiers payant intégral (parts obligatoire et complémentaire), et les médecins, même en secteur 2, doivent leur appliquer les tarifs conventionnels, sauf exigence particulière du patient (un rendez-vous en dehors des heures habituelles à sa demande, par exemple). Ils sont aussi exonérés de la participation forfaitaire et des franchises. Lis bien l’attestation de droits : la mention C2S change toute la facturation.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3",
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-042",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV5",
+      "CP3.SAV4",
+      "CP3.SAV14"
+    ],
+    "niveau": 3,
+    "tags": [
+      "ALD",
+      "ordonnance bizone",
+      "terminologie"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "choix-unique",
+    "enonce": "M. Gilles Aubert est en ALD pour un diabète de type 2. Aujourd’hui, le Dr Morel, son médecin traitant, le reçoit pour une entorse de la cheville et t’indique que la consultation est sans rapport avec l’ALD. Comment cette consultation est-elle prise en charge ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Intégralement, dans la limite du tarif conventionnel, puisque M. Aubert est en ALD"
+      },
+      {
+        "id": "b",
+        "texte": "Au taux habituel du parcours de soins ({{reg:remboursement.taux-amo-consultation}}), participation forfaitaire déduite"
+      },
+      {
+        "id": "c",
+        "texte": "Elle n’est pas remboursée, car M. Aubert est en ALD"
+      },
+      {
+        "id": "d",
+        "texte": "Au taux hors parcours ({{reg:remboursement.taux-amo-hors-parcours}})"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "L’ALD ouvre une prise en charge intégrale uniquement pour les soins en rapport avec l’affection exonérante. Une entorse (lésion d’un ligament) n’a pas de lien avec le diabète (excès de sucre dans le sang) : la consultation est remboursée au taux habituel. C’est le médecin qui fait la distinction ; pour ses prescriptions, il utilise une ordonnance bizone qui sépare ce qui relève de l’ALD du reste. Tu reportes son indication dans la FSE ; connaître le vocabulaire médical t’aide à comprendre ses consignes.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-043",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SAV12"
+    ],
+    "niveau": 2,
+    "tags": [
+      "participation forfaitaire",
+      "exonération"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "choix-multiple",
+    "enonce": "Quels patients sont exonérés de la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}} ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Inès, 12 ans"
+      },
+      {
+        "id": "b",
+        "texte": "Mme Roussel, enceinte de sept mois"
+      },
+      {
+        "id": "c",
+        "texte": "M. Keita, bénéficiaire de la C2S"
+      },
+      {
+        "id": "d",
+        "texte": "Mme Ivanova, bénéficiaire de l’AME"
+      },
+      {
+        "id": "e",
+        "texte": "M. Lemoine, 67 ans, en ALD pour un diabète"
+      },
+      {
+        "id": "f",
+        "texte": "M. Garcia, 82 ans"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "variables": {},
+    "explication": "Sont exonérés de la participation forfaitaire : les mineurs, les femmes enceintes du premier jour du 6e mois de grossesse au 12e jour après l’accouchement, et les bénéficiaires de la C2S ou de l’AME. Ni l’ALD ni l’âge avancé n’en dispensent : c’est un piège fréquent. Elle est par ailleurs plafonnée par jour pour un même professionnel ({{reg:reste-a-charge.participation-forfaitaire.plafond-journalier}}) et par an ({{reg:reste-a-charge.participation-forfaitaire.plafond-annuel}}).",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-044",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14"
+    ],
+    "niveau": 1,
+    "tags": [
+      "forfait journalier",
+      "hospitalisation"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Hospitalisation : déroulement et prise en charge (F200)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+    },
+    "type": "vrai-faux",
+    "enonce": "Le forfait journalier hospitalier ({{reg:hospitalisation.forfait-journalier}} par jour) est remboursé par l’Assurance maladie obligatoire.",
+    "reponse": false,
+    "variables": {},
+    "explication": "Faux. Le forfait journalier, qui correspond aux frais d’hébergement et de repas, n’est pas remboursé par l’Assurance maladie. Il est payé par le patient ou pris en charge par sa complémentaire santé (les contrats responsables le couvrent). Certains patients en sont exonérés : bénéficiaires de la C2S ou de l’AME, femmes enceintes dans les 4 derniers mois de grossesse et jusqu’au 12e jour après l’accouchement, nouveau-nés dans les 30 jours suivant la naissance, victimes d’un accident du travail ou d’une maladie professionnelle, patients en hospitalisation à domicile.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-045",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SAV10",
+      "CP3.SAV6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ALD",
+      "C2S",
+      "AME",
+      "AT/MP",
+      "maternité",
+      "PUMa"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "type": "appariement",
+    "enonce": "Associe chaque dispositif à ce qu’il apporte au patient.",
+    "paires": [
+      {
+        "gauche": "Affection de longue durée (ALD)",
+        "droite": "Soins en rapport avec la maladie pris en charge intégralement, dans la limite des tarifs conventionnels"
+      },
+      {
+        "gauche": "Complémentaire santé solidaire (C2S)",
+        "droite": "Complémentaire gratuite ou à faible coût selon les ressources, avec tiers payant intégral et sans dépassement d’honoraires"
+      },
+      {
+        "gauche": "Aide médicale de l’État (AME)",
+        "droite": "Prise en charge des soins des personnes étrangères en situation irrégulière, aux ressources modestes"
+      },
+      {
+        "gauche": "Accident du travail ou maladie professionnelle (AT/MP)",
+        "droite": "Feuille remise par l’employeur ; soins liés pris en charge intégralement, en tiers payant"
+      },
+      {
+        "gauche": "Assurance maternité",
+        "droite": "Prise en charge intégrale des frais médicaux à partir du 1er jour du 6e mois de grossesse"
+      },
+      {
+        "gauche": "Protection universelle maladie (PUMa)",
+        "droite": "Prise en charge des frais de santé de toute personne qui travaille ou réside en France de manière stable et régulière"
+      }
+    ],
+    "variables": {},
+    "explication": "Ces dispositifs déterminent la part prise en charge et le tiers payant ; ils figurent sur l’attestation de droits ou sont lus dans la carte Vitale. ALD, maternité et AT/MP dépendent de la nature des soins ; C2S et AME dépendent des ressources du patient ; la PUMa est le socle qui garantit la prise en charge des frais de santé. Bien les identifier évite erreurs de facturation et rejets.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-046",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV10",
+      "CP3.SAV2"
+    ],
+    "niveau": 2,
+    "tags": [
+      "régimes",
+      "MSA",
+      "régimes spéciaux",
+      "Alsace-Moselle"
+    ],
+    "source": {
+      "libelle": "ameli.fr — Assurance maladie",
+      "url": "https://www.ameli.fr"
+    },
+    "type": "appariement",
+    "enonce": "Associe chaque patient au régime d’Assurance maladie dont il relève.",
+    "paires": [
+      {
+        "gauche": "Salariée d’une entreprise de transport routier à Lyon",
+        "droite": "Régime général"
+      },
+      {
+        "gauche": "Exploitant agricole dans le Beaujolais",
+        "droite": "Mutualité sociale agricole (MSA)"
+      },
+      {
+        "gauche": "Agent statutaire de la SNCF",
+        "droite": "Régime spécial de la SNCF"
+      },
+      {
+        "gauche": "Salarié d’une entreprise de Metz",
+        "droite": "Régime général complété par le régime local d’Alsace-Moselle"
+      },
+      {
+        "gauche": "Militaire de carrière",
+        "droite": "Caisse nationale militaire de sécurité sociale (CNMSS)"
+      }
+    ],
+    "variables": {},
+    "explication": "Le régime général couvre la majorité des salariés et, depuis leur intégration, les travailleurs indépendants. La MSA gère le régime agricole. Certains métiers relèvent d’un régime spécial (SNCF, RATP, militaires, marins…). En Alsace-Moselle, le régime local complète le régime général. Ces informations, lues dans la carte Vitale ou sur l’attestation, indiquent à quel organisme la FSE est adressée.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-047",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV2",
+      "CP3.SFR5",
+      "CP3.SAV14"
+    ],
+    "niveau": 2,
+    "tags": [
+      "organismes",
+      "CPAM",
+      "ARS",
+      "CNIL"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "type": "appariement",
+    "enonce": "Associe chaque organisme à son rôle.",
+    "paires": [
+      {
+        "gauche": "Caisse primaire d’assurance maladie (CPAM)",
+        "droite": "Gère les droits des assurés du régime général et rembourse la part obligatoire"
+      },
+      {
+        "gauche": "Organisme complémentaire (mutuelle)",
+        "droite": "Rembourse tout ou partie de ce qui reste après l’Assurance maladie, selon le contrat"
+      },
+      {
+        "gauche": "Agence régionale de santé (ARS)",
+        "droite": "Pilote la politique de santé et l’organisation des soins dans la région"
+      },
+      {
+        "gauche": "CNIL",
+        "droite": "Veille au respect de la protection des données personnelles"
+      },
+      {
+        "gauche": "GIE SESAM-Vitale",
+        "droite": "Conçoit et fait évoluer le système de carte Vitale et de feuille de soins électronique"
+      }
+    ],
+    "variables": {},
+    "explication": "Le secrétariat est en relation avec plusieurs organismes. La CPAM (ou la caisse du régime concerné) et la complémentaire reçoivent les FSE et paient ; l’ARS organise l’offre de soins sur le territoire ; la CNIL veille au respect du RGPD ; le GIE SESAM-Vitale définit le fonctionnement de la carte Vitale et de la facturation électronique, que suit ton logiciel. Savoir qui fait quoi t’aide à orienter un patient ou à contacter le bon interlocuteur.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5"
+    ]
+  },
+  {
+    "id": "q-cp3-048",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV3",
+      "CP3.SAV2",
+      "CP3.SFR8"
+    ],
+    "niveau": 1,
+    "tags": [
+      "PASS",
+      "précarité",
+      "accès aux soins"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la Santé",
+      "url": "https://sante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Au CH des Quatre-Vents, un homme sans couverture maladie et sans ressources se présente pour des soins non urgents. Vers quel dispositif l’orientes-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La permanence d’accès aux soins de santé (PASS) de l’hôpital"
+      },
+      {
+        "id": "b",
+        "texte": "La maison départementale des personnes handicapées (MDPH)"
+      },
+      {
+        "id": "c",
+        "texte": "Le bureau des admissions, pour qu’il paie d’avance la totalité des soins"
+      },
+      {
+        "id": "d",
+        "texte": "Aucun : sans couverture maladie, il ne peut pas être soigné"
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "Les permanences d’accès aux soins de santé (PASS), présentes dans de nombreux hôpitaux publics, accueillent les personnes en situation de précarité : elles leur donnent accès aux soins et les accompagnent, avec un service social, pour ouvrir leurs droits (protection universelle maladie, C2S, AME…). Refuser des soins à cause de l’absence de couverture serait contraire aux droits des patients. La MDPH concerne le handicap, pas l’ouverture des droits à l’Assurance maladie.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-049",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV6",
+      "CP3.SFT9"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigles",
+      "vocabulaire professionnel"
+    ],
+    "type": "appariement",
+    "enonce": "Associe chaque sigle à sa signification.",
+    "paires": [
+      {
+        "gauche": "AMO",
+        "droite": "Assurance maladie obligatoire"
+      },
+      {
+        "gauche": "AMC",
+        "droite": "Assurance maladie complémentaire"
+      },
+      {
+        "gauche": "FSE",
+        "droite": "Feuille de soins électronique"
+      },
+      {
+        "gauche": "CPS",
+        "droite": "Carte de professionnel de santé"
+      },
+      {
+        "gauche": "NIR",
+        "droite": "Numéro d’inscription au répertoire (numéro de sécurité sociale)"
+      },
+      {
+        "gauche": "TM",
+        "droite": "Ticket modérateur"
+      }
+    ],
+    "variables": {},
+    "explication": "Ces sigles apparaissent dans FactuVital et sur les attestations. Le ticket modérateur (TM) est la part de la base non remboursée par l’AMO, que l’AMC peut prendre en charge. Le NIR, souvent appelé « numéro de sécurité sociale », identifie l’assuré : une erreur d’un seul chiffre suffit à provoquer un rejet.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-050",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFT14",
+      "CP3.SFO2",
+      "CP3.SFO4",
+      "CP3.SAV1"
+    ],
+    "niveau": 1,
+    "tags": [
+      "numérisation",
+      "nommage",
+      "classement"
+    ],
+    "type": "texte-a-trous",
+    "enonce": "Complète la procédure de la MSP des Tilleuls pour l’attestation de droits que vient de te remettre une patiente.",
+    "texte": "Avant de rattacher le document à un dossier, tu contrôles l’identité grâce aux traits [[t1]]. Tu numérises l’attestation en vérifiant que l’image est [[t2]] et complète. Tu nommes le fichier en commençant par la date au format [[t3]], suivie du nom de naissance en majuscules, du prénom et du type de document. Enfin, tu le classes dans la partie [[t4]] du dossier.",
+    "trous": [
+      {
+        "id": "t1",
+        "reponses": [
+          "stricts"
+        ],
+        "choix": [
+          "stricts",
+          "complémentaires",
+          "utilisés"
+        ]
+      },
+      {
+        "id": "t2",
+        "reponses": [
+          "lisible"
+        ],
+        "choix": [
+          "lisible",
+          "en couleur",
+          "compressée"
+        ]
+      },
+      {
+        "id": "t3",
+        "reponses": [
+          "AAAA-MM-JJ"
+        ],
+        "choix": [
+          "AAAA-MM-JJ",
+          "JJ-MM-AAAA",
+          "MM-JJ-AAAA"
+        ]
+      },
+      {
+        "id": "t4",
+        "reponses": [
+          "administrative"
+        ],
+        "choix": [
+          "administrative",
+          "médicale"
+        ]
+      }
+    ],
+    "variables": {},
+    "explication": "La convention de la MSP (AAAA-MM-JJ_NOMNAISSANCE_Prenom_TypeDocument) permet de retrouver un document et de trier les fichiers par date : avec l’année en premier, le tri alphabétique devient chronologique. Un document illisible ou incomplet est inutilisable : vérifie l’aperçu avant d’enregistrer. Une attestation de droits est un document administratif : elle ne va pas dans la partie médicale du dossier.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1",
+      "CT2.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-051",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV13",
+      "CP3.SFO1"
+    ],
+    "niveau": 1,
+    "tags": [
+      "chèque",
+      "moyens de paiement",
+      "encaissement"
+    ],
+    "type": "choix-multiple",
+    "enonce": "Mme Ginette Lefort règle sa consultation par chèque. Que vérifies-tu avant de l’accepter ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Le montant en chiffres et le montant en lettres sont identiques"
+      },
+      {
+        "id": "b",
+        "texte": "L’ordre correspond au bénéficiaire indiqué par la structure"
+      },
+      {
+        "id": "c",
+        "texte": "Le chèque est daté et signé"
+      },
+      {
+        "id": "d",
+        "texte": "La patiente a noté son code confidentiel au dos"
+      },
+      {
+        "id": "e",
+        "texte": "Le montant est écrit au crayon à papier pour pouvoir être corrigé"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "Un chèque valable porte le même montant en chiffres et en lettres, l’ordre attendu par la structure (le praticien ou la MSP, selon la procédure), une date et la signature du titulaire. Il doit être rempli à l’encre : un montant au crayon pourrait être modifié. Un code confidentiel ne s’écrit jamais nulle part : c’est celui de la carte bancaire, pas du chèque. Note ensuite le chèque dans FactuVital et range-le pour la remise en banque.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-052",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFT8",
+      "CP3.SFR1",
+      "CP3.SFR10",
+      "CP3.SAV16",
+      "CP3.SAV13"
+    ],
+    "niveau": 2,
+    "tags": [
+      "terminal de paiement",
+      "confidentialité",
+      "posture"
+    ],
+    "type": "choix-unique",
+    "enonce": "Le terminal de paiement affiche « paiement refusé » pour la carte bancaire de M. Arnaud Petitjean, alors que trois patients attendent derrière lui. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu annonces à voix haute que sa carte est refusée, pour que les autres patients comprennent l’attente"
+      },
+      {
+        "id": "b",
+        "texte": "Tu l’informes discrètement et lui proposes un autre moyen de paiement (autre carte, chèque, espèces), selon la procédure de la structure"
+      },
+      {
+        "id": "c",
+        "texte": "Tu conserves sa carte Vitale jusqu’à ce qu’il revienne payer"
+      },
+      {
+        "id": "d",
+        "texte": "Tu relances le paiement plusieurs fois de suite sans le prévenir"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "Un refus de paiement est une information personnelle : elle se gère avec discrétion et sans jugement, pour préserver la dignité du patient. Tu proposes calmement une autre solution ; si aucune n’est possible, tu suis la procédure de la structure (paiement différé, information du praticien ou de ta hiérarchie). Retenir la carte Vitale n’est pas une solution : c’est un document personnel du patient. Relancer le paiement plusieurs fois sans le prévenir pourrait le débiter plusieurs fois.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4",
+      "CT2.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-053",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFO1",
+      "CP3.SFO4",
+      "CP3.SFR4"
+    ],
+    "niveau": 2,
+    "tags": [
+      "état de caisse",
+      "écart",
+      "procédure"
+    ],
+    "type": "choix-unique",
+    "enonce": "En clôturant la caisse ce soir, tu constates qu’il manque de l’argent par rapport au montant théorique affiché par FactuVital. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu complètes avec ton propre argent pour que la caisse soit juste"
+      },
+      {
+        "id": "b",
+        "texte": "Tu modifies un encaissement dans FactuVital pour faire correspondre les montants"
+      },
+      {
+        "id": "c",
+        "texte": "Tu recomptes, tu cherches l’origine de l’écart, puis tu le notes sur l’état de caisse et le signales à ta hiérarchie"
+      },
+      {
+        "id": "d",
+        "texte": "Tu reportes la vérification au lendemain sans rien noter"
+      }
+    ],
+    "reponse": "c",
+    "variables": {},
+    "explication": "Un état de caisse doit refléter la réalité. Tu recomptes d’abord (espèces, chèques, tickets de carte bancaire), puis tu cherches l’origine : erreur de rendu, encaissement mal saisi, paiement enregistré dans le mauvais mode. Si l’écart persiste, tu le notes et le signales à ta hiérarchie selon la procédure : c’est ce qui protège ta responsabilité. Compléter avec ton argent ou modifier le logiciel masquerait le problème et fausserait la comptabilité.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4",
+      "CT2.CR2"
+    ]
+  },
+  {
+    "id": "q-cp3-054",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFT10",
+      "CP3.SAV22"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sécurité informatique",
+      "mot de passe",
+      "hameçonnage"
+    ],
+    "source": {
+      "libelle": "CNIL — Protection des données personnelles",
+      "url": "https://www.cnil.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "À l’accueil de la MSP, quelles pratiques protègent les données des patients ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Verrouiller ta session dès que tu quittes ton poste"
+      },
+      {
+        "id": "b",
+        "texte": "Utiliser un mot de passe personnel et robuste, que tu ne communiques à personne"
+      },
+      {
+        "id": "c",
+        "texte": "Retirer ta carte professionnelle du lecteur quand le poste n’est pas surveillé"
+      },
+      {
+        "id": "d",
+        "texte": "Noter ton mot de passe sur un post-it sous le clavier pour ne pas l’oublier"
+      },
+      {
+        "id": "e",
+        "texte": "Ouvrir la pièce jointe d’un courriel inconnu intitulé « Remboursement CPAM urgent »"
+      },
+      {
+        "id": "f",
+        "texte": "Utiliser une clé USB trouvée dans la salle d’attente pour transférer des documents"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "Les données de santé intéressent beaucoup les pirates : verrouillage de session, mot de passe personnel et robuste, et surveillance des cartes professionnelles sont les gestes de base. Un post-it rend le mot de passe accessible à tous. Les courriels piégés imitent souvent un organisme connu : en cas de doute, ne clique pas et préviens le référent informatique. Une clé USB inconnue peut contenir un logiciel malveillant.",
+    "glossaire": [],
+    "criteres": [
+      "CT2.CR4",
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-055",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFT12",
+      "CP3.SAV21",
+      "CP3.SAV16"
+    ],
+    "niveau": 3,
+    "tags": [
+      "RGPD",
+      "données de santé",
+      "minimisation"
+    ],
+    "source": {
+      "libelle": "CNIL — Protection des données personnelles",
+      "url": "https://www.cnil.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Quelles obligations du RGPD s’appliquent au secrétariat de la MSP des Tilleuls ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Ne collecter que les données nécessaires à la prise en charge"
+      },
+      {
+        "id": "b",
+        "texte": "Informer les patients de l’utilisation de leurs données et de leurs droits (accès, rectification…)"
+      },
+      {
+        "id": "c",
+        "texte": "Conserver les données pendant une durée définie, puis les archiver ou les supprimer selon les règles"
+      },
+      {
+        "id": "d",
+        "texte": "Faire signer à chaque patient un consentement écrit avant toute saisie dans le DPI"
+      },
+      {
+        "id": "e",
+        "texte": "Communiquer à la complémentaire le motif de la consultation pour accélérer le remboursement"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "Le RGPD impose la minimisation, l’information des personnes, des durées de conservation définies et la sécurité des données. Pour les soins, la base légale du traitement n’est pas le consentement : le traitement est nécessaire à la prise en charge par des professionnels soumis au secret, il n’y a donc pas de consentement écrit à faire signer avant de saisir un dossier. Le motif de consultation est une donnée de santé : la complémentaire n’a pas à l’apprendre par le secrétariat.",
+    "glossaire": [],
+    "criteres": [
+      "CT2.CR4",
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-056",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SFR9",
+      "CP3.SFR10",
+      "CP3.SFR11",
+      "CP3.SAV15",
+      "CP3.SAV16",
+      "CP3.SFT3"
+    ],
+    "niveau": 1,
+    "tags": [
+      "secret professionnel",
+      "téléphone",
+      "employeur"
+    ],
+    "source": {
+      "libelle": "Légifrance — Code de la santé publique et Code pénal",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "L’employeur de M. Sébastien Faure appelle la MSP pour savoir si son salarié est bien venu en consultation ce matin. Comme il ne s’agit pas d’une information médicale, tu peux le lui confirmer.",
+    "reponse": false,
+    "variables": {},
+    "explication": "Faux. Le secret professionnel couvre toutes les informations venues à ta connaissance dans l’exercice de ton métier, y compris le simple fait qu’une personne soit venue consulter. Tu ne confirmes ni n’infirmes rien au téléphone ; l’employeur peut s’adresser à son salarié, qui dispose de ses propres justificatifs. La violation du secret professionnel est sanctionnée par le Code pénal (article 226-13), et le Code de la santé publique garantit à chaque patient le respect de sa vie privée.",
+    "glossaire": [],
+    "criteres": [
+      "CT2.CR4",
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-057",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV18",
+      "CP3.SAV17"
+    ],
+    "niveau": 1,
+    "tags": [
+      "charte de la personne hospitalisée",
+      "droits des patients"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la Santé",
+      "url": "https://sante.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "Au CH des Quatre-Vents, que contient la charte de la personne hospitalisée ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Les droits essentiels des patients hospitalisés (information, consentement, respect de la vie privée, accès au dossier…)"
+      },
+      {
+        "id": "b",
+        "texte": "Les tarifs des chambres particulières et du forfait journalier"
+      },
+      {
+        "id": "c",
+        "texte": "Le règlement intérieur applicable au seul personnel administratif"
+      },
+      {
+        "id": "d",
+        "texte": "La liste des médecins de garde de l’établissement"
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "La charte de la personne hospitalisée résume les droits des patients : accès aux soins, information, consentement, respect de la dignité et de la vie privée, accès au dossier médical, possibilité de réclamer… Elle doit être affichée dans l’établissement et portée à la connaissance des patients, notamment avec le livret d’accueil. Au bureau des admissions, tu peux y renvoyer un patient qui s’interroge sur ses droits ou l’orienter vers le service des relations avec les usagers.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-058",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV19"
+    ],
+    "niveau": 1,
+    "tags": [
+      "charte Marianne",
+      "qualité de l’accueil",
+      "service public"
+    ],
+    "aVerifier": true,
+    "noteVerification": "La démarche Marianne a été prolongée par le programme Services Publics+ : vérifier avec la formatrice la formulation attendue à l’examen.",
+    "type": "vrai-faux",
+    "enonce": "La charte Marianne engage les services publics qui l’appliquent à un accueil attentif et courtois et à des réponses compréhensibles dans un délai annoncé.",
+    "reponse": true,
+    "variables": {},
+    "explication": "Vrai. La démarche Marianne formalise des engagements de qualité d’accueil dans les services publics : faciliter l’accès, accueillir avec courtoisie, répondre de manière compréhensible et dans un délai annoncé, écouter les usagers pour s’améliorer. À l’accueil d’un hôpital public, ces engagements rejoignent les bonnes pratiques de tous les jours : se présenter, écouter, orienter, tenir les délais annoncés.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-059",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV17",
+      "CP3.SFR8",
+      "CP3.SAV14"
+    ],
+    "niveau": 2,
+    "tags": [
+      "droits des patients",
+      "loi du 4 mars 2002",
+      "information sur les frais"
+    ],
+    "source": {
+      "libelle": "Légifrance — Code de la santé publique et Code pénal",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "choix-multiple",
+    "enonce": "Parmi ces droits, lesquels un patient peut-il faire valoir auprès de la MSP des Tilleuls ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Être informé à l’avance des frais auxquels il pourrait être exposé (tarifs, dépassements)"
+      },
+      {
+        "id": "b",
+        "texte": "Accéder aux informations de son dossier médical"
+      },
+      {
+        "id": "c",
+        "texte": "Obtenir la confidentialité des informations le concernant"
+      },
+      {
+        "id": "d",
+        "texte": "Fixer lui-même le montant des honoraires du praticien"
+      },
+      {
+        "id": "e",
+        "texte": "Obtenir ses résultats d’examen par téléphone auprès du secrétariat"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "La loi du 4 mars 2002 relative aux droits des malades et le Code de la santé publique garantissent au patient l’information (y compris sur les frais), l’accès direct à son dossier médical et le respect de sa vie privée et du secret. Les honoraires sont fixés par le praticien, dans le cadre de son secteur conventionnel. Quant aux résultats d’examen, la procédure d’accueil de la MSP interdit de les communiquer au téléphone : c’est le praticien qui les transmet.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR1"
+    ]
+  },
+  {
+    "id": "q-cp3-060",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV24",
+      "CP3.SAV25",
+      "CP3.SFT4",
+      "CP3.SFR6",
+      "CP3.SFR7"
+    ],
+    "niveau": 2,
+    "tags": [
+      "reformulation",
+      "écoute active",
+      "tiers payant"
+    ],
+    "type": "choix-unique",
+    "enonce": "Au comptoir, Mme Odette Lebrun te dit : « Je ne comprends pas pourquoi je dois payer, j’ai une mutuelle ! » Quelle réponse est une reformulation ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« Si je comprends bien, vous pensiez ne rien avoir à avancer aujourd’hui grâce à votre mutuelle ? »"
+      },
+      {
+        "id": "b",
+        "texte": "« Tout le monde paie, madame, c’est la règle. »"
+      },
+      {
+        "id": "c",
+        "texte": "« Ce n’est pas moi qui décide, voyez avec votre mutuelle. »"
+      },
+      {
+        "id": "d",
+        "texte": "« Vous auriez dû vous renseigner avant de venir. »"
+      }
+    ],
+    "reponse": "a",
+    "variables": {},
+    "explication": "Reformuler, c’est redire avec tes mots ce que tu as compris, pour vérifier et montrer que tu as écouté. Ici, la reformulation ouvre la discussion : tu peux ensuite expliquer simplement l’avance de frais et le tiers payant, ou vérifier si sa complémentaire permet le tiers payant. Les autres réponses ferment le dialogue ou culpabilisent la patiente, et font monter la tension.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-061",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV29",
+      "CP3.SAV30",
+      "CP3.SFR2",
+      "CP3.SFT1"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "accessibilité",
+      "malentendant"
+    ],
+    "type": "choix-multiple",
+    "enonce": "M. Pascal Renaud, malentendant, se présente à l’accueil pour régler sa consultation. Quelles attitudes facilitent l’échange ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Te placer face à lui, dans un endroit éclairé, et articuler sans crier"
+      },
+      {
+        "id": "b",
+        "texte": "Lui montrer le montant à payer à l’écran ou par écrit"
+      },
+      {
+        "id": "c",
+        "texte": "Utiliser la boucle magnétique de l’accueil si la structure en est équipée"
+      },
+      {
+        "id": "d",
+        "texte": "T’adresser uniquement à la personne qui l’accompagne"
+      },
+      {
+        "id": "e",
+        "texte": "Parler très fort et très vite pour ne pas faire attendre les autres patients"
+      }
+    ],
+    "reponses": [
+      "a",
+      "b",
+      "c"
+    ],
+    "variables": {},
+    "explication": "Une personne malentendante lit souvent sur les lèvres : être face à elle, dans un endroit éclairé, et articuler normalement l’aide davantage que crier. L’écrit (montant affiché, document) sécurise les informations importantes. La boucle magnétique transmet le son directement aux appareils auditifs compatibles : c’est un équipement d’accessibilité. S’adresser à l’accompagnant plutôt qu’au patient le prive de son autonomie.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3",
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-062",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV27",
+      "CP3.SAV28",
+      "CP3.SFT13"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "vocabulaire",
+      "accueil"
+    ],
+    "type": "appariement",
+    "enonce": "Associe chaque mot anglais à sa traduction.",
+    "paires": [
+      {
+        "gauche": "Surname",
+        "droite": "Nom de famille"
+      },
+      {
+        "gauche": "Date of birth",
+        "droite": "Date de naissance"
+      },
+      {
+        "gauche": "Health insurance card",
+        "droite": "Carte d’assurance maladie"
+      },
+      {
+        "gauche": "Receipt",
+        "droite": "Reçu, justificatif de paiement"
+      },
+      {
+        "gauche": "GP (general practitioner)",
+        "droite": "Médecin généraliste"
+      },
+      {
+        "gauche": "X-ray",
+        "droite": "Radiographie"
+      }
+    ],
+    "variables": {},
+    "explication": "Ces mots reviennent sans cesse à l’accueil et à la facturation. Attention aux pièges : « surname » est le nom de famille (le prénom se dit « first name »), et « receipt » (le reçu) ne se confond pas avec « recipe » (la recette). Pour le nom de naissance d’une patiente mariée, demande « What is your birth name? ». Un « GP » est le médecin généraliste, souvent le médecin traitant.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-063",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV12",
+      "CP3.SFR6",
+      "CP3.SFT8",
+      "CP3.SFO1",
+      "CP3.SAV13"
+    ],
+    "niveau": 2,
+    "tags": [
+      "consultation",
+      "complémentaire santé",
+      "reste à charge",
+      "carte bancaire"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "mini-cas",
+    "enonce": "Aide Mme Caron à comprendre ce que va lui coûter sa consultation, puis encaisse-la.",
+    "contexte": "Mme Sylvie Caron, 51 ans, consulte le Dr Morel, son médecin traitant (généraliste, secteur 1). Le Dr Morel ne lui applique pas le tiers payant : Mme Caron règle la consultation au tarif conventionnel, par carte bancaire. Elle a une complémentaire santé (contrat responsable) qui rembourse le ticket modérateur.",
+    "variables": {},
+    "questions": [
+      {
+        "id": "s1",
+        "type": "calcul",
+        "enonce": "Quel montant l’Assurance maladie remboursera-t-elle à Mme Caron ?",
+        "formule": "reg:tarifs.consultation-generaliste-secteur1 * reg:remboursement.taux-amo-consultation / 100 - reg:reste-a-charge.participation-forfaitaire.montant",
+        "unite": "EUR",
+        "etapes": [
+          "Base : {{reg:tarifs.consultation-generaliste-secteur1}}.",
+          "Part de l’Assurance maladie : {{reg:tarifs.consultation-generaliste-secteur1}} × {{reg:remboursement.taux-amo-consultation}}.",
+          "On retire la participation forfaitaire de {{reg:reste-a-charge.participation-forfaitaire.montant}}."
+        ],
+        "explication": "Base de remboursement × taux du parcours de soins, moins la participation forfaitaire : Mme Caron est majeure et n’en est pas exonérée."
+      },
+      {
+        "id": "s2",
+        "type": "calcul",
+        "enonce": "Quel montant sa complémentaire lui remboursera-t-elle ?",
+        "formule": "reg:tarifs.consultation-generaliste-secteur1 * (100 - reg:remboursement.taux-amo-consultation) / 100",
+        "unite": "EUR",
+        "etapes": [
+          "Ticket modérateur = base − (base × {{reg:remboursement.taux-amo-consultation}}).",
+          "Soit {{reg:tarifs.consultation-generaliste-secteur1}} − ({{reg:tarifs.consultation-generaliste-secteur1}} × {{reg:remboursement.taux-amo-consultation}})."
+        ],
+        "explication": "La complémentaire rembourse ici le ticket modérateur, c’est-à-dire la part de la base que l’Assurance maladie ne prend pas en charge."
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Que restera-t-il finalement à la charge de Mme Caron ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Rien du tout"
+          },
+          {
+            "id": "b",
+            "texte": "La participation forfaitaire ({{reg:reste-a-charge.participation-forfaitaire.montant}})"
+          },
+          {
+            "id": "c",
+            "texte": "Le ticket modérateur"
+          },
+          {
+            "id": "d",
+            "texte": "La totalité de la consultation"
+          }
+        ],
+        "reponse": "b",
+        "explication": "Les contrats responsables ne remboursent pas la participation forfaitaire (ni les franchises) : elle reste à la charge de l’assurée. Le reste de la consultation est couvert, l’Assurance maladie et la complémentaire se partageant la base de remboursement."
+      },
+      {
+        "id": "s4",
+        "type": "choix-unique",
+        "enonce": "Le paiement par carte est accepté par le terminal. Que fais-tu des tickets ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu remets le ticket client à Mme Caron et conserves le ticket commerçant pour l’état de caisse"
+          },
+          {
+            "id": "b",
+            "texte": "Tu gardes les deux tickets dans son dossier"
+          },
+          {
+            "id": "c",
+            "texte": "Tu jettes les tickets : l’enregistrement dans FactuVital suffit"
+          },
+          {
+            "id": "d",
+            "texte": "Tu notes le numéro de sa carte bancaire dans son dossier, au cas où"
+          }
+        ],
+        "reponse": "a",
+        "explication": "Le ticket client est la preuve de paiement de la patiente ; le ticket commerçant (ou le relevé du terminal en fin de journée) te sert à rapprocher les paiements par carte de l’état de caisse. Ne note jamais les données bancaires d’un patient : c’est inutile et cela exposerait des données sensibles."
+      }
+    ],
+    "explication": "Une consultation se décompose toujours en trois parts : celle de l’Assurance maladie (base × taux − participation forfaitaire), celle de la complémentaire (ici le ticket modérateur) et ce qui reste au patient. Savoir l’expliquer simplement rassure le patient et évite des appels inutiles. L’encaissement se termine par la remise d’un justificatif et la conservation de ta preuve pour l’état de caisse.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR3",
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-064",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT13",
+      "CP3.SAV27",
+      "CP3.SFT1",
+      "CP3.SFR2",
+      "CP3.SAV12",
+      "CP3.SFO1",
+      "CP3.SFT11"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "patiente étrangère",
+      "épeler",
+      "rendu de monnaie"
+    ],
+    "type": "mini-cas",
+    "enonce": "Accueille Mme Carter en anglais et réalise sa prise en charge administrative.",
+    "contexte": "Mme Jillian Carter, touriste canadienne en vacances à Lyon, se présente à l’accueil de la MSP des Tilleuls pour une consultation non programmée avec le Dr Benali. Elle parle anglais et comprend mal le français. Elle n’a pas de couverture maladie française et réglera elle-même la consultation, dont le Dr Benali fixe les honoraires à {{var:honoraires}} €.",
+    "variables": {
+      "honoraires": 30,
+      "billet": 50
+    },
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Pour lui demander sa date de naissance, que dis-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« What is your date of birth, please? »"
+          },
+          {
+            "id": "b",
+            "texte": "« When is your birthday party? »"
+          },
+          {
+            "id": "c",
+            "texte": "« Where were you born, please? »"
+          },
+          {
+            "id": "d",
+            "texte": "« How old were you born? »"
+          }
+        ],
+        "reponse": "a",
+        "explication": "« Date of birth » est la formule standard. « Where were you born? » demande le lieu de naissance (utile aussi, mais ce n’est pas la question) ; « birthday party » désigne une fête d’anniversaire, et « How old were you born? » n’a pas de sens."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Elle épelle son prénom et commence par la lettre qu’elle prononce « djé-i » (« jay »). Quelle lettre écris-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "J"
+          },
+          {
+            "id": "b",
+            "texte": "G"
+          },
+          {
+            "id": "c",
+            "texte": "I"
+          },
+          {
+            "id": "d",
+            "texte": "Y"
+          }
+        ],
+        "reponse": "a",
+        "explication": "En anglais, J se prononce « djé-i » (jay) et G se prononce « dji » (gee) : c’est le piège classique, d’autant que « Jillian » et « Gillian » existent tous les deux. I se dit « aï » et Y « ouaï ». Fais toujours épeler, puis relis l’identité à la patiente pour confirmation (« Let me read it back to you »)."
+      },
+      {
+        "id": "s3",
+        "type": "calcul",
+        "enonce": "Elle règle en espèces avec un billet de {{var:billet}} €. Combien lui rends-tu ?",
+        "variables": {
+          "honoraires": 30,
+          "billet": 50
+        },
+        "formule": "billet - honoraires",
+        "unite": "EUR",
+        "etapes": [
+          "Somme reçue : {{var:billet}} €.",
+          "Montant dû : {{var:honoraires}} €.",
+          "Monnaie à rendre = somme reçue − montant dû."
+        ],
+        "explication": "Annonce le montant en anglais (« That’s {{var:honoraires}} euros, please »), puis compte la monnaie à voix haute en la rendant (« Here is your change »)."
+      },
+      {
+        "id": "s4",
+        "type": "choix-unique",
+        "enonce": "Elle demande : « Can I have a receipt for my travel insurance? » Que lui remets-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Une note d’honoraires acquittée, datée, indiquant le praticien, les actes et la somme payée"
+          },
+          {
+            "id": "b",
+            "texte": "Une FSE télétransmise à la CPAM du Rhône"
+          },
+          {
+            "id": "c",
+            "texte": "Une copie de son dossier médical"
+          },
+          {
+            "id": "d",
+            "texte": "Rien : un paiement en espèces ne donne pas lieu à un reçu"
+          }
+        ],
+        "reponse": "a",
+        "explication": "Sans couverture française, aucune FSE n’est possible : la patiente a besoin d’un justificatif de paiement (note d’honoraires acquittée) pour se faire rembourser par son assurance voyage. Le dossier médical n’est pas un justificatif de paiement et sa communication obéit à d’autres règles. Un paiement en espèces se justifie comme les autres."
+      }
+    ],
+    "explication": "Avec un patient anglophone, tu appliques les règles habituelles (identitovigilance, encaissement, justificatifs) avec un vocabulaire simple. Faire épeler puis relire l’identité est indispensable : les noms étrangers sont une source fréquente d’erreurs. Si la communication devient difficile, la MSP propose un service d’interprétariat par téléphone.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CP3.CR3",
+      "CP3.CR4"
+    ]
+  },
+  {
+    "id": "q-cp3-065",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFR5",
+      "CP3.SFT3",
+      "CP3.SFT15",
+      "CP3.SFO4",
+      "CP3.SAV23",
+      "CP3.SAV10",
+      "CP3.SFR6"
+    ],
+    "niveau": 3,
+    "tags": [
+      "NOEMIE",
+      "rejet",
+      "MSA",
+      "rapprochement"
+    ],
+    "type": "mini-cas",
+    "enonce": "Traite les retours NOEMIE de la semaine.",
+    "contexte": "Lundi matin, à la MSP des Tilleuls, tu ouvres dans FactuVital les retours NOEMIE de la semaine précédente. La plupart des FSE sont payées. Celle de M. Paul Mercier (consultation du Dr Benali) est rejetée avec le motif « droits AMO non ouverts à la date des soins ». M. Mercier avait signalé à l’accueil qu’il s’était récemment installé comme exploitant agricole.",
+    "variables": {},
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-multiple",
+        "enonce": "Que vérifies-tu en priorité pour la FSE de M. Mercier ? (plusieurs réponses)",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Ses droits actuels, en consultant le service ADRi"
+          },
+          {
+            "id": "b",
+            "texte": "Le NIR et l’identité saisis dans la facture"
+          },
+          {
+            "id": "c",
+            "texte": "Le régime et la caisse d’affiliation enregistrés dans son dossier"
+          },
+          {
+            "id": "d",
+            "texte": "Le montant facturé, pour le diminuer"
+          },
+          {
+            "id": "e",
+            "texte": "Le diagnostic posé par le Dr Benali"
+          }
+        ],
+        "reponses": [
+          "a",
+          "b",
+          "c"
+        ],
+        "explication": "Un rejet pour droits non ouverts vient souvent d’un changement de situation (déménagement, nouvelle activité, changement de régime) ou d’une erreur de saisie. Les droits à jour, l’identité et la caisse sont donc les trois points à contrôler. Le montant et le diagnostic n’ont aucun lien avec ce motif."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "ADRi indique que M. Mercier relève désormais de la MSA. Que fais-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu mets à jour sa couverture dans son dossier et tu refactures l’acte à la MSA, selon la procédure de FactuVital"
+          },
+          {
+            "id": "b",
+            "texte": "Tu renvoies la même FSE à sa CPAM en espérant que ses droits soient rétablis"
+          },
+          {
+            "id": "c",
+            "texte": "Tu annules la facture : l’acte ne sera pas payé"
+          },
+          {
+            "id": "d",
+            "texte": "Tu demandes au Dr Benali de refaire la consultation"
+          }
+        ],
+        "reponse": "a",
+        "explication": "La facture doit être adressée à l’organisme qui gère réellement les droits du patient : ici la MSA. Tu corriges le dossier (ce qui servira aussi pour les prochaines factures), puis tu refactures en suivant la procédure du logiciel. Pense aussi à inviter M. Mercier à mettre à jour sa carte Vitale."
+      },
+      {
+        "id": "s3",
+        "type": "choix-multiple",
+        "enonce": "Une autre FSE est rejetée avec un motif que tu ne comprends pas. Avant d’appeler la ligne de la caisse réservée aux professionnels de santé, que prépares-tu ? (plusieurs réponses)",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Le numéro de la facture et du lot, et la date des soins"
+          },
+          {
+            "id": "b",
+            "texte": "Le code et le libellé du motif de rejet"
+          },
+          {
+            "id": "c",
+            "texte": "L’identification du praticien et le NIR du patient"
+          },
+          {
+            "id": "d",
+            "texte": "Le dossier médical complet du patient"
+          },
+          {
+            "id": "e",
+            "texte": "Ton mot de passe FactuVital, pour que la caisse se connecte à ta place"
+          }
+        ],
+        "reponses": [
+          "a",
+          "b",
+          "c"
+        ],
+        "explication": "Un appel efficace se prépare : références de la facture, motif exact, identifiants du praticien et du patient. Pendant l’appel, tu reformules la réponse de ton interlocuteur, puis tu notes la solution dans le suivi. Le dossier médical n’a pas à être communiqué, et un mot de passe ne se transmet jamais, même à un organisme officiel."
+      },
+      {
+        "id": "s4",
+        "type": "vrai-faux",
+        "enonce": "Les FSE payées n’ont pas besoin d’être vérifiées : seuls les rejets demandent une action.",
+        "reponse": false,
+        "explication": "Faux. Le rapprochement des paiements avec les factures émises (montant, date, organisme payeur) permet de repérer les paiements partiels, les erreurs de montant et les factures restées sans aucun retour. Une facture ni payée ni rejetée doit aussi être relancée : c’est le suivi des impayés."
+      }
+    ],
+    "explication": "Traiter les retours NOEMIE, c’est boucler la facturation : chaque FSE doit finir payée ou traitée. La méthode est toujours la même : lire, comprendre, vérifier, corriger, refacturer, tracer. Ce travail régulier garantit le paiement des praticiens et la fiabilité des dossiers.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR6",
+      "CP3.CR5"
+    ]
+  },
+  {
+    "id": "q-cp3-066",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SAV25",
+      "CP3.SAV26",
+      "CP3.SAV24",
+      "CP3.SFR1",
+      "CP3.SFR7",
+      "CP3.SFR4",
+      "CP3.SAV17",
+      "CP3.SFT4"
+    ],
+    "niveau": 3,
+    "tags": [
+      "dépassement d’honoraires",
+      "gestion de conflit",
+      "stress",
+      "secteur 2"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Remboursement d’une consultation médicale (F1069)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F1069"
+    },
+    "aVerifier": true,
+    "noteVerification": "La base de remboursement d’une consultation en secteur 2 hors OPTAM est marquée « à vérifier » dans reglementaire.json : confirmer sur ameli.fr qu’elle s’applique à une consultation de dermatologue.",
+    "type": "mini-cas",
+    "enonce": "Gère la contestation de M. Roche.",
+    "contexte": "Vendredi, 16 h, la salle d’attente de la MSP des Tilleuls est pleine. M. Damien Roche, adressé par son médecin traitant, sort de sa consultation avec le Dr Fontaine (dermatologue, secteur 2, non adhérente à l’OPTAM). Le tarif pratiqué est de {{var:tarif}} €. Au comptoir, il hausse le ton : « C’est du vol ! Chez mon généraliste, je paie {{reg:tarifs.consultation-generaliste-secteur1}} ! »",
+    "variables": {
+      "tarif": 60
+    },
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle est ta première réaction ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu lui réponds sur le même ton pour montrer que tu ne te laisses pas faire"
+          },
+          {
+            "id": "b",
+            "texte": "Tu restes calme, tu l’écoutes sans l’interrompre et tu lui proposes de poursuivre la discussion dans un endroit plus discret"
+          },
+          {
+            "id": "c",
+            "texte": "Tu annules le dépassement pour éviter le conflit"
+          },
+          {
+            "id": "d",
+            "texte": "Tu ignores sa remarque et appelles le patient suivant"
+          }
+        ],
+        "reponse": "b",
+        "explication": "Face à un patient mécontent, la priorité est de faire baisser la tension : ton calme, écoute active, puis reformulation (« Vous êtes surpris par le montant de la consultation »). S’écarter de la salle d’attente protège la confidentialité et évite d’avoir un public. Tu n’as pas le pouvoir de modifier des honoraires fixés par le praticien, et ignorer le patient aggraverait le conflit."
+      },
+      {
+        "id": "s2",
+        "type": "calcul",
+        "enonce": "Quel est le montant du dépassement d’honoraires ?",
+        "variables": {
+          "tarif": 60
+        },
+        "formule": "tarif - reg:tarifs.base-remboursement-secteur2-non-optam",
+        "unite": "EUR",
+        "etapes": [
+          "Tarif pratiqué : {{var:tarif}} €.",
+          "Base de remboursement d’un médecin de secteur 2 non adhérent à l’OPTAM : {{reg:tarifs.base-remboursement-secteur2-non-optam}}.",
+          "Dépassement = tarif pratiqué − base de remboursement."
+        ],
+        "explication": "Le dépassement est la part des honoraires au-dessus de la base de remboursement. L’Assurance maladie ne le rembourse jamais ; une complémentaire peut en prendre en charge une partie selon le contrat, de façon plus limitée pour un médecin non adhérent à l’OPTAM."
+      },
+      {
+        "id": "s3",
+        "type": "choix-multiple",
+        "enonce": "Une fois M. Roche apaisé, que peux-tu lui expliquer ? (plusieurs réponses)",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Le Dr Fontaine est en secteur 2 : elle peut pratiquer des honoraires supérieurs à la base de remboursement, avec tact et mesure"
+          },
+          {
+            "id": "b",
+            "texte": "Les tarifs des praticiens sont affichés dans la salle d’attente"
+          },
+          {
+            "id": "c",
+            "texte": "Selon son contrat, sa complémentaire peut rembourser une partie du dépassement"
+          },
+          {
+            "id": "d",
+            "texte": "L’Assurance maladie lui remboursera le dépassement s’il envoie une réclamation"
+          },
+          {
+            "id": "e",
+            "texte": "Tu peux lui accorder une remise s’il paie en espèces"
+          }
+        ],
+        "reponses": [
+          "a",
+          "b",
+          "c"
+        ],
+        "explication": "Tu expliques de façon neutre, sans juger ni le praticien ni le patient : secteur 2, affichage des tarifs, rôle possible de la complémentaire. Le patient a droit à une information sur les frais ; s’il souhaite contester, il peut en parler au Dr Fontaine ou s’adresser à sa caisse. Promettre un remboursement ou une remise serait une fausse information."
+      },
+      {
+        "id": "s4",
+        "type": "choix-unique",
+        "enonce": "Après son départ, tu ressens encore de la tension. Que fais-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu prends quelques instants pour respirer calmement, puis tu signales l’incident à ta hiérarchie et au Dr Fontaine"
+          },
+          {
+            "id": "b",
+            "texte": "Tu racontes l’incident aux patients de la salle d’attente pour te décharger"
+          },
+          {
+            "id": "c",
+            "texte": "Tu quittes ton poste sans prévenir pour te calmer"
+          },
+          {
+            "id": "d",
+            "texte": "Tu n’en parles à personne pour ne pas déranger"
+          }
+        ],
+        "reponse": "a",
+        "explication": "Quelques respirations lentes avant de reprendre l’accueil t’aident à retrouver ta disponibilité. Signaler l’incident à ta hiérarchie et au praticien permet d’en tirer des enseignements (information préalable sur les tarifs, par exemple) et de ne pas garder pour toi une situation difficile. En parler aux patients ou quitter ton poste sans prévenir n’est pas professionnel."
+      }
+    ],
+    "explication": "Une contestation de dépassement se gère en deux temps : faire baisser la tension (calme, écoute, discrétion), puis informer de façon exacte et neutre. Tu n’as à défendre ni le praticien ni le patient : tu donnes une information fiable et tu orientes. Prendre soin de toi après un conflit fait aussi partie du professionnalisme.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR4",
+      "CP3.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-067",
+    "competences": [
+      "CP3",
+      "CT2"
+    ],
+    "couvre": [
+      "CP3.SAV14",
+      "CP3.SFT16",
+      "CP3.SFT11",
+      "CP3.SAV12",
+      "CP3.SFT5"
+    ],
+    "niveau": 2,
+    "tags": [
+      "admission",
+      "accident du travail",
+      "forfait journalier",
+      "identitovigilance"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Hospitalisation : déroulement et prise en charge (F200)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F200"
+    },
+    "type": "mini-cas",
+    "enonce": "Réalise la prise en charge administrative de ces deux patients.",
+    "contexte": "Au bureau des admissions du CH des Quatre-Vents, tu prépares deux dossiers pour le service de chirurgie orthopédique. M. Alain Petit, 45 ans, maçon, est hospitalisé après une chute sur un chantier que son employeur a déclarée comme accident du travail. Mme Josiane Morin, 68 ans, entre le lundi 8 février 2027 pour une intervention programmée ; sa sortie est prévue le samedi 13 février 2027. Elle ne bénéficie d’aucune exonération.",
+    "variables": {
+      "nbJours": 6
+    },
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quel document demandes-tu à M. Petit pour la prise en charge au titre de l’accident du travail ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "La feuille d’accident du travail ou de maladie professionnelle remise par son employeur"
+          },
+          {
+            "id": "b",
+            "texte": "Son contrat de travail"
+          },
+          {
+            "id": "c",
+            "texte": "Son dernier bulletin de salaire"
+          },
+          {
+            "id": "d",
+            "texte": "Une attestation de complémentaire santé solidaire"
+          }
+        ],
+        "reponse": "a",
+        "explication": "La feuille d’accident du travail ou de maladie professionnelle, remise par l’employeur, permet au patient de bénéficier de la prise en charge spécifique et du tiers payant pour les soins liés à l’accident. Le contrat de travail et le bulletin de salaire n’ont pas à être demandés par le bureau des admissions : ce serait une collecte de données inutile."
+      },
+      {
+        "id": "s2",
+        "type": "calcul",
+        "enonce": "Quel est le montant total du forfait journalier hospitalier pour le séjour de Mme Morin ?",
+        "variables": {
+          "nbJours": 6
+        },
+        "formule": "nbJours * reg:hospitalisation.forfait-journalier",
+        "unite": "EUR",
+        "etapes": [
+          "Du lundi au samedi, jour de sortie compris : {{var:nbJours}} jours.",
+          "Montant : {{var:nbJours}} × {{reg:hospitalisation.forfait-journalier}}."
+        ],
+        "explication": "Le forfait journalier est dû pour chaque jour, y compris le jour de sortie. Il n’est pas remboursé par l’Assurance maladie : Mme Morin le réglera ou le fera prendre en charge par sa complémentaire."
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "M. Petit devra lui aussi payer le forfait journalier pour son séjour.",
+        "reponse": false,
+        "explication": "Faux. Les victimes d’un accident du travail ou d’une maladie professionnelle sont exonérées du forfait journalier pour l’hospitalisation liée à l’accident. Encore faut-il que le dossier mentionne bien la prise en charge au titre de l’accident du travail : d’où l’importance de la feuille d’accident."
+      },
+      {
+        "id": "s4",
+        "type": "choix-unique",
+        "enonce": "Avant de créer le dossier de Mme Morin dans DPI Horizon, que fais-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu crées le dossier à partir des informations lues dans sa carte Vitale"
+          },
+          {
+            "id": "b",
+            "texte": "Tu recopies l’identité inscrite sur le courrier du chirurgien"
+          },
+          {
+            "id": "c",
+            "texte": "Tu vérifies son identité sur une pièce d’identité et tu recherches si un dossier existe déjà à son nom"
+          },
+          {
+            "id": "d",
+            "texte": "Tu enregistres son nom d’usage comme nom de naissance, pour simplifier"
+          }
+        ],
+        "reponse": "c",
+        "explication": "La procédure d’admission du CH impose de vérifier l’identité sur une pièce d’identité avant toute création ou modification dans DPI Horizon, puis de rechercher un éventuel dossier existant (Mme Morin a pu être hospitalisée auparavant). La carte Vitale et un courrier ne sont pas des documents d’identité ; confondre nom d’usage et nom de naissance est une source classique de doublons."
+      }
+    ],
+    "explication": "À l’admission, l’identité, la nature de la prise en charge (maladie, accident du travail, maternité…) et les exonérations conditionnent toute la facturation du séjour. Une information mal recueillie à l’entrée entraîne des erreurs de facture et des rejets à la sortie : d’où la vigilance sur les justificatifs dès l’arrivée du patient.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR2",
+      "CP3.CR3",
+      "CT2.CR2",
+      "CT2.CR3"
+    ]
+  },
+  {
+    "id": "q-cp3-068",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "CP3.SFT7",
+      "CP3.SFO3",
+      "CP3.SFT6"
+    ],
+    "niveau": 2,
+    "tags": [
+      "feuille de soins papier",
+      "panne",
+      "facturation"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Ticket modérateur, forfait et franchises (F165)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F165"
+    },
+    "type": "choix-unique",
+    "enonce": "Ce matin, le lecteur de cartes de l’accueil est en panne et FactuVital ne peut produire aucune FSE. M. Romain Chevalier, sans tiers payant, règle sa consultation avec le Dr Morel. Comment permets-tu son remboursement ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu lui demandes de revenir payer quand le lecteur fonctionnera"
+      },
+      {
+        "id": "b",
+        "texte": "Tu lui remets une feuille de soins papier remplie et signée par le Dr Morel, qu’il signe et adresse à sa caisse"
+      },
+      {
+        "id": "c",
+        "texte": "Tu lui remets seulement le ticket de carte bancaire : il suffit pour être remboursé"
+      },
+      {
+        "id": "d",
+        "texte": "Tu gardes sa carte Vitale pour faire la FSE quand le lecteur sera réparé"
+      }
+    ],
+    "reponse": "b",
+    "variables": {},
+    "explication": "La feuille de soins papier reste la solution de secours quand aucune FSE n’est possible. Le praticien la remplit et la signe ; en paiement direct, le patient la signe à son tour et l’adresse lui-même à sa caisse (en tiers payant, c’est le professionnel qui l’envoie pour être payé). Le remboursement est plus lent qu’avec une FSE. Note que l’acte a été facturé sur papier, pour ne pas établir ensuite une FSE en double pour la même consultation.",
+    "glossaire": [],
+    "criteres": [
+      "CP3.CR5",
+      "CP3.CR4"
+    ]
+  }
+]

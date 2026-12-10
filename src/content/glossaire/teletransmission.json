@@ -1,0 +1,676 @@
+[
+  {
+    "id": "gloss-sesam-vitale",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:s-adapter-aux-evolutions-des-logiciels-de-teletransmission-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "SESAM-Vitale",
+      "facturation"
+    ],
+    "source": {
+      "libelle": "GIE SESAM-Vitale",
+      "url": "https://www.sesam-vitale.fr"
+    },
+    "terme": "SESAM-Vitale",
+    "categorie": "teletransmission",
+    "definitionSimple": "Système qui permet aux professionnels de santé de créer et d’envoyer des feuilles de soins électroniques grâce à la carte Vitale et à la carte du professionnel.",
+    "definitionExamen": "Système électronique de saisie de l’Assurance maladie (SESAM) associé à la carte Vitale. Il permet de créer des feuilles de soins électroniques, sécurisées par la carte Vitale du patient et la carte du professionnel de santé, puis de les télétransmettre aux caisses. Les logiciels de facturation doivent être agréés et suivre les évolutions du système.",
+    "decomposition": [],
+    "exemple": "À la MSP des Tilleuls, FactuVital est un logiciel agréé SESAM-Vitale : il lit la carte Vitale, crée la FSE et la télétransmet en fin de journée.",
+    "synonymes": [],
+    "pieges": [
+      "SESAM-Vitale est le système ; la carte Vitale n’en est qu’un élément."
+    ],
+    "lies": [
+      "gloss-feuille-de-soins-electronique",
+      "gloss-teletransmission",
+      "gloss-lecteur-de-cartes"
+    ]
+  },
+  {
+    "id": "gloss-feuille-de-soins-electronique",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "FSE",
+      "facturation"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Feuille de soins électronique",
+    "categorie": "teletransmission",
+    "definitionSimple": "Feuille de soins créée par le logiciel du professionnel et envoyée par voie électronique à l’Assurance maladie.",
+    "definitionExamen": "Facture dématérialisée d’une consultation ou d’un acte, créée dans un logiciel agréé SESAM-Vitale, sécurisée par la carte Vitale du patient (ou l’appli carte Vitale) et par la carte du professionnel de santé, puis télétransmise à la caisse du patient et, le cas échéant, à sa complémentaire. Le patient est remboursé plus vite qu’avec une feuille papier.",
+    "decomposition": [],
+    "exemple": "Après la consultation de M. Belkacem, tu prépares la FSE dans FactuVital avec sa carte Vitale ; le Dr Benali la sécurise avec sa carte CPS, puis elle rejoint le lot du jour.",
+    "abreviation": "FSE",
+    "synonymes": [],
+    "pieges": [
+      "FSE (électronique) ≠ FSP (feuille de soins papier).",
+      "Avec une FSE, le patient n’a rien à envoyer : c’est le professionnel qui télétransmet."
+    ],
+    "lies": [
+      "gloss-lot-de-feuilles-de-soins-electroniques",
+      "gloss-feuille-de-soins-papier",
+      "gloss-teletransmission"
+    ]
+  },
+  {
+    "id": "gloss-demande-de-remboursement-electronique",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "DRE",
+      "complémentaire",
+      "tiers payant"
+    ],
+    "aVerifier": true,
+    "noteVerification": "Préciser avec la formatrice ou la documentation SESAM-Vitale les cas d’usage exacts de la DRE (circuits vers les organismes complémentaires).",
+    "terme": "Demande de remboursement électronique",
+    "categorie": "teletransmission",
+    "definitionSimple": "Demande de paiement électronique envoyée à la complémentaire santé quand le professionnel pratique le tiers payant sur la part complémentaire.",
+    "definitionExamen": "Flux électronique adressé à l’organisme complémentaire (directement ou par un intermédiaire) pour obtenir le paiement de la part complémentaire en tiers payant, lorsque cette part n’est pas transmise avec la FSE destinée à l’Assurance maladie obligatoire.",
+    "decomposition": [],
+    "exemple": "Mme Chevalier bénéficie du tiers payant intégral : selon le paramétrage de FactuVital, la FSE part vers sa CPAM et une DRE vers sa complémentaire.",
+    "abreviation": "DRE",
+    "synonymes": [],
+    "pieges": [
+      "DRE (vers la complémentaire) ≠ FSE (vers l’Assurance maladie obligatoire)."
+    ],
+    "lies": [
+      "gloss-feuille-de-soins-electronique",
+      "gloss-tiers-payant-integral"
+    ]
+  },
+  {
+    "id": "gloss-carte-de-professionnel-de-sante",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "CPS",
+      "cartes",
+      "sécurité"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé — esante.gouv.fr",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Carte de professionnel de santé",
+    "categorie": "teletransmission",
+    "definitionSimple": "Carte à puce personnelle qui identifie un professionnel de santé et lui permet de signer électroniquement.",
+    "definitionExamen": "Carte d’identité professionnelle électronique, délivrée aux professionnels de santé enregistrés dans les répertoires nationaux. Protégée par un code confidentiel, elle permet de s’authentifier, de sécuriser les feuilles de soins électroniques et d’accéder à des services numériques en santé (messagerie sécurisée, téléservices…).",
+    "decomposition": [],
+    "exemple": "Le Dr Morel insère sa CPS dans le lecteur et saisit son code : tu ne lui demandes jamais ce code et tu n’utilises jamais sa carte à sa place.",
+    "abreviation": "CPS",
+    "synonymes": [
+      "carte CPS"
+    ],
+    "pieges": [
+      "La CPS est strictement personnelle : le secrétariat n’utilise pas la CPS d’un médecin.",
+      "CPS (professionnel de santé) ≠ carte Vitale (patient)."
+    ],
+    "lies": [
+      "gloss-carte-de-professionnel-de-sante-dematerialisee",
+      "gloss-carte-de-personnel-d-etablissement",
+      "gloss-lecteur-de-cartes"
+    ]
+  },
+  {
+    "id": "gloss-carte-de-professionnel-de-sante-dematerialisee",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:s-adapter-aux-evolutions-des-logiciels-de-teletransmission-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "e-CPS",
+      "numérique"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé — esante.gouv.fr",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Carte de professionnel de santé dématérialisée",
+    "categorie": "teletransmission",
+    "definitionSimple": "Version de la carte CPS sur smartphone, utilisée pour se connecter aux services numériques de santé.",
+    "definitionExamen": "Moyen d’identification électronique du professionnel de santé sous forme d’application mobile, activée à partir de sa CPS ou de son enregistrement dans les répertoires nationaux. Elle permet de s’authentifier sur des services en ligne sans lecteur de cartes.",
+    "decomposition": [],
+    "exemple": "En téléconsultation depuis le box de la MSP, le Dr Benali se connecte à un téléservice de l’Assurance maladie avec son e-CPS sur son téléphone.",
+    "abreviation": "e-CPS",
+    "synonymes": [
+      "e-CPS"
+    ],
+    "pieges": [
+      "Comme la CPS, l’e-CPS est personnelle : elle ne se prête pas."
+    ],
+    "lies": [
+      "gloss-carte-de-professionnel-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-carte-de-personnel-d-etablissement",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "CPE",
+      "cartes",
+      "secrétariat"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé — esante.gouv.fr",
+      "url": "https://esante.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier les usages autorisés de la CPE (préparation des FSE, appels aux téléservices INSi et ADRi) dans la documentation officielle.",
+    "terme": "Carte de personnel d’établissement",
+    "categorie": "teletransmission",
+    "definitionSimple": "Carte à puce délivrée à un personnel qui n’est pas professionnel de santé, comme une secrétaire, pour certaines opérations sécurisées.",
+    "definitionExamen": "Carte de la famille CPS attribuée, sous la responsabilité de la structure, à des personnels qui ne sont pas professionnels de santé (secrétaires, agents administratifs). Elle permet de s’identifier pour certaines tâches, par exemple préparer des feuilles de soins électroniques ou interroger des téléservices, sans remplacer la carte du professionnel de santé.",
+    "decomposition": [],
+    "exemple": "Au CH des Quatre-Vents, l’agent du bureau des admissions utilise sa propre CPE pour interroger le téléservice INSi, jamais la CPS d’un médecin.",
+    "abreviation": "CPE",
+    "synonymes": [],
+    "pieges": [
+      "CPE (personnel non soignant) ≠ CPS (professionnel de santé)."
+    ],
+    "lies": [
+      "gloss-carte-de-professionnel-de-sante",
+      "gloss-teleservice-insi"
+    ]
+  },
+  {
+    "id": "gloss-lecteur-de-cartes",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "lecteur",
+      "cartes",
+      "matériel"
+    ],
+    "source": {
+      "libelle": "GIE SESAM-Vitale",
+      "url": "https://www.sesam-vitale.fr"
+    },
+    "terme": "Lecteur de cartes",
+    "categorie": "teletransmission",
+    "definitionSimple": "Appareil relié à l’ordinateur qui lit la carte Vitale et la carte du professionnel de santé.",
+    "definitionExamen": "Terminal homologué pour SESAM-Vitale, le plus souvent à deux fentes : l’une pour la carte du professionnel (CPS ou CPE), l’autre pour la carte Vitale. Il permet de lire les droits du patient et de sécuriser les FSE. L’appli carte Vitale se lit par QR code ou sans contact, selon l’équipement et le logiciel.",
+    "decomposition": [],
+    "exemple": "Le lecteur affiche « carte illisible » : tu essuies délicatement la puce et tu réessaies, puis, si l’erreur persiste, tu appliques la procédure sans carte de la MSP.",
+    "synonymes": [
+      "lecteur bi-fente",
+      "lecteur SESAM-Vitale"
+    ],
+    "pieges": [
+      "Ne retire pas une carte pendant la lecture ou la sécurisation : l’opération pourrait échouer."
+    ],
+    "lies": [
+      "gloss-sesam-vitale",
+      "gloss-carte-de-professionnel-de-sante",
+      "gloss-mode-degrade"
+    ]
+  },
+  {
+    "id": "gloss-application-carte-vitale",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:s-adapter-aux-evolutions-des-logiciels-de-teletransmission-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "appli carte Vitale",
+      "numérique"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Application carte Vitale",
+    "categorie": "teletransmission",
+    "definitionSimple": "Version numérique de la carte Vitale, sur le smartphone du patient.",
+    "definitionExamen": "Application officielle de l’Assurance maladie qui dématérialise la carte Vitale. Elle s’utilise comme la carte physique pour la facturation : le professionnel la lit par QR code ou sans contact, avec un équipement et un logiciel compatibles. Le patient l’active en vérifiant son identité.",
+    "decomposition": [],
+    "exemple": "M. Ferrand n’a pas sa carte physique mais présente l’appli carte Vitale : tu scannes le QR code affiché sur son téléphone avec le lecteur de la MSP.",
+    "abreviation": "ApCV",
+    "synonymes": [
+      "appli carte Vitale",
+      "e-carte Vitale"
+    ],
+    "pieges": [
+      "Appli carte Vitale ≠ compte ameli ≠ Mon espace santé : ce sont trois services différents."
+    ],
+    "lies": [
+      "gloss-carte-vitale",
+      "gloss-lecteur-de-cartes"
+    ]
+  },
+  {
+    "id": "gloss-teletransmission",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:s-adapter-aux-evolutions-des-logiciels-de-teletransmission-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "télétransmission",
+      "facturation"
+    ],
+    "source": {
+      "libelle": "GIE SESAM-Vitale",
+      "url": "https://www.sesam-vitale.fr"
+    },
+    "terme": "Télétransmission",
+    "categorie": "teletransmission",
+    "definitionSimple": "Envoi par voie électronique des feuilles de soins électroniques vers les caisses d’assurance maladie.",
+    "definitionExamen": "Transmission électronique, par un réseau sécurisé, des lots de FSE vers l’Assurance maladie obligatoire et, le cas échéant, vers les complémentaires. Le professionnel reçoit en retour des accusés de réception et des informations de paiement ou de rejet.",
+    "decomposition": [],
+    "exemple": "Chaque soir avant de fermer l’accueil, tu lances la télétransmission des lots du jour dans FactuVital et tu notes les éventuels messages d’erreur.",
+    "synonymes": [],
+    "pieges": [
+      "Créer une FSE ne suffit pas : tant qu’elle n’est pas télétransmise, la caisse ne la reçoit pas."
+    ],
+    "lies": [
+      "gloss-lot-de-feuilles-de-soins-electroniques",
+      "gloss-accuse-de-reception-logique",
+      "gloss-retour-noemie"
+    ]
+  },
+  {
+    "id": "gloss-retour-noemie",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "NOEMIE",
+      "paiement",
+      "rejet"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Retour NOEMIE",
+    "categorie": "teletransmission",
+    "definitionSimple": "Message électronique envoyé par l’Assurance maladie au professionnel pour l’informer des paiements et des rejets de ses factures.",
+    "definitionExamen": "NOEMIE (norme ouverte d’échanges entre la maladie et les intervenants extérieurs) désigne la norme des fichiers de retour envoyés par les caisses. Le logiciel les intègre pour rapprocher chaque facture de son paiement et signaler les rejets à traiter.",
+    "decomposition": [],
+    "exemple": "Le lundi, tu consultes les retours NOEMIE dans FactuVital : deux FSE sont payées, une est rejetée pour droits non ouverts, tu la mets de côté pour la traiter.",
+    "synonymes": [
+      "retour de paiement"
+    ],
+    "pieges": [
+      "Retour NOEMIE (paiement ou rejet, après traitement par la caisse) ≠ ARL (simple accusé de réception du lot)."
+    ],
+    "lies": [
+      "gloss-accuse-de-reception-logique",
+      "gloss-rejet-de-feuille-de-soins-electronique"
+    ]
+  },
+  {
+    "id": "gloss-rejet-de-feuille-de-soins-electronique",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:communiquer-avec-les-organismes-d-assurance-maladie-ou-de-complementaire-sante",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "rejet",
+      "facturation"
+    ],
+    "terme": "Rejet de feuille de soins électronique",
+    "categorie": "teletransmission",
+    "definitionSimple": "Refus de paiement d’une feuille de soins électronique par la caisse, à cause d’une erreur ou d’un problème de droits.",
+    "definitionExamen": "Retour négatif indiquant qu’une FSE ne peut pas être payée en l’état, avec un code et un libellé de motif (droits non ouverts, bénéficiaire inconnu, acte incompatible, facture en double…). Le secrétariat analyse le motif, corrige ce qui peut l’être et refacture selon la procédure.",
+    "decomposition": [],
+    "exemple": "Une FSE de la MSP revient rejetée avec le motif « bénéficiaire inconnu » : tu compares les données du patient avec son attestation de droits avant de refacturer.",
+    "synonymes": [
+      "rejet de FSE",
+      "rejet"
+    ],
+    "pieges": [
+      "Un rejet n’est pas la faute du patient : c’est au secrétariat de l’analyser et de le traiter rapidement."
+    ],
+    "lies": [
+      "gloss-retour-noemie",
+      "gloss-feuille-de-soins-electronique"
+    ]
+  },
+  {
+    "id": "gloss-accuse-de-reception-logique",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ARL",
+      "télétransmission"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Accusé de réception logique",
+    "categorie": "teletransmission",
+    "definitionSimple": "Message qui confirme que la caisse a bien reçu un lot de feuilles de soins électroniques et qu’il est exploitable.",
+    "definitionExamen": "Message électronique renvoyé par l’organisme destinataire après réception d’un lot de FSE. Un ARL positif confirme que le lot est reçu et exploitable ; un ARL négatif signale un lot rejeté dans son ensemble, à retransmettre après correction. L’ARL ne vaut pas paiement.",
+    "decomposition": [],
+    "exemple": "Le matin, tu vérifies dans FactuVital que chaque lot envoyé la veille a reçu un ARL positif ; un lot sans ARL est signalé à ta responsable.",
+    "abreviation": "ARL",
+    "synonymes": [],
+    "pieges": [
+      "ARL positif ≠ facture payée : le paiement est confirmé par le retour NOEMIE."
+    ],
+    "lies": [
+      "gloss-lot-de-feuilles-de-soins-electroniques",
+      "gloss-retour-noemie"
+    ]
+  },
+  {
+    "id": "gloss-mode-degrade",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte"
+    ],
+    "niveau": 2,
+    "tags": [
+      "mode dégradé",
+      "carte Vitale"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier les conditions actuelles du mode dégradé, notamment l’obligation d’envoyer un justificatif papier à la caisse.",
+    "terme": "Mode dégradé",
+    "categorie": "teletransmission",
+    "definitionSimple": "Façon de créer une feuille de soins électronique sans la carte Vitale du patient.",
+    "definitionExamen": "Procédure SESAM-Vitale utilisée quand la carte Vitale est absente, défectueuse ou illisible : la FSE est créée à partir des données saisies (ou obtenues par un téléservice) et sécurisée par la seule carte du professionnel. La caisse peut exiger en complément un justificatif papier.",
+    "decomposition": [],
+    "exemple": "La carte Vitale de Mme Diallo est illisible : tu crées la FSE en mode dégradé à partir de son attestation de droits et tu appliques la procédure de la MSP pour les justificatifs.",
+    "synonymes": [
+      "FSE en mode dégradé"
+    ],
+    "pieges": [
+      "Le mode dégradé est une solution d’exception : il ne doit pas devenir une habitude."
+    ],
+    "lies": [
+      "gloss-feuille-de-soins-electronique",
+      "gloss-feuille-de-soins-papier",
+      "gloss-lecteur-de-cartes"
+    ]
+  },
+  {
+    "id": "gloss-feuille-de-soins-papier",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:completer-la-partie-administrative-d-un-formulaire-cerfa",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "FSP",
+      "Cerfa"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Feuille de soins papier",
+    "categorie": "teletransmission",
+    "definitionSimple": "Formulaire papier rempli par le professionnel lorsque la facturation électronique n’est pas possible ; le patient l’envoie à sa caisse.",
+    "definitionExamen": "Formulaire Cerfa utilisé en l’absence de télétransmission (panne, professionnel non équipé…). Le professionnel le remplit et le signe ; le patient l’adresse à sa caisse pour être remboursé, ce qui allonge le délai de remboursement.",
+    "decomposition": [],
+    "exemple": "Panne totale du réseau à la MSP : le Dr Morel remplit une feuille de soins papier et tu rappelles au patient de l’envoyer à sa CPAM.",
+    "abreviation": "FSP",
+    "synonymes": [
+      "feuille de soins"
+    ],
+    "pieges": [
+      "FSP ≠ FSE : avec la feuille papier, le remboursement est plus long pour le patient."
+    ],
+    "lies": [
+      "gloss-feuille-de-soins-electronique",
+      "gloss-mode-degrade"
+    ]
+  },
+  {
+    "id": "gloss-lot-de-feuilles-de-soins-electroniques",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "lot",
+      "télétransmission"
+    ],
+    "terme": "Lot de feuilles de soins électroniques",
+    "categorie": "teletransmission",
+    "definitionSimple": "Groupe de feuilles de soins électroniques destinées au même organisme, envoyé en une seule fois.",
+    "definitionExamen": "Ensemble de FSE regroupées par le logiciel selon leur destinataire (régime, caisse, organisme complémentaire) et sécurisées avant la télétransmission. Chaque lot fait l’objet d’un accusé de réception logique.",
+    "decomposition": [],
+    "exemple": "En fin de journée, FactuVital a constitué trois lots : un pour la CPAM du Rhône, un pour la MSA, un pour un régime spécial ; tu les télétransmets puis tu surveilles les ARL.",
+    "synonymes": [
+      "lot de FSE"
+    ],
+    "pieges": [
+      "Un ARL négatif concerne tout le lot : toutes les FSE qu’il contient sont à renvoyer."
+    ],
+    "lies": [
+      "gloss-accuse-de-reception-logique",
+      "gloss-teletransmission"
+    ]
+  },
+  {
+    "id": "gloss-acquisition-des-droits-integree",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-modalites-d-utilisation-des-lecteurs-de-cartes",
+      "cle:utiliser-les-lecteurs-de-carte",
+      "cle:s-adapter-aux-evolutions-des-logiciels-de-teletransmission-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ADRi",
+      "téléservice",
+      "droits"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Acquisition des droits intégrée",
+    "categorie": "teletransmission",
+    "definitionSimple": "Téléservice qui permet au logiciel de récupérer les droits à jour du patient auprès de l’Assurance maladie.",
+    "definitionExamen": "Téléservice de l’Assurance maladie, intégré aux logiciels de facturation, qui interroge en temps réel les droits du patient (caisse de rattachement, période de validité…). Il est utile quand la carte Vitale n’est pas à jour ou absente et réduit les rejets.",
+    "decomposition": [],
+    "exemple": "La carte Vitale de M. Vasseur n’est pas à jour : FactuVital interroge ADRi, qui confirme ses droits ouverts, et tu factures sans risque de rejet pour ce motif.",
+    "abreviation": "ADRi",
+    "synonymes": [],
+    "pieges": [
+      "ADRi vérifie les droits ; il ne vérifie pas l’identité du patient (rôle de la pièce d’identité et du téléservice INSi)."
+    ],
+    "lies": [
+      "gloss-attestation-de-droits",
+      "gloss-teleservice-insi"
+    ]
+  },
+  {
+    "id": "gloss-nature-d-assurance",
+    "competences": [
+      "CP3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:gerer-les-operations-d-encaissements-des-actes-medicaux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "facturation",
+      "AT-MP",
+      "maternité"
+    ],
+    "terme": "Nature d’assurance",
+    "categorie": "teletransmission",
+    "definitionSimple": "Information de la facture qui indique à quel titre le patient est pris en charge : maladie, maternité ou accident du travail.",
+    "definitionExamen": "Donnée obligatoire de la facturation qui précise le risque couvert : assurance maladie, maternité, accident du travail ou maladie professionnelle… Elle détermine le taux de prise en charge et le circuit de paiement. Une erreur de nature d’assurance entraîne un rejet ou un remboursement erroné.",
+    "decomposition": [],
+    "exemple": "Pour la consultation de suivi de grossesse chez Mme Roux, tu sélectionnes la nature d’assurance « maternité » ; pour M. Lefèvre, blessé sur un chantier, « accident du travail ».",
+    "synonymes": [],
+    "pieges": [
+      "La nature d’assurance se choisit pour chaque facture, selon le motif et la période : en cas de doute, demande au praticien."
+    ],
+    "lies": [
+      "gloss-accident-du-travail",
+      "gloss-assurance-maternite"
+    ]
+  },
+  {
+    "id": "gloss-organisme-concentrateur-technique",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:utiliser-un-systeme-de-facturation-sesam-vitale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "OCT",
+      "télétransmission"
+    ],
+    "terme": "Organisme concentrateur technique",
+    "categorie": "teletransmission",
+    "definitionSimple": "Prestataire qui reçoit les feuilles de soins électroniques d’un professionnel et les répartit vers les bons organismes.",
+    "definitionExamen": "Intermédiaire technique choisi par le professionnel de santé ou l’établissement : il collecte les flux de facturation, les contrôle, les oriente vers les caisses obligatoires et les organismes complémentaires, et renvoie les retours (accusés de réception, paiements, rejets).",
+    "decomposition": [],
+    "exemple": "La MSP passe par un OCT : si un lot n’est pas parvenu à la caisse, tu vérifies d’abord son statut sur le portail de l’OCT.",
+    "abreviation": "OCT",
+    "synonymes": [],
+    "pieges": [
+      "L’OCT transporte les factures ; ce n’est pas lui qui les paie."
+    ],
+    "lies": [
+      "gloss-teletransmission",
+      "gloss-lot-de-feuilles-de-soins-electroniques"
+    ]
+  }
+]

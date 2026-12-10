@@ -1,0 +1,877 @@
+[
+  {
+    "id": "gloss-situation-de-handicap",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous"
+    ],
+    "niveau": 1,
+    "tags": [
+      "handicap",
+      "définition",
+      "loi de 2005"
+    ],
+    "terme": "Handicap",
+    "categorie": "handicap",
+    "definitionSimple": "Difficulté à participer à la vie en société, qui naît de la rencontre entre une altération durable d’une fonction et un environnement qui n’est pas adapté.",
+    "definitionExamen": "Selon la loi du 11 février 2005, constitue un handicap toute limitation d’activité ou restriction de participation à la vie en société subie dans son environnement par une personne en raison d’une altération substantielle, durable ou définitive d’une ou plusieurs fonctions physiques, sensorielles, mentales, cognitives ou psychiques, d’un polyhandicap ou d’un trouble de santé invalidant.",
+    "decomposition": [],
+    "exemple": "Un patient en fauteuil roulant ne peut pas accéder au cabinet situé à l’étage sans ascenseur : c’est l’environnement qui crée la situation de handicap. Tu lui proposes un rendez-vous dans une salle accessible.",
+    "anglais": {
+      "terme": "disability",
+      "exemple": "Do you need any assistance? The lift is just here."
+    },
+    "synonymes": [
+      "situation de handicap"
+    ],
+    "pieges": [
+      "On dit « personne en situation de handicap » ou « personne handicapée », pas « un handicapé ».",
+      "Le handicap n’est pas toujours visible."
+    ],
+    "lies": [
+      "gloss-loi-handicap-2005",
+      "gloss-accessibilite-universelle",
+      "gloss-handicap-invisible"
+    ],
+    "source": {
+      "libelle": "Code de l’action sociale et des familles, article L114 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-loi-handicap-2005",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "loi",
+      "accessibilité"
+    ],
+    "terme": "Loi du 11 février 2005",
+    "categorie": "handicap",
+    "definitionSimple": "Loi qui a défini le handicap et posé le principe d’accessibilité (bâtiments, transports, services) pour les personnes handicapées.",
+    "definitionExamen": "Loi n° 2005-102 du 11 février 2005 pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées. Elle donne une définition du handicap, crée le droit à compensation (prestation de compensation du handicap) et les maisons départementales des personnes handicapées (MDPH), impose l’accessibilité du cadre bâti, des transports et des services, et reconnaît la langue des signes française comme une langue à part entière.",
+    "decomposition": [],
+    "exemple": "Lors des travaux de l’accueil de la MSP, l’équipe prévoit une banque d’accueil avec une partie abaissée pour recevoir les personnes en fauteuil, conformément au principe d’accessibilité.",
+    "synonymes": [
+      "loi pour l’égalité des droits et des chances, la participation et la citoyenneté des personnes handicapées",
+      "loi handicap"
+    ],
+    "pieges": [
+      "Loi du 11 février 2005 (handicap) ≠ loi du 4 mars 2002 (droits des malades)."
+    ],
+    "lies": [
+      "gloss-situation-de-handicap",
+      "gloss-mdph",
+      "gloss-accessibilite-universelle"
+    ],
+    "source": {
+      "libelle": "Loi n° 2005-102 du 11 février 2005 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-handicap-moteur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "handicap",
+      "mobilité"
+    ],
+    "terme": "Handicap moteur",
+    "categorie": "handicap",
+    "definitionSimple": "Handicap qui limite la capacité à se déplacer, à bouger ou à utiliser ses mains.",
+    "definitionExamen": "Atteinte partielle ou totale de la motricité (membres inférieurs ou supérieurs, tronc), d’origine variée (lésion de la moelle épinière, amputation, maladie neuromusculaire, séquelles d’AVC…). Elle peut entraîner des difficultés pour se déplacer, garder une position, saisir des objets et parfois pour parler.",
+    "decomposition": [],
+    "exemple": "Mme Barbier se déplace avec des béquilles : tu lui proposes de s’asseoir pendant que tu complètes son dossier, tu lui indiques l’ascenseur et tu programmes son rendez-vous dans une salle de plain-pied.",
+    "anglais": {
+      "terme": "physical disability; wheelchair user",
+      "exemple": "Would you like me to show you the lift?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Une personne en fauteuil roulant n’a pas forcément de difficulté à comprendre : adresse-toi directement à elle, si possible à hauteur de regard."
+    ],
+    "lies": [
+      "gloss-personne-mobilite-reduite",
+      "gloss-etablissement-recevant-du-public"
+    ]
+  },
+  {
+    "id": "gloss-handicap-auditif",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux",
+      "cle:adapter-sa-communication"
+    ],
+    "niveau": 1,
+    "tags": [
+      "handicap",
+      "sensoriel",
+      "audition"
+    ],
+    "terme": "Handicap auditif",
+    "categorie": "handicap",
+    "definitionSimple": "Perte partielle ou totale de l’audition (personne malentendante ou sourde).",
+    "definitionExamen": "Handicap sensoriel lié à une déficience de l’audition, de légère à profonde. Selon la personne, la communication passe par la lecture labiale, une aide auditive (avec éventuellement une boucle magnétique), la langue des signes française (LSF), l’écrit ou des services de transcription et de traduction à distance.",
+    "decomposition": [],
+    "exemple": "M. Collin est malentendant : tu te places face à lui, dans un endroit éclairé, tu articules sans crier, tu écris les informations importantes (date et heure du rendez-vous) et tu actives la boucle magnétique de l’accueil.",
+    "anglais": {
+      "terme": "hearing impairment; deaf, hard of hearing",
+      "exemple": "Would you prefer me to write it down?"
+    },
+    "synonymes": [
+      "déficience auditive",
+      "surdité"
+    ],
+    "pieges": [
+      "Crier ne sert à rien et déforme les lèvres : il faut articuler, parler face à la personne et ne pas cacher sa bouche.",
+      "Pour un patient sourd, le téléphone n’est pas adapté : propose le SMS ou l’e-mail pour les rendez-vous."
+    ],
+    "lies": [
+      "gloss-boucle-magnetique",
+      "gloss-langue-des-signes-francaise"
+    ]
+  },
+  {
+    "id": "gloss-handicap-visuel",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux",
+      "cle:adapter-sa-communication"
+    ],
+    "niveau": 1,
+    "tags": [
+      "handicap",
+      "sensoriel",
+      "vision"
+    ],
+    "terme": "Handicap visuel",
+    "categorie": "handicap",
+    "definitionSimple": "Perte partielle ou totale de la vue (personne malvoyante ou aveugle).",
+    "definitionExamen": "Handicap sensoriel lié à une déficience de la vision : malvoyance (vision réduite, champ visuel limité) ou cécité. L’accueil s’adapte : se présenter oralement, décrire les lieux, proposer son bras, lire les documents à voix haute, fournir des documents en gros caractères ou accessibles en version numérique.",
+    "decomposition": [],
+    "exemple": "Mme Aubert, aveugle, arrive avec sa canne blanche : tu la salues en te présentant, tu lui proposes ton bras pour l’accompagner jusqu’à la salle d’attente et tu lui décris où se trouve son siège.",
+    "anglais": {
+      "terme": "visual impairment; blind, partially sighted",
+      "exemple": "Would you like to take my arm? I’ll guide you to the waiting room."
+    },
+    "synonymes": [
+      "déficience visuelle"
+    ],
+    "pieges": [
+      "Ne prends pas le bras d’une personne aveugle sans lui demander : c’est elle qui prend le tien.",
+      "Annonce-toi quand tu arrives et quand tu t’éloignes."
+    ],
+    "lies": [
+      "gloss-chien-guide",
+      "gloss-accessibilite-universelle"
+    ]
+  },
+  {
+    "id": "gloss-handicap-psychique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:adapter-sa-communication",
+      "cle:gerer-une-situation-difficile-d-accueil-dans-la-limite-de-ses-responsabilites"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "santé mentale"
+    ],
+    "terme": "Handicap psychique",
+    "categorie": "handicap",
+    "definitionSimple": "Handicap lié aux conséquences d’une maladie psychique (troubles bipolaires, schizophrénie, dépression sévère…), qui peut toucher le comportement et les relations.",
+    "definitionExamen": "Conséquence d’une maladie psychique durable sur la vie quotidienne et sociale, les capacités intellectuelles étant en général préservées. Il se manifeste de façon variable dans le temps : difficultés de concentration et d’organisation, anxiété, fatigue, difficultés relationnelles. Il est souvent invisible.",
+    "decomposition": [],
+    "exemple": "Un patient très anxieux supporte mal d’attendre dans une salle bondée : tu lui proposes un endroit plus calme, tu lui expliques clairement le déroulement et tu gardes un ton posé et rassurant.",
+    "synonymes": [],
+    "pieges": [
+      "Handicap psychique (maladie psychique, capacités intellectuelles en général préservées) ≠ handicap mental (déficience intellectuelle)."
+    ],
+    "lies": [
+      "gloss-handicap-mental",
+      "gloss-handicap-invisible"
+    ]
+  },
+  {
+    "id": "gloss-handicap-mental",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:adapter-sa-communication",
+      "cle:s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "déficience intellectuelle"
+    ],
+    "terme": "Handicap mental",
+    "categorie": "handicap",
+    "definitionSimple": "Handicap lié à une déficience intellectuelle, qui rend plus difficiles la compréhension, la mémorisation et la prise de décision.",
+    "definitionExamen": "Déficience des capacités intellectuelles, généralement présente dès la naissance ou la petite enfance (par exemple dans la trisomie 21), qui entraîne des difficultés de compréhension, de communication, de repérage dans le temps et l’espace et de prise de décision. L’accueil s’appuie sur des phrases courtes, des mots simples, des documents en FALC et la vérification de la compréhension.",
+    "decomposition": [],
+    "exemple": "M. Lemoine, accompagné de son éducatrice, vient prendre un rendez-vous : tu t’adresses d’abord à lui, avec des phrases simples, et tu lui remets une carte de rendez-vous claire, avec la date, l’heure et un pictogramme.",
+    "synonymes": [
+      "déficience intellectuelle",
+      "handicap intellectuel"
+    ],
+    "pieges": [
+      "S’adresser uniquement à l’accompagnant est une erreur : la personne est la première concernée."
+    ],
+    "lies": [
+      "gloss-facile-a-lire-et-a-comprendre",
+      "gloss-handicap-psychique"
+    ]
+  },
+  {
+    "id": "gloss-handicap-cognitif",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:adapter-sa-communication"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "mémoire",
+      "troubles dys"
+    ],
+    "terme": "Handicap cognitif",
+    "categorie": "handicap",
+    "definitionSimple": "Handicap qui touche des fonctions comme la mémoire, l’attention, le langage ou l’organisation, sans déficience intellectuelle globale.",
+    "definitionExamen": "Conséquence d’une altération des fonctions cognitives (mémoire, attention, langage, fonctions exécutives, repérage dans l’espace) : troubles « dys » (dyslexie, dyspraxie…), séquelles de traumatisme crânien ou d’AVC, maladies neuro-évolutives. La personne peut avoir du mal à lire un formulaire, à retenir une information ou à suivre plusieurs consignes à la fois.",
+    "decomposition": [],
+    "exemple": "Une patiente qui a eu un traumatisme crânien oublie souvent ses rendez-vous : avec son accord, tu programmes un rappel par SMS la veille et tu lui remets les informations par écrit.",
+    "synonymes": [],
+    "pieges": [
+      "« dys- » veut dire difficulté, trouble : dyslexie (lecture), dysorthographie (orthographe), dyspraxie (coordination des gestes)."
+    ],
+    "lies": [
+      "gloss-handicap-mental",
+      "gloss-handicap-invisible"
+    ]
+  },
+  {
+    "id": "gloss-handicap-invisible",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:adapter-sa-communication",
+      "cle:instaurer-un-climat-de-confiance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "handicap",
+      "accueil"
+    ],
+    "terme": "Handicap invisible",
+    "categorie": "handicap",
+    "definitionSimple": "Handicap qui ne se voit pas au premier regard (maladie chronique, trouble psychique, douleur, surdité…).",
+    "definitionExamen": "Handicap qui n’est pas immédiatement perceptible : maladie chronique invalidante, douleurs, fatigue, troubles psychiques ou cognitifs, déficience auditive, épilepsie… La personne peut avoir besoin d’un aménagement (siège, priorité, explication écrite) sans que son besoin soit apparent.",
+    "decomposition": [],
+    "exemple": "Un patient qui semble en bonne santé présente une carte mobilité inclusion mention « priorité » et demande à s’asseoir : tu lui donnes une place assise et la priorité au guichet, sans lui demander de justifier son handicap.",
+    "synonymes": [],
+    "pieges": [
+      "Ne pas voir un handicap ne veut pas dire qu’il n’existe pas : on ne demande pas à la personne de se justifier."
+    ],
+    "lies": [
+      "gloss-carte-mobilite-inclusion",
+      "gloss-handicap-psychique"
+    ]
+  },
+  {
+    "id": "gloss-accessibilite-universelle",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "accessibilité",
+      "handicap",
+      "accueil"
+    ],
+    "terme": "Accessibilité universelle",
+    "categorie": "handicap",
+    "definitionSimple": "Principe qui consiste à rendre les lieux, les services et l’information utilisables par tous, quelle que soit la situation de la personne.",
+    "definitionExamen": "Démarche qui vise à permettre à toute personne (en situation de handicap, âgée, avec une poussette, ne lisant pas le français…) d’accéder de façon autonome aux bâtiments, aux transports, aux services et à l’information. Elle concerne le cadre bâti (rampes, ascenseurs, largeur des portes), la signalétique (contrastes, pictogrammes), la communication (FALC, sous-titrage, LSF) et le numérique (sites et documents accessibles).",
+    "decomposition": [],
+    "exemple": "Tu rédiges la fiche « Comment venir à la MSP » : phrases courtes, gros caractères, plan avec pictogrammes, mention de l’entrée de plain-pied et des places de stationnement réservées.",
+    "anglais": {
+      "terme": "accessibility"
+    },
+    "synonymes": [],
+    "pieges": [
+      "L’accessibilité ne profite pas qu’aux personnes handicapées : une rampe sert aussi aux poussettes et aux personnes âgées."
+    ],
+    "lies": [
+      "gloss-etablissement-recevant-du-public",
+      "gloss-facile-a-lire-et-a-comprendre"
+    ]
+  },
+  {
+    "id": "gloss-etablissement-recevant-du-public",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux"
+    ],
+    "niveau": 2,
+    "tags": [
+      "accessibilité",
+      "ERP",
+      "locaux"
+    ],
+    "terme": "Établissement recevant du public",
+    "categorie": "handicap",
+    "definitionSimple": "Bâtiment qui accueille des personnes extérieures (patients, clients), comme un cabinet médical ou un hôpital, et qui doit être accessible.",
+    "definitionExamen": "Bâtiment, local ou enceinte dans lequel des personnes extérieures sont admises (commerces, administrations, cabinets médicaux, hôpitaux…). Les ERP sont soumis à des règles de sécurité contre l’incendie et d’accessibilité aux personnes handicapées ; ils tiennent à la disposition du public un registre public d’accessibilité qui décrit les prestations proposées et les aménagements réalisés.",
+    "decomposition": [],
+    "exemple": "Un patient demande si le cabinet est accessible en fauteuil : tu consultes le registre public d’accessibilité de la MSP et tu lui décris précisément l’accès (entrée de plain-pied, ascenseur, toilettes adaptées).",
+    "abreviation": "ERP",
+    "synonymes": [],
+    "pieges": [
+      "ERP (établissement recevant du public) ≠ ERP (Enterprise Resource Planning, progiciel de gestion intégré)."
+    ],
+    "lies": [
+      "gloss-accessibilite-universelle",
+      "gloss-progiciel-gestion-integre"
+    ],
+    "source": {
+      "libelle": "Ministère de la Transition écologique — Accessibilité des établissements recevant du public",
+      "url": "https://www.ecologie.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-boucle-magnetique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux",
+      "cle:connaissance-des-differents-types-de-handicap"
+    ],
+    "niveau": 2,
+    "tags": [
+      "accessibilité",
+      "audition",
+      "équipement"
+    ],
+    "terme": "Boucle à induction magnétique",
+    "categorie": "handicap",
+    "definitionSimple": "Système qui transmet le son directement dans l’aide auditive d’une personne malentendante, sans le bruit ambiant.",
+    "definitionExamen": "Dispositif d’aide à l’écoute : un câble ou un boîtier crée un champ magnétique qui transmet le son (voix de l’agent d’accueil, micro) directement aux aides auditives réglées sur la position « T ». Il supprime le bruit ambiant ; sa présence est signalée par un pictogramme représentant une oreille accompagnée de la lettre « T ».",
+    "decomposition": [],
+    "exemple": "Un patient appareillé te fait signe qu’il entend mal à cause du bruit de la salle d’attente : tu lui montres le pictogramme de la boucle magnétique du guichet et tu l’invites à régler ses aides auditives sur la position « T ».",
+    "anglais": {
+      "terme": "hearing loop (induction loop)"
+    },
+    "synonymes": [
+      "boucle magnétique"
+    ],
+    "pieges": [
+      "La boucle magnétique ne sert qu’aux personnes appareillées dont l’aide auditive dispose de la position « T » : pour une personne sourde qui signe, il faut d’autres solutions (écrit, LSF)."
+    ],
+    "lies": [
+      "gloss-handicap-auditif",
+      "gloss-langue-des-signes-francaise"
+    ]
+  },
+  {
+    "id": "gloss-langue-des-signes-francaise",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:adapter-sa-communication",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "surdité",
+      "communication",
+      "LSF"
+    ],
+    "terme": "Langue des signes française",
+    "categorie": "handicap",
+    "definitionSimple": "Langue visuelle et gestuelle utilisée par de nombreuses personnes sourdes en France.",
+    "definitionExamen": "Langue à part entière, reconnue par la loi du 11 février 2005, qui utilise les mains, les expressions du visage et le corps, avec sa propre grammaire. Pour une information médicale importante, on fait appel à un interprète professionnel en LSF ; des services d’interprétation à distance existent aussi.",
+    "decomposition": [],
+    "exemple": "Une patiente sourde qui s’exprime en LSF a rendez-vous pour un résultat d’examen : tu vérifies avec le médecin si un interprète en LSF doit être réservé et tu adaptes la durée du rendez-vous.",
+    "abreviation": "LSF",
+    "anglais": {
+      "terme": "French Sign Language (LSF)"
+    },
+    "synonymes": [],
+    "pieges": [
+      "La LSF n’est ni du français « mimé » ni une langue universelle : chaque pays a sa langue des signes.",
+      "Toutes les personnes sourdes ne signent pas : certaines préfèrent l’écrit ou la lecture labiale."
+    ],
+    "lies": [
+      "gloss-handicap-auditif",
+      "gloss-boucle-magnetique"
+    ]
+  },
+  {
+    "id": "gloss-facile-a-lire-et-a-comprendre",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:adapter-sa-communication"
+    ],
+    "niveau": 2,
+    "tags": [
+      "accessibilité",
+      "écrit",
+      "FALC"
+    ],
+    "terme": "Facile à lire et à comprendre",
+    "categorie": "handicap",
+    "definitionSimple": "Méthode pour écrire des textes simples, que tout le monde peut comprendre, notamment les personnes ayant un handicap intellectuel.",
+    "definitionExamen": "Méthode de rédaction et de mise en page fondée sur des règles européennes : une idée par phrase, des mots courants, pas d’abréviation ni de sigle sans explication, des caractères lisibles, des images qui soutiennent le texte. Les documents en FALC sont relus par des personnes concernées et peuvent porter un logo européen.",
+    "decomposition": [],
+    "exemple": "Tu participes à la mise en FALC de la fiche « Votre rendez-vous à la MSP » : une idée par phrase, des mots simples et un pictogramme pour chaque étape (arriver, donner sa carte Vitale, attendre).",
+    "abreviation": "FALC",
+    "anglais": {
+      "terme": "Easy Read (easy-to-read)"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Simplifier n’est pas infantiliser : le FALC s’adresse à des adultes, avec respect."
+    ],
+    "lies": [
+      "gloss-handicap-mental",
+      "gloss-illettrisme",
+      "gloss-accessibilite-universelle"
+    ]
+  },
+  {
+    "id": "gloss-chien-guide",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux",
+      "cle:connaissance-des-differents-types-de-handicap"
+    ],
+    "niveau": 1,
+    "tags": [
+      "accessibilité",
+      "vision",
+      "accueil"
+    ],
+    "terme": "Chien guide",
+    "categorie": "handicap",
+    "definitionSimple": "Chien éduqué pour guider une personne aveugle ou malvoyante ; un chien d’assistance aide une personne ayant un autre handicap.",
+    "definitionExamen": "Chien spécialement éduqué pour accompagner une personne handicapée : chien guide pour une personne aveugle ou malvoyante, chien d’assistance pour d’autres handicaps. La loi garantit son accès aux transports et aux lieux ouverts au public, dont l’accueil et les salles d’attente des structures de soins, sans supplément de prix ; certaines zones de soins peuvent faire l’objet de restrictions pour des raisons d’hygiène.",
+    "decomposition": [],
+    "exemple": "M. Perrot arrive avec son chien guide en harnais : tu l’accueilles normalement, tu ne caresses pas le chien et tu ne lui donnes rien à manger, car il travaille.",
+    "anglais": {
+      "terme": "guide dog (assistance dog)",
+      "exemple": "Your guide dog is welcome; please come this way."
+    },
+    "synonymes": [
+      "chien d’assistance"
+    ],
+    "pieges": [
+      "On ne caresse pas, on n’appelle pas et on ne nourrit pas un chien guide en harnais : il est en service."
+    ],
+    "lies": [
+      "gloss-handicap-visuel",
+      "gloss-accessibilite-universelle"
+    ],
+    "aVerifier": true,
+    "noteVerification": "Faire confirmer les textes applicables à l’accès des chiens guides et d’assistance dans les établissements de santé, et les éventuelles restrictions dans les zones de soins (bloc, réanimation)."
+  },
+  {
+    "id": "gloss-illettrisme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-definition-de-l-illettrisme-et-de-l-analphabetisme-et-des-consequences-pour-la-personne",
+      "cle:adapter-sa-communication",
+      "cle:s-exprimer-clairement-en-utilisant-un-vocabulaire-adapte"
+    ],
+    "niveau": 1,
+    "tags": [
+      "illettrisme",
+      "communication",
+      "écrit"
+    ],
+    "terme": "Illettrisme",
+    "categorie": "handicap",
+    "definitionSimple": "Situation d’une personne qui a été scolarisée en France mais qui ne maîtrise pas assez la lecture, l’écriture ou le calcul pour être autonome au quotidien.",
+    "definitionExamen": "Selon l’Agence nationale de lutte contre l’illettrisme (ANLCI), situation de personnes qui, après avoir été scolarisées en France, n’ont pas acquis une maîtrise suffisante de la lecture, de l’écriture, du calcul et des compétences de base pour être autonomes dans les situations simples de la vie courante. Elle s’accompagne souvent de gêne et de stratégies pour la cacher (« j’ai oublié mes lunettes »).",
+    "decomposition": [],
+    "exemple": "Un patient te tend la fiche d’admission en disant qu’il a oublié ses lunettes : sans le mettre mal à l’aise, tu proposes de la remplir avec lui en lui posant les questions à voix basse, et tu lui expliques oralement ses rendez-vous.",
+    "synonymes": [],
+    "pieges": [
+      "Illettrisme (scolarisé, mais sans maîtrise suffisante de l’écrit) ≠ analphabétisme (n’a jamais appris à lire ni à écrire) ≠ personne allophone (parle peu ou pas le français)."
+    ],
+    "lies": [
+      "gloss-analphabetisme",
+      "gloss-illectronisme",
+      "gloss-facile-a-lire-et-a-comprendre"
+    ],
+    "source": {
+      "libelle": "Agence nationale de lutte contre l’illettrisme (ANLCI)"
+    }
+  },
+  {
+    "id": "gloss-analphabetisme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-definition-de-l-illettrisme-et-de-l-analphabetisme-et-des-consequences-pour-la-personne",
+      "cle:adapter-sa-communication"
+    ],
+    "niveau": 1,
+    "tags": [
+      "analphabétisme",
+      "communication",
+      "écrit"
+    ],
+    "terme": "Analphabétisme",
+    "categorie": "handicap",
+    "definitionSimple": "Situation d’une personne qui n’a jamais appris à lire ni à écrire.",
+    "definitionExamen": "Situation d’une personne qui n’a jamais été scolarisée ou n’a jamais appris à lire et à écrire, dans aucune langue. Elle relève d’un premier apprentissage (alphabétisation), contrairement à l’illettrisme. Au quotidien, la personne dépend des autres pour les démarches écrites, ce qui peut entraîner isolement et perte d’autonomie.",
+    "decomposition": [],
+    "exemple": "Une patiente ne sait ni lire ni écrire : tu lui annonces oralement la date de son rendez-vous, tu l’associes à un repère qu’elle connaît (le jour du marché) et tu lui remets une carte que son entourage pourra lui relire, si elle le souhaite.",
+    "synonymes": [],
+    "pieges": [
+      "Une personne analphabète comprend l’oral : tu adaptes le support écrit, pas ta façon de lui parler."
+    ],
+    "lies": [
+      "gloss-illettrisme",
+      "gloss-illectronisme"
+    ],
+    "source": {
+      "libelle": "Agence nationale de lutte contre l’illettrisme (ANLCI)"
+    }
+  },
+  {
+    "id": "gloss-illectronisme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-de-la-definition-de-l-illectronisme-et-des-consequences-pour-la-personne",
+      "cle:adapter-sa-communication"
+    ],
+    "niveau": 1,
+    "tags": [
+      "illectronisme",
+      "numérique",
+      "inclusion"
+    ],
+    "terme": "Illectronisme",
+    "categorie": "handicap",
+    "definitionSimple": "Difficulté ou impossibilité à utiliser les outils numériques (internet, smartphone, ordinateur) au quotidien.",
+    "definitionExamen": "Situation d’une personne qui ne sait pas ou ne peut pas utiliser les outils numériques, par manque de compétences, d’équipement ou de connexion. Avec la dématérialisation des démarches (prise de rendez-vous en ligne, Mon espace santé, téléconsultation), elle peut entraîner un renoncement aux soins et aux droits.",
+    "decomposition": [],
+    "exemple": "M. Delmas ne sait pas utiliser la prise de rendez-vous en ligne : tu lui proposes de prendre ses rendez-vous par téléphone ou au guichet, tu lui remets une confirmation papier et tu lui indiques où se faire accompagner (France Services, conseillers numériques).",
+    "synonymes": [
+      "exclusion numérique"
+    ],
+    "pieges": [
+      "L’illectronisme n’est pas qu’une question d’âge : des jeunes peuvent aussi être en difficulté avec les démarches en ligne."
+    ],
+    "lies": [
+      "gloss-illettrisme",
+      "gloss-dematerialisation",
+      "gloss-agenda-en-ligne"
+    ]
+  },
+  {
+    "id": "gloss-mdph",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:completer-la-partie-administrative-d-un-formulaire-cerfa"
+    ],
+    "niveau": 2,
+    "tags": [
+      "MDPH",
+      "handicap",
+      "droits"
+    ],
+    "terme": "Maison départementale des personnes handicapées",
+    "categorie": "handicap",
+    "definitionSimple": "Guichet unique, dans chaque département, qui informe les personnes handicapées et étudie leurs demandes d’aides et de droits.",
+    "definitionExamen": "Créée par la loi du 11 février 2005, la MDPH accueille, informe et accompagne les personnes handicapées et leurs proches. Une équipe pluridisciplinaire évalue les besoins, et la commission des droits et de l’autonomie des personnes handicapées (CDAPH) décide des droits : allocation aux adultes handicapés (AAH), prestation de compensation du handicap (PCH), reconnaissance de la qualité de travailleur handicapé (RQTH), orientation… La MDPH instruit aussi les demandes de carte mobilité inclusion.",
+    "decomposition": [],
+    "exemple": "Les parents d’un enfant suivi par la pédiatre demandent un certificat médical pour un dossier MDPH : tu transmets la demande au Dr Lambert, qui remplira le volet médical ; tu peux les aider pour la partie administrative du formulaire.",
+    "abreviation": "MDPH",
+    "synonymes": [],
+    "pieges": [
+      "MDPH (droits liés au handicap) ≠ CDAPH (commission qui décide au sein de la MDPH) ≠ CDU (commission des usagers d’un établissement de santé)."
+    ],
+    "lies": [
+      "gloss-loi-handicap-2005",
+      "gloss-carte-mobilite-inclusion",
+      "gloss-aidant"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Maison départementale des personnes handicapées",
+      "url": "https://www.service-public.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-carte-mobilite-inclusion",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux",
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous"
+    ],
+    "niveau": 2,
+    "tags": [
+      "handicap",
+      "priorité",
+      "CMI"
+    ],
+    "terme": "Carte mobilité inclusion",
+    "categorie": "handicap",
+    "definitionSimple": "Carte qui permet à une personne handicapée ou en perte d’autonomie de bénéficier de droits : priorité, places assises, stationnement.",
+    "definitionExamen": "Carte personnelle et sécurisée qui comporte une ou plusieurs mentions : « invalidité », « priorité » (priorité d’accès aux places assises et dans les files d’attente) et « stationnement pour personnes handicapées ». Elle a remplacé les anciennes cartes d’invalidité, de priorité et de stationnement.",
+    "decomposition": [],
+    "exemple": "Une patiente présente sa carte mobilité inclusion mention « priorité » au guichet des admissions : tu lui proposes de passer en priorité et un siège pendant l’enregistrement.",
+    "abreviation": "CMI",
+    "synonymes": [],
+    "pieges": [
+      "La CMI ne donne aucune information médicale : tu n’as pas à demander la nature du handicap."
+    ],
+    "lies": [
+      "gloss-mdph",
+      "gloss-handicap-invisible"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr — Carte mobilité inclusion",
+      "url": "https://www.service-public.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-personne-mobilite-reduite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous",
+      "cle:faciliter-l-accueil-des-personnes-en-situation-de-handicap-en-prenant-en-compte-l-accessibilite-des-lieux"
+    ],
+    "niveau": 1,
+    "tags": [
+      "accessibilité",
+      "mobilité",
+      "PMR"
+    ],
+    "terme": "Personne à mobilité réduite",
+    "categorie": "handicap",
+    "definitionSimple": "Toute personne qui a du mal à se déplacer, de façon durable ou temporaire.",
+    "definitionExamen": "Personne qui éprouve des difficultés à se déplacer ou à utiliser les transports et les bâtiments : personne en fauteuil roulant ou avec des béquilles, personne âgée, femme enceinte, personne avec une poussette ou des bagages lourds, personne de petite taille, personne ayant un handicap sensoriel ou intellectuel…",
+    "decomposition": [],
+    "exemple": "M. Royer, plâtré à la jambe, arrive en béquilles pour sa consultation de contrôle : tu lui indiques l’ascenseur, tu lui proposes un fauteuil roulant de l’établissement et tu le fais patienter près de la salle de consultation.",
+    "abreviation": "PMR",
+    "anglais": {
+      "terme": "person with reduced mobility"
+    },
+    "synonymes": [],
+    "pieges": [
+      "PMR n’est pas synonyme de « personne en fauteuil » : la mobilité réduite peut être temporaire (plâtre, grossesse)."
+    ],
+    "lies": [
+      "gloss-handicap-moteur",
+      "gloss-etablissement-recevant-du-public"
+    ]
+  },
+  {
+    "id": "gloss-aidant",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-differents-types-de-handicap",
+      "cle:adapter-sa-communication",
+      "cle:instaurer-un-climat-de-confiance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "aidant",
+      "proches",
+      "accompagnement"
+    ],
+    "terme": "Proche aidant",
+    "categorie": "handicap",
+    "definitionSimple": "Proche qui aide régulièrement, sans être payé comme un professionnel, une personne malade, âgée ou handicapée dans sa vie quotidienne.",
+    "definitionExamen": "Personne qui vient en aide, de manière régulière et fréquente, à titre non professionnel, pour accomplir tout ou partie des actes de la vie quotidienne d’une personne en perte d’autonomie, handicapée ou malade (conjoint, enfant, parent, voisin…). Elle peut bénéficier de dispositifs de soutien (congé de proche aidant, solutions de répit).",
+    "decomposition": [],
+    "exemple": "La fille de Mme Cordier, qui l’accompagne à chaque rendez-vous, demande à recevoir les convocations : tu vérifies avec la patiente qu’elle est d’accord et tu le notes dans son dossier ; l’aidante n’a pas pour autant accès aux informations médicales.",
+    "synonymes": [
+      "aidant",
+      "aidant familial"
+    ],
+    "pieges": [
+      "Aidant ≠ personne de confiance ≠ représentant légal : être aidant ne donne pas, à lui seul, accès aux informations médicales."
+    ],
+    "lies": [
+      "gloss-personne-de-confiance",
+      "gloss-mdph"
+    ]
+  }
+]

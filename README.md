@@ -15,7 +15,7 @@ Application d’entraînement au titre professionnel **Secrétaire assistant mé
 | Phase | Contenu                                                                     | État    |
 | ----- | --------------------------------------------------------------------------- | ------- |
 | 0     | Référentiel converti, schémas, design system, PWA, CI et déploiement        | ✅      |
-| 1     | Glossaire, flashcards, QCM, tableau de bord, couverture du REAC             | à venir |
+| 1     | Glossaire, flashcards, QCM, tableau de bord, couverture du REAC             | ✅      |
 | 2     | Agenda et prise de RDV (CP2), accueil en texte, oral et anglais (CP1)       | à venir |
 | 3     | Admission et dossier, facturation et télétransmission (CP3), courrier (CP4) | à venir |
 | 4     | Transcription (CP6), bureautique Word et Excel                              | à venir |
@@ -111,7 +111,8 @@ scripts/            extraction du référentiel, validation du contenu, rapports
 src/
   app/              routes, mise en page, navigation, thème, service worker
   modules/          une page ou un simulateur par dossier
-  engine/           logique pure et testée (couverture, valeurs réglementaires… puis scoring, révision espacée, agenda, finance, diff)
+  engine/           logique pure et testée : couverture, valeurs réglementaires, formules, correction des questions,
+                    révision espacée (SM-2), maîtrise des critères, prise en charge financière, liens vers le glossaire
   content/          contenu pédagogique JSON + chargement dans le navigateur
   data/             referentiel.json, reglementaire.json, examen.json, structures.json
   schemas/          schémas zod (source unique des types TypeScript)
@@ -121,7 +122,14 @@ tests/unit          Vitest
 tests/e2e           Playwright
 ```
 
-Bibliothèques : React 19, Vite, TypeScript strict, Tailwind CSS 4, react-router, Zustand, Dexie, zod, vite-plugin-pwa, lucide-react. Toutes open source et gratuites.
+Bibliothèques : React 19, Vite, TypeScript strict, Tailwind CSS 4, react-router, Zustand, Dexie, zod, vite-plugin-pwa, lucide-react, Fuse.js. Toutes open source et gratuites.
+
+### Comment la progression est calculée
+
+- **Révision espacée** (`src/engine/srs`) : algorithme SM-2. Une carte réussie revient après 1 jour, puis 6 jours, puis un intervalle multiplié par sa facilité ; une carte ratée repart de zéro. Les erreurs des QCM et des mini-jeux créent automatiquement une carte.
+- **Maîtrise d’un critère** (`src/engine/maitrise`) : moyenne de ses résultats, pondérée par l’ancienneté (un résultat perd la moitié de son poids tous les 21 jours). Statut atteint, partiel ou non atteint selon les seuils de `examen.json`.
+- **Maîtrise d’une compétence** : moyenne de ses critères, un critère jamais travaillé comptant pour 0.
+- **Calculs** (`src/engine/formule`, `src/engine/finance`) : formules sans `eval`, alimentées par `reglementaire.json` et les données du cas.
 
 ## Confidentialité
 

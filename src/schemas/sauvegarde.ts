@@ -22,6 +22,8 @@ export const tentativeSchema = z.object({
   correct: z.boolean().nullable(),
   score: z.number().min(0).max(1),
   criteres: z.array(resultatCritereSchema).default([]),
+  /** Compétences travaillées par l'élément (statistiques par compétence). */
+  competences: z.array(z.string()).default([]),
   dureeMs: z.number().nonnegative().optional(),
   details: z.unknown().optional(),
 })

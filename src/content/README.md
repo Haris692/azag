@@ -104,7 +104,22 @@ Types : `choix-unique`, `choix-multiple`, `vrai-faux`, `appariement`, `texte-a-t
 ```
 
 
-Texte à trous : chaque trou est noté `[[id]]` dans `texte`. Canal : choisir parmi les clés de `CANAUX` (`src/schemas/questions.ts`).
+Texte à trous : chaque trou est noté `[[id]]` dans `texte`. Sans `choix`, la saisie est libre (casse, espaces et apostrophes ignorés, accents exigés) ; avec `choix`, une liste déroulante. Canal : choisir parmi les clés de `CANAUX` (`src/schemas/questions.ts`).
+
+#### Données du cas et formules
+
+- Les données propres au cas (tarif pratiqué, nombre de jours, montant donné par le patient…) sont déclarées dans `variables` (`{"tarif": 50, "jours": 3}`), citées dans les textes par `{{var:tarif}}` et dans les formules par leur nom (`tarif`). Une sous-question de mini-cas hérite des variables du cas.
+- Les valeurs réglementaires restent dans `reglementaire.json` : `{{reg:…}}` dans les textes, `reg:…` dans les formules.
+- Grammaire des formules : `+ - * /`, parenthèses, nombres (point décimal), `min(a, b, …)`, `max(a, b, …)`, `arrondi(x)` (2 décimales) ou `arrondi(x, n)`. Mettre des espaces autour du signe moins : `reg:a - 2`.
+- Unités : `EUR`, `pourcentage`, `jours`, `nombre`. La saisie de l’apprenant accepte la virgule, les espaces et le symbole (`12,50 €`). `tolerance` vaut 0,01 par défaut.
+- La validation refuse un montant ou un pourcentage écrit en dur dans un texte (`2 €`, `70 %`) : il faut passer par `{{reg:…}}` ou `{{var:…}}`.
+
+#### Correction
+
+- Choix multiple et canal : (bonnes cases cochées − mauvaises cases cochées) / nombre de bonnes réponses, jamais négatif.
+- Appariement, texte à trous, ordre : part des éléments justes. Mini-cas : moyenne des sous-questions.
+- Une réponse incomplète rapporte des points partiels mais reste une erreur (elle revient dans « Mes erreurs »).
+- Les critères listés dans `criteres` (et ceux des sous-questions d’un mini-cas) reçoivent le score de la question : c’est ce qui alimente la maîtrise par critère du tableau de bord.
 
 ### Scénario d’accueil (`scenarios/accueil/*.json`)
 

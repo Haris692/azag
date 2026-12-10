@@ -107,7 +107,7 @@ function paragraphe(lines: string[]): string {
 function slug(s: string): string {
   return s
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[’']/g, ' ')
     .replace(/ressource planning/g, 'resource planning') // coquille du REAC (CP5)

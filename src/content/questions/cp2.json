@@ -1,0 +1,1299 @@
+[
+  {
+    "id": "q-cp2-001",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SAV6"],
+    "niveau": 1,
+    "tags": ["prise de rendez-vous", "type de RDV", "nouveau patient"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. M. Hugo Vasseur vient d’emménager à Bron et appelle pour voir le Dr Claire Morel pour la première fois. Quel type de rendez-vous crées-tu dans AgendaSanté ?",
+    "choix": [
+      { "id": "a", "texte": "Consultation de médecine générale (suivi), 15 minutes" },
+      { "id": "b", "texte": "Première consultation (nouveau patient), 30 minutes" },
+      { "id": "c", "texte": "Urgence du jour (créneau réservé), 15 minutes" },
+      { "id": "d", "texte": "Téléconsultation, 15 minutes" }
+    ],
+    "reponse": "b",
+    "explication": "La procédure de planification de la MSP est claire : un nouveau patient est toujours programmé en « première consultation », d’une durée de 30 minutes. Ce temps permet au médecin d’ouvrir le dossier et de recueillir les antécédents. Une consultation de suivi de 15 minutes serait trop courte et mettrait tout l’agenda en retard ; le créneau « urgence du jour » est réservé aux demandes urgentes du jour même. Réflexe : choisis le type de rendez-vous d’après la situation du patient, la durée suit automatiquement.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-002",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SFT10", "CP2.SAV1"],
+    "niveau": 2,
+    "tags": ["disponibilités", "plages horaires", "MSP"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. Mme Agathe Renaud, patiente du Dr Morel, demande un rendez-vous de suivi pour mercredi prochain. Dans AgendaSanté, le cabinet 1 est libre ce jour-là. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu crées le rendez-vous mercredi dans le cabinet 1, puisqu’il est libre." },
+      {
+        "id": "b",
+        "texte": "Tu expliques que le Dr Morel ne consulte pas le mercredi et tu proposes un autre jour ; si la patiente ne peut pas attendre, tu proposes un rendez-vous avec le Dr Benali, présent le mercredi."
+      },
+      { "id": "c", "texte": "Tu notes le rendez-vous mercredi et tu laisses le Dr Morel décider si elle vient exceptionnellement." },
+      { "id": "d", "texte": "Tu demandes à la patiente de rappeler la semaine suivante." }
+    ],
+    "reponse": "b",
+    "explication": "Une salle libre ne veut pas dire que le praticien est disponible : le Dr Morel n’a aucune plage de consultation le mercredi. Tu respectes ses disponibilités et tu proposes un autre jour où elle consulte (lundi, mardi, jeudi, vendredi ou samedi matin). Si la demande ne peut pas attendre, le Dr Benali consulte le mercredi dans la même MSP. Créer un rendez-vous hors plage en espérant que le praticien s’adapte est l’erreur classique : vérifie toujours les plages du praticien, pas seulement la salle.",
+    "glossaire": [],
+    "criteres": ["CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-003",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SFO1", "CP2.SFT1"],
+    "niveau": 2,
+    "tags": ["chronologie des actes", "à jeun", "imagerie"],
+    "type": "choix-unique",
+    "enonce": "Imagerie Rhône Horizon. Mme Yasmina Belkacem a une ordonnance pour une échographie abdominale et une mammographie. Elle souhaite passer les deux examens le même matin. Comment organises-tu ses rendez-vous ?",
+    "choix": [
+      { "id": "a", "texte": "Mammographie d’abord, échographie abdominale ensuite : c’est l’ordre de l’ordonnance." },
+      {
+        "id": "b",
+        "texte": "Échographie abdominale d’abord, mammographie ensuite : on programme en premier l’examen qui demande d’être à jeun."
+      },
+      { "id": "c", "texte": "Les deux à la même heure dans deux salles différentes, pour qu’elle attende moins." },
+      { "id": "d", "texte": "Peu importe l’ordre, tant que les deux créneaux se suivent." }
+    ],
+    "reponse": "b",
+    "explication": "La procédure du centre est précise : si plusieurs examens sont prescrits le même jour, on programme d’abord ceux qui demandent d’être à jeun. L’échographie abdominale se fait à jeun (consigne interne), la mammographie non : la patiente pourra manger entre les deux. L’ordre de l’ordonnance n’a pas d’importance, et deux examens à la même heure sont impossibles pour une même patiente (chevauchement). Réflexe : quand tu enchaînes plusieurs actes pour un patient, demande-toi si l’un conditionne l’autre.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-004",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SAV3"],
+    "niveau": 1,
+    "tags": ["consignes de préparation", "échographie", "imagerie"],
+    "type": "choix-unique",
+    "enonce": "Imagerie Rhône Horizon. Tu programmes une échographie pelvienne. Quelle consigne de préparation, prévue par le centre pour cet examen, transmets-tu à la patiente ?",
+    "choix": [
+      { "id": "a", "texte": "Venir à jeun depuis 6 heures : ni manger, ni boire, ni fumer." },
+      { "id": "b", "texte": "Venir avec la vessie pleine : boire environ 1 litre d’eau 1 heure avant l’examen et ne pas uriner." },
+      { "id": "c", "texte": "Ne pas appliquer de déodorant, de crème ni de talc le jour de l’examen." },
+      { "id": "d", "texte": "Remplir le questionnaire de sécurité et retirer bijoux et piercings." }
+    ],
+    "reponse": "b",
+    "explication": "Pour l’échographie pelvienne, la consigne interne du centre est la vessie pleine. Les autres consignes existent, mais pour d’autres examens : à jeun pour l’échographie abdominale, pas de déodorant pour la mammographie, questionnaire de sécurité et retrait des objets métalliques pour l’IRM. Tu transmets la consigne telle qu’elle est rédigée par le centre (SMS de confirmation puis rappel la veille), sans l’adapter toi-même : pour toute question médicale, tu orientes vers le radiologue.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-005",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFR3", "CP2.SAV2", "CP2.SFT7"],
+    "niveau": 3,
+    "tags": ["bloc opératoire", "information des professionnels", "centre hospitalier"],
+    "type": "choix-unique",
+    "enonce": "CH des Quatre-Vents. Le Dr Marc Dupuis te demande de déplacer l’intervention en chirurgie ambulatoire de M. Rémi Charpentier du mardi au jeudi suivant, toujours en salle 3. Selon la procédure de programmation opératoire, qui dois-tu prévenir de cette modification ?",
+    "choix": [
+      { "id": "a", "texte": "Uniquement le patient : c’est lui qui doit changer ses projets." },
+      { "id": "b", "texte": "Le cadre de bloc et le Dr Dupuis (confirmation du nouveau créneau), puis le patient, avec ses consignes." },
+      { "id": "c", "texte": "Le bureau des admissions uniquement, qui préviendra les autres." },
+      { "id": "d", "texte": "Personne : la modification enregistrée dans AgendaSanté suffit." }
+    ],
+    "reponse": "b",
+    "explication": "La procédure du CH prévoit que toute modification d’un créneau de bloc est signalée au cadre de bloc et au chirurgien : le cadre organise les équipes et le matériel de la salle, le chirurgien doit avoir la confirmation du nouveau créneau. Le patient doit bien sûr être prévenu, mais pas seulement lui. Enregistrer la modification dans AgendaSanté est indispensable pour la traçabilité, mais ne suffit pas : personne ne surveille l’agenda en permanence. Réflexe : une modification = une trace + l’information de chaque personne concernée.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-006",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT2", "CP2.SAV10", "CP2.SFT9"],
+    "niveau": 2,
+    "tags": ["identitovigilance", "homonymes", "téléphone"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)" },
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. Au téléphone : « Bonjour, c’est Mme Martine Durand, je voudrais avancer mon rendez-vous. » AgendaSanté affiche deux patientes nommées Martine Durand. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu demandes : « Vous êtes bien née le 4 avril 1961 ? » en lisant la date de la première fiche." },
+      {
+        "id": "b",
+        "texte": "Tu lui demandes son nom de naissance, son premier prénom de naissance et sa date de naissance, puis tu compares avec les deux fiches."
+      },
+      { "id": "c", "texte": "Tu choisis la fiche qui a un rendez-vous dans les prochains jours : c’est forcément elle." },
+      { "id": "d", "texte": "Tu lui demandes seulement son adresse, c’est plus rapide." }
+    ],
+    "reponse": "b",
+    "explication": "Avec des homonymes, la règle d’identitovigilance est de faire décliner l’identité par la personne elle-même, avec des questions ouvertes : nom de naissance, premier prénom de naissance, date de naissance. Une question fermée (« vous êtes bien née le… ? ») pousse à répondre « oui » sans réfléchir : c’est une source classique d’erreur. Deviner d’après le prochain rendez-vous ou se contenter de l’adresse ne suffit pas. Réflexe : jamais de question fermée sur l’identité, et aucune modification tant que la fiche n’est pas identifiée avec certitude.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-007",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFT6", "CP2.SAV11"],
+    "niveau": 1,
+    "tags": ["sécurité informatique", "verrouillage de session", "confidentialité"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. Tu dois accompagner un patient jusqu’au cabinet 4. AgendaSanté est ouvert sur ton poste, à l’accueil. Que fais-tu avant de quitter ton bureau ?",
+    "choix": [
+      { "id": "a", "texte": "Tu laisses l’écran allumé : tu reviens dans deux minutes." },
+      { "id": "b", "texte": "Tu verrouilles ta session (par exemple avec le raccourci Windows + L)." },
+      { "id": "c", "texte": "Tu éteins l’écran mais tu laisses la session ouverte." },
+      { "id": "d", "texte": "Tu demandes au patient suivant de surveiller l’accueil." }
+    ],
+    "reponse": "b",
+    "explication": "Une session ouverte à l’accueil laisse l’agenda (noms, motifs, praticiens consultés) visible et modifiable par n’importe qui : c’est une atteinte à la confidentialité et à la sécurité des données. Éteindre seulement l’écran ne protège rien, un simple geste le rallume. Le verrouillage de session prend une seconde (Windows + L sur un PC Windows), et ton mot de passe sera demandé à ton retour. Réflexe : tu te lèves, tu verrouilles, même pour deux minutes.",
+    "glossaire": [],
+    "criteres": ["CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-008",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFR6", "CP2.SFR7", "CP2.SAV7", "CP2.SAV8", "CP2.SFR1"],
+    "niveau": 2,
+    "tags": ["secret professionnel", "confidentialité", "tiers"],
+    "source": {
+      "libelle": "Code de la santé publique, article L1110-4",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. Un homme appelle : « Je suis le mari de Mme Inès Carvalho. À quelle heure est son rendez-vous chez la sage-femme cette semaine ? Je dois l’accompagner. » Que réponds-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu lui donnes l’heure : c’est son mari, il a le droit de savoir." },
+      { "id": "b", "texte": "Tu lui donnes l’heure seulement s’il connaît la date de naissance de son épouse." },
+      {
+        "id": "c",
+        "texte": "Tu expliques poliment que tu ne peux pas communiquer d’informations sur les rendez-vous d’une autre personne, et tu proposes que son épouse rappelle elle-même ou consulte sa confirmation."
+      },
+      { "id": "d", "texte": "Tu confirmes qu’elle a bien un rendez-vous, mais sans donner l’heure." }
+    ],
+    "reponse": "c",
+    "explication": "Le secret professionnel couvre toutes les informations concernant la personne prise en charge, y compris le simple fait qu’elle ait un rendez-vous avec la sage-femme. Le lien familial annoncé ne donne aucun droit d’accès, et tu ne peux de toute façon pas vérifier l’identité de l’appelant. Confirmer l’existence du rendez-vous, même sans l’heure, c’est déjà divulguer une information. Reste aimable et propose une solution : la patiente peut rappeler elle-même ou relire le SMS de confirmation qu’elle a reçu.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-009",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT11", "CP2.SFO1", "CP2.SFT10"],
+    "niveau": 2,
+    "tags": ["urgence du jour", "priorisation", "MSP"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls, mardi 9 h. M. Damien Leroux, patient du Dr Benali, appelle : il a de la fièvre depuis hier et souhaite être vu aujourd’hui. Il ne décrit aucun signe d’alerte. L’agenda du jour du Dr Benali est complet, mais son créneau « urgence du jour » de 11 h 30 est encore libre. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu lui proposes le créneau « urgence du jour » de 11 h 30 et tu informes le Dr Benali de l’ajout à son agenda."
+      },
+      { "id": "b", "texte": "Tu lui proposes le premier créneau de suivi libre, dans quatre jours." },
+      { "id": "c", "texte": "Tu lui conseilles de prendre un médicament contre la fièvre et de rappeler demain si elle persiste." },
+      { "id": "d", "texte": "Tu lui dis d’aller directement aux urgences de l’hôpital." }
+    ],
+    "reponse": "a",
+    "explication": "Les créneaux « urgence du jour » (11 h 30 et 17 h 30) sont gardés pour ce type de demande et ne se libèrent que le jour même : c’est exactement le moment de l’utiliser. Une attente de quatre jours ne répond pas à la demande, et conseiller un médicament est un conseil médical qui ne relève pas de ton rôle. L’orientation vers les urgences n’est pas justifiée sans signe d’alerte ; en cas de doute, tu demandes l’avis d’un médecin présent. Comme l’agenda du jour change, tu préviens le Dr Benali par message interne MessSanté Pro.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-010",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFO2", "CP2.SFT11", "CP2.SFT10"],
+    "niveau": 2,
+    "tags": ["urgence vitale", "15", "limite de responsabilité"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. Au téléphone, M. Gérard Poulain demande un rendez-vous avec le Dr Girard, cardiologue, « la semaine prochaine ». En parlant, il ajoute qu’il a depuis vingt minutes une très forte douleur dans la poitrine et du mal à respirer. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu lui donnes le premier rendez-vous disponible avec le Dr Girard." },
+      { "id": "b", "texte": "Tu lui proposes le créneau « urgence du jour » de 17 h 30 d’un médecin généraliste." },
+      {
+        "id": "c",
+        "texte": "Tu appliques la procédure d’urgence vitale : appel au 15 sans attendre et information immédiate d’un médecin présent dans la MSP."
+      },
+      {
+        "id": "d",
+        "texte": "Tu lui conseilles de s’allonger, de prendre son traitement habituel et de rappeler s’il n’y a pas d’amélioration."
+      }
+    ],
+    "reponse": "c",
+    "explication": "Tu n’as pas à poser de diagnostic, mais tu dois repérer une situation qui peut relever de l’urgence vitale : la procédure de la MSP prévoit alors d’appeler le 15 et de prévenir immédiatement un médecin présent. Un rendez-vous, même le jour même à 17 h 30, ferait perdre un temps précieux. Donner des conseils de soins ou de traitement dépasse ton rôle et peut être dangereux. Agir dans la limite de tes responsabilités, c’est déclencher vite la bonne chaîne d’alerte, puis tracer l’appel.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-011",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SAV5", "CP2.SAV16"],
+    "niveau": 1,
+    "tags": ["ERP", "logiciel métier", "outils numériques"],
+    "type": "choix-unique",
+    "enonce": "La fiche de poste du secrétariat du CH des Quatre-Vents demande la « maîtrise d’un logiciel de type ERP ». Que désigne ce terme ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Un progiciel de gestion intégré : une seule base de données partagée par plusieurs fonctions (rendez-vous, plannings des équipes, salles, admissions, facturation…)."
+      },
+      { "id": "b", "texte": "Un dossier patient informatisé réservé aux médecins." },
+      { "id": "c", "texte": "Une messagerie sécurisée pour échanger avec les médecins de ville." },
+      { "id": "d", "texte": "Un tableur dans lequel chaque secrétaire tient son propre planning." }
+    ],
+    "reponse": "a",
+    "explication": "Un ERP (Enterprise Resource Planning), ou PGI (progiciel de gestion intégré) en français, réunit dans une même base les données de plusieurs services : une modification faite à un endroit (un report de rendez-vous, une salle réservée) est visible partout, sans ressaisie. Le DPI (ici DPI Horizon) contient le dossier médical, la messagerie sécurisée (MessSanté Pro) sert aux échanges, et un tableur individuel est tout le contraire d’un outil intégré. Retiens : ERP = tout le monde travaille sur les mêmes données, à jour.",
+    "glossaire": [],
+    "criteres": ["CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-012",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SFT7"],
+    "niveau": 2,
+    "tags": ["consignes du praticien", "dermatologie", "acte technique"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. M. Olivier Brunet, adressé par son médecin traitant, doit faire programmer un petit acte de dermatologie avec le Dr Léa Fontaine. Il demande un lundi matin. Que lui proposes-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Un lundi matin de 9 h à 9 h 30, puisque le Dr Fontaine consulte le lundi." },
+      { "id": "b", "texte": "Un vendredi après-midi : les petits actes du Dr Fontaine sont programmés uniquement à ce moment-là." },
+      {
+        "id": "c",
+        "texte": "Une consultation de dermatologie de 20 minutes le lundi, en espérant que l’acte soit fait dans la foulée."
+      },
+      { "id": "d", "texte": "Un rendez-vous avec le Dr Morel, qui pourra faire l’acte plus tôt." }
+    ],
+    "reponse": "b",
+    "explication": "Le Dr Fontaine consulte bien le lundi, mais une consigne propre à ce praticien réserve les petits actes au vendredi après-midi. Programmer une consultation de 20 minutes pour y glisser un acte de 30 minutes décalerait tout l’agenda. Le Dr Morel, médecin généraliste, n’est pas concernée par cet acte adressé en dermatologie. Pense aussi à transmettre les consignes de ce type de rendez-vous : venir accompagné si le dermatologue l’a indiqué et prévoir un pansement le jour même.",
+    "glossaire": [],
+    "criteres": ["CP2.CR3", "CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-013",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SAV2", "CP2.SAV1"],
+    "niveau": 3,
+    "tags": ["programmation opératoire", "pré-admission", "délais internes"],
+    "type": "choix-unique",
+    "enonce": "CH des Quatre-Vents. L’intervention en chirurgie ambulatoire de Mme Josiane Lebrun est programmée le jeudi 21 janvier 2027 avec le Dr Dupuis. D’après la procédure de programmation opératoire, quelle est la date limite de sa pré-admission au bureau des admissions ?",
+    "choix": [
+      { "id": "a", "texte": "Le mercredi 13 janvier 2027" },
+      { "id": "b", "texte": "Le lundi 18 janvier 2027" },
+      { "id": "c", "texte": "Le mercredi 20 janvier 2027, la veille de l’intervention" },
+      { "id": "d", "texte": "Le jeudi 21 janvier 2027, à son arrivée" }
+    ],
+    "reponse": "a",
+    "explication": "La procédure du CH impose une pré-admission au plus tard 8 jours avant l’intervention : 21 janvier moins 8 jours donne le mercredi 13 janvier 2027. Les autres dates sont trop tardives : le bureau des admissions n’aurait plus le temps de préparer le dossier. Ne confonds pas ce délai avec celui de la consultation pré-anesthésique, qui suit une autre règle de la même procédure. Réflexe : dès que tu programmes une intervention, calcule les dates limites des étapes qui la précèdent.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-014",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SAV13", "CP2.SAV14", "CP2.SFR1", "CP2.SFR2"],
+    "niveau": 2,
+    "tags": ["handicap", "accessibilité", "accompagnant"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. M. Arnaud Petitjean, qui se déplace en fauteuil roulant, prend rendez-vous à l’accueil pour une première consultation avec le Dr Benali. Il viendra avec son auxiliaire de vie. Quelle attitude est la plus adaptée ?",
+    "choix": [
+      { "id": "a", "texte": "Tu t’adresses à l’auxiliaire de vie, c’est plus simple pour organiser le rendez-vous." },
+      { "id": "b", "texte": "Tu lui conseilles plutôt une visite à domicile, pour lui éviter le déplacement." },
+      {
+        "id": "c",
+        "texte": "Tu lui demandes s’il a des besoins particuliers pour sa venue (accès, aide, temps supplémentaire, accompagnant) et tu les notes dans le rendez-vous pour prévenir le praticien."
+      },
+      { "id": "d", "texte": "Tu programmes d’office un double créneau, sans lui en parler." }
+    ],
+    "reponse": "c",
+    "explication": "Une personne en situation de handicap moteur est un patient comme un autre : tu t’adresses à elle directement, pas à son accompagnant. Le plus juste est de lui demander ses besoins plutôt que de les supposer : accès, aide au transfert, temps supplémentaire, présence de l’auxiliaire de vie. Noter ces informations dans le rendez-vous permet au Dr Benali et à l’accueil de s’organiser ; un créneau plus long se décide avec le praticien. Proposer une visite à domicile à sa place ou décider sans lui, c’est ne pas respecter son autonomie.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-015",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFT4", "CP2.SAV16"],
+    "niveau": 1,
+    "tags": ["planning d’équipe", "outils collaboratifs", "congés"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. La coordinatrice te demande d’organiser le planning des congés d’été des trois secrétaires, pour que l’accueil reste toujours assuré. Quel outil choisis-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Un planning partagé dans les outils de la MSP, accessible aux personnes concernées et mis à jour par chacune."
+      },
+      { "id": "b", "texte": "Un tableau papier affiché dans la salle d’attente." },
+      { "id": "c", "texte": "Un fichier sur ta clé USB personnelle, que tu envoies par courriel quand on te le demande." },
+      { "id": "d", "texte": "Un groupe de messagerie instantanée sur ton téléphone personnel." }
+    ],
+    "reponse": "a",
+    "explication": "Un planning partagé dans les outils de la structure (module planning de l’ERP, agenda partagé) donne à chaque personne habilitée la même version à jour : on voit tout de suite qu’un jour n’est plus couvert. Un affichage en salle d’attente exposerait l’organisation interne au public, une clé USB personnelle multiplie les versions et risque d’être perdue, et une messagerie personnelle mélange vie privée et outils professionnels. Choisis toujours l’outil collaboratif prévu par la structure.",
+    "glossaire": [],
+    "criteres": ["CT3.CR1", "CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-016",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFR4", "CP2.SFT7", "CP2.SAV1"],
+    "niveau": 3,
+    "tags": ["chevauchement", "salles", "hiérarchie"],
+    "type": "choix-unique",
+    "enonce": "MSP des Tilleuls. La coordinatrice te demande de réserver la salle de réunion le mardi 15 décembre de 14 h 30 à 15 h 30 pour la réunion de coordination pluriprofessionnelle. Dans AgendaSanté, Mme Camille Roux, sage-femme, y anime déjà une séance de préparation à la naissance de 14 h à 15 h. Que fais-tu ?",
+    "choix": [
+      { "id": "a", "texte": "Tu réserves quand même : la séance finira peut-être plus tôt." },
+      {
+        "id": "b",
+        "texte": "Tu déplaces la séance de préparation à la naissance pour libérer la salle, puisque la réunion concerne toute l’équipe."
+      },
+      {
+        "id": "c",
+        "texte": "Tu signales le chevauchement à la coordinatrice et tu lui proposes un horaire où la salle est libre (par exemple 15 h – 16 h), en lui laissant la décision."
+      },
+      { "id": "d", "texte": "Tu réserves la réunion dans le box de téléconsultation." }
+    ],
+    "reponse": "c",
+    "explication": "Deux activités ne peuvent pas occuper la même salle au même moment : réserver quand même crée un chevauchement certain. Déplacer une séance de préparation à la naissance déjà programmée, avec des patientes prévenues, n’est pas une décision que tu peux prendre de ton propre chef. Le box de téléconsultation n’est pas prévu pour une réunion d’équipe. La bonne pratique : tu signales le conflit à la personne qui a fait la demande, ici ta hiérarchie, avec une solution concrète, et elle arbitre.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-017",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFO3", "CP2.SFT5"],
+    "niveau": 1,
+    "tags": ["traçabilité", "report", "AgendaSanté"],
+    "type": "choix-multiple",
+    "enonce": "MSP des Tilleuls. Tu reportes un rendez-vous dans AgendaSanté à la demande du patient. D’après la procédure de planification, quelles informations dois-tu tracer ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "La date et l’heure de la modification" },
+      { "id": "b", "texte": "Le motif du report" },
+      { "id": "c", "texte": "L’auteur de la modification (toi)" },
+      { "id": "d", "texte": "Le diagnostic du patient, pour justifier le report" },
+      { "id": "e", "texte": "Ton avis personnel sur le patient, qui annule souvent" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "La procédure de la MSP impose de tracer toute création, modification, annulation ou tout report avec la date, l’heure, le motif et l’auteur. Ainsi, n’importe quel collègue peut comprendre ce qui s’est passé et répondre au patient. Le diagnostic n’a rien à faire dans l’agenda (secret médical, minimisation des données), et un jugement personnel n’est ni professionnel ni objectif : si un patient annule souvent, les traces factuelles suffisent à le montrer.",
+    "glossaire": [],
+    "criteres": ["CP2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-018",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SFT10", "CP2.SAV3"],
+    "niveau": 2,
+    "tags": ["scanner", "produit de contraste", "consignes de préparation"],
+    "type": "choix-multiple",
+    "enonce": "Imagerie Rhône Horizon. M. Lucas Ferrand appelle pour un scanner avec injection de produit de contraste. Que fais-tu, en appliquant la procédure du centre ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Tu lui demandes son ordonnance : type d’examen, région, prescripteur, caractère urgent." },
+      {
+        "id": "b",
+        "texte": "Tu lui demandes de signaler toute allergie connue et tout traitement en cours, et tu transmets l’information au radiologue."
+      },
+      {
+        "id": "c",
+        "texte": "Tu vérifies, avant l’examen, que le questionnaire a été rempli et tu signales toute réponse « oui » au radiologue."
+      },
+      { "id": "d", "texte": "Tu lui envoies la confirmation par SMS avec les consignes de préparation, puis un rappel la veille." },
+      { "id": "e", "texte": "Tu lui dis d’arrêter son traitement la veille de l’examen, par précaution." },
+      { "id": "f", "texte": "S’il signale une allergie, tu annules toi-même l’examen." }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "La procédure du centre demande toujours l’ordonnance (type d’examen, région, prescripteur, caractère urgent) et l’envoi des consignes par SMS de confirmation puis rappel la veille. Pour un scanner avec injection, le patient signale dès la prise de rendez-vous toute allergie connue et tout traitement en cours, et le questionnaire est vérifié avant l’examen : tu transmets, et c’est le radiologue qui décide de la conduite à tenir. Dire d’arrêter un traitement ou annuler l’examen à cause d’une allergie, ce serait prendre une décision médicale qui ne t’appartient pas.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-019",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFT6", "CP2.SAV11"],
+    "niveau": 1,
+    "tags": ["sécurité informatique", "mot de passe", "hameçonnage", "sauvegarde"],
+    "source": { "libelle": "Cybermalveillance.gouv.fr", "url": "https://www.cybermalveillance.gouv.fr" },
+    "type": "choix-multiple",
+    "enonce": "Parmi ces pratiques au secrétariat, lesquelles respectent les règles de sécurité informatique ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Garder un mot de passe personnel et robuste, que tu ne communiques à personne, même à une collègue."
+      },
+      { "id": "b", "texte": "Noter ton mot de passe sur un post-it collé sous le clavier, pour ne pas l’oublier." },
+      {
+        "id": "c",
+        "texte": "Ne pas cliquer sur le lien d’un courriel inattendu qui demande tes identifiants, et le signaler au référent informatique."
+      },
+      {
+        "id": "d",
+        "texte": "Enregistrer tes documents sur l’espace réseau sauvegardé de la structure plutôt que sur le bureau de ton poste."
+      },
+      { "id": "e", "texte": "Emporter le planning de la semaine sur ta clé USB personnelle pour le travailler chez toi." },
+      { "id": "f", "texte": "Utiliser la session d’une collègue restée ouverte pour aller plus vite." }
+    ],
+    "reponses": ["a", "c", "d"],
+    "explication": "Le mot de passe est strictement personnel : le partager ou l’afficher, c’est permettre à quelqu’un d’agir sous ton nom dans l’agenda. Un courriel qui réclame tes identifiants est typique de l’hameçonnage : on ne clique pas, on signale. L’espace réseau de la structure est sauvegardé, ce qui protège contre la perte de données, contrairement au poste local ou à une clé USB personnelle, qui peut être perdue avec des données de santé. Travailler dans la session d’une autre personne fausse la traçabilité : chaque action doit être faite avec ton propre identifiant.",
+    "glossaire": [],
+    "criteres": ["CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-020",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFT12", "CP2.SAV9"],
+    "niveau": 2,
+    "tags": ["RGPD", "données personnelles", "agenda"],
+    "source": { "libelle": "CNIL — RGPD et secteur de la santé", "url": "https://www.cnil.fr" },
+    "type": "choix-multiple",
+    "enonce": "Imagerie Rhône Horizon. Quelles pratiques respectent les obligations du RGPD pour les données de l’agenda ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Ne recueillir, à la prise de rendez-vous, que les données nécessaires à l’organisation de l’examen." },
+      { "id": "b", "texte": "Réserver l’accès à l’agenda aux personnes habilitées, chacune avec son propre identifiant." },
+      {
+        "id": "c",
+        "texte": "Informer les patients de l’usage de leurs coordonnées (SMS de confirmation et de rappel) et de leurs droits."
+      },
+      {
+        "id": "d",
+        "texte": "Exporter la liste des patients du jour dans un tableur et l’envoyer sur ta messagerie personnelle pour la consulter le soir."
+      },
+      { "id": "e", "texte": "Garder indéfiniment les coordonnées de tous les patients, au cas où elles serviraient un jour." },
+      { "id": "f", "texte": "Noter dans le champ commentaire du rendez-vous des remarques sur la vie privée du patient." }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Le RGPD repose sur quelques principes simples : ne collecter que les données nécessaires (minimisation), les protéger (accès limité aux personnes habilitées), informer les personnes de l’usage de leurs données et de leurs droits, et ne pas les conserver plus longtemps que nécessaire. Envoyer des données de santé sur une messagerie personnelle les fait sortir du système sécurisé de la structure. Des remarques sur la vie privée dans un commentaire n’ont aucune utilité pour le rendez-vous et n’ont pas à y figurer.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CT3.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-021",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SAV1"],
+    "niveau": 1,
+    "tags": ["documents à apporter", "orthopédie", "consignes"],
+    "type": "choix-multiple",
+    "enonce": "CH des Quatre-Vents. Tu programmes une première consultation d’orthopédie pour M. Kevin Morin, adressé par son médecin. Que lui demandes-tu d’apporter, selon les consignes de ce type de rendez-vous ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Le courrier du médecin qui l’adresse" },
+      { "id": "b", "texte": "Ses imageries : clichés et comptes rendus" },
+      { "id": "c", "texte": "Sa carte Vitale, sa carte de complémentaire santé et une pièce d’identité" },
+      { "id": "d", "texte": "Le questionnaire d’anesthésie rempli" },
+      { "id": "e", "texte": "Le carnet de santé de l’enfant" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Les consignes de la première consultation d’orthopédie demandent le courrier du médecin adresseur, les imageries (clichés et comptes rendus), la carte Vitale, la carte de complémentaire santé et une pièce d’identité. Sans les imageries, le chirurgien risque de ne pas pouvoir conclure, et le rendez-vous devra être refait. Le questionnaire d’anesthésie concerne la consultation pré-anesthésique, plus tard dans le parcours, et le carnet de santé concerne la pédiatrie. Transmets toujours les consignes propres au type de rendez-vous, à l’oral et dans la confirmation.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-022",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFO3", "CP2.SFR3", "CP2.SFT5"],
+    "niveau": 2,
+    "tags": ["patient absent", "lapin", "traçabilité"],
+    "type": "choix-multiple",
+    "enonce": "MSP des Tilleuls, 10 h 20. Mme Sandrine Colin ne s’est pas présentée à sa séance de kinésithérapie de 10 h avec M. Perrin, et n’a pas prévenu. Que fais-tu ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu enregistres l’absence dans AgendaSanté (patiente absente, non excusée), avec la date et l’heure."
+      },
+      { "id": "b", "texte": "Tu informes M. Perrin que sa patiente ne viendra pas, pour qu’il organise sa matinée." },
+      {
+        "id": "c",
+        "texte": "Tu contactes la patiente pour savoir si elle souhaite un nouveau rendez-vous, selon la consigne de la structure."
+      },
+      { "id": "d", "texte": "Tu supprimes le rendez-vous de l’agenda pour faire propre, sans laisser de trace." },
+      { "id": "e", "texte": "Tu bloques sa fiche pour qu’elle ne puisse plus jamais prendre rendez-vous." }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Une absence non excusée se trace : l’historique servira si la situation se répète, et il permet à chacun de savoir ce qui s’est passé. Supprimer le rendez-vous efface cette information. Prévenir le kinésithérapeute lui permet d’utiliser le temps libéré, et reprendre contact avec la patiente évite une rupture dans ses séances (elle a peut-être eu un empêchement). Refuser toute prise en charge future n’est pas une décision qui t’appartient : si les absences se répètent, tu en parles au praticien ou à ta hiérarchie.",
+    "glossaire": [],
+    "criteres": ["CP2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-023",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT15", "CP2.SAV15", "CP2.SFR7"],
+    "niveau": 1,
+    "tags": ["éco-responsabilité", "papier", "confidentialité"],
+    "type": "choix-multiple",
+    "enonce": "MSP des Tilleuls. Quels gestes éco-responsables peux-tu appliquer dans la gestion des agendas ? (plusieurs réponses)",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Envoyer les confirmations de rendez-vous par SMS ou courriel plutôt que par courrier, quand le patient est d’accord."
+      },
+      { "id": "b", "texte": "Réimprimer le planning de chaque praticien à chaque modification de la journée." },
+      { "id": "c", "texte": "Éteindre l’écran et les équipements non utilisés en fin de journée." },
+      { "id": "d", "texte": "Réutiliser comme brouillon les feuilles imprimées qui ne contiennent aucune donnée personnelle." },
+      { "id": "e", "texte": "Jeter les plannings imprimés avec des noms de patients dans le bac de recyclage ordinaire." }
+    ],
+    "reponses": ["a", "c", "d"],
+    "explication": "Les envois dématérialisés, l’extinction des équipements et la réutilisation du papier sans donnée personnelle réduisent la consommation de papier et d’énergie. Réimprimer le planning à chaque modification gaspille du papier, alors que l’agenda est consultable à jour à l’écran. Attention au piège : un planning avec des noms de patients contient des données confidentielles ; il ne va ni en brouillon ni dans le bac ordinaire, mais dans la filière de destruction sécurisée de la structure. Éco-responsable, oui, mais jamais au détriment de la confidentialité.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-024",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFR3", "CP2.SAV2", "CP2.SFT4"],
+    "niveau": 3,
+    "tags": ["RCP", "centre hospitalier", "messagerie sécurisée"],
+    "type": "choix-multiple",
+    "enonce": "CH des Quatre-Vents. Le Dr Dupuis inscrit le dossier de Mme Françoise Aubert à la RCP du jeudi. Selon la procédure d’organisation de la RCP, que fait le secrétariat ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Il complète la fiche RCP du dossier." },
+      { "id": "b", "texte": "Il rassemble les pièces : comptes rendus, imageries, résultats." },
+      { "id": "c", "texte": "Il transmet le dossier complet au secrétariat de la RCP au plus tard le mardi à 12 h." },
+      {
+        "id": "d",
+        "texte": "Après la réunion, il verse la synthèse validée dans le DPI et l’adresse au médecin traitant par messagerie sécurisée."
+      },
+      { "id": "e", "texte": "Il inscrit lui-même d’autres dossiers qui lui semblent intéressants." },
+      { "id": "f", "texte": "Il envoie la synthèse à la patiente par courriel classique dès la fin de la réunion." }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "La RCP (réunion de concertation pluridisciplinaire) se tient le jeudi à 14 h en salle de staff. L’inscription d’un dossier revient au médecin référent ; le secrétariat complète la fiche, rassemble les pièces et respecte la date limite du mardi 12 h, sans quoi le dossier risque de ne pas être étudié. Après la réunion, la synthèse validée est versée dans DPI Horizon et adressée au médecin traitant par messagerie sécurisée (MessSanté Pro). Un courriel classique n’est pas un canal sécurisé pour des données de santé, et ce n’est pas au secrétariat de décider seul d’un envoi au patient.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-025",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SAV13", "CP2.SAV14", "CP2.SFR2", "CP2.SFT8"],
+    "niveau": 2,
+    "tags": ["handicap auditif", "accessibilité", "communication adaptée"],
+    "type": "choix-multiple",
+    "enonce": "Imagerie Rhône Horizon. Mme Élodie Marchal, sourde, communique en langue des signes et lit sur les lèvres. Elle souhaite un rendez-vous de mammographie. Quelles adaptations sont pertinentes ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Lui proposer de prendre rendez-vous et de recevoir les consignes par écrit (SMS, courriel)." },
+      { "id": "b", "texte": "À l’accueil, te placer face à elle, articuler sans exagérer et ne pas cacher ta bouche." },
+      {
+        "id": "c",
+        "texte": "Lui demander si elle souhaite la présence d’un interprète en langue des signes et le noter dans le rendez-vous."
+      },
+      { "id": "d", "texte": "Parler plus fort et plus vite pour gagner du temps." },
+      { "id": "e", "texte": "T’adresser uniquement à la personne qui l’accompagne." }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Le handicap auditif demande d’adapter le canal de communication : l’écrit (SMS, courriel) remplace le téléphone, inutilisable pour elle. Face à face, tu te places face à elle et tu articules normalement : la lecture labiale est impossible si tu tournes la tête ou caches ta bouche. Lui demander ses besoins, comme un interprète en langue des signes, et les noter dans le rendez-vous permet à l’équipe de s’organiser. Parler fort ne sert à rien, et s’adresser à l’accompagnant plutôt qu’à elle n’est pas respectueux.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-026",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SFO1"],
+    "niveau": 1,
+    "tags": ["urgence du jour", "procédure interne"],
+    "type": "vrai-faux",
+    "enonce": "MSP des Tilleuls. Un patient insiste au téléphone : tu peux lui attribuer dès aujourd’hui le créneau « urgence du jour » de 17 h 30 du Dr Benali pour demain.",
+    "reponse": false,
+    "explication": "Faux. Chaque médecin généraliste de la MSP garde deux créneaux « urgence du jour » (11 h 30 et 17 h 30), libérés seulement le jour même. Si tu les attribues la veille, il n’y aura plus de place pour une vraie demande urgente le lendemain. Tu proposes au patient un créneau de consultation classique, ou tu l’invites à rappeler demain matin si sa situation le justifie. Tenir bon face à l’insistance, poliment, fait partie du respect des procédures.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-027",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SAV6"],
+    "niveau": 1,
+    "tags": ["durée des rendez-vous", "cardiologie"],
+    "type": "vrai-faux",
+    "enonce": "MSP des Tilleuls. L’agenda du Dr Girard est chargé : tu peux programmer une première consultation de cardiologie sur 30 minutes au lieu de 45, pour caser un patient de plus.",
+    "reponse": false,
+    "explication": "Faux. La procédure de planification est claire : chaque rendez-vous respecte la durée du type choisi, et on ne raccourcit jamais un créneau sans l’accord du praticien. Une première consultation de cardiologie dure 45 minutes ; la réduire, c’est mettre le Dr Girard en retard pour toute la suite de sa plage. Si la demande est pressante, tu en parles au praticien, qui décide.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-028",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFR6", "CP2.SFR8", "CP2.SAV7"],
+    "niveau": 2,
+    "tags": ["secret professionnel", "secret médical", "agenda"],
+    "source": {
+      "libelle": "Code de la santé publique, article L1110-4",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "Le simple fait qu’une personne ait rendez-vous avec un cardiologue ou une sage-femme est une information couverte par le secret professionnel.",
+    "reponse": true,
+    "explication": "Vrai. Le secret professionnel (article L1110-4 du Code de la santé publique) couvre l’ensemble des informations concernant la personne venues à la connaissance du professionnel, pas seulement le diagnostic. Un rendez-vous chez un spécialiste révèle déjà quelque chose de la santé d’une personne. Le secrétariat y est soumis comme les soignants : l’agenda ne se commente pas, ne se montre pas et ne se communique pas à des tiers.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-029",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SFT1"],
+    "niveau": 2,
+    "tags": ["chronologie des actes", "post-opératoire", "radiographie"],
+    "type": "vrai-faux",
+    "enonce": "CH des Quatre-Vents. Si la salle de radiologie est complète le matin, tu peux programmer la consultation de contrôle post-opératoire avant la radiographie de contrôle, le même jour.",
+    "reponse": false,
+    "explication": "Faux. La procédure de programmation opératoire précise que la radiographie de contrôle précède toujours la consultation post-opératoire, le même jour : le chirurgien a besoin des clichés pour faire le contrôle. Si la radiologie est complète le matin, tu cherches un autre créneau de radiographie dans la journée et tu places la consultation post-opératoire après. C’est un exemple type de chronologie des actes à respecter.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-030",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SAV3"],
+    "niveau": 2,
+    "tags": ["à jeun", "prélèvement sanguin", "consignes"],
+    "type": "vrai-faux",
+    "enonce": "MSP des Tilleuls. Quand tu programmes un prélèvement sanguin avec Mme Haddad, infirmière, tu demandes systématiquement au patient de venir à jeun.",
+    "reponse": false,
+    "explication": "Faux. La consigne de la MSP pour le prélèvement sanguin est d’apporter l’ordonnance et de venir à jeun uniquement si l’ordonnance ou le laboratoire le précise. Imposer le jeûne à tout le monde, c’est inventer une consigne médicale, ce qui ne relève pas de ton rôle. En cas de doute, tu relis l’ordonnance ou tu poses la question à l’infirmière. Pense aussi à l’horaire : Mme Haddad reçoit en salle de soins de 7 h 30 à 9 h 30 (du lundi au samedi) et de 17 h à 18 h 30 (du lundi au vendredi).",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-031",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFR9", "CP2.SAV6"],
+    "niveau": 1,
+    "tags": ["évolution des outils", "AgendaSanté", "formation"],
+    "type": "vrai-faux",
+    "enonce": "AgendaSanté passe à une nouvelle version, avec un écran de prise de rendez-vous différent. Le bon réflexe est de te former aux nouvelles fonctions (aide en ligne, formation proposée, collègue référent) plutôt que de tenir en parallèle un cahier papier des rendez-vous.",
+    "reponse": true,
+    "explication": "Vrai. Les outils de planification évoluent régulièrement, et t’y adapter fait partie de la compétence. Un cahier papier tenu en parallèle crée deux agendas différents : risque de doublons, de chevauchements et de rendez-vous oubliés, sans traçabilité. Utilise les ressources prévues (aide en ligne, formation, collègue référent) et signale à ta hiérarchie les difficultés ou les anomalies que tu rencontres.",
+    "glossaire": [],
+    "criteres": ["CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-032",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT5", "CP2.SFT7"],
+    "niveau": 2,
+    "tags": ["congés", "disponibilités", "centre hospitalier"],
+    "type": "vrai-faux",
+    "enonce": "CH des Quatre-Vents. Tu peux programmer une consultation de suivi d’orthopédie avec le Dr Inès Ferreira le mardi 2 mars 2027.",
+    "reponse": false,
+    "explication": "Faux. Le Dr Ferreira consulte habituellement le mardi, mais elle est absente du 1er au 12 mars 2027 (congrès puis congés). Avant de proposer une date, vérifie toujours les absences enregistrées dans AgendaSanté, pas seulement les plages habituelles. Tu proposes une date après son retour ou, si le suivi ne peut pas attendre, tu demandes la consigne : un autre chirurgien du service, comme le Dr Dupuis, peut-il voir le patient ?",
+    "glossaire": [],
+    "criteres": ["CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-033",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SAV6"],
+    "niveau": 1,
+    "tags": ["durée des rendez-vous", "types de RDV", "MSP"],
+    "type": "appariement",
+    "enonce": "MSP des Tilleuls. Associe chaque type de rendez-vous à sa durée dans AgendaSanté.",
+    "paires": [
+      { "gauche": "Consultation de médecine générale (suivi)", "droite": "15 minutes" },
+      { "gauche": "Prélèvement sanguin", "droite": "10 minutes" },
+      { "gauche": "Consultation de pédiatrie", "droite": "20 minutes" },
+      { "gauche": "Première consultation (nouveau patient)", "droite": "30 minutes" },
+      { "gauche": "Première consultation de cardiologie", "droite": "45 minutes" },
+      { "gauche": "Séance de préparation à la naissance", "droite": "60 minutes" }
+    ],
+    "explication": "Ces durées sont fixées par le type de rendez-vous dans AgendaSanté : quand tu choisis le bon type, la durée suit. Les « premières » consultations sont plus longues que les suivis, car le praticien découvre le patient. Retiens surtout la règle : on ne raccourcit pas un créneau sans l’accord du praticien, et on choisit le type de rendez-vous selon la situation du patient, jamais selon la place disponible.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-034",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SAV12", "CP2.SFT13"],
+    "niveau": 1,
+    "tags": ["anglais", "vocabulaire de l’accueil", "rendez-vous"],
+    "type": "appariement",
+    "enonce": "Accueil d’un patient anglophone. Associe chaque expression anglaise à sa traduction.",
+    "paires": [
+      { "gauche": "appointment", "droite": "rendez-vous" },
+      { "gauche": "to cancel", "droite": "annuler" },
+      { "gauche": "to reschedule", "droite": "reporter, changer la date" },
+      { "gauche": "waiting list", "droite": "liste d’attente" },
+      { "gauche": "date of birth", "droite": "date de naissance" },
+      { "gauche": "on an empty stomach", "droite": "à jeun" }
+    ],
+    "explication": "Ces expressions reviennent dans presque chaque prise de rendez-vous en anglais. Ne confonds pas « to cancel » (annuler) et « to reschedule » ou « to postpone » (reporter). « On an empty stomach », ou « fasting », sert à transmettre une consigne de jeûne. Pour l’identité, demande toujours la « date of birth » et fais épeler le nom : « Could you spell your surname, please? »",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-035",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SAV1"],
+    "niveau": 2,
+    "tags": ["salles", "matériel", "MSP"],
+    "type": "appariement",
+    "enonce": "MSP des Tilleuls. Associe chaque rendez-vous à la salle où il doit être programmé, d’après les équipements et les plages des praticiens.",
+    "paires": [
+      { "gauche": "Électrocardiogramme avec le Dr Girard", "droite": "Cabinet 4 (cardiologie)" },
+      { "gauche": "Petit acte de dermatologie avec le Dr Fontaine", "droite": "Cabinet 5 (dermatologie)" },
+      { "gauche": "Prélèvement sanguin avec Mme Haddad", "droite": "Salle de soins infirmiers" },
+      { "gauche": "Séance de préparation à la naissance avec Mme Roux", "droite": "Salle de réunion" },
+      { "gauche": "Consultation de pédiatrie avec le Dr Lambert", "droite": "Cabinet 3 (pédiatrie)" },
+      { "gauche": "Téléconsultation du jeudi après-midi avec le Dr Benali", "droite": "Box de téléconsultation" }
+    ],
+    "explication": "Planifier, c’est réunir trois disponibilités : celle du patient, celle du praticien et celle d’une salle équipée. L’électrocardiographe et l’échographe cardiaque sont au cabinet 4, le matériel de petite chirurgie au cabinet 5, le matériel de prélèvement en salle de soins, la table à langer et le pèse-bébé au cabinet 3. La préparation à la naissance, en groupe, a lieu en salle de réunion, et le Dr Benali assure ses téléconsultations du jeudi depuis le box dédié. Une salle mal choisie, et c’est un chevauchement avec un autre praticien ou un acte impossible faute de matériel.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-036",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SAV4", "CP2.SAV3", "CP2.SFT10"],
+    "niveau": 2,
+    "tags": ["vocabulaire médical", "orientation", "pathologies courantes"],
+    "type": "appariement",
+    "enonce": "MSP des Tilleuls. Chaque patient arrive avec un courrier d’adressage ou une ordonnance. Associe le motif écrit au rendez-vous à proposer.",
+    "paires": [
+      { "gauche": "« Eczéma persistant des mains »", "droite": "Consultation de dermatologie avec le Dr Fontaine" },
+      { "gauche": "« Hypertension artérielle, avis spécialisé »", "droite": "Consultation de cardiologie avec le Dr Girard" },
+      { "gauche": "« Lombalgie : séances de rééducation »", "droite": "Séances de kinésithérapie avec M. Perrin" },
+      { "gauche": "« Bronchiolite, contrôle chez un nourrisson »", "droite": "Consultation de pédiatrie avec le Dr Lambert" },
+      { "gauche": "« Suivi de grossesse »", "droite": "Consultation de sage-femme avec Mme Roux" }
+    ],
+    "explication": "Tu n’as pas à interpréter le motif médical, mais tu dois comprendre les termes courants pour orienter vers le bon praticien et le bon type de rendez-vous. L’eczéma est une maladie de la peau (dermatologie), l’hypertension artérielle concerne le cœur et les vaisseaux (cardiologie), la lombalgie (douleur du bas du dos) se rééduque chez le kinésithérapeute, la bronchiolite du nourrisson relève de la pédiatrie, et le suivi de grossesse peut être assuré par la sage-femme. Rappel : en cardiologie et en dermatologie, la MSP reçoit sur adressage du médecin traitant.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-037",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFO3", "CP2.SFT5", "CP2.SFR3"],
+    "niveau": 1,
+    "tags": ["traçabilité", "procédure de planification", "information du praticien"],
+    "type": "texte-a-trous",
+    "enonce": "Complète la procédure de planification de la MSP des Tilleuls.",
+    "texte": "Toute création, modification, annulation ou tout report de rendez-vous est tracé dans [[t1]] avec la date, l’heure, le [[t2]] et l’[[t3]]. Le praticien est informé de toute modification de son agenda du jour par [[t4]]. Le patient reçoit une [[t5]] par SMS ou courriel, avec les consignes de préparation éventuelles.",
+    "trous": [
+      { "id": "t1", "reponses": ["AgendaSanté"], "choix": ["AgendaSanté", "DPI Horizon", "FactuVital"] },
+      { "id": "t2", "reponses": ["motif"], "choix": ["motif", "diagnostic", "tarif"] },
+      { "id": "t3", "reponses": ["auteur"], "choix": ["auteur", "ordonnance", "adresse du patient"] },
+      {
+        "id": "t4",
+        "reponses": ["message interne MessSanté Pro"],
+        "choix": ["message interne MessSanté Pro", "courrier postal", "affichage en salle d’attente"]
+      },
+      { "id": "t5", "reponses": ["confirmation"], "choix": ["confirmation", "facture", "ordonnance"] }
+    ],
+    "explication": "Ces règles assurent la traçabilité (n’importe quel collègue retrouve qui a fait quoi, quand et pourquoi) et l’information de chacun : le praticien par un message interne MessSanté Pro, qui ne le dérange pas en pleine consultation, et le patient par une confirmation écrite. AgendaSanté est le logiciel d’agenda ; DPI Horizon contient le dossier médical et FactuVital sert à la facturation. Le diagnostic n’a rien à faire dans la trace d’un rendez-vous.",
+    "glossaire": [],
+    "criteres": ["CP2.CR4", "CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-038",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT13", "CP2.SFT14", "CP2.SAV12", "CP2.SFT2"],
+    "niveau": 3,
+    "tags": ["anglais", "épeler", "transcription", "identitovigilance"],
+    "type": "texte-a-trous",
+    "enonce": "Imagerie Rhône Horizon. Un patient britannique prend rendez-vous par téléphone. Transcris ce qu’il te dit, comme tu le saisirais dans AgendaSanté.",
+    "texte": "Il épelle son nom : « double-u, ar, eye, gee, aitch, tee ». Tu saisis : [[t1]]. Il donne son adresse mail : « dan dot wright at mail dot example ». Tu saisis : [[t2]]. Il indique sa date de naissance : « the twelfth of March, nineteen seventy-nine ». Tu saisis (format JJ/MM/AAAA) : [[t3]].",
+    "trous": [
+      { "id": "t1", "reponses": ["WRIGHT"] },
+      { "id": "t2", "reponses": ["dan.wright@mail.example"] },
+      { "id": "t3", "reponses": ["12/03/1979", "12-03-1979", "12.03.1979"] }
+    ],
+    "explication": "En anglais, les lettres se prononcent différemment : W se dit « double-u », R « ar », I « eye » (comme « aïe »), G « gee » (comme « dji »), H « aitch » et T « tee ». Dans une adresse mail, « dot » désigne le point et « at » l’arobase (@). Pour les dates, l’anglais britannique dit « the twelfth of March » : le jour vient en premier, comme en français, soit le 12/03/1979. Réflexe d’identitovigilance : relis toujours ce que tu as saisi en épelant à ton tour (« So that’s W-R-I-G-H-T? »).",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-039",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SAV3"],
+    "niveau": 2,
+    "tags": ["IRM", "consignes de préparation", "imagerie"],
+    "type": "texte-a-trous",
+    "enonce": "Imagerie Rhône Horizon. Complète les consignes que tu transmets pour une IRM.",
+    "texte": "Avant le rendez-vous, le patient remplit le [[t1]] de sécurité IRM (stimulateur cardiaque, implants, éclats métalliques…). Toute réponse « oui » est signalée au [[t2]] avant l’examen. Le jour de l’IRM, il retire bijoux, piercings et objets [[t3]], et il arrive [[t4]] minutes en avance.",
+    "trous": [
+      { "id": "t1", "reponses": ["questionnaire"], "choix": ["questionnaire", "consentement", "devis"] },
+      { "id": "t2", "reponses": ["radiologue"], "choix": ["radiologue", "médecin traitant", "bureau des admissions"] },
+      { "id": "t3", "reponses": ["métalliques"], "choix": ["métalliques", "en plastique", "en tissu"] },
+      { "id": "t4", "reponses": ["15"], "choix": ["5", "15", "30"] }
+    ],
+    "explication": "Ces consignes viennent de la fiche du type de rendez-vous « IRM » du centre. L’examen utilise un champ magnétique très puissant : c’est pourquoi on recherche tout objet ou implant métallique. Tu vérifies que le questionnaire est rempli, mais tu n’interprètes pas les réponses : toute réponse « oui » est signalée au radiologue, qui décide. Les 15 minutes d’avance laissent le temps de l’accueil et de la préparation sans retarder les examens suivants.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-040",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SAV1", "CP2.SAV2"],
+    "niveau": 3,
+    "tags": ["programmation opératoire", "chronologie des actes", "centre hospitalier"],
+    "type": "ordre",
+    "enonce": "CH des Quatre-Vents. M. Bertrand Picard doit être opéré en chirurgie ambulatoire par le Dr Dupuis. Remets dans l’ordre les rendez-vous de son parcours, selon la procédure de programmation opératoire.",
+    "elements": [
+      "Consultation du chirurgien",
+      "Consultation pré-anesthésique avec le Dr Lemaire",
+      "Pré-admission au bureau des admissions",
+      "Intervention en chirurgie ambulatoire au bloc",
+      "Radiographie de contrôle prescrite par le chirurgien",
+      "Consultation de contrôle post-opératoire"
+    ],
+    "explication": "La procédure du CH fixe la chronologie : consultation du chirurgien, qui pose l’indication et valide le créneau de bloc ; consultation pré-anesthésique ; pré-admission au bureau des admissions, au plus tard 8 jours avant l’intervention ; intervention ; puis contrôle. La radiographie de contrôle précède toujours la consultation post-opératoire, le même jour, car le chirurgien a besoin des clichés. Respecter la chronologie des actes est l’un des points évalués en gestion d’agenda.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-041",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT3", "CP2.SFT9", "CP2.SFT1", "CP2.SFO3", "CP2.SFT8"],
+    "niveau": 2,
+    "tags": ["report", "téléphone", "procédure d’accueil"],
+    "type": "ordre",
+    "enonce": "MSP des Tilleuls. Une patiente appelle pour reporter son rendez-vous avec le Dr Morel. Remets les étapes dans l’ordre, en suivant les procédures d’accueil et de planification.",
+    "elements": [
+      "Saluer, présenter la MSP et te présenter, puis écouter la demande",
+      "Reformuler la demande pour vérifier que tu l’as bien comprise",
+      "Faire décliner l’identité (nom de naissance, premier prénom de naissance, date de naissance) et retrouver le rendez-vous",
+      "Proposer un nouveau créneau compatible avec le type de rendez-vous et les plages du Dr Morel",
+      "Déplacer le rendez-vous dans AgendaSanté et tracer le report (date, heure, motif, auteur)",
+      "Envoyer à la patiente la confirmation du nouveau rendez-vous"
+    ],
+    "explication": "La procédure d’accueil de la MSP commence par saluer, se présenter, écouter et reformuler : tu t’assures de comprendre la demande avant d’agir. L’identitovigilance vient avant toute recherche ou modification dans l’agenda, pour ne pas déplacer le rendez-vous d’une homonyme. Le nouveau créneau respecte la durée du type de rendez-vous et les plages du praticien, puis le report est tracé et confirmé par SMS ou courriel. Si le rendez-vous libéré était dans l’agenda du jour, préviens aussi le Dr Morel.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-042",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SFO1", "CP2.SFR3", "CP2.SFR4"],
+    "niveau": 3,
+    "tags": ["réorganisation", "absence imprévue", "priorisation"],
+    "type": "ordre",
+    "enonce": "MSP des Tilleuls, lundi 8 h 15. Le Dr Benali prévient qu’il est malade et absent toute la journée ; la coordinatrice te demande de réorganiser son agenda. Remets les étapes dans l’ordre.",
+    "elements": [
+      "Bloquer les plages du Dr Benali dans AgendaSanté pour qu’aucun nouveau rendez-vous n’y soit pris",
+      "Repérer les priorités parmi les patients programmés (demandes urgentes, suivis à ne pas différer)",
+      "Appeler les patients, en commençant par les plus prioritaires, pour proposer un créneau avec le Dr Morel ou un report",
+      "Tracer chaque report ou annulation dans AgendaSanté (date, heure, motif, auteur)",
+      "Informer le Dr Morel, par message interne MessSanté Pro, des patients ajoutés à son agenda du jour"
+    ],
+    "explication": "Ton premier geste est de bloquer l’agenda : sinon, un collègue pourrait continuer à y placer des patients pendant que tu traites les autres. Ensuite, tu repères les priorités, car les créneaux libres du Dr Morel ne suffiront pas pour tout le monde : les demandes urgentes passent avant les suivis qui peuvent attendre. Chaque appel se termine par une trace dans AgendaSanté, et les modifications de l’agenda du jour du Dr Morel lui sont signalées par MessSanté Pro. En cas de doute sur une priorité, tu en réfères à la coordinatrice ou à un médecin.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR3", "CP2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-043",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT8", "CP2.SFO3", "CP2.SFT2"],
+    "niveau": 1,
+    "tags": ["annulation", "répondeur", "liste d’attente"],
+    "type": "ordre",
+    "enonce": "Imagerie Rhône Horizon, 8 h. Sur le répondeur, un message laissé la veille au soir : un patient annule son échographie de ce matin. Remets dans l’ordre le traitement de ce message.",
+    "elements": [
+      "Écouter le message en entier et noter le nom, la date de naissance, le numéro de rappel et la demande",
+      "Retrouver la fiche dans AgendaSanté en vérifiant que les traits d’identité concordent (attention aux homonymes)",
+      "Annuler le rendez-vous et tracer l’annulation (date, heure, motif « annulation par le patient, message répondeur », auteur)",
+      "Proposer le créneau libéré au premier patient de la liste d’attente pour ce type d’examen"
+    ],
+    "explication": "Un message de répondeur s’écoute jusqu’au bout et se note avant toute action : tu peux avoir besoin de rappeler le patient. Comme pour toute modification, l’identité est vérifiée avant de toucher à l’agenda : annuler le rendez-vous d’un homonyme serait une erreur grave. L’annulation est tracée avec son origine (message répondeur), puis le créneau libéré est proposé à un patient de la liste d’attente : c’est ainsi qu’on optimise l’agenda. Si une information manque pour identifier le patient avec certitude, tu le rappelles avant d’annuler.",
+    "glossaire": [],
+    "criteres": ["CP2.CR4", "CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-044",
+    "competences": ["CP2", "CT3"],
+    "couvre": ["CP2.SFT5", "CP2.SFT7", "CP2.SAV6"],
+    "niveau": 2,
+    "tags": ["rendez-vous récurrents", "kinésithérapie", "AgendaSanté"],
+    "type": "ordre",
+    "enonce": "MSP des Tilleuls. Mme Chantal Weber a une ordonnance de séances de kinésithérapie, deux fois par semaine, avec M. Perrin. Remets dans l’ordre les étapes de programmation de cette série de rendez-vous.",
+    "elements": [
+      "Lire l’ordonnance pour connaître le nombre de séances prescrites",
+      "Convenir avec la patiente de deux jours et d’un horaire réguliers, compatibles avec les plages de M. Perrin",
+      "Créer la série de rendez-vous récurrents de 30 minutes dans AgendaSanté",
+      "Vérifier qu’aucune séance ne tombe sur un jour férié ou une absence de M. Perrin, et ajuster les dates concernées",
+      "Remettre ou envoyer à la patiente la liste des séances avec les consignes : ordonnance, serviette, tenue adaptée"
+    ],
+    "explication": "Le nombre de séances vient de l’ordonnance : il détermine la longueur de la série. Tu fixes ensuite avec la patiente un rythme régulier compatible avec les plages de M. Perrin, puis tu utilises la fonction de rendez-vous récurrents du logiciel, qui crée toutes les séances d’un coup. Une série automatique ne tient pas toujours compte des jours fériés ou des congés : contrôle-la avant de la confirmer. Enfin, la patiente repart avec toutes ses dates et les consignes du type de rendez-vous.",
+    "glossaire": [],
+    "criteres": ["CP2.CR2", "CP2.CR3", "CT3.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-045",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFR3", "CP2.SFT8"],
+    "niveau": 2,
+    "tags": ["information du praticien", "annulation", "message interne"],
+    "type": "canal",
+    "enonce": "MSP des Tilleuls, 11 h. Une patiente annule son rendez-vous de 14 h 30 aujourd’hui avec le Dr Fontaine. Tu as tracé l’annulation dans AgendaSanté. Par quel canal informes-tu le Dr Fontaine, qui est en consultation ?",
+    "information": "Annulation du rendez-vous de 14 h 30 dans l’agenda du jour du Dr Fontaine",
+    "canauxProposes": ["note-interne", "telephone", "email", "courrier"],
+    "reponses": ["note-interne"],
+    "explication": "La procédure de la MSP prévoit d’informer le praticien de toute modification de son agenda du jour par message interne MessSanté Pro. Ce message ne le dérange pas pendant sa consultation : il le lira entre deux patients, et l’information reste tracée. Le téléphone interromprait la consultation pour une information non urgente ; un courriel classique ou un courrier arriveraient trop tard ou se perdraient parmi d’autres messages.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-046",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT8", "CP2.SFR2", "CP2.SFR5"],
+    "niveau": 2,
+    "tags": ["prévenir un patient", "report", "téléphone"],
+    "type": "canal",
+    "enonce": "CH des Quatre-Vents, mardi 16 h. Le Dr Lemaire sera absent demain matin. M. Yann Le Gall a sa consultation pré-anesthésique demain à 9 h, et son intervention est prévue dans trois semaines. Tu dois le prévenir et convenir avec lui d’un nouveau créneau. Quel canal choisis-tu ?",
+    "information": "Annulation de la consultation pré-anesthésique de demain 9 h et proposition d’un nouveau créneau",
+    "canauxProposes": ["telephone", "courrier", "mon-espace-sante", "email"],
+    "reponses": ["telephone"],
+    "explication": "L’information est urgente (le rendez-vous est demain matin) et appelle un échange : il faut trouver avec le patient un nouveau créneau qui reste compatible avec la date de son intervention. Le téléphone permet d’être sûr qu’il est prévenu à temps et de convenir tout de suite de la nouvelle date, en t’exprimant clairement et en reformulant le nouveau rendez-vous. Un courrier arriverait trop tard, et un courriel ou Mon espace santé ne garantissent pas qu’il les lise avant demain. Après l’appel, tu traces le report et tu envoies la confirmation écrite.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-047",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT1", "CP2.SFT10", "CP2.SFT3", "CP2.SAV1", "CP2.SFT2"],
+    "niveau": 2,
+    "tags": ["nouveaux patients", "pédiatrie", "documents à apporter"],
+    "type": "mini-cas",
+    "enonce": "Organise les rendez-vous de Mme Garnier et de son fils.",
+    "contexte": "MSP des Tilleuls, lundi 10 h. Mme Lucie Garnier vient d’emménager à Bron. À l’accueil, elle demande un rendez-vous pour elle avec un médecin généraliste, et un autre pour son fils Théo, 6 ans, qui n’a pas encore de médecin dans la région. Aucun des deux n’est encore connu de la MSP.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quel rendez-vous crées-tu pour Mme Garnier ?",
+        "choix": [
+          { "id": "a", "texte": "Consultation de médecine générale (suivi), 15 minutes" },
+          { "id": "b", "texte": "Première consultation (nouveau patient), 30 minutes" },
+          { "id": "c", "texte": "Téléconsultation, 15 minutes" }
+        ],
+        "reponse": "b",
+        "explication": "Nouvelle patiente = « première consultation » de 30 minutes, comme le prévoit la procédure de la MSP, quel que soit le motif."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Vers qui orientes-tu Théo, et avec quel type de rendez-vous ?",
+        "choix": [
+          { "id": "a", "texte": "Dr Lambert, pédiatre : première consultation de pédiatrie, 30 minutes" },
+          { "id": "b", "texte": "Dr Morel : consultation de suivi de 15 minutes, juste après sa mère" },
+          { "id": "c", "texte": "Dr Lambert, pédiatre : consultation de pédiatrie, 20 minutes" }
+        ],
+        "reponse": "a",
+        "explication": "Un enfant de moins de 16 ans est orienté vers la pédiatre ou vers son médecin traitant ; Théo n’en a pas encore dans la région. Comme il est nouveau, c’est une première consultation de pédiatrie de 30 minutes, avec le Dr Lambert, qui consulte du lundi au jeudi. Consigne à transmettre : apporter le carnet de santé de l’enfant."
+      },
+      {
+        "id": "s3",
+        "type": "choix-multiple",
+        "enonce": "Que demandes-tu à Mme Garnier d’apporter pour sa propre première consultation ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "Sa carte Vitale (ou l’appli carte Vitale)" },
+          { "id": "b", "texte": "Une pièce d’identité" },
+          { "id": "c", "texte": "Sa carte de complémentaire santé" },
+          { "id": "d", "texte": "Ses derniers comptes rendus ou ordonnances" },
+          { "id": "e", "texte": "Un justificatif de domicile récent" },
+          { "id": "f", "texte": "Une lettre de son ancien médecin autorisant le changement" }
+        ],
+        "reponses": ["a", "b", "c", "d"],
+        "explication": "Ce sont les consignes du type « première consultation » de la MSP. Aucun justificatif de domicile ni aucune autorisation de l’ancien médecin n’est demandé : n’ajoute jamais une exigence qui n’existe pas dans la procédure. Le contrôle de la pièce d’identité à la première venue fait partie de l’identitovigilance."
+      }
+    ],
+    "explication": "Une demande à l’accueil peut en contenir plusieurs : analyse-la pour identifier chaque patient, son statut (nouveau ou déjà connu) et le praticien adapté. Les procédures de la MSP fixent ensuite le type de rendez-vous et les consignes à transmettre : applique-les à chaque personne séparément.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2", "CP2.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-048",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SFR3", "CP2.SFR4", "CP2.SFO1", "CP2.SFT5"],
+    "niveau": 3,
+    "tags": ["absence du praticien", "bloc opératoire", "report"],
+    "type": "mini-cas",
+    "enonce": "Gère l’absence du Dr Ferreira dans les agendas du service.",
+    "contexte": "CH des Quatre-Vents, jeudi 10 décembre 2026. Le Dr Inès Ferreira t’informe qu’elle sera en congrès puis en congés du lundi 1er au vendredi 12 mars 2027. Elle consulte habituellement le mardi et le vendredi (box 2) et opère le lundi et le mercredi (bloc, salle 4). Des consultations et deux interventions sont déjà programmées sur cette période.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle est ta première action dans AgendaSanté ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Enregistrer son absence et bloquer ses plages de consultation et de bloc du 1er au 12 mars, pour qu’aucun nouveau rendez-vous n’y soit pris"
+          },
+          { "id": "b", "texte": "Appeler tout de suite tous les patients concernés, avant de toucher à l’agenda" },
+          { "id": "c", "texte": "Supprimer les rendez-vous de la période : les patients rappelleront" }
+        ],
+        "reponse": "a",
+        "explication": "Bloquer d’abord empêche tout nouveau rendez-vous sur la période pendant que tu traites ceux qui existent. Supprimer sans prévenir ni tracer serait une faute : les patients viendraient pour rien."
+      },
+      {
+        "id": "s2",
+        "type": "choix-multiple",
+        "enonce": "Les deux interventions programmées doivent être déplacées. Qui dois-tu informer ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "Le cadre de bloc" },
+          { "id": "b", "texte": "Le Dr Ferreira, pour valider les nouveaux créneaux de bloc" },
+          { "id": "c", "texte": "Les patients concernés, avec leur nouvelle date et leurs consignes" },
+          { "id": "d", "texte": "Les autres patients présents en salle d’attente" },
+          { "id": "e", "texte": "La CPAM de chaque patient" }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "Un créneau de bloc n’est réservé qu’après validation du chirurgien, et toute modification est signalée au cadre de bloc et au chirurgien. Les patients sont prévenus personnellement ; vérifie aussi que leur consultation pré-anesthésique et leur pré-admission restent dans les délais par rapport à la nouvelle date. La CPAM n’a pas à être informée d’un report, et les autres patients n’ont aucune raison de connaître ces informations (secret professionnel)."
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Mme Danielle Roche, opérée par le Dr Ferreira, avait sa consultation de contrôle post-opératoire le vendredi 5 mars, précédée de sa radiographie de contrôle. Que fais-tu ?",
+        "choix": [
+          { "id": "a", "texte": "Tu la reportes toi-même après le 12 mars, sans en parler à personne." },
+          {
+            "id": "b",
+            "texte": "Tu demandes la consigne au Dr Ferreira ou à ta responsable : report après son retour ou contrôle par un autre chirurgien du service (le Dr Dupuis consulte le lundi et le mercredi), en gardant la radiographie le même jour, avant la consultation."
+          },
+          { "id": "c", "texte": "Tu maintiens le rendez-vous : quelqu’un du service verra bien la patiente." }
+        ],
+        "reponse": "b",
+        "explication": "Le délai d’un contrôle post-opératoire relève d’une décision médicale : ce n’est pas à toi de choisir entre attendre le retour du Dr Ferreira ou confier la patiente à un collègue. Tu demandes la consigne, en arrivant avec des solutions concrètes. Quelle que soit la date retenue, la radiographie de contrôle reste programmée le même jour, avant la consultation."
+      }
+    ],
+    "explication": "L’absence prolongée d’un praticien se gère en trois temps : bloquer l’agenda, informer les personnes concernées selon la procédure, puis traiter chaque rendez-vous existant en respectant la chronologie des actes. Quand une décision a une dimension médicale, tu prépares des solutions et tu demandes la consigne au praticien ou à ta hiérarchie.",
+    "glossaire": [],
+    "criteres": ["CP2.CR3", "CP2.CR1", "CP2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-049",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT13", "CP2.SAV12", "CP2.SFR1", "CP2.SFR5", "CP2.SFR8", "CP2.SFT3"],
+    "niveau": 2,
+    "tags": ["anglais", "patient anglophone", "consignes", "secret médical"],
+    "type": "mini-cas",
+    "enonce": "Prends le rendez-vous de M. Collins en anglais.",
+    "contexte": "Imagerie Rhône Horizon. M. Peter Collins, qui travaille à Lyon et parle peu français, se présente à l’accueil avec une ordonnance d’échographie abdominale. Il paraît inquiet. La conversation se fait en anglais.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Comment lui demandes-tu sa date de naissance ?",
+        "choix": [
+          { "id": "a", "texte": "Could you tell me your date of birth, please?" },
+          { "id": "b", "texte": "When is your birthday?" },
+          { "id": "c", "texte": "What is your born date?" }
+        ],
+        "reponse": "a",
+        "explication": "« Date of birth » est l’expression attendue pour l’identité. « When is your birthday? » ne donne que le jour et le mois, sans l’année : insuffisant pour l’identitovigilance. « What is your born date? » n’est pas correct en anglais."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Quelle phrase transmet correctement la consigne de préparation de l’échographie abdominale ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "You need to fast for six hours before the scan: no food, no drinks and no smoking, unless your doctor has told you otherwise."
+          },
+          {
+            "id": "b",
+            "texte": "Please drink one litre of water one hour before the scan and do not go to the toilet."
+          },
+          { "id": "c", "texte": "Please do not wear deodorant or body cream on the day of the exam." }
+        ],
+        "reponse": "a",
+        "explication": "L’échographie abdominale se fait à jeun depuis 6 heures (ni manger, ni boire, ni fumer), sauf avis contraire du médecin. La phrase sur la vessie pleine correspond à l’échographie pelvienne, celle sur le déodorant à la mammographie."
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Inquiet, M. Collins te demande : « Is it serious? What do you think they will find? » Que réponds-tu ?",
+        "choix": [
+          { "id": "a", "texte": "I’m sure it’s nothing serious, don’t worry." },
+          {
+            "id": "b",
+            "texte": "I understand you are worried. I can’t answer medical questions, but the radiologist and your own doctor will explain everything to you."
+          },
+          { "id": "c", "texte": "It’s probably your liver; the scan will confirm it." }
+        ],
+        "reponse": "b",
+        "explication": "Tu accueilles l’inquiétude avec empathie, mais tu ne donnes ni pronostic ni hypothèse de diagnostic : tu orientes vers les professionnels qui peuvent répondre. Rassurer à tort (« it’s nothing ») est aussi une forme d’avis médical."
+      }
+    ],
+    "explication": "En anglais comme en français, les mêmes règles s’appliquent : identification complète du patient, consignes du type d’examen transmises sans les modifier, et aucune information ni aucun avis médical donnés par le secrétariat. Prépare quelques phrases types en anglais pour l’identité, les consignes et la réorientation vers le médecin.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-050",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFO1", "CP2.SFT7", "CP2.SFO3", "CP2.SFR3", "CP2.SFT5"],
+    "niveau": 3,
+    "tags": ["liste d’attente", "chevauchement", "cardiologie"],
+    "type": "mini-cas",
+    "enonce": "Optimise l’agenda du Dr Girard après cette annulation.",
+    "contexte": "MSP des Tilleuls, mardi 8 h 40. M. Bernard Lefort appelle pour annuler sa consultation de suivi de cardiologie de 10 h à 10 h 30 avec le Dr Girard (cabinet 4). Le rendez-vous suivant du Dr Girard est à 10 h 30. Sur sa liste d’attente, tous adressés par leur médecin traitant : Mme Odile Marchetti (électrocardiogramme, 20 minutes), M. Paul Germain (première consultation de cardiologie, 45 minutes) et Mme Rose Tavernier (échocardiographie, 30 minutes). Le Dr Girard a noté que Mme Tavernier doit être vue en priorité dès qu’un créneau se libère.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-multiple",
+        "enonce": "Quels patients de la liste d’attente peuvent être placés entre 10 h et 10 h 30 sans créer de chevauchement ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "Mme Marchetti (électrocardiogramme, 20 minutes)" },
+          { "id": "b", "texte": "M. Germain (première consultation, 45 minutes)" },
+          { "id": "c", "texte": "Mme Tavernier (échocardiographie, 30 minutes)" }
+        ],
+        "reponses": ["a", "c"],
+        "explication": "Le créneau libéré dure 30 minutes. L’électrocardiogramme (20 minutes) et l’échocardiographie (30 minutes) y tiennent, et le cabinet 4 dispose de l’électrocardiographe et de l’échographe cardiaque. La première consultation de 45 minutes déborderait de 15 minutes sur le rendez-vous de 10 h 30."
+      },
+      {
+        "id": "s2",
+        "type": "choix-unique",
+        "enonce": "Qui appelles-tu en premier ?",
+        "choix": [
+          { "id": "a", "texte": "Mme Tavernier, signalée comme prioritaire par le Dr Girard" },
+          { "id": "b", "texte": "Mme Marchetti, car son examen est le plus court" },
+          { "id": "c", "texte": "M. Germain, inscrit le premier sur la liste" }
+        ],
+        "reponse": "a",
+        "explication": "La consigne du praticien prime : il a demandé que Mme Tavernier soit vue en priorité, et son échocardiographie tient exactement dans le créneau. Si elle n’est pas disponible, tu appelles ensuite Mme Marchetti. Repérer les priorités, c’est appliquer les consignes du praticien, pas seulement l’ordre d’inscription."
+      },
+      {
+        "id": "s3",
+        "type": "choix-multiple",
+        "enonce": "Mme Tavernier accepte le créneau de 10 h. Que fais-tu ensuite ? (plusieurs réponses)",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tracer l’annulation de M. Lefort et la création du rendez-vous de Mme Tavernier (date, heure, motif, auteur)"
+          },
+          {
+            "id": "b",
+            "texte": "Informer le Dr Girard par message interne MessSanté Pro de la modification de son agenda du jour"
+          },
+          { "id": "c", "texte": "Envoyer la confirmation à Mme Tavernier, avec les consignes éventuelles" },
+          { "id": "d", "texte": "Retirer Mme Tavernier de la liste d’attente" },
+          { "id": "e", "texte": "Supprimer la fiche de M. Lefort, puisqu’il a annulé" }
+        ],
+        "reponses": ["a", "b", "c", "d"],
+        "explication": "Chaque mouvement est tracé, le praticien est informé de la modification de son agenda du jour, la patiente reçoit sa confirmation et la liste d’attente est mise à jour pour ne pas la rappeler par erreur. La fiche de M. Lefort ne se supprime pas : il reste patient de la MSP, seul son rendez-vous est annulé."
+      }
+    ],
+    "explication": "Un créneau libéré est une occasion d’optimiser l’agenda grâce à la liste d’attente. Tu vérifies d’abord ce qui tient dans le créneau (durée du type de rendez-vous, salle équipée), puis tu appliques les priorités fixées par le praticien, et tu termines par la traçabilité et l’information de chacun.",
+    "glossaire": [],
+    "criteres": ["CP2.CR1", "CP2.CR3", "CP2.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp2-051",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SAV6"],
+    "niveau": 3,
+    "tags": ["calcul de plage", "urgence du jour", "MSP"],
+    "type": "calcul",
+    "enonce": "MSP des Tilleuls. La plage du lundi après-midi du Dr Benali dure {{var:dureePlage}} minutes (14 h – 19 h). Sont déjà programmées {{var:nbSuivis}} consultations de suivi de {{var:dureeSuivi}} minutes et {{var:nbPremieres}} premières consultations de {{var:dureePremiere}} minutes. Le créneau « urgence du jour » de 17 h 30 ({{var:dureeUrgence}} minutes) doit rester réservé. Combien de minutes restent disponibles pour de nouveaux rendez-vous ?",
+    "variables": {
+      "dureePlage": 300,
+      "nbSuivis": 9,
+      "dureeSuivi": 15,
+      "nbPremieres": 3,
+      "dureePremiere": 30,
+      "dureeUrgence": 15
+    },
+    "formule": "dureePlage - nbSuivis * dureeSuivi - nbPremieres * dureePremiere - dureeUrgence",
+    "unite": "nombre",
+    "tolerance": 0,
+    "etapes": [
+      "Temps occupé par les suivis : {{var:nbSuivis}} × {{var:dureeSuivi}} minutes.",
+      "Temps occupé par les premières consultations : {{var:nbPremieres}} × {{var:dureePremiere}} minutes.",
+      "On retire aussi le créneau « urgence du jour » de {{var:dureeUrgence}} minutes, qui ne se donne que le jour même.",
+      "Minutes restantes = {{var:dureePlage}} − suivis − premières consultations − urgence du jour."
+    ],
+    "explication": "Pour savoir ce qui reste dans une plage, pars de sa durée totale et retire tout ce qui est déjà occupé ou réservé. Le piège classique est d’oublier le créneau « urgence du jour » : il apparaît libre dans l’agenda, mais il ne s’attribue que le jour même. Vérifie ensuite que les minutes restantes forment des créneaux réellement utilisables : une première consultation demande 30 minutes d’un seul tenant.",
+    "glossaire": [],
+    "criteres": ["CP2.CR3", "CP2.CR2"]
+  },
+  {
+    "id": "q-cp2-052",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SFT5"],
+    "niveau": 2,
+    "tags": ["nombre de créneaux", "échographie", "imagerie"],
+    "type": "calcul",
+    "enonce": "Imagerie Rhône Horizon. Dans l’agenda du Dr Marchand, la matinée est libre de {{var:debutH}} h {{var:debutMin}} à {{var:finH}} h {{var:finMin}}. Combien d’échographies abdominales de {{var:dureeExamen}} minutes peux-tu programmer à la suite dans ce créneau ?",
+    "variables": {
+      "debutH": 10,
+      "debutMin": 10,
+      "finH": 12,
+      "finMin": 30,
+      "dureeExamen": 20
+    },
+    "formule": "((finH * 60 + finMin) - (debutH * 60 + debutMin)) / dureeExamen",
+    "unite": "nombre",
+    "tolerance": 0,
+    "etapes": [
+      "Convertis les heures en minutes : fin = {{var:finH}} × 60 + {{var:finMin}} ; début = {{var:debutH}} × 60 + {{var:debutMin}}.",
+      "Durée libre = fin − début.",
+      "Nombre d’examens = durée libre ÷ {{var:dureeExamen}} minutes (durée du type « échographie abdominale »)."
+    ],
+    "explication": "Pour compter des créneaux, convertis tout en minutes : c’est plus sûr que de calculer de tête avec les heures. Chaque échographie abdominale dure 20 minutes dans AgendaSanté. Si la division ne tombait pas juste, tu ne garderais que le nombre entier de créneaux complets : un examen ne se raccourcit pas. Les créneaux du matin conviennent bien à cet examen, qui se fait à jeun.",
+    "glossaire": [],
+    "criteres": ["CP2.CR3", "CP2.CR2"]
+  },
+  {
+    "id": "q-cp2-053",
+    "competences": ["CP2"],
+    "couvre": ["CP2.SFT7", "CP2.SAV1"],
+    "niveau": 3,
+    "tags": ["planning de bloc", "calcul de plage", "centre hospitalier"],
+    "type": "calcul",
+    "enonce": "CH des Quatre-Vents. Le mardi, le Dr Dupuis dispose du bloc opératoire (salle 3) de 8 h à 16 h, soit {{var:dureeVacation}} minutes. Sont déjà programmées {{var:nbHospit}} interventions avec hospitalisation complète de {{var:dureeHospit}} minutes et {{var:nbAmbu}} intervention en chirurgie ambulatoire de {{var:dureeAmbu}} minutes. Le cadre de bloc demande de prévoir {{var:dureeRemiseEnEtat}} minutes de remise en état de la salle après chaque intervention. Combien de minutes reste-t-il sur cette vacation ?",
+    "variables": {
+      "dureeVacation": 480,
+      "nbHospit": 2,
+      "dureeHospit": 120,
+      "nbAmbu": 1,
+      "dureeAmbu": 60,
+      "dureeRemiseEnEtat": 20
+    },
+    "formule": "dureeVacation - nbHospit * (dureeHospit + dureeRemiseEnEtat) - nbAmbu * (dureeAmbu + dureeRemiseEnEtat)",
+    "unite": "nombre",
+    "tolerance": 0,
+    "etapes": [
+      "Chaque intervention avec hospitalisation complète occupe la salle {{var:dureeHospit}} + {{var:dureeRemiseEnEtat}} minutes.",
+      "Chaque intervention en ambulatoire occupe la salle {{var:dureeAmbu}} + {{var:dureeRemiseEnEtat}} minutes.",
+      "Minutes restantes = {{var:dureeVacation}} − {{var:nbHospit}} × ({{var:dureeHospit}} + {{var:dureeRemiseEnEtat}}) − {{var:nbAmbu}} × ({{var:dureeAmbu}} + {{var:dureeRemiseEnEtat}})."
+    ],
+    "explication": "Au bloc, on raisonne en temps d’occupation de la salle, pas seulement en durée d’intervention : la remise en état entre deux patients fait partie du planning. L’oublier conduit à un programme opératoire impossible à tenir, avec des patients opérés en retard, voire reportés. Avec le temps restant, vérifie quel type d’intervention peut encore être ajouté, et rappelle-toi qu’un créneau de bloc n’est réservé qu’après validation du chirurgien.",
+    "glossaire": [],
+    "criteres": ["CP2.CR3", "CP2.CR1"]
+  }
+]

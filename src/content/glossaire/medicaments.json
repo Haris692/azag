@@ -1,0 +1,1043 @@
+[
+  {
+    "id": "gloss-antalgique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médicament",
+      "douleur"
+    ],
+    "terme": "Antalgique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui calme la douleur.",
+    "definitionExamen": "Classe de médicaments qui diminuent ou suppriment la douleur. Ils sont classés en trois paliers selon leur puissance (classification de l’OMS) ; ceux du palier le plus élevé sont des opioïdes forts, comme la morphine.",
+    "decomposition": [
+      {
+        "morceau": "ant",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "alg",
+        "sens": "douleur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente demande au téléphone quel antalgique prendre en attendant son rendez-vous : tu ne conseilles aucun médicament, jamais ; tu transmets sa question au médecin, qui la rappellera, ou tu l’invites à demander conseil à son pharmacien.",
+    "anglais": {
+      "terme": "painkiller (analgesic)",
+      "exemple": "Please bring the list of all the medicines you take, including painkillers."
+    },
+    "synonymes": [
+      "analgésique"
+    ],
+    "pieges": [
+      "-algie = douleur : antalgique (contre la douleur), névralgie (douleur d’un nerf), lombalgie.",
+      "Antalgique ≠ anti-inflammatoire : certains médicaments sont les deux, mais pas tous."
+    ],
+    "lies": [
+      "gloss-antipyretique",
+      "gloss-anti-inflammatoire"
+    ]
+  },
+  {
+    "id": "gloss-antipyretique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "fièvre"
+    ],
+    "terme": "Antipyrétique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui fait baisser la fièvre.",
+    "definitionExamen": "Classe de médicaments qui diminuent la fièvre. Plusieurs antalgiques courants sont aussi antipyrétiques.",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "pyrét",
+        "sens": "fièvre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un parent appelle car son enfant a de la fièvre et demande quel antipyrétique lui donner : tu ne donnes aucun conseil de traitement et tu transmets l’appel au médecin ou à l’infirmière, selon la procédure du cabinet.",
+    "synonymes": [
+      "fébrifuge"
+    ],
+    "pieges": [
+      "pyr(ét)- = feu, fièvre : pyrexie = fièvre ; apyrexie = absence de fièvre."
+    ],
+    "lies": [
+      "gloss-antalgique"
+    ]
+  },
+  {
+    "id": "gloss-anti-inflammatoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médicament",
+      "inflammation"
+    ],
+    "terme": "Anti-inflammatoire",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui diminue l’inflammation (rougeur, chaleur, gonflement, douleur).",
+    "definitionExamen": "Classe de médicaments qui réduisent la réaction inflammatoire. On distingue les anti-inflammatoires stéroïdiens (corticoïdes) et les anti-inflammatoires non stéroïdiens (AINS).",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "inflammatoire",
+        "sens": "inflammation",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un patient demande s’il peut continuer son anti-inflammatoire avant sa coloscopie : tu ne réponds pas toi-même, tu notes la question et tu la transmets au médecin qui réalise l’examen.",
+    "anglais": {
+      "terme": "anti-inflammatory drug",
+      "exemple": "Please bring the list of all your medicines, including anti-inflammatory drugs."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Les quatre signes de l’inflammation : rougeur, chaleur, gonflement (œdème) et douleur."
+    ],
+    "lies": [
+      "gloss-anti-inflammatoire-non-steroidien",
+      "gloss-corticoide"
+    ]
+  },
+  {
+    "id": "gloss-anti-inflammatoire-non-steroidien",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "inflammation",
+      "sigle"
+    ],
+    "terme": "Anti-inflammatoire non stéroïdien",
+    "categorie": "medicaments",
+    "definitionSimple": "Anti-inflammatoire qui n’est pas un corticoïde ; on le désigne par le sigle AINS.",
+    "definitionExamen": "Famille d’anti-inflammatoires dont la structure n’est pas celle des hormones stéroïdes (contrairement aux corticoïdes). Ils ont aussi un effet antalgique et antipyrétique ; leur usage demande des précautions (estomac, reins, grossesse) que seuls le médecin et le pharmacien évaluent.",
+    "decomposition": [],
+    "exemple": "Dans un compte rendu, tu lis « arrêt des AINS » : tu recopies le sigle sans le transformer et, si tu ne le connais pas, tu le vérifies dans le glossaire du service ou tu demandes au médecin.",
+    "abreviation": "AINS",
+    "synonymes": [],
+    "pieges": [
+      "AINS (non stéroïdien) ≠ corticoïde (anti-inflammatoire stéroïdien)."
+    ],
+    "lies": [
+      "gloss-anti-inflammatoire",
+      "gloss-corticoide"
+    ]
+  },
+  {
+    "id": "gloss-corticoide",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "inflammation"
+    ],
+    "terme": "Corticoïde",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament anti-inflammatoire puissant, proche d’une hormone fabriquée par le corps (le cortisol).",
+    "definitionExamen": "Classe de médicaments dérivés du cortisol, hormone des glandes surrénales, utilisés pour leur effet anti-inflammatoire et immunosuppresseur. Ils existent en comprimés, injections, inhalations ou crèmes.",
+    "decomposition": [
+      {
+        "morceau": "cortic",
+        "sens": "cortex (écorce) de la glande surrénale",
+        "nature": "racine"
+      },
+      {
+        "morceau": "oïde",
+        "sens": "qui ressemble à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le courrier du médecin traitant d’un patient qui doit être opéré mentionne un traitement par corticoïdes : tu joins bien ce courrier au dossier transmis à l’anesthésiste, sans rien en retirer.",
+    "anglais": {
+      "terme": "corticosteroid (steroid)",
+      "exemple": "Please bring your prescriptions, including any steroid treatment."
+    },
+    "synonymes": [
+      "corticostéroïde",
+      "cortisone (langage courant)"
+    ],
+    "pieges": [
+      "Corticoïde = anti-inflammatoire stéroïdien ≠ AINS (non stéroïdien).",
+      "-oïde = qui ressemble à : corticoïde, ovoïde."
+    ],
+    "lies": [
+      "gloss-anti-inflammatoire-non-steroidien",
+      "gloss-anti-inflammatoire"
+    ]
+  },
+  {
+    "id": "gloss-antibiotique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médicament",
+      "infection"
+    ],
+    "terme": "Antibiotique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui combat les infections causées par des bactéries.",
+    "definitionExamen": "Classe de médicaments qui détruisent les bactéries ou bloquent leur multiplication. Ils sont sans effet sur les virus (rhume, grippe…). Leur mauvais usage favorise l’antibiorésistance.",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "bio",
+        "sens": "vie",
+        "nature": "racine"
+      },
+      {
+        "morceau": "tique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente insiste au téléphone pour obtenir « un antibiotique » sans consultation : tu restes courtoise, tu ne promets rien et tu lui proposes un rendez-vous ou de laisser un message au médecin.",
+    "abreviation": "ATB",
+    "anglais": {
+      "terme": "antibiotic",
+      "exemple": "The doctor will decide whether you need antibiotics."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Antibiotique (contre les bactéries) ≠ antiviral (contre les virus) ≠ antiseptique (désinfecte la peau ou une plaie).",
+      "ATB est le sigle courant d’« antibiotique » dans les dossiers ; l’antibiothérapie est le traitement par antibiotiques."
+    ],
+    "lies": [
+      "gloss-vaccin"
+    ]
+  },
+  {
+    "id": "gloss-antihypertenseur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "cardiovasculaire"
+    ],
+    "terme": "Antihypertenseur",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui fait baisser une tension artérielle trop élevée.",
+    "definitionExamen": "Classe de médicaments utilisés pour traiter l’hypertension artérielle. Elle regroupe plusieurs familles : diurétiques, bêtabloquants, inhibiteurs de l’enzyme de conversion (IEC), antagonistes des récepteurs de l’angiotensine II (ARA II), inhibiteurs calciques…",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "hyper",
+        "sens": "au-dessus, excès",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "tens",
+        "sens": "tension",
+        "nature": "racine"
+      },
+      {
+        "morceau": "eur",
+        "sens": "qui agit",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Saïdi demande le renouvellement de son antihypertenseur : tu ne prolonges jamais une ordonnance toi-même, tu lui proposes une consultation de suivi ou tu transmets la demande au médecin, selon la procédure du cabinet.",
+    "anglais": {
+      "terme": "blood pressure medication (antihypertensive)",
+      "exemple": "You need a new prescription for your blood pressure medication; I will ask the doctor."
+    },
+    "synonymes": [],
+    "pieges": [
+      "hyper- (au-dessus, excès) ≠ hypo- (en dessous) : l’hypotension est une tension trop basse."
+    ],
+    "lies": [
+      "gloss-diuretique",
+      "gloss-tension-arterielle"
+    ]
+  },
+  {
+    "id": "gloss-anticoagulant",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "sang"
+    ],
+    "terme": "Anticoagulant",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui ralentit la coagulation du sang, pour éviter la formation de caillots.",
+    "definitionExamen": "Classe de médicaments qui ralentissent la coagulation du sang pour prévenir ou traiter les caillots (thrombose, phlébite, embolie). Principales familles : héparines (injectables), antivitamines K (AVK, surveillées par une prise de sang, l’INR) et anticoagulants oraux directs (AOD).",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "coagul",
+        "sens": "coagulation, prise en masse",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ant",
+        "sens": "qui agit",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Avant une biopsie, un patient t’annonce qu’il prend un anticoagulant : tu ne lui dis jamais d’arrêter ni de continuer, tu notes l’information et tu la transmets au médecin qui réalise l’acte ; c’est lui qui donnera les consignes.",
+    "anglais": {
+      "terme": "anticoagulant (blood thinner)",
+      "exemple": "Are you taking a blood thinner? I will let the doctor know."
+    },
+    "synonymes": [
+      "« fluidifiant du sang » (langage courant)"
+    ],
+    "pieges": [
+      "Anticoagulant ≠ antiagrégant plaquettaire : les deux limitent les caillots, mais par des mécanismes différents.",
+      "AVK, AOD, INR : sigles fréquents dans les courriers des patients sous anticoagulant."
+    ],
+    "lies": [
+      "gloss-antiagregant-plaquettaire"
+    ]
+  },
+  {
+    "id": "gloss-antiagregant-plaquettaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "médicament",
+      "sang"
+    ],
+    "terme": "Antiagrégant plaquettaire",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui empêche les plaquettes du sang de s’agglomérer, pour éviter les caillots dans les artères.",
+    "definitionExamen": "Classe de médicaments qui empêchent les plaquettes sanguines de s’agréger. Ils sont utilisés pour prévenir les accidents cardiovasculaires (infarctus, accident vasculaire cérébral), par exemple après la pose d’un stent.",
+    "decomposition": [],
+    "exemple": "Lors de la prise d’un rendez-vous de chirurgie, le patient précise qu’il prend un antiagrégant plaquettaire depuis la pose d’un stent : tu le notes dans le dossier pour la consultation d’anesthésie, sans donner toi-même de consigne.",
+    "synonymes": [
+      "antiplaquettaire"
+    ],
+    "pieges": [
+      "Antiagrégant (agit sur les plaquettes) ≠ anticoagulant (agit sur les facteurs de la coagulation) ; dans les deux cas, seul le médecin décide d’une éventuelle interruption avant un geste."
+    ],
+    "lies": [
+      "gloss-anticoagulant"
+    ]
+  },
+  {
+    "id": "gloss-antidiabetique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "diabète"
+    ],
+    "terme": "Antidiabétique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui fait baisser le taux de sucre dans le sang chez la personne diabétique.",
+    "definitionExamen": "Classe de médicaments qui abaissent la glycémie dans le traitement du diabète : insulines (injectables) et antidiabétiques non insuliniques, dont les antidiabétiques oraux (ADO).",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "diabét",
+        "sens": "diabète",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient diabétique convoqué à jeun pour une prise de sang demande s’il doit prendre son antidiabétique le matin : tu ne réponds pas à la place du soignant, tu lui proposes de poser la question au médecin ou à l’infirmière.",
+    "anglais": {
+      "terme": "diabetes medication (antidiabetic)",
+      "exemple": "Please bring the list of your diabetes medication to the appointment."
+    },
+    "synonymes": [],
+    "pieges": [
+      "ADO (antidiabétique oral) est un sigle fréquent dans les courriers ; ne le confonds pas avec « ado » (adolescent)."
+    ],
+    "lies": [
+      "gloss-endocrinologie"
+    ]
+  },
+  {
+    "id": "gloss-antihistaminique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "allergie"
+    ],
+    "terme": "Antihistaminique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui diminue les symptômes de l’allergie (nez qui coule, démangeaisons, éternuements).",
+    "definitionExamen": "Classe de médicaments qui bloquent l’action de l’histamine, substance libérée lors des réactions allergiques ; ils sont utilisés dans le rhume des foins, l’urticaire ou les démangeaisons. Certains entraînent une somnolence.",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "histamin",
+        "sens": "histamine",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Avant des tests d’allergie, le service remet au patient une fiche de consignes sur ses médicaments : tu lui remets la fiche et tu l’invites à appeler le médecin s’il a une question sur son antihistaminique.",
+    "anglais": {
+      "terme": "antihistamine",
+      "exemple": "Please read this sheet about antihistamines before your allergy test."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Antihistaminique (contre l’allergie) ≠ antibiotique (contre les bactéries)."
+    ],
+    "lies": [
+      "gloss-allergologie"
+    ]
+  },
+  {
+    "id": "gloss-antidepresseur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "santé mentale"
+    ],
+    "terme": "Antidépresseur",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui traite la dépression.",
+    "definitionExamen": "Classe de médicaments psychotropes qui agissent sur certains messagers chimiques du cerveau pour traiter la dépression ; certains sont aussi prescrits dans des troubles anxieux ou des douleurs chroniques.",
+    "decomposition": [
+      {
+        "morceau": "anti",
+        "sens": "contre",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "dépress",
+        "sens": "dépression, abattement",
+        "nature": "racine"
+      },
+      {
+        "morceau": "eur",
+        "sens": "qui agit",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "En classant un courrier de psychiatrie, tu vois qu’un antidépresseur a été prescrit : cette information est couverte par le secret médical ; tu classes le courrier dans le dossier sans en parler à quiconque, même à un proche du patient.",
+    "synonymes": [],
+    "pieges": [
+      "Antidépresseur ≠ anxiolytique ≠ hypnotique : trois familles de psychotropes aux usages différents."
+    ],
+    "lies": [
+      "gloss-anxiolytique",
+      "gloss-psychotrope"
+    ]
+  },
+  {
+    "id": "gloss-anxiolytique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "santé mentale"
+    ],
+    "terme": "Anxiolytique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui diminue l’anxiété.",
+    "definitionExamen": "Classe de médicaments psychotropes qui réduisent l’anxiété ; la famille la plus connue est celle des benzodiazépines. Ils peuvent provoquer somnolence et dépendance, c’est pourquoi leur durée de prescription est limitée par la réglementation.",
+    "decomposition": [
+      {
+        "morceau": "anxi",
+        "sens": "anxiété",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "lytique",
+        "sens": "qui dissout, qui détruit",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente demande au téléphone qu’on lui renouvelle son anxiolytique sans consultation : tu ne promets rien, tu lui expliques que c’est le médecin qui décide et tu lui proposes un rendez-vous.",
+    "synonymes": [
+      "tranquillisant"
+    ],
+    "pieges": [
+      "-lyse, -lytique = dissolution, destruction : anxiolytique (qui « dissout » l’anxiété), hémolyse (destruction des globules rouges)."
+    ],
+    "lies": [
+      "gloss-hypnotique",
+      "gloss-antidepresseur"
+    ]
+  },
+  {
+    "id": "gloss-hypnotique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "sommeil"
+    ],
+    "terme": "Hypnotique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui aide à dormir (somnifère).",
+    "definitionExamen": "Classe de médicaments psychotropes utilisés pour traiter certaines insomnies. Comme les anxiolytiques, ils peuvent entraîner une dépendance : leur durée de prescription est limitée par la réglementation.",
+    "decomposition": [
+      {
+        "morceau": "hypn",
+        "sens": "sommeil",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "tique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le compte rendu d’hospitalisation d’un patient âgé mentionne l’arrêt d’un hypnotique : en tapant le courrier dicté par le médecin, tu recopies l’information exactement, sans la reformuler.",
+    "synonymes": [
+      "somnifère"
+    ],
+    "pieges": [
+      "hypn(o)- = sommeil ≠ hypo- = en dessous : hypnotique ≠ hypotension."
+    ],
+    "lies": [
+      "gloss-anxiolytique",
+      "gloss-psychotrope"
+    ]
+  },
+  {
+    "id": "gloss-psychotrope",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "santé mentale"
+    ],
+    "terme": "Psychotrope",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui agit sur le cerveau et modifie l’humeur, le comportement ou la vigilance.",
+    "definitionExamen": "Ensemble des médicaments qui agissent sur le psychisme : anxiolytiques, hypnotiques, antidépresseurs, antipsychotiques (neuroleptiques) et régulateurs de l’humeur.",
+    "decomposition": [
+      {
+        "morceau": "psych",
+        "sens": "esprit",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "trope",
+        "sens": "qui se tourne vers, qui agit sur",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le frère d’une patiente appelle pour savoir quel psychotrope elle prend : tu ne donnes aucune information, car le traitement d’un patient est couvert par le secret médical.",
+    "synonymes": [],
+    "pieges": [
+      "Psychotrope (un médicament) ≠ psychiatre (un médecin) ≠ psychologue (un professionnel non médecin)."
+    ],
+    "lies": [
+      "gloss-antidepresseur",
+      "gloss-anxiolytique",
+      "gloss-hypnotique"
+    ]
+  },
+  {
+    "id": "gloss-diuretique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "rein"
+    ],
+    "terme": "Diurétique",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament qui fait uriner davantage pour éliminer l’eau et le sel en excès.",
+    "definitionExamen": "Classe de médicaments qui augmentent l’élimination de l’eau et du sodium par les reins. Ils sont utilisés notamment dans l’hypertension artérielle, l’insuffisance cardiaque et certains œdèmes.",
+    "decomposition": [
+      {
+        "morceau": "di",
+        "sens": "à travers (de dia-)",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "urét",
+        "sens": "uriner",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ique",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente demande un rendez-vous plutôt l’après-midi « à cause de son diurétique » : tu notes sa préférence et tu en tiens compte si l’agenda le permet, sans commenter son traitement.",
+    "synonymes": [],
+    "pieges": [
+      "Ici, di- vient de dia- (à travers) et ne veut pas dire « deux » comme dans diplopie (vision double).",
+      "Diurétique (fait uriner) ≠ diurèse (quantité d’urine émise)."
+    ],
+    "lies": [
+      "gloss-antihypertenseur"
+    ]
+  },
+  {
+    "id": "gloss-vaccin",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médicament",
+      "prévention"
+    ],
+    "source": {
+      "libelle": "Vaccination Info Service (Santé publique France)",
+      "url": "https://vaccination-info-service.fr"
+    },
+    "terme": "Vaccin",
+    "categorie": "medicaments",
+    "definitionSimple": "Produit qui apprend au corps à se défendre contre une maladie infectieuse avant d’y être exposé.",
+    "definitionExamen": "Médicament, le plus souvent injectable, qui stimule le système immunitaire pour protéger contre une maladie infectieuse. Certaines vaccinations sont obligatoires, notamment chez le nourrisson ; les vaccins se conservent au réfrigérateur (chaîne du froid).",
+    "decomposition": [],
+    "exemple": "Un livreur dépose un colis de vaccins à l’accueil de la MSP : tu le remets aussitôt à l’infirmière pour qu’il soit rangé au réfrigérateur et que la chaîne du froid soit respectée.",
+    "anglais": {
+      "terme": "vaccine / vaccination",
+      "exemple": "Please bring your child’s health record with the vaccinations."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Vaccin (fait fabriquer ses propres défenses) ≠ sérum (apporte directement des anticorps).",
+      "Vaccin (le produit) ≠ vaccination (l’acte de vacciner)."
+    ],
+    "lies": [
+      "gloss-antibiotique"
+    ]
+  },
+  {
+    "id": "gloss-medicament-generique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médicament",
+      "pharmacie"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    },
+    "terme": "Médicament générique",
+    "categorie": "medicaments",
+    "definitionSimple": "Copie d’un médicament de référence, avec la même substance active, en général moins chère.",
+    "definitionExamen": "Médicament qui a la même composition en substance(s) active(s), la même forme pharmaceutique et une efficacité équivalente (bioéquivalence démontrée) que le médicament de référence (princeps). Le pharmacien peut le substituer au princeps, sauf mention « non substituable » justifiée par le prescripteur.",
+    "decomposition": [],
+    "exemple": "Un patient s’inquiète car la pharmacie lui a donné « une boîte différente » : tu lui expliques simplement qu’il s’agit peut-être d’un générique et, pour toute question sur le médicament, tu l’invites à s’adresser au pharmacien ou au médecin.",
+    "anglais": {
+      "terme": "generic drug",
+      "exemple": "The pharmacist may give you a generic drug; it has the same active ingredient."
+    },
+    "synonymes": [
+      "générique"
+    ],
+    "pieges": [
+      "Un générique n’est pas « moins efficace » : il contient la même substance active.",
+      "Générique (copie d’un médicament chimique) ≠ biosimilaire (médicament biologique similaire)."
+    ],
+    "lies": [
+      "gloss-medicament-princeps",
+      "gloss-medicament-biosimilaire"
+    ]
+  },
+  {
+    "id": "gloss-medicament-princeps",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médicament",
+      "pharmacie"
+    ],
+    "terme": "Médicament princeps",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament d’origine, commercialisé en premier, que les génériques copient.",
+    "definitionExamen": "Médicament de référence, mis sur le marché en premier sous la protection d’un brevet ; à l’expiration du brevet, des génériques ayant la même substance active peuvent être commercialisés.",
+    "decomposition": [],
+    "exemple": "Sur une ordonnance que tu scannes, le médecin a écrit « non substituable » à côté d’un médicament : c’est une décision médicale ; tu ne la commentes pas et tu ne la modifies pas.",
+    "synonymes": [
+      "princeps",
+      "médicament de référence"
+    ],
+    "pieges": [
+      "Princeps (l’original) ≠ générique (la copie)."
+    ],
+    "lies": [
+      "gloss-medicament-generique"
+    ]
+  },
+  {
+    "id": "gloss-medicament-biosimilaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "médicament",
+      "pharmacie"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    },
+    "terme": "Médicament biosimilaire",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament biologique très proche d’un médicament biologique de référence, un peu comme un générique.",
+    "definitionExamen": "Médicament biologique (produit à partir d’une cellule ou d’un organisme vivant) similaire à un médicament biologique de référence déjà autorisé, avec une efficacité et une sécurité équivalentes démontrées. À la différence d’un générique, il n’est pas strictement identique à l’original, du fait de la variabilité du vivant.",
+    "decomposition": [],
+    "exemple": "Un patient demande pourquoi son traitement injectable porte un autre nom sur la boîte : tu ne fais aucune hypothèse et tu l’invites à en parler à son médecin ou à son pharmacien.",
+    "synonymes": [
+      "biosimilaire"
+    ],
+    "pieges": [
+      "Biosimilaire (médicament biologique, similaire) ≠ générique (médicament chimique, même substance active)."
+    ],
+    "lies": [
+      "gloss-medicament-generique"
+    ]
+  },
+  {
+    "id": "gloss-medicament-a-prescription-restreinte",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "médicament",
+      "ordonnance",
+      "réglementation"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    },
+    "terme": "Médicament à prescription restreinte",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament que seuls certains médecins, ou des médecins hospitaliers, peuvent prescrire.",
+    "definitionExamen": "Médicament dont l’autorisation réserve la prescription à certains prescripteurs ou à certains lieux. Il en existe cinq catégories : réservé à l’usage hospitalier, à prescription hospitalière, à prescription initiale hospitalière, à prescription réservée à certains médecins spécialistes, et nécessitant une surveillance particulière pendant le traitement.",
+    "decomposition": [],
+    "exemple": "Un patient demande au Dr Morel de lui prescrire un médicament à prescription initiale hospitalière : tu ne réponds pas à sa place ; tu transmets la demande au médecin, qui verra si une consultation à l’hôpital est nécessaire.",
+    "synonymes": [],
+    "pieges": [
+      "Prescription initiale hospitalière (la première ordonnance vient de l’hôpital, le renouvellement peut se faire en ville) ≠ prescription hospitalière (seul un médecin exerçant en établissement de santé peut prescrire)."
+    ],
+    "lies": [
+      "gloss-medicament-stupefiant"
+    ]
+  },
+  {
+    "id": "gloss-medicament-stupefiant",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "médicament",
+      "ordonnance",
+      "réglementation"
+    ],
+    "source": {
+      "libelle": "ANSM — Agence nationale de sécurité du médicament et des produits de santé",
+      "url": "https://ansm.sante.fr"
+    },
+    "terme": "Médicament stupéfiant",
+    "categorie": "medicaments",
+    "definitionSimple": "Médicament très surveillé, car il peut entraîner une dépendance ; il se prescrit sur une ordonnance sécurisée.",
+    "definitionExamen": "Médicament classé comme stupéfiant (la morphine, par exemple) en raison de son risque de dépendance et d’usage détourné. Il est prescrit sur une ordonnance sécurisée, avec les quantités écrites en toutes lettres, pour une durée limitée par la réglementation.",
+    "decomposition": [],
+    "exemple": "En rangeant le bureau d’un médecin, tu laisses les carnets d’ordonnances sécurisées dans le tiroir fermé à clé prévu à cet effet : ils servent à prescrire des stupéfiants et ne doivent pas traîner à l’accueil.",
+    "synonymes": [],
+    "pieges": [
+      "Ordonnance sécurisée (papier filigrané, numéro de lot, carré pour le nombre de médicaments) ≠ ordonnance simple ≠ ordonnance bizone (affection de longue durée)."
+    ],
+    "lies": [
+      "gloss-medicament-a-prescription-restreinte",
+      "gloss-antalgique"
+    ]
+  }
+]

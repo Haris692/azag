@@ -1,0 +1,1709 @@
+[
+  {
+    "id": "gloss-en-bonjour-que-puis-je-faire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "saluer",
+      "accueil"
+    ],
+    "terme": "Bonjour, que puis-je faire pour vous ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour accueillir un patient anglophone et l’inviter à exposer sa demande.",
+    "definitionExamen": "Formule de base : « Good morning / Good afternoon, how can I help you? ». Variante plus polie : « Good morning, how may I help you? ». L’après-midi, on dit « Good afternoon » ; « Good evening » s’emploie en fin de journée.",
+    "decomposition": [],
+    "exemple": "Une touriste britannique s’approche du comptoir de la MSP des Tilleuls : tu lèves les yeux de l’écran, tu souris et tu l’accueilles en anglais.",
+    "anglais": {
+      "terme": "Good morning, how can I help you?",
+      "exemple": "Receptionist: Good morning, how can I help you? — Patient: Hello, I have an appointment with Dr Morel."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Good night » ne sert pas à saluer : il veut dire « bonne nuit » et s’emploie pour prendre congé le soir."
+    ],
+    "lies": [
+      "gloss-en-au-revoir",
+      "gloss-en-objet-visite"
+    ]
+  },
+  {
+    "id": "gloss-en-presenter-structure",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil",
+      "cle:traiter-les-appels-telephoniques-entrants-et-sortants"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "téléphone",
+      "se présenter"
+    ],
+    "terme": "Maison de santé des Tilleuls, Emma à l’appareil, bonjour.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour décrocher le téléphone en présentant la structure, puis en se présentant.",
+    "definitionExamen": "Au téléphone : « [Nom de la structure], [prénom] speaking. How can I help you? ». Variante : « Good morning, you’ve reached Les Tilleuls Health Centre. This is Emma. How may I help you? ».",
+    "decomposition": [],
+    "exemple": "Un appel arrive avec un indicatif étranger et la personne commence en anglais : tu reprends la formule de présentation en anglais pour qu’elle sache qu’elle a bien joint la MSP.",
+    "anglais": {
+      "terme": "Les Tilleuls Health Centre, Emma speaking. How can I help you?",
+      "exemple": "Caller: Hello, is that the health centre? — Receptionist: Yes, Les Tilleuls Health Centre, Emma speaking. How can I help you?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Au téléphone, on dit « Emma speaking » ou « This is Emma » plutôt que « I am Emma ».",
+      "Health centre (anglais britannique) = health center (anglais américain)."
+    ],
+    "lies": [
+      "gloss-en-bonjour-que-puis-je-faire",
+      "gloss-en-patienter"
+    ]
+  },
+  {
+    "id": "gloss-en-avez-vous-rendez-vous",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "rendez-vous",
+      "accueil"
+    ],
+    "terme": "Avez-vous rendez-vous ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour savoir si la personne est attendue, avant de l’enregistrer.",
+    "definitionExamen": "« Do you have an appointment? » ; variante : « Have you got an appointment with one of our doctors? ». Pour préciser : « What time is your appointment? » / « Who is your appointment with? ».",
+    "decomposition": [],
+    "exemple": "Un patient anglophone entre au centre d’imagerie et attend devant le comptoir : tu lui demandes s’il a rendez-vous avant de chercher son nom dans AgendaSanté.",
+    "anglais": {
+      "terme": "Do you have an appointment?",
+      "exemple": "Receptionist: Do you have an appointment? — Patient: Yes, at half past ten with Dr Benali. — Receptionist: Thank you. May I have your name, please?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Rendez-vous » se dit « appointment » ; « date » désigne un rendez-vous galant ou une date du calendrier."
+    ],
+    "lies": [
+      "gloss-en-objet-visite",
+      "gloss-en-proposer-rdv"
+    ]
+  },
+  {
+    "id": "gloss-en-objet-visite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil",
+      "cle:analyser-la-demande"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "accueil",
+      "orientation"
+    ],
+    "terme": "Quel est l’objet de votre visite ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour comprendre la demande du patient et l’orienter, sans entrer dans les détails médicaux.",
+    "definitionExamen": "« What is the reason for your visit? » ; variantes plus naturelles : « What brings you here today? » / « How can we help you today? ». On reste sur le motif général : le détail médical est pour le praticien.",
+    "decomposition": [],
+    "exemple": "À l’accueil du CH des Quatre-Vents, un visiteur anglophone se présente : tu lui demandes l’objet de sa visite pour savoir s’il vient en consultation, pour une admission ou pour voir un proche hospitalisé.",
+    "anglais": {
+      "terme": "What is the reason for your visit?",
+      "exemple": "Receptionist: What is the reason for your visit today? — Patient: I’d like to see a doctor about my knee. — Receptionist: All right, let me find you an appointment."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Évite « What is your problem? » : la formule sonne agressive en anglais."
+    ],
+    "lies": [
+      "gloss-en-avez-vous-rendez-vous",
+      "gloss-en-ascenseur"
+    ]
+  },
+  {
+    "id": "gloss-en-nom-de-famille",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "identité",
+      "nom"
+    ],
+    "terme": "Quel est votre nom de famille ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour obtenir le nom du patient et retrouver ou créer son dossier.",
+    "definitionExamen": "« What is your surname, please? » (surname : britannique ; last name ou family name : américain). Variantes polies : « Could I have your surname, please? » / « May I have your full name, please? ».",
+    "decomposition": [],
+    "exemple": "Pour retrouver le dossier d’un patient irlandais, tu lui demandes son nom de famille, puis tu le lui fais épeler avant de chercher dans DPI Horizon.",
+    "anglais": {
+      "terme": "What is your surname, please?",
+      "exemple": "Receptionist: What is your surname, please? — Patient: Smith. — Receptionist: And your first name? — Patient: Olivia."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Name » seul est ambigu : précise « surname » (nom) ou « first name » (prénom).",
+      "Ne confonds pas « surname » (nom de famille) et « nickname » (surnom)."
+    ],
+    "lies": [
+      "gloss-en-nom-de-naissance",
+      "gloss-en-prenom",
+      "gloss-en-epeler-nom"
+    ]
+  },
+  {
+    "id": "gloss-en-nom-de-naissance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "identité",
+      "identitovigilance"
+    ],
+    "terme": "Quel est votre nom de naissance ?",
+    "categorie": "english",
+    "definitionSimple": "Question indispensable pour l’identitovigilance : le dossier est enregistré au nom de naissance.",
+    "definitionExamen": "« What is your birth name? » / « What was your surname at birth? ». Pour une femme mariée, on entend aussi « maiden name » (nom de jeune fille). Variante polie : « Could you tell me the surname on your birth certificate, please? ».",
+    "decomposition": [],
+    "exemple": "Une patiente américaine se présente sous le nom de son mari : tu lui demandes son nom de naissance, car l’identité du dossier repose sur les traits stricts (nom de naissance, premier prénom de naissance, date de naissance…).",
+    "anglais": {
+      "terme": "What is your birth name?",
+      "exemple": "Receptionist: Is Brown your birth name? — Patient: No, it’s my married name. My birth name is Walker. — Receptionist: Could you spell Walker, please?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Married name » (nom d’usage) ≠ « birth name » (nom de naissance) : c’est le nom de naissance qui identifie le dossier.",
+      "« Maiden name » ne concerne que le nom de naissance d’une femme mariée : « birth name » est neutre et convient à tous."
+    ],
+    "lies": [
+      "gloss-en-nom-de-famille",
+      "gloss-en-piece-identite",
+      "gloss-identitovigilance"
+    ]
+  },
+  {
+    "id": "gloss-en-prenom",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "identité",
+      "prénom"
+    ],
+    "terme": "Quel est votre prénom ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour obtenir le prénom ; pour l’identité, on retient le premier prénom de naissance tel qu’il figure sur la pièce d’identité.",
+    "definitionExamen": "« What is your first name? » (à l’écrit, on trouve aussi « given name » ou « forename »). Pour les autres prénoms : « Do you have any middle names? ». Variante polie : « Could you give me your first name as it appears on your ID, please? ».",
+    "decomposition": [],
+    "exemple": "Un patient s’appelle Robert James mais se fait appeler « Bob » : tu enregistres « Robert », d’après son passeport, et non le diminutif.",
+    "anglais": {
+      "terme": "What is your first name?",
+      "exemple": "Receptionist: And what is your first name? — Patient: Mary-Ann, with a hyphen. — Receptionist: Thank you. Is that exactly as on your passport?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Les diminutifs anglais sont fréquents (Bob pour Robert, Liz pour Elizabeth, Bill pour William) : n’enregistre jamais un diminutif comme prénom.",
+      "« Middle name » = deuxième prénom ; il ne remplace pas le premier."
+    ],
+    "lies": [
+      "gloss-en-nom-de-famille",
+      "gloss-en-piece-identite"
+    ]
+  },
+  {
+    "id": "gloss-en-date-de-naissance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "identité",
+      "dates"
+    ],
+    "terme": "Quelle est votre date de naissance ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour obtenir la date de naissance, trait d’identité indispensable pour retrouver le bon dossier.",
+    "definitionExamen": "« What is your date of birth? » (abréviation écrite : DOB). Variante polie : « Could you confirm your date of birth, please? ». Le jour se dit avec un ordinal (« the fourth of July ») ; l’année se lit en deux blocs : « nineteen eighty-two » (1982), mais « two thousand and five » (2005).",
+    "decomposition": [],
+    "exemple": "Un patient américain écrit « 03/04/1990 » sur la fiche : tu lui demandes de dire sa date de naissance en toutes lettres pour savoir s’il s’agit du 3 avril ou du 4 mars.",
+    "anglais": {
+      "terme": "What is your date of birth?",
+      "exemple": "Receptionist: What is your date of birth? — Patient: The fourth of July, nineteen eighty-two. — Receptionist: So, 4th July 1982. Thank you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Aux États-Unis, la date s’écrit mois/jour/année : « 03/04/1990 » = 4 mars 1990. Fais toujours préciser le mois en toutes lettres.",
+      "Ordinaux : first (1st), second (2nd), third (3rd), puis -th (fourth, fifth…)."
+    ],
+    "lies": [
+      "gloss-en-quel-jour",
+      "gloss-en-nom-de-naissance"
+    ]
+  },
+  {
+    "id": "gloss-en-epeler-nom",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "épeler",
+      "identité"
+    ],
+    "terme": "Pouvez-vous épeler votre nom ?",
+    "categorie": "english",
+    "definitionSimple": "Demande pour faire épeler un nom lettre par lettre et l’écrire sans erreur.",
+    "definitionExamen": "« Could you spell your surname, please? » / « How do you spell that? ». Pour vérifier, relis en épelant : « Let me read that back: G-R-E-Y. Is that correct? ».",
+    "decomposition": [],
+    "exemple": "Au téléphone, un patient écossais donne son nom, « Grey » : tu le lui fais épeler, car il pourrait aussi s’écrire « Gray », puis tu relis lettre par lettre avant de créer le rendez-vous.",
+    "anglais": {
+      "terme": "Could you spell your surname, please?",
+      "exemple": "Receptionist: Could you spell your surname, please? — Patient: Sure, G-R-E-Y. — Receptionist: G for Golf, R, E for Echo, Y? — Patient: That’s right."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Ne devine jamais l’orthographe d’un nom entendu : Grey et Gray, Smith et Smyth se prononcent de la même façon.",
+      "Relire en épelant (« read back ») évite les erreurs d’identité."
+    ],
+    "lies": [
+      "gloss-en-lettres-pieges",
+      "gloss-en-alphabet-phonetique",
+      "gloss-en-double-lettre"
+    ]
+  },
+  {
+    "id": "gloss-en-lettres-pieges",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "épeler",
+      "alphabet"
+    ],
+    "terme": "Est-ce un E ou un I ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour lever le doute sur les lettres anglaises qui ressemblent, à l’oral, à d’autres lettres françaises.",
+    "definitionExamen": "« Is that E or I? » / « Did you say G or J? ». Prononciations à retenir : A se dit « eï », E se dit « i », I se dit « aï », G se dit « dji », J se dit « djeï », R se dit « ar », H se dit « eïtch », Y se dit « waï », W se dit « double-you ».",
+    "decomposition": [],
+    "exemple": "Un patient épelle son nom très vite au téléphone et tu hésites entre « Gane » et « Jane » : tu lui demandes si c’est un G ou un J avant d’enregistrer quoi que ce soit.",
+    "anglais": {
+      "terme": "Is that E or I?",
+      "exemple": "Patient: My name is Keith, K-E-I-T-H. — Receptionist: Sorry, is that E or I after the K? — Patient: E, then I. — Receptionist: Thank you: K-E-I-T-H."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le E anglais se prononce comme notre « i », et le I anglais comme « aï » : c’est la confusion la plus fréquente.",
+      "Le G anglais (« dji ») ressemble à notre J, et le J anglais se dit « djeï ».",
+      "Le R anglais (« ar ») sonne comme notre A, alors que le A anglais se dit « eï »."
+    ],
+    "lies": [
+      "gloss-en-epeler-nom",
+      "gloss-en-alphabet-phonetique"
+    ]
+  },
+  {
+    "id": "gloss-en-alphabet-phonetique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "épeler",
+      "téléphone"
+    ],
+    "terme": "Pouvez-vous l’épeler avec l’alphabet phonétique ?",
+    "categorie": "english",
+    "definitionSimple": "Demande pour obtenir une épellation sans ambiguïté, chaque lettre étant associée à un mot code.",
+    "definitionExamen": "L’alphabet phonétique de l’OTAN associe un mot à chaque lettre : Alpha, Bravo, Charlie, Delta, Echo, Foxtrot, Golf, Hotel, India, Juliett, Kilo, Lima, Mike, November, Oscar, Papa, Quebec, Romeo, Sierra, Tango, Uniform, Victor, Whiskey, X-ray, Yankee, Zulu. Formule : « B for Bravo » ou « B as in Bravo ».",
+    "decomposition": [],
+    "exemple": "La ligne téléphonique est mauvaise et tu n’arrives pas à distinguer M et N : tu demandes toi-même « M for Mike? » pour confirmer.",
+    "anglais": {
+      "terme": "Could you spell it using the phonetic alphabet, please?",
+      "exemple": "Receptionist: Could you spell that using the phonetic alphabet? — Patient: Sure: P for Papa, A for Alpha, R for Romeo, K for Kilo. — Receptionist: P-A-R-K, thank you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Si le patient ne connaît pas l’alphabet de l’OTAN, des mots simples suffisent (« B as in Boy »).",
+      "M et N se confondent facilement au téléphone : « M for Mike, N for November »."
+    ],
+    "lies": [
+      "gloss-en-epeler-nom",
+      "gloss-en-lettres-pieges"
+    ]
+  },
+  {
+    "id": "gloss-en-double-lettre",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "épeler"
+    ],
+    "terme": "Avec deux L ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour vérifier une lettre doublée, que les anglophones épellent avec le mot « double ».",
+    "definitionExamen": "En anglais, une lettre doublée s’épelle « double » suivi de la lettre : « double L », « double S », « double O ». Pour vérifier : « Is that with a double L or a single L? ». Attention : « double-you » n’est pas un U doublé, c’est la lettre W.",
+    "decomposition": [],
+    "exemple": "Un patient épelle « P-H-I-double L-I-P-S » : tu notes bien deux L (Phillips) et tu relis pour confirmer.",
+    "anglais": {
+      "terme": "Is that with a double L?",
+      "exemple": "Patient: My name is Russell: R-U-double S-E-double L. — Receptionist: So, R-U-S-S-E-L-L? — Patient: Exactly."
+    },
+    "synonymes": [],
+    "pieges": [
+      "W se dit « double-you » : ce n’est pas « UU ».",
+      "Un trait d’union se dit « hyphen » (Smith-Jones) et une apostrophe « apostrophe » (O’Brien)."
+    ],
+    "lies": [
+      "gloss-en-epeler-nom",
+      "gloss-en-symboles-adresse"
+    ]
+  },
+  {
+    "id": "gloss-en-adresse-mail",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "e-mail",
+      "retranscrire"
+    ],
+    "terme": "Quelle est votre adresse e-mail ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour noter l’adresse électronique du patient, par exemple pour lui envoyer une confirmation de rendez-vous.",
+    "definitionExamen": "« What is your email address? » ; variante : « Could you give me your email address, please? ». Pour noter sans erreur : « all one word » (tout attaché), « lower case » (en minuscules), « capital letters » (en majuscules). Relire toujours l’adresse en entier.",
+    "decomposition": [],
+    "exemple": "Une patiente anglaise veut recevoir sa confirmation de rendez-vous par e-mail : tu fais épeler la partie avant « at », puis tu relis toute l’adresse avant de l’enregistrer dans AgendaSanté.",
+    "anglais": {
+      "terme": "What is your email address?",
+      "exemple": "Patient: It’s j dot walker underscore eight two at example dot com. — Receptionist: Let me read it back: j.walker_82@example.com. Is that correct?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Dot » (point d’une adresse) ≠ « full stop » (point en fin de phrase) ≠ « point » (virgule des nombres décimaux : « two point five »).",
+      "Dans une adresse, les chiffres se disent un par un : « eight two » pour 82."
+    ],
+    "lies": [
+      "gloss-en-symboles-adresse",
+      "gloss-en-numero-telephone"
+    ]
+  },
+  {
+    "id": "gloss-en-symboles-adresse",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "e-mail",
+      "symboles"
+    ],
+    "terme": "Arobase, point, tiret, tiret bas",
+    "categorie": "english",
+    "definitionSimple": "Vocabulaire pour dire et comprendre les symboles d’une adresse e-mail ou d’un site internet.",
+    "definitionExamen": "@ = « at » ; . = « dot » ; - = « hyphen » (ou « dash ») ; _ = « underscore » ; / = « slash ». Exemple : anna_lee@example.co.uk se dit « anna underscore lee at example dot co dot uk ».",
+    "decomposition": [],
+    "exemple": "Un patient dicte son adresse au téléphone et dit « dash » : tu écris un tiret (-), en le distinguant bien du tiret bas (« underscore »).",
+    "anglais": {
+      "terme": "at, dot, hyphen (dash), underscore",
+      "exemple": "Receptionist: Is that a hyphen or an underscore between anna and lee? — Patient: An underscore. — Receptionist: Thank you: anna underscore lee at example dot co dot uk."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le tiret « - » se dit « hyphen » ou « dash », le tiret bas « _ » se dit « underscore » : ne les confonds pas.",
+      "« co.uk » est une fin d’adresse britannique : « dot co dot uk »."
+    ],
+    "lies": [
+      "gloss-en-adresse-mail",
+      "gloss-en-double-lettre"
+    ]
+  },
+  {
+    "id": "gloss-en-numero-telephone",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "téléphone",
+      "chiffres"
+    ],
+    "terme": "Quel est votre numéro de téléphone ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour noter un numéro de téléphone et pouvoir recontacter le patient.",
+    "definitionExamen": "« What is your phone number? » / « Could I take a contact number, please? ». Les chiffres se disent un par un : 0 se dit « oh » ou « zero » ; deux chiffres identiques se disent « double » (55 = « double five ») ; trois, « triple ». Indicatifs : « plus forty-four » (+44, Royaume-Uni), « plus one » (+1, États-Unis et Canada).",
+    "decomposition": [],
+    "exemple": "Un touriste américain te donne son numéro de portable : tu notes l’indicatif +1, puis les chiffres un par un, et tu relis le numéro en entier avant de l’enregistrer.",
+    "anglais": {
+      "terme": "What is your phone number?",
+      "exemple": "Patient: It’s oh seven seven double five, nine oh one, two three four. — Receptionist: So, 07755 901 234. Is that right?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Oh » veut dire zéro dans un numéro.",
+      "« Double five » = 55, et non 5 ou 10.",
+      "Mobile (britannique) = cell phone (américain) = téléphone portable."
+    ],
+    "lies": [
+      "gloss-en-adresse-mail",
+      "gloss-en-adresse-postale"
+    ]
+  },
+  {
+    "id": "gloss-en-adresse-postale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "adresse",
+      "retranscrire"
+    ],
+    "terme": "Quelle est votre adresse ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour noter l’adresse postale du patient, en France ou à l’étranger.",
+    "definitionExamen": "« What is your address? » / « Could you give me your home address, please? ». Pour un séjour : « Where are you staying in Lyon? ». En anglais, le numéro précède la rue (14 Queen Street) ; « flat » (britannique) ou « apartment » (américain) = appartement ; « postcode » (britannique) ou « ZIP code » (américain) = code postal.",
+    "decomposition": [],
+    "exemple": "Une patiente britannique en vacances donne son adresse au Royaume-Uni et celle de son hôtel à Lyon : tu notes les deux, en faisant épeler le nom de la rue et le code postal.",
+    "anglais": {
+      "terme": "What is your address?",
+      "exemple": "Patient: It’s Flat 2, 14 Queen Street, Bristol, BS1 4DJ. — Receptionist: Could you spell the postcode, please? — Patient: B-S-1, 4-D-J."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Un code postal britannique mélange lettres et chiffres (BS1 4DJ) : fais-le épeler.",
+      "Abréviations : Street = St, Road = Rd, Avenue = Ave."
+    ],
+    "lies": [
+      "gloss-en-numero-telephone",
+      "gloss-en-epeler-nom"
+    ]
+  },
+  {
+    "id": "gloss-en-proposer-rdv",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "rendez-vous",
+      "dates"
+    ],
+    "terme": "Je peux vous proposer un rendez-vous lundi 3 à 14 h 30.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour proposer un créneau en donnant le jour, la date et l’heure.",
+    "definitionExamen": "« I can offer you an appointment on [jour] the [date] at [heure]. » Variante : « Would Monday the 3rd at 2:30 pm suit you? ». Prépositions : « on » + jour ou date (on Monday, on the 3rd), « at » + heure (at 2:30), « in » + mois ou moment de la journée (in March, in the morning).",
+    "decomposition": [],
+    "exemple": "Un patient anglophone appelle pour voir la dermatologue : tu consultes AgendaSanté et tu lui proposes le premier créneau disponible en annonçant clairement le jour, la date et l’heure.",
+    "anglais": {
+      "terme": "I can offer you an appointment on Monday the 3rd at 2:30 pm.",
+      "exemple": "Receptionist: I can offer you an appointment on Monday the 3rd at 2:30 pm. Does that suit you? — Patient: Yes, that’s perfect."
+    },
+    "synonymes": [],
+    "pieges": [
+      "On dit « on Monday », pas « in Monday ».",
+      "« Next Monday » peut être compris comme le lundi de la semaine suivante : donne toujours la date."
+    ],
+    "lies": [
+      "gloss-en-heures",
+      "gloss-en-quel-jour",
+      "gloss-en-confirmer-rdv"
+    ]
+  },
+  {
+    "id": "gloss-en-heures",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "heures",
+      "rendez-vous"
+    ],
+    "terme": "Votre rendez-vous est à 14 h 30.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour annoncer une heure sans erreur, les anglophones utilisant souvent l’horloge de douze heures.",
+    "definitionExamen": "On utilise souvent l’horloge de douze heures : « am » (avant midi) et « pm » (après midi). 14 h 30 = « 2:30 pm » = « half past two in the afternoon » ; 9 h 15 = « quarter past nine » ; 10 h 45 = « quarter to eleven » ; 12 h = « noon » ou « midday ».",
+    "decomposition": [],
+    "exemple": "Tu confirmes à un patient américain son examen à 8 h 45 : tu dis « quarter to nine in the morning, 8:45 am » pour éviter toute confusion.",
+    "anglais": {
+      "terme": "Your appointment is at half past two in the afternoon (2:30 pm).",
+      "exemple": "Patient: What time is my appointment? — Receptionist: It’s at half past two in the afternoon, 2:30 pm. — Patient: Thanks."
+    },
+    "synonymes": [],
+    "pieges": [
+      "En anglais britannique familier, « half three » veut dire 3 h 30 (half past three), et non 2 h 30.",
+      "Sans « am » ou « pm », « at seven » est ambigu : précise « in the morning » ou « in the evening »."
+    ],
+    "lies": [
+      "gloss-en-proposer-rdv",
+      "gloss-en-confirmer-rdv"
+    ]
+  },
+  {
+    "id": "gloss-en-quel-jour",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "rendez-vous",
+      "jours"
+    ],
+    "terme": "Quel jour vous conviendrait ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour connaître les disponibilités du patient avant de proposer un créneau.",
+    "definitionExamen": "« Which day would suit you best? » / « When would be convenient for you? ». Réponse avec le jour et la date : « Friday the 14th of March » (britannique) ou « Friday, March 14th » (américain). Jours : Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+    "decomposition": [],
+    "exemple": "Une patiente anglophone travaille en horaires décalés : tu lui demandes quel jour lui convient avant de chercher dans l’agenda du Dr Benali.",
+    "anglais": {
+      "terme": "Which day would suit you best?",
+      "exemple": "Receptionist: Which day would suit you best? — Patient: Thursday or Friday morning. — Receptionist: I have Friday the 14th at 9 am."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Tuesday (mardi) et Thursday (jeudi) se confondent à l’oral : fais confirmer avec la date.",
+      "En anglais, les jours et les mois prennent une majuscule."
+    ],
+    "lies": [
+      "gloss-en-proposer-rdv",
+      "gloss-en-date-de-naissance"
+    ]
+  },
+  {
+    "id": "gloss-en-deplacer-rdv",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous",
+      "cle:utiliser-un-logiciel-de-gestion-de-rendez-vous"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "rendez-vous",
+      "agenda"
+    ],
+    "terme": "Souhaitez-vous déplacer votre rendez-vous ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour proposer de changer la date ou l’heure d’un rendez-vous.",
+    "definitionExamen": "« Would you like to reschedule (move) your appointment? » ; variante : « I’m afraid we need to change your appointment. Would Thursday at 11 am be convenient? ». Reporter à plus tard : « to postpone » ; avancer : « to bring forward ».",
+    "decomposition": [],
+    "exemple": "Le Dr Morel est absent jeudi : tu appelles une patiente anglophone pour déplacer son rendez-vous, tu lui proposes deux créneaux et tu notes le changement dans AgendaSanté.",
+    "anglais": {
+      "terme": "Would you like to reschedule your appointment?",
+      "exemple": "Patient: I can’t come on Tuesday. — Receptionist: Would you like to reschedule your appointment? I have Thursday the 9th at 11 am. — Patient: Great, thank you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Postpone » (reporter à plus tard) ≠ « bring forward » (avancer).",
+      "Faux ami : « delay » veut dire retard, pas « délai »."
+    ],
+    "lies": [
+      "gloss-en-annuler-rdv",
+      "gloss-en-proposer-rdv"
+    ]
+  },
+  {
+    "id": "gloss-en-annuler-rdv",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous",
+      "cle:utiliser-un-logiciel-de-gestion-de-rendez-vous"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "rendez-vous",
+      "annulation"
+    ],
+    "terme": "Je vais annuler votre rendez-vous.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour confirmer l’annulation d’un rendez-vous, à la demande du patient ou de la structure.",
+    "definitionExamen": "« I’ll cancel your appointment. » ; variantes : « Your appointment has been cancelled. » / « I’m sorry, we have to cancel your appointment. Shall I book you another one? ». Ne pas venir sans prévenir : « to miss an appointment » (on parle de « no-show »).",
+    "decomposition": [],
+    "exemple": "Un patient anglophone laisse un message vocal pour annuler son échographie : tu le rappelles pour confirmer l’annulation, tu libères le créneau et tu lui proposes une nouvelle date.",
+    "anglais": {
+      "terme": "I’ll cancel your appointment.",
+      "exemple": "Patient: I’m feeling better, I won’t need my appointment on Friday. — Receptionist: No problem, I’ll cancel it for you. Would you like to book another one?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Cancelled » s’écrit avec deux L en anglais britannique et avec un seul (« canceled ») en anglais américain."
+    ],
+    "lies": [
+      "gloss-en-deplacer-rdv",
+      "gloss-en-confirmer-rdv"
+    ]
+  },
+  {
+    "id": "gloss-en-confirmer-rdv",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "rendez-vous",
+      "confirmation"
+    ],
+    "terme": "Je vous confirme votre rendez-vous.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour récapituler et confirmer un rendez-vous (date, heure, praticien, lieu).",
+    "definitionExamen": "« Your appointment is confirmed for [jour et date] at [heure] with [praticien]. » ; variante : « Just to confirm, that’s Wednesday the 12th at 10:15 am. ». On peut ajouter : « Please arrive ten minutes early and bring your ID and your prescriptions. ».",
+    "decomposition": [],
+    "exemple": "Avant de raccrocher avec la mère d’un enfant suivi par la pédiatre, tu récapitules en anglais le jour, l’heure, le nom du médecin et l’adresse de la MSP.",
+    "anglais": {
+      "terme": "Your appointment is confirmed.",
+      "exemple": "Receptionist: Your appointment is confirmed for Wednesday the 12th at 10:15 am with Dr Lambert. You will get a text message reminder the day before."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Text message » ou « text » = SMS ; « reminder » = rappel."
+    ],
+    "lies": [
+      "gloss-en-proposer-rdv",
+      "gloss-en-heures"
+    ]
+  },
+  {
+    "id": "gloss-en-carte-vitale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "carte Vitale",
+      "assurance maladie"
+    ],
+    "terme": "Avez-vous votre carte Vitale ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour obtenir la carte d’assurance maladie d’un patient anglophone qui réside et est assuré en France.",
+    "definitionExamen": "« Do you have your carte Vitale? », en précisant « your French health insurance card ». Variante : « Could I have your health insurance card, please? ». Pour la complémentaire santé : « Do you have a top-up health insurance card (mutuelle)? ».",
+    "decomposition": [],
+    "exemple": "Un patient britannique qui vit et travaille à Lyon présente sa carte Vitale : tu l’insères dans le lecteur pour la facturation dans FactuVital, puis tu la lui rends.",
+    "anglais": {
+      "terme": "Do you have your carte Vitale (your French health insurance card)?",
+      "exemple": "Receptionist: Do you have your carte Vitale, your French health insurance card? — Patient: Yes, here it is. — Receptionist: Thank you, I’ll give it back to you in a moment."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Seule une personne assurée en France a une carte Vitale : un touriste n’en a pas (voir la carte européenne d’assurance maladie)."
+    ],
+    "lies": [
+      "gloss-carte-vitale",
+      "gloss-en-ceam"
+    ]
+  },
+  {
+    "id": "gloss-en-ceam",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 3,
+    "tags": [
+      "anglais",
+      "CEAM",
+      "assurance maladie"
+    ],
+    "terme": "Avez-vous votre carte européenne d’assurance maladie ?",
+    "categorie": "english",
+    "definitionSimple": "Question posée à un patient européen de passage, qui peut faire prendre en charge ses soins grâce à cette carte.",
+    "definitionExamen": "« Do you have your European Health Insurance Card (EHIC)? ». La carte européenne d’assurance maladie (CEAM) permet à un assuré d’un pays de l’Union européenne, de l’Espace économique européen ou de la Suisse d’accéder aux soins médicalement nécessaires pendant un séjour temporaire. Les résidents britanniques présentent souvent une GHIC (Global Health Insurance Card).",
+    "decomposition": [],
+    "exemple": "Une touriste allemande consulte à la MSP pendant ses vacances : tu lui demandes sa carte européenne d’assurance maladie et tu suis la procédure de facturation prévue pour les assurés européens.",
+    "anglais": {
+      "terme": "Do you have your European Health Insurance Card (EHIC)?",
+      "exemple": "Receptionist: As you’re not insured in France, do you have your European Health Insurance Card? — Patient: I have a GHIC from the UK. — Receptionist: That’s fine, may I take a copy?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "La CEAM ne remplace pas la carte Vitale et ne se lit pas dans le lecteur de cartes Vitale.",
+      "Pour un patient venant d’un pays hors Union européenne, on demande plutôt une assurance voyage (« travel insurance »)."
+    ],
+    "lies": [
+      "gloss-carte-europeenne-d-assurance-maladie",
+      "gloss-en-carte-vitale",
+      "gloss-en-assurance-voyage"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — Carte européenne d’assurance maladie",
+      "url": "https://www.ameli.fr"
+    }
+  },
+  {
+    "id": "gloss-en-assurance-voyage",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:connaissance-des-moyens-de-paiement"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "assurance",
+      "paiement"
+    ],
+    "terme": "Avez-vous une assurance voyage ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour un patient venant d’un pays hors Union européenne, qui règle souvent ses soins puis se fait rembourser par son assureur.",
+    "definitionExamen": "« Do you have travel insurance? » ; variante : « Are you covered by any health insurance? ». Vocabulaire : « policy number » (numéro de contrat), « insurer » (assureur), « receipt » (reçu), « to reimburse » (rembourser).",
+    "decomposition": [],
+    "exemple": "Un touriste canadien consulte en urgence : tu lui demandes s’il a une assurance voyage, tu lui expliques qu’il règle la consultation sur place et tu lui remets les justificatifs pour son assureur.",
+    "anglais": {
+      "terme": "Do you have travel insurance?",
+      "exemple": "Receptionist: Do you have travel insurance? — Patient: Yes, here is my policy number. — Receptionist: Thank you. You will pay today and your insurer may reimburse you; I’ll give you a receipt."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le « p » de « receipt » (reçu) ne se prononce pas.",
+      "Faux ami : « prescription » = ordonnance, alors que « recipe » = recette de cuisine."
+    ],
+    "lies": [
+      "gloss-en-ceam",
+      "gloss-en-paiement"
+    ]
+  },
+  {
+    "id": "gloss-en-piece-identite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "identité",
+      "identitovigilance"
+    ],
+    "terme": "Puis-je voir une pièce d’identité ?",
+    "categorie": "english",
+    "definitionSimple": "Demande polie pour contrôler l’identité du patient, notamment lors de sa première venue.",
+    "definitionExamen": "« May I see your ID / passport, please? » ; variante : « Could you show me an identity document, please? It’s to make sure your file is correct. ». Expliquer la raison aide à faire accepter la demande.",
+    "decomposition": [],
+    "exemple": "Une patiente américaine vient pour la première fois au centre d’imagerie : tu lui demandes son passeport pour vérifier son nom de naissance et sa date de naissance avant de créer son dossier.",
+    "anglais": {
+      "terme": "May I see your ID, please?",
+      "exemple": "Receptionist: As it’s your first visit, may I see your passport or ID card, please? — Patient: Here you are. — Receptionist: Thank you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le permis de conduire (« driving licence ») n’est pas un document d’identité de haut niveau de confiance pour l’identitovigilance : demande un passeport ou une carte d’identité."
+    ],
+    "lies": [
+      "gloss-piece-d-identite-a-haut-niveau-de-confiance",
+      "gloss-en-nom-de-naissance"
+    ],
+    "aVerifier": true,
+    "noteVerification": "Vérifier dans le référentiel national d’identitovigilance la liste des pièces d’identité à haut niveau de confiance (exclusion du permis de conduire)."
+  },
+  {
+    "id": "gloss-en-salle-attente",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "accueil",
+      "salle d’attente"
+    ],
+    "terme": "Veuillez vous asseoir en salle d’attente.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour inviter le patient à patienter en salle d’attente une fois son arrivée enregistrée.",
+    "definitionExamen": "« Please take a seat in the waiting room. » ; variantes : « Please have a seat, the doctor will be with you shortly. » / « The waiting room is just over there, on your right. ».",
+    "decomposition": [],
+    "exemple": "Après avoir enregistré l’arrivée d’un patient anglophone, tu lui indiques la salle d’attente et tu lui précises que le médecin viendra l’appeler par son nom.",
+    "anglais": {
+      "terme": "Please take a seat in the waiting room.",
+      "exemple": "Receptionist: Thank you, you’re all checked in. Please take a seat in the waiting room; the doctor will call you. — Patient: Thanks."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Shortly » veut dire « bientôt », pas « brièvement »."
+    ],
+    "lies": [
+      "gloss-en-patienter",
+      "gloss-en-remercier"
+    ]
+  },
+  {
+    "id": "gloss-en-patienter",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil",
+      "cle:traiter-les-appels-telephoniques-entrants-et-sortants"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "téléphone",
+      "attente"
+    ],
+    "terme": "Pouvez-vous patienter un instant ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour demander au patient d’attendre pendant une vérification.",
+    "definitionExamen": "« Could you wait a moment, please? » / « Just a moment, please. » ; au téléphone : « Could you hold the line, please? » / « Please hold. ». En reprenant la ligne : « Thank you for holding. ».",
+    "decomposition": [],
+    "exemple": "Tu dois vérifier une information auprès du médecin pendant qu’un patient anglophone est au téléphone : tu lui demandes de patienter, tu le mets en attente et tu le remercies en reprenant la ligne.",
+    "anglais": {
+      "terme": "Could you wait a moment, please?",
+      "exemple": "Receptionist: Could you wait a moment, please? I’m just checking the doctor’s schedule. — Patient: Of course."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Hold on » (familier) et « hold the line » (téléphone) veulent dire « patientez » ; « hang up » veut dire raccrocher."
+    ],
+    "lies": [
+      "gloss-en-remercier",
+      "gloss-en-prendre-message"
+    ]
+  },
+  {
+    "id": "gloss-en-ascenseur",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "orientation",
+      "locaux"
+    ],
+    "terme": "L’ascenseur est sur votre gauche.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour orienter un patient dans les locaux.",
+    "definitionExamen": "« The lift (britannique) / elevator (américain) is on your left / right. » Autres repères : « straight ahead » (tout droit), « at the end of the corridor » (au fond du couloir), « next to » (à côté de), « opposite » (en face de), « upstairs / downstairs » (en haut / en bas), « the stairs » (l’escalier).",
+    "decomposition": [],
+    "exemple": "Un patient anglophone doit se rendre au service de radiologie du CH des Quatre-Vents : tu lui indiques le chemin avec des repères simples en montrant la direction d’un geste.",
+    "anglais": {
+      "terme": "The lift is on your left.",
+      "exemple": "Patient: Excuse me, where is the radiology department? — Receptionist: It’s on the second floor. The lift is on your left, just past the café. — Patient: Thank you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Lift » (britannique) = « elevator » (américain) = ascenseur.",
+      "« On your left » = à votre gauche : mets-toi dans le sens du patient."
+    ],
+    "lies": [
+      "gloss-en-etage",
+      "gloss-en-toilettes"
+    ]
+  },
+  {
+    "id": "gloss-en-etage",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "orientation",
+      "étages"
+    ],
+    "terme": "C’est au premier étage.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour indiquer l’étage, en évitant le piège entre anglais britannique et anglais américain.",
+    "definitionExamen": "Anglais britannique : « ground floor » = rez-de-chaussée, « first floor » = premier étage. Anglais américain : « first floor » = rez-de-chaussée, « second floor » = premier étage. Pour lever le doute : « one floor up » (un étage au-dessus), « on the ground floor ».",
+    "decomposition": [],
+    "exemple": "Une patiente américaine cherche la consultation de cardiologie, au premier étage : tu précises « one floor up » pour qu’elle ne reste pas au rez-de-chaussée.",
+    "anglais": {
+      "terme": "It’s on the first floor.",
+      "exemple": "Receptionist: The cardiology clinic is on the first floor, so one floor up. — Patient: One floor up, thank you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Pour un Américain, « first floor » = rez-de-chaussée : précise « one floor up »."
+    ],
+    "lies": [
+      "gloss-en-ascenseur",
+      "gloss-en-toilettes"
+    ]
+  },
+  {
+    "id": "gloss-en-toilettes",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "orientation"
+    ],
+    "terme": "Les toilettes sont au fond du couloir.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour indiquer les toilettes, demande très fréquente à l’accueil.",
+    "definitionExamen": "« The toilets are at the end of the corridor. » (britannique) ; aux États-Unis, on dit plutôt « restroom » ou « bathroom » : « The restroom is down the hall. ». Toilettes adaptées : « accessible toilet ».",
+    "decomposition": [],
+    "exemple": "Un accompagnant anglophone te demande les toilettes : tu lui indiques le chemin et tu précises qu’il existe des toilettes accessibles pour sa mère en fauteuil.",
+    "anglais": {
+      "terme": "The toilets are at the end of the corridor.",
+      "exemple": "Visitor: Excuse me, where are the toilets? — Receptionist: They’re at the end of the corridor, on the right. There is an accessible toilet too."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Aux États-Unis, « bathroom » désigne aussi les toilettes, pas seulement la salle de bains."
+    ],
+    "lies": [
+      "gloss-en-ascenseur",
+      "gloss-en-etage"
+    ]
+  },
+  {
+    "id": "gloss-en-repeter",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "compréhension",
+      "reformuler"
+    ],
+    "terme": "Pouvez-vous répéter, s’il vous plaît ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour faire répéter une information mal comprise, plutôt que de deviner.",
+    "definitionExamen": "« Could you repeat that, please? » ; variantes polies : « Sorry, could you say that again? » / « I’m sorry, I didn’t catch that. » / « Pardon? ». Pour vérifier sa compréhension : « Do you mean…? ».",
+    "decomposition": [],
+    "exemple": "Un patient à l’accent écossais prononcé donne le nom de son médecin : tu lui demandes poliment de répéter, puis d’épeler, plutôt que de noter au hasard.",
+    "anglais": {
+      "terme": "Could you repeat that, please?",
+      "exemple": "Patient: My GP in Leeds sent a referral letter. — Receptionist: Sorry, could you repeat that, please? — Patient: My doctor sent a letter. — Receptionist: Thank you. May I see it?"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« What? » est impoli : préfère « Sorry? » ou « Pardon? ».",
+      "« Referral letter » = lettre d’adressage du médecin ; « GP » (general practitioner) = médecin généraliste."
+    ],
+    "lies": [
+      "gloss-en-parler-lentement",
+      "gloss-en-epeler-nom"
+    ]
+  },
+  {
+    "id": "gloss-en-parler-lentement",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "compréhension"
+    ],
+    "terme": "Pouvez-vous parler plus lentement ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour demander au patient de ralentir afin de bien comprendre.",
+    "definitionExamen": "« Could you speak more slowly, please? » ; variante : « Would you mind speaking a little more slowly? ». On peut ajouter : « My English is a bit limited, but I’ll do my best. ».",
+    "decomposition": [],
+    "exemple": "Une patiente australienne parle très vite au téléphone : tu lui demandes de ralentir et tu notes au fur et à mesure les informations essentielles.",
+    "anglais": {
+      "terme": "Could you speak more slowly, please?",
+      "exemple": "Patient: I need to change my appointment because I’m flying back on Friday… — Receptionist: Sorry, could you speak more slowly, please? My English is not perfect."
+    },
+    "synonymes": [],
+    "pieges": [
+      "À « Would you mind…? », on répond « No, not at all » pour dire « oui, volontiers »."
+    ],
+    "lies": [
+      "gloss-en-repeter",
+      "gloss-en-interprete"
+    ]
+  },
+  {
+    "id": "gloss-en-interprete",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:connaissance-de-la-notion-d-interculturalite"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "interprète",
+      "interculturalité"
+    ],
+    "terme": "Souhaitez-vous un interprète ?",
+    "categorie": "english",
+    "definitionSimple": "Proposition faite à un patient qui comprend mal le français, pour qu’il comprenne bien les informations données par le médecin.",
+    "definitionExamen": "« Would you like an interpreter? » ; variante : « We can arrange a phone interpreter for your appointment, if you wish. ». La secrétaire accueille en anglais, mais les informations médicales sont données par le médecin, au besoin avec un interprète professionnel.",
+    "decomposition": [],
+    "exemple": "Un patient parle seulement un peu anglais et pas du tout français : tu lui proposes le service d’interprétariat par téléphone de la MSP pour sa consultation, comme le prévoit la procédure d’accueil.",
+    "anglais": {
+      "terme": "Would you like an interpreter?",
+      "exemple": "Receptionist: The doctor will explain everything during your appointment. Would you like an interpreter? We have a telephone interpreting service. — Patient: Yes, please, that would help."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Interpreter » (interprète, à l’oral) ≠ « translator » (traducteur, à l’écrit)."
+    ],
+    "lies": [
+      "gloss-en-parler-lentement",
+      "gloss-interculturalite"
+    ]
+  },
+  {
+    "id": "gloss-en-urgence",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:evaluer-le-degre-d-urgence-d-une-situation",
+      "cle:gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "urgence",
+      "15",
+      "112"
+    ],
+    "terme": "Est-ce une urgence ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour repérer une urgence et orienter immédiatement vers les secours, sans donner de conseil médical.",
+    "definitionExamen": "« Is it an emergency? » / « Is it urgent? ». En cas d’urgence vitale : « Please call 15 or 112 immediately. » (le 112 est le numéro d’urgence européen, joignable gratuitement dans toute l’Union européenne). À l’accueil : « I’m calling a doctor right now. ».",
+    "decomposition": [],
+    "exemple": "Un accompagnant anglophone signale que sa femme a fait un malaise dans la salle d’attente : tu préviens immédiatement le médecin présent et tu appelles le 15 selon la procédure, en rassurant la personne en anglais.",
+    "anglais": {
+      "terme": "Is it an emergency?",
+      "exemple": "Caller: My husband has chest pain and can’t breathe properly! — Receptionist: This is an emergency: please call 15 or 112 right now. I’m also letting the doctor know."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Donne toujours le 15 (SAMU) ou le 112 : un touriste américain pense spontanément au 911.",
+      "« Emergency department » : on dit « A&E » (Accident and Emergency) au Royaume-Uni et « ER » (emergency room) aux États-Unis."
+    ],
+    "lies": [
+      "gloss-en-prevenir-medecin"
+    ]
+  },
+  {
+    "id": "gloss-en-prevenir-medecin",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "urgence",
+      "transmission"
+    ],
+    "terme": "Je préviens tout de suite le médecin.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour rassurer un patient en lui indiquant que tu transmets immédiatement sa situation au professionnel de santé.",
+    "definitionExamen": "« I’ll let the doctor know right away. » ; variantes : « I’ll inform the doctor immediately. » / « I’ll ask the nurse to come and see you. ». Tu transmets, tu ne donnes pas d’avis médical.",
+    "decomposition": [],
+    "exemple": "Une patiente anglophone se sent mal en salle d’attente : tu l’installes assise, tu préviens immédiatement le médecin et tu restes près d’elle jusqu’à son arrivée.",
+    "anglais": {
+      "terme": "I’ll let the doctor know right away.",
+      "exemple": "Patient: I feel dizzy. — Receptionist: Please sit down here. I’ll let the doctor know right away."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Nurse » = infirmier ou infirmière ; « GP » (general practitioner) = médecin généraliste."
+    ],
+    "lies": [
+      "gloss-en-urgence",
+      "gloss-en-resultats-telephone"
+    ]
+  },
+  {
+    "id": "gloss-en-resultats-telephone",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:connaissance-des-regles-en-matiere-de-confidentialite"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "confidentialité",
+      "téléphone"
+    ],
+    "terme": "Je ne peux pas vous donner de résultats par téléphone.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour refuser poliment de communiquer des résultats ou des informations médicales par téléphone, comme le prévoit la procédure.",
+    "definitionExamen": "« I’m sorry, I can’t give out test results over the phone. » ; variante : « For confidentiality reasons, the doctor will discuss your results with you. Would you like a call back? ». On propose toujours une solution : rappel par le médecin ou rendez-vous.",
+    "decomposition": [],
+    "exemple": "Un patient anglophone appelle pour connaître ses résultats de prise de sang : tu appliques la procédure de la MSP, tu refuses poliment et tu proposes un rappel par le praticien.",
+    "anglais": {
+      "terme": "I’m sorry, I can’t give out test results over the phone.",
+      "exemple": "Caller: Can you tell me my blood test results? — Receptionist: I’m sorry, I can’t give out results over the phone. The doctor can call you back or discuss them with you at your appointment."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Blood test » = prise de sang ; « results » = résultats ; « to call back » = rappeler."
+    ],
+    "lies": [
+      "gloss-en-prendre-message",
+      "gloss-confidentialite"
+    ]
+  },
+  {
+    "id": "gloss-en-prendre-message",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:retranscrire-des-noms-des-adresses-mail-et-des-numeros-de-telephone-enonces-en-anglais",
+      "cle:traiter-les-appels-telephoniques-entrants-et-sortants",
+      "cle:prendre-des-notes"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "téléphone",
+      "message"
+    ],
+    "terme": "Puis-je prendre un message ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour proposer de noter un message quand le professionnel n’est pas disponible.",
+    "definitionExamen": "« Can I take a message? » / « Would you like to leave a message? ». Pour noter : nom, numéro, objet de l’appel et meilleur moment pour rappeler (« What’s the best time to call you back? »). Indisponibilité : « I’m afraid the doctor is not available at the moment. ».",
+    "decomposition": [],
+    "exemple": "Un médecin anglophone appelle pour parler à la dermatologue, en consultation : tu prends un message complet (nom, numéro, objet, heure de l’appel) et tu le lui transmets dès qu’elle est disponible.",
+    "anglais": {
+      "terme": "Can I take a message?",
+      "exemple": "Caller: Can I speak to Dr Fontaine? — Receptionist: I’m afraid she’s with a patient at the moment. Can I take a message? — Caller: Yes, please ask her to call me back."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« I’m afraid… » ne veut pas dire « j’ai peur » ici, mais « malheureusement, je suis désolé(e) »."
+    ],
+    "lies": [
+      "gloss-en-patienter",
+      "gloss-en-numero-telephone"
+    ]
+  },
+  {
+    "id": "gloss-en-paiement",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:connaissance-des-moyens-de-paiement",
+      "cle:utiliser-un-terminal-de-paiement"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "paiement",
+      "encaissement"
+    ],
+    "terme": "Comment souhaitez-vous régler ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour connaître le moyen de paiement du patient.",
+    "definitionExamen": "« How would you like to pay? » ; réponses : « by card » (par carte bancaire), « in cash » (en espèces), « by cheque » (britannique) ou « by check » (américain). « Contactless » = sans contact ; « PIN » = code confidentiel ; « receipt » = reçu.",
+    "decomposition": [],
+    "exemple": "Un touriste anglophone a terminé sa consultation : tu lui demandes comment il souhaite régler, tu encaisses par carte sur le terminal de paiement et tu lui remets un reçu.",
+    "anglais": {
+      "terme": "How would you like to pay?",
+      "exemple": "Receptionist: How would you like to pay? — Patient: By card, please. — Receptionist: Please insert your card and enter your PIN."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Cash » = espèces uniquement ; une carte bancaire se dit « card » (« debit card » ou « credit card »)."
+    ],
+    "lies": [
+      "gloss-en-assurance-voyage",
+      "gloss-en-remercier"
+    ]
+  },
+  {
+    "id": "gloss-en-remercier",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "politesse",
+      "attente"
+    ],
+    "terme": "Merci de votre patience.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour remercier un patient qui a attendu, et maintenir une relation courtoise.",
+    "definitionExamen": "« Thank you for your patience. » / « Thank you for waiting. » ; pour s’excuser d’un retard : « I’m sorry for the wait. ». Réponse à « Thank you » : « You’re welcome. ».",
+    "decomposition": [],
+    "exemple": "Le médecin a pris du retard : quand tu appelles le patient anglophone qui attend depuis longtemps, tu le remercies de sa patience et tu t’excuses pour l’attente.",
+    "anglais": {
+      "terme": "Thank you for your patience.",
+      "exemple": "Receptionist: Thank you for your patience, Mr Taylor. The doctor is ready to see you now."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« You’re welcome » (je vous en prie) ≠ « Welcome! » (bienvenue)."
+    ],
+    "lies": [
+      "gloss-en-salle-attente",
+      "gloss-en-au-revoir"
+    ]
+  },
+  {
+    "id": "gloss-en-au-revoir",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "prendre congé",
+      "politesse"
+    ],
+    "terme": "Au revoir, bonne journée.",
+    "categorie": "english",
+    "definitionSimple": "Formule pour prendre congé du patient de façon chaleureuse et professionnelle.",
+    "definitionExamen": "« Goodbye, have a nice day! » ; variantes : « Take care! » / « See you on Monday. » ; au téléphone : « Thank you for calling. Goodbye. ».",
+    "decomposition": [],
+    "exemple": "Après avoir remis sa carte de rendez-vous à une patiente anglophone, tu la salues en anglais, avec un sourire, avant d’accueillir la personne suivante.",
+    "anglais": {
+      "terme": "Goodbye, have a nice day!",
+      "exemple": "Receptionist: Here is your appointment card. Goodbye, have a nice day! — Patient: Thank you, you too!"
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Take care » (prenez soin de vous) est courant et chaleureux, sans être familier."
+    ],
+    "lies": [
+      "gloss-en-bonjour-que-puis-je-faire",
+      "gloss-en-remercier"
+    ]
+  },
+  {
+    "id": "gloss-en-formulaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:utiliser-le-vocabulaire-de-base-de-l-anglais-d-accueil",
+      "cle:utiliser-les-techniques-d-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "anglais",
+      "formulaire",
+      "admission"
+    ],
+    "terme": "Pouvez-vous remplir ce formulaire ?",
+    "categorie": "english",
+    "definitionSimple": "Formule pour demander au patient de compléter un document administratif.",
+    "definitionExamen": "« Could you fill in (britannique) / fill out (américain) this form, please? » ; « Please sign here » (signez ici) ; « Please write in capital letters » (en majuscules). Pour proposer de l’aide : « Would you like me to help you with it? ».",
+    "decomposition": [],
+    "exemple": "Un patient anglophone doit compléter la fiche administrative de première venue : tu lui expliques chaque rubrique en anglais et tu proposes de l’aider pour les champs qu’il ne comprend pas.",
+    "anglais": {
+      "terme": "Could you fill in this form, please?",
+      "exemple": "Receptionist: Could you fill in this form, please? Just your contact details and your GP’s name. — Patient: Sure. Do you have a pen? — Receptionist: Here you are."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Fill in » (remplir) ne se prononce pas comme « feel » (ressentir) : le « i » est bref."
+    ],
+    "lies": [
+      "gloss-en-piece-identite",
+      "gloss-en-ordonnance-courrier"
+    ]
+  },
+  {
+    "id": "gloss-en-ordonnance-courrier",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CT1"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous"
+    ],
+    "niveau": 2,
+    "tags": [
+      "anglais",
+      "ordonnance",
+      "imagerie"
+    ],
+    "terme": "Avez-vous une ordonnance ou un courrier de votre médecin ?",
+    "categorie": "english",
+    "definitionSimple": "Question pour vérifier que le patient a le document nécessaire à un examen ou à une consultation de spécialiste.",
+    "definitionExamen": "« Do you have a prescription / a referral letter from your doctor? » ; variante : « Could I see the doctor’s request for this examination, please? ». Vocabulaire : « prescription » (ordonnance), « referral » (adressage), « X-ray » (radiographie), « CT scan » (scanner), « MRI scan » (IRM), « ultrasound » (échographie).",
+    "decomposition": [],
+    "exemple": "Une patiente anglophone appelle Imagerie Rhône Horizon pour une échographie : tu lui demandes si elle a une ordonnance, comme le prévoient les consignes de programmation du centre.",
+    "anglais": {
+      "terme": "Do you have a prescription or a referral letter from your doctor?",
+      "exemple": "Receptionist: For the X-ray, do you have a prescription from your doctor? — Patient: Yes, here it is. — Receptionist: Thank you, I’ll make a copy."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Faux ami : « ordonnance » se dit « prescription » ; « ordinance » désigne en anglais un règlement municipal."
+    ],
+    "lies": [
+      "gloss-en-avez-vous-rendez-vous",
+      "gloss-en-formulaire"
+    ]
+  }
+]

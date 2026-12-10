@@ -25,11 +25,17 @@ test('PWA : manifeste et fonctionnement hors ligne', async ({ page, context }) =
 
   await context.setOffline(true)
   await page.reload()
-  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Bienvenue sur SAMA Trainer')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Tableau de bord')
   // Une page chargée à la demande (chunk séparé) fonctionne aussi hors ligne.
   await page.goto('./#/parametres')
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Paramètres')
   await page.goto('./#/couverture')
   await expect(page.getByText('Couverture globale', { exact: true })).toBeVisible()
+  // Le contenu (glossaire, questions) est lui aussi disponible hors ligne.
+  await page.goto('./#/glossaire/terme/gloss-gastroscopie')
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Gastroscopie')
+  await page.goto('./#/qcm')
+  await page.getByRole('button', { name: /Commencer/ }).click()
+  await expect(page.getByText(/Question 1 \/ 20/)).toBeVisible()
   await context.setOffline(false)
 })

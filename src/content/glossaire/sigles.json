@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "gloss-antecedents",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "dossier",
+      "compte rendu"
+    ],
+    "terme": "Antécédents",
+    "categorie": "sigles",
+    "definitionSimple": "Problèmes de santé, opérations et maladies que le patient, ou sa famille, a déjà eus.",
+    "definitionExamen": "Ensemble des événements de santé passés du patient : antécédents médicaux, chirurgicaux, obstétricaux, allergiques et familiaux. Ils sont notés en début d’observation ou de compte rendu sous l’abréviation « ATCD ».",
+    "decomposition": [
+      {
+        "morceau": "anté",
+        "sens": "avant",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "cédents",
+        "sens": "qui sont arrivés, qui précèdent",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Benali te dicte « ATCD : appendicectomie dans l’enfance » : si la charte du cabinet demande de développer les sigles, tu écris « Antécédents : appendicectomie dans l’enfance », sans rien ajouter.",
+    "abreviation": "ATCD",
+    "synonymes": [],
+    "pieges": [
+      "anté- (avant) ≠ anti- (contre) : antécédent ≠ antibiotique.",
+      "ATCD familiaux (maladies de la famille) ≠ ATCD personnels (maladies du patient)."
+    ],
+    "lies": [
+      "gloss-histoire-de-la-maladie"
+    ]
+  },
+  {
+    "id": "gloss-compte-rendu",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "document",
+      "courrier"
+    ],
+    "terme": "Compte rendu",
+    "categorie": "sigles",
+    "definitionSimple": "Document écrit qui décrit ce qui a été fait et constaté lors d’une consultation, d’un examen ou d’une intervention.",
+    "definitionExamen": "Document médical rédigé ou dicté par un professionnel de santé pour rendre compte d’une consultation, d’un examen, d’une intervention ou d’un séjour ; il est versé au dossier du patient et adressé au médecin traitant et aux correspondants. Abrégé « CR ».",
+    "decomposition": [],
+    "exemple": "Tu mets en forme le compte rendu d’échographie dicté par le Dr Marchand, tu le fais valider par lui, puis tu l’envoies au médecin prescripteur par MessSanté Pro.",
+    "abreviation": "CR",
+    "synonymes": [],
+    "pieges": [
+      "Orthographe : « compte rendu » (de « rendre compte »), et non « conte rendu » ; pluriel : des comptes rendus."
+    ],
+    "lies": [
+      "gloss-compte-rendu-operatoire",
+      "gloss-compte-rendu-d-hospitalisation"
+    ]
+  },
+  {
+    "id": "gloss-compte-rendu-operatoire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "document",
+      "chirurgie"
+    ],
+    "terme": "Compte rendu opératoire",
+    "categorie": "sigles",
+    "definitionSimple": "Document rédigé par le chirurgien qui décrit le déroulement d’une opération.",
+    "definitionExamen": "Document rédigé par le chirurgien après une intervention : indication, technique utilisée, constatations, incidents éventuels et consignes de suivi. Il fait partie du dossier médical du patient.",
+    "decomposition": [],
+    "exemple": "Au secrétariat d’orthopédie, tu mets en forme le CRO dicté par le Dr Ferreira et tu lui signales toute incohérence (par exemple sur le côté opéré) avant de le soumettre à sa validation.",
+    "abreviation": "CRO",
+    "synonymes": [],
+    "pieges": [
+      "CRO (compte rendu opératoire) ≠ CRH (compte rendu d’hospitalisation)."
+    ],
+    "lies": [
+      "gloss-compte-rendu",
+      "gloss-droit-gauche"
+    ]
+  },
+  {
+    "id": "gloss-compte-rendu-d-hospitalisation",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "document",
+      "hôpital"
+    ],
+    "terme": "Compte rendu d’hospitalisation",
+    "categorie": "sigles",
+    "definitionSimple": "Document qui résume un séjour à l’hôpital : motif, examens, traitements et suites prévues.",
+    "definitionExamen": "Document de synthèse rédigé par le médecin du service à la fin d’un séjour : motif d’hospitalisation, histoire de la maladie, examens réalisés, traitements, diagnostic retenu et suites prévues. Il est adressé au médecin traitant et aux correspondants.",
+    "decomposition": [],
+    "exemple": "Un patient sort du service : tu vérifies que le CRH validé par le médecin a bien été envoyé à son médecin traitant par messagerie sécurisée et classé dans son dossier.",
+    "abreviation": "CRH",
+    "synonymes": [],
+    "pieges": [
+      "Le CRH est un document médical : il n’est transmis qu’aux professionnels concernés et au patient, jamais à un tiers sans autorisation."
+    ],
+    "lies": [
+      "gloss-compte-rendu",
+      "gloss-compte-rendu-operatoire"
+    ]
+  },
+  {
+    "id": "gloss-rien-a-signaler",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "compte rendu"
+    ],
+    "terme": "Rien à signaler",
+    "categorie": "sigles",
+    "definitionSimple": "Abréviation qui signifie que rien d’anormal n’a été constaté.",
+    "definitionExamen": "Mention utilisée dans les observations et les comptes rendus pour indiquer qu’un examen, un organe ou une surveillance ne présente pas d’anomalie (ex. « Auscultation : RAS »).",
+    "decomposition": [],
+    "exemple": "Une patiente lit « RAS » sur un compte rendu et te demande si « tout va bien » : tu ne commentes pas le document et tu lui indiques que son médecin le lui expliquera lors de la consultation.",
+    "abreviation": "RAS",
+    "synonymes": [],
+    "pieges": [
+      "« RAS » ne porte que sur ce qui a été examiné : la secrétaire n’en tire jamais de conclusion sur l’état de santé du patient."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-tension-arterielle",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "constantes"
+    ],
+    "terme": "Tension artérielle",
+    "categorie": "sigles",
+    "definitionSimple": "Pression du sang dans les artères, mesurée avec un tensiomètre.",
+    "definitionExamen": "Pression exercée par le sang sur la paroi des artères, notée par deux valeurs (pression systolique / pression diastolique), en centimètres ou en millimètres de mercure. Abrégée « TA » ; on écrit aussi « PA » (pression artérielle).",
+    "decomposition": [],
+    "exemple": "En transcrivant une observation dictée, tu recopies « TA 13/8 » exactement comme le médecin l’a dit, sans arrondir ni interpréter la valeur.",
+    "abreviation": "TA",
+    "anglais": {
+      "terme": "blood pressure (BP)",
+      "exemple": "The nurse will check your blood pressure before the consultation."
+    },
+    "synonymes": [
+      "pression artérielle (PA)"
+    ],
+    "pieges": [
+      "TA (tension artérielle, une mesure) ≠ HTA (hypertension artérielle, une maladie)."
+    ],
+    "lies": [
+      "gloss-frequence-cardiaque",
+      "gloss-antihypertenseur"
+    ]
+  },
+  {
+    "id": "gloss-frequence-cardiaque",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "constantes"
+    ],
+    "terme": "Fréquence cardiaque",
+    "categorie": "sigles",
+    "definitionSimple": "Nombre de battements du cœur par minute.",
+    "definitionExamen": "Nombre de contractions du cœur par minute, exprimé en battements par minute (bpm) ; on la mesure en prenant le pouls ou avec un appareil de surveillance.",
+    "decomposition": [],
+    "exemple": "Dans la fiche de surveillance que tu numérises, la colonne « FC » contient les valeurs du pouls relevées par l’infirmière : tu scannes la fiche telle quelle dans le dossier du patient, après avoir vérifié son identité.",
+    "abreviation": "FC",
+    "anglais": {
+      "terme": "heart rate (HR)",
+      "exemple": "The nurse will check your heart rate and your blood pressure."
+    },
+    "synonymes": [
+      "pouls (langage courant)"
+    ],
+    "pieges": [
+      "FC (fréquence cardiaque) ≠ FR (fréquence respiratoire)."
+    ],
+    "lies": [
+      "gloss-frequence-respiratoire",
+      "gloss-tension-arterielle"
+    ]
+  },
+  {
+    "id": "gloss-frequence-respiratoire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "constantes"
+    ],
+    "terme": "Fréquence respiratoire",
+    "categorie": "sigles",
+    "definitionSimple": "Nombre de respirations par minute.",
+    "definitionExamen": "Nombre de cycles respiratoires (inspiration et expiration) par minute ; c’est l’un des paramètres vitaux surveillés, avec la tension artérielle, la fréquence cardiaque, la température et la saturation en oxygène.",
+    "decomposition": [],
+    "exemple": "Tu reçois par messagerie sécurisée la feuille de transmission d’un patient transféré : tu repères les abréviations FC, FR et SpO2 et tu classes le document dans le bon dossier, après vérification de l’identité.",
+    "abreviation": "FR",
+    "synonymes": [],
+    "pieges": [
+      "FR (fréquence respiratoire) ≠ FC (fréquence cardiaque) ; ailleurs, « FR » peut aussi vouloir dire « France » : c’est le contexte qui décide."
+    ],
+    "lies": [
+      "gloss-frequence-cardiaque",
+      "gloss-saturation-pulsee-en-oxygene"
+    ]
+  },
+  {
+    "id": "gloss-saturation-pulsee-en-oxygene",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "constantes"
+    ],
+    "terme": "Saturation pulsée en oxygène",
+    "categorie": "sigles",
+    "definitionSimple": "Mesure de l’oxygène transporté par le sang, prise avec une pince au bout du doigt.",
+    "definitionExamen": "Pourcentage d’hémoglobine saturée en oxygène, mesuré sans prise de sang par un oxymètre de pouls (saturomètre) placé au bout du doigt. Abréviation : SpO2 (« p » pour « pulsée »).",
+    "decomposition": [],
+    "exemple": "En tapant un compte rendu de passage aux urgences, tu respectes l’écriture « SpO2 » (avec un « p » minuscule), comme dans la dictée du médecin.",
+    "abreviation": "SpO2",
+    "synonymes": [
+      "saturation en oxygène",
+      "« sat » (familier)"
+    ],
+    "pieges": [
+      "SpO2 (mesurée au doigt) ≠ SaO2 (mesurée sur une prise de sang artériel)."
+    ],
+    "lies": [
+      "gloss-frequence-respiratoire"
+    ]
+  },
+  {
+    "id": "gloss-temperature",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "constantes"
+    ],
+    "terme": "Température",
+    "categorie": "sigles",
+    "definitionSimple": "Mesure de la chaleur du corps, en degrés Celsius.",
+    "definitionExamen": "Température corporelle, exprimée en degrés Celsius (°C) et notée « T° » dans les observations et les fiches de surveillance. Une température trop élevée est une fièvre.",
+    "decomposition": [],
+    "exemple": "Une maman appelle car son bébé « a de la température » : tu ne donnes aucun conseil médical et tu appliques la procédure du cabinet (rappel par le médecin, créneau d’urgence du jour ou, si la situation paraît grave, appel du 15).",
+    "abreviation": "T°",
+    "anglais": {
+      "terme": "temperature",
+      "exemple": "Does your baby have a temperature? I will tell the doctor right away."
+    },
+    "synonymes": [],
+    "pieges": [
+      "« Avoir de la température » est une expression courante : en médecine, on parle de fièvre (ou d’hyperthermie)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-traitement",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "dossier"
+    ],
+    "terme": "Traitement",
+    "categorie": "sigles",
+    "definitionSimple": "Ensemble des moyens (médicaments, soins, opération…) utilisés pour soigner un patient.",
+    "definitionExamen": "Ensemble des moyens thérapeutiques mis en œuvre pour guérir ou soulager (médicaments, chirurgie, rééducation, régime…). Il est abrégé « ttt », « Tt » ou « Trt » dans les notes et les comptes rendus.",
+    "decomposition": [],
+    "exemple": "Le médecin a noté « ttt habituel : voir ordonnance jointe » : tu vérifies que l’ordonnance est bien scannée dans le dossier du patient, sans la commenter.",
+    "abreviation": "ttt (ou Tt, Trt)",
+    "synonymes": [
+      "thérapeutique"
+    ],
+    "pieges": [
+      "« ttt », « Tt » et « Trt » veulent tous dire « traitement » : garde l’abréviation dictée, ou développe-la si la charte du service le demande."
+    ],
+    "lies": [
+      "gloss-diagnostic"
+    ]
+  },
+  {
+    "id": "gloss-diagnostic",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "sigle",
+      "dossier"
+    ],
+    "aVerifier": true,
+    "noteVerification": "Abréviation « Dc » pour « diagnostic » : usage variable selon les services (et risque de confusion avec DC = décès). Confirmer qu’elle est assez courante pour être enseignée.",
+    "terme": "Diagnostic",
+    "categorie": "sigles",
+    "definitionSimple": "Nom de la maladie ou du problème de santé identifié par le médecin.",
+    "definitionExamen": "Identification, par le médecin, de la maladie ou du problème de santé à partir de l’interrogatoire, de l’examen clinique et des examens complémentaires. Abrégé « Dg », « Diag » ou parfois « Dc » dans les notes.",
+    "decomposition": [
+      {
+        "morceau": "dia",
+        "sens": "à travers",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "gnos",
+        "sens": "connaissance",
+        "nature": "racine"
+      },
+      {
+        "morceau": "tic",
+        "sens": "relatif à",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente te demande quel diagnostic est écrit dans son dossier : tu ne le lui annonces pas toi-même ; seul le médecin informe le patient sur son état de santé.",
+    "abreviation": "Dg, Diag, Dc",
+    "synonymes": [],
+    "pieges": [
+      "« Dc » peut aussi être lu « décès » (DC, DCD) : en cas de doute sur une abréviation, demande au médecin plutôt que de deviner.",
+      "Orthographe : le diagnostic (nom) ≠ diagnostique (adjectif : un examen diagnostique)."
+    ],
+    "lies": [
+      "gloss-decede",
+      "gloss-traitement"
+    ]
+  },
+  {
+    "id": "gloss-decede",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "dossier"
+    ],
+    "terme": "Décédé",
+    "categorie": "sigles",
+    "definitionSimple": "Abréviation qui signifie que la personne est morte.",
+    "definitionExamen": "Mention « DCD » (ou « DC » pour « décès ») portée dans le dossier ou les comptes rendus pour indiquer le décès du patient ; le secrétariat met alors le dossier à jour (annulation des rendez-vous, arrêt des relances).",
+    "decomposition": [],
+    "exemple": "Avant d’envoyer les rappels de rendez-vous, tu vérifies dans AgendaSanté qu’aucun patient n’est signalé « DCD », pour éviter une relance douloureuse pour la famille.",
+    "abreviation": "DCD",
+    "synonymes": [],
+    "pieges": [
+      "DC (décès) ≠ Dc (diagnostic, dans certaines notes) : dans le doute, demande."
+    ],
+    "lies": [
+      "gloss-diagnostic"
+    ]
+  },
+  {
+    "id": "gloss-agent-des-services-hospitaliers",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "hôpital",
+      "métier"
+    ],
+    "terme": "Agent des services hospitaliers",
+    "categorie": "sigles",
+    "definitionSimple": "Professionnel de l’hôpital chargé de l’entretien et de l’hygiène des locaux et d’une partie de l’hôtellerie (repas).",
+    "definitionExamen": "Agent chargé de l’entretien et du bionettoyage des locaux, de l’hygiène de l’environnement du patient et de tâches hôtelières comme la distribution des repas ; dans la fonction publique hospitalière, on parle d’agent des services hospitaliers qualifié (ASHQ).",
+    "decomposition": [],
+    "exemple": "Tu prépares la liste des entrées du lendemain et tu la transmets à toute l’équipe du service, y compris aux ASH, qui préparent les chambres.",
+    "abreviation": "ASH",
+    "synonymes": [
+      "agent de service hospitalier",
+      "ASHQ"
+    ],
+    "pieges": [
+      "ASH (entretien, hôtellerie) ≠ AS (aide-soignant, soins d’hygiène et de confort du patient)."
+    ],
+    "lies": [
+      "gloss-aide-soignant"
+    ]
+  },
+  {
+    "id": "gloss-service-d-accueil-des-urgences",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "urgence",
+      "hôpital"
+    ],
+    "terme": "Service d’accueil des urgences",
+    "categorie": "sigles",
+    "definitionSimple": "Service de l’hôpital qui accueille jour et nuit, sans rendez-vous, les personnes qui ont besoin de soins urgents.",
+    "definitionExamen": "Service hospitalier qui accueille sans rendez-vous, jour et nuit, toute personne qui se présente en situation d’urgence ; on dit aussi « les urgences » ou « la structure des urgences ».",
+    "decomposition": [],
+    "exemple": "Le compte rendu de passage au SAU d’un patient de la MSP arrive par messagerie sécurisée : tu l’intègres à son dossier et tu le signales à son médecin traitant.",
+    "abreviation": "SAU",
+    "synonymes": [
+      "urgences",
+      "service des urgences",
+      "structure des urgences"
+    ],
+    "pieges": [
+      "SAU (service fixe, à l’hôpital) ≠ SMUR (équipe mobile qui se déplace) ≠ SAMU (régulation des appels du 15)."
+    ],
+    "lies": [
+      "gloss-service-d-aide-medicale-urgente",
+      "gloss-structure-mobile-d-urgence-et-de-reanimation"
+    ]
+  },
+  {
+    "id": "gloss-service-d-aide-medicale-urgente",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "urgence"
+    ],
+    "source": {
+      "libelle": "Service-public.gouv.fr — numéros d’urgence",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Service d’aide médicale urgente",
+    "categorie": "sigles",
+    "definitionSimple": "Service qui répond aux appels du 15 et décide de la réponse médicale la plus adaptée à une urgence.",
+    "definitionExamen": "Service hospitalier qui assure, par son centre de réception et de régulation des appels (le 15), une écoute médicale permanente : un médecin régulateur détermine la réponse adaptée (conseil, médecin de garde, ambulance, envoi d’une équipe du SMUR).",
+    "decomposition": [],
+    "exemple": "Un patient appelle le cabinet et décrit une douleur intense dans la poitrine : tu lui demandes d’appeler immédiatement le 15 (ou tu l’appelles toi-même) et tu préviens le médecin présent.",
+    "abreviation": "SAMU",
+    "anglais": {
+      "terme": "emergency medical service (dial 15 or 112)",
+      "exemple": "If it is an emergency, please call 15 or 112 immediately."
+    },
+    "synonymes": [
+      "centre 15"
+    ],
+    "pieges": [
+      "Le 15 (SAMU) ≠ le 18 (pompiers) ≠ le 112 (numéro d’urgence européen) ≠ le 114 (urgences par SMS ou visio pour les personnes sourdes ou malentendantes)."
+    ],
+    "lies": [
+      "gloss-structure-mobile-d-urgence-et-de-reanimation",
+      "gloss-service-d-accueil-des-urgences"
+    ]
+  },
+  {
+    "id": "gloss-structure-mobile-d-urgence-et-de-reanimation",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "urgence"
+    ],
+    "terme": "Structure mobile d’urgence et de réanimation",
+    "categorie": "sigles",
+    "definitionSimple": "Équipe médicale d’urgence (médecin, infirmier, conducteur) qui se déplace sur les lieux, envoyée par le SAMU.",
+    "definitionExamen": "Équipe hospitalière mobile, composée en principe d’un médecin, d’un infirmier et d’un conducteur, qui intervient à la demande du SAMU pour prendre en charge un patient en détresse sur place puis pendant son transport.",
+    "decomposition": [],
+    "exemple": "La fiche d’intervention du SMUR accompagne un patient hospitalisé : tu la classes dans le dossier du séjour après avoir vérifié l’identité du patient.",
+    "abreviation": "SMUR",
+    "synonymes": [
+      "service mobile d’urgence et de réanimation"
+    ],
+    "pieges": [
+      "SMUR (équipe médicale qui se déplace) ≠ ambulance privée (transport sanitaire sans médecin)."
+    ],
+    "lies": [
+      "gloss-service-d-aide-medicale-urgente"
+    ]
+  },
+  {
+    "id": "gloss-vehicule-sanitaire-leger",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "transport"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — transports sanitaires",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Véhicule sanitaire léger",
+    "categorie": "sigles",
+    "definitionSimple": "Véhicule qui transporte un patient assis vers un lieu de soins, sur prescription médicale.",
+    "definitionExamen": "Véhicule d’une entreprise de transport sanitaire agréée, conduit par un professionnel formé, qui transporte des patients en position assise ; il peut être pris en charge par l’Assurance maladie sur prescription médicale de transport, dans les conditions prévues.",
+    "decomposition": [],
+    "exemple": "Pour ses séances de rééducation, une patiente demande un VSL : tu lui rappelles qu’il faut une prescription médicale de transport établie avant le trajet et tu transmets sa demande au médecin.",
+    "abreviation": "VSL",
+    "synonymes": [],
+    "pieges": [
+      "VSL (patient assis) ≠ ambulance (patient allongé ou nécessitant une surveillance) ≠ taxi conventionné."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-jour-zero",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "agenda",
+      "chirurgie"
+    ],
+    "terme": "Jour zéro",
+    "categorie": "sigles",
+    "definitionSimple": "Jour de référence d’un soin ou d’une intervention, à partir duquel on compte les jours suivants (J1, J+7…).",
+    "definitionExamen": "Notation qui date les étapes d’une prise en charge par rapport à un jour de référence : J0 est le jour de l’événement (intervention, début du traitement), J1 le lendemain, J+7 sept jours après, J-1 la veille.",
+    "decomposition": [],
+    "exemple": "Le chirurgien demande « ablation des fils à J+10 » pour une patiente opérée le 3 mars : tu lui proposes un rendez-vous avec l’infirmière le 13 mars.",
+    "abreviation": "J0, J+n",
+    "synonymes": [],
+    "pieges": [
+      "Selon les protocoles, « J1 » peut désigner le lendemain de l’intervention ou le premier jour d’un traitement : en cas de doute, fais préciser le jour de référence.",
+      "J-1 = la veille (ex. consignes de préparation à suivre à J-1)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-droit-gauche",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "latéralité",
+      "sécurité"
+    ],
+    "terme": "Droit, gauche",
+    "categorie": "sigles",
+    "definitionSimple": "Abréviations qui indiquent le côté du corps concerné : D pour droit, G pour gauche.",
+    "definitionExamen": "Lettres utilisées dans les prescriptions et les comptes rendus pour préciser le côté d’un examen ou d’un geste (ex. « genou D », « hanche G ») ; « bilat. » (bilatéral) signale les deux côtés. La vérification du côté fait partie de la sécurité du patient.",
+    "decomposition": [],
+    "exemple": "Pour une radiographie prescrite « épaule G », tu fais confirmer le côté par le patient et tu inscris « épaule gauche » en toutes lettres dans le rendez-vous, pour éviter toute erreur de côté.",
+    "abreviation": "D / G",
+    "synonymes": [],
+    "pieges": [
+      "Le côté droit du patient se trouve à la gauche de la personne qui lui fait face : on parle toujours du côté du patient.",
+      "D / G (une partie du corps) ≠ OD / OG (œil droit, œil gauche)."
+    ],
+    "lies": [
+      "gloss-oeil-droit-oeil-gauche",
+      "gloss-membre-superieur-membre-inferieur"
+    ]
+  },
+  {
+    "id": "gloss-alteration-de-l-etat-general",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "compte rendu"
+    ],
+    "terme": "Altération de l’état général",
+    "categorie": "sigles",
+    "definitionSimple": "Fatigue importante, perte d’appétit et amaigrissement, qui montrent que l’état de santé global se dégrade.",
+    "definitionExamen": "Association d’asthénie (fatigue), d’anorexie (perte d’appétit) et d’amaigrissement, souvent résumée par les « trois A » ; c’est un motif fréquent de consultation ou d’hospitalisation. Abrégée « AEG ».",
+    "decomposition": [],
+    "exemple": "Dans le courrier d’adressage d’un patient âgé, tu lis « AEG depuis un mois » : tu reportes le motif tel quel dans la demande de rendez-vous, sans chercher à l’interpréter.",
+    "abreviation": "AEG",
+    "synonymes": [],
+    "pieges": [
+      "Ici, « anorexie » signifie perte d’appétit, et non la maladie appelée anorexie mentale."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-bandelette-urinaire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "examen rapide"
+    ],
+    "terme": "Bandelette urinaire",
+    "categorie": "sigles",
+    "definitionSimple": "Petite bande de papier réactif que l’on trempe dans l’urine pour un dépistage rapide.",
+    "definitionExamen": "Test rapide réalisé au cabinet ou dans le service : une bandelette réactive, trempée dans l’urine, change de couleur en présence de certaines substances (sucre, protéines, sang, leucocytes, nitrites). Le résultat est lu et interprété par un soignant.",
+    "decomposition": [],
+    "exemple": "L’infirmière te demande de préparer le nécessaire pour une BU : tu remets le flacon au patient avec la fiche de consignes de recueil et tu l’étiquettes à son nom après avoir vérifié son identité.",
+    "abreviation": "BU",
+    "synonymes": [],
+    "pieges": [
+      "BU (bandelette, résultat immédiat) ≠ ECBU (examen cytobactériologique des urines, analysé au laboratoire)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-indice-de-masse-corporelle",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "mesure"
+    ],
+    "terme": "Indice de masse corporelle",
+    "categorie": "sigles",
+    "definitionSimple": "Calcul qui compare le poids à la taille pour estimer la corpulence.",
+    "definitionExamen": "Indice obtenu en divisant le poids (en kilogrammes) par le carré de la taille (en mètres) ; il sert à évaluer la corpulence (maigreur, surpoids, obésité) chez l’adulte. Son interprétation revient au médecin.",
+    "decomposition": [],
+    "exemple": "En saisissant une fiche de préadmission, tu recopies le poids et la taille indiqués par le patient ; c’est le logiciel ou le soignant qui calcule l’IMC.",
+    "abreviation": "IMC",
+    "synonymes": [],
+    "pieges": [
+      "En anglais, l’IMC se dit BMI (body mass index)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-intraveineux",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "voie d’administration"
+    ],
+    "terme": "Intraveineux",
+    "categorie": "sigles",
+    "definitionSimple": "Qui se fait dans une veine (injection ou perfusion).",
+    "definitionExamen": "Voie d’administration d’un médicament ou d’un produit directement dans une veine, par injection ou perfusion (ex. « injection IV »).",
+    "decomposition": [
+      {
+        "morceau": "intra",
+        "sens": "dans, à l’intérieur",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "veineux",
+        "sens": "de la veine",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Pour un scanner avec injection IV de produit de contraste, tu vérifies que le patient a rempli le questionnaire remis par le centre et apporté les résultats demandés, avant de confirmer le rendez-vous.",
+    "abreviation": "IV",
+    "synonymes": [
+      "intraveineuse (voie)"
+    ],
+    "pieges": [
+      "IV (intraveineux) ≠ IM (intramusculaire) ≠ SC (sous-cutané).",
+      "En chiffres romains, IV = 4 : le contexte du document permet de trancher."
+    ],
+    "lies": [
+      "gloss-intramusculaire",
+      "gloss-sous-cutane"
+    ]
+  },
+  {
+    "id": "gloss-intramusculaire",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "voie d’administration"
+    ],
+    "terme": "Intramusculaire",
+    "categorie": "sigles",
+    "definitionSimple": "Qui se fait dans un muscle (injection).",
+    "definitionExamen": "Voie d’administration par injection dans un muscle (épaule, cuisse, fesse), utilisée par exemple pour de nombreux vaccins. Abrégée « IM ».",
+    "decomposition": [
+      {
+        "morceau": "intra",
+        "sens": "dans, à l’intérieur",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "musculaire",
+        "sens": "du muscle",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "L’ordonnance d’un patient prévoit une injection IM à faire par l’infirmière : tu lui proposes un créneau de soin infirmier avec Mme Haddad.",
+    "abreviation": "IM",
+    "synonymes": [],
+    "pieges": [
+      "IM (intramusculaire) ≠ IMC (indice de masse corporelle) ≠ IRM (examen d’imagerie)."
+    ],
+    "lies": [
+      "gloss-intraveineux",
+      "gloss-sous-cutane"
+    ]
+  },
+  {
+    "id": "gloss-sous-cutane",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "voie d’administration"
+    ],
+    "terme": "Sous-cutané",
+    "categorie": "sigles",
+    "definitionSimple": "Qui se fait sous la peau (injection).",
+    "definitionExamen": "Voie d’administration par injection dans le tissu situé juste sous la peau (ex. insuline, héparines de bas poids moléculaire). Abrégée « SC » ou « S/C ».",
+    "decomposition": [
+      {
+        "morceau": "sous",
+        "sens": "sous",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "cutané",
+        "sens": "de la peau",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Une patiente doit recevoir des injections SC à domicile après son opération : tu planifies des soins infirmiers à domicile avec Mme Haddad, selon ses disponibilités.",
+    "abreviation": "SC",
+    "synonymes": [],
+    "pieges": [
+      "Sous-cutané (sous la peau) ≠ intradermique (dans l’épaisseur de la peau)."
+    ],
+    "lies": [
+      "gloss-intraveineux",
+      "gloss-intramusculaire"
+    ]
+  },
+  {
+    "id": "gloss-per-os",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "voie d’administration"
+    ],
+    "terme": "Per os",
+    "categorie": "sigles",
+    "definitionSimple": "Par la bouche : le médicament est avalé.",
+    "definitionExamen": "Locution latine signifiant « par la bouche » : elle désigne la voie orale (comprimés, gélules, sirops…). Abrégée « PO » sur les prescriptions et les dossiers de soins.",
+    "decomposition": [],
+    "exemple": "Dans le dossier, le médecin a noté « reprise de l’alimentation PO » : en tapant le courrier de sortie dicté, tu recopies l’information telle quelle, sans la reformuler.",
+    "abreviation": "PO",
+    "synonymes": [
+      "voie orale"
+    ],
+    "pieges": [
+      "« Per os » s’écrit en deux mots, sans accent.",
+      "PO (par la bouche) ≠ IV, IM ou SC (injections)."
+    ],
+    "lies": [
+      "gloss-comprime"
+    ]
+  },
+  {
+    "id": "gloss-comprime",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "sigle",
+      "ordonnance"
+    ],
+    "terme": "Comprimé",
+    "categorie": "sigles",
+    "definitionSimple": "Médicament solide en forme de pastille, à avaler ou à faire fondre.",
+    "definitionExamen": "Forme pharmaceutique solide obtenue par compression de poudre ; abrégée « cp » ou « cpr » sur les ordonnances et dans les dossiers. D’autres formes ont leur abréviation : « gél. » (gélule), « sach. » (sachet).",
+    "decomposition": [],
+    "exemple": "Un patient te demande au téléphone combien de cp il doit prendre : tu ne donnes aucune indication de posologie ; tu l’invites à relire son ordonnance originale ou à appeler son pharmacien ou son médecin.",
+    "abreviation": "cp",
+    "synonymes": [],
+    "pieges": [
+      "cp (comprimé) ≠ gél. (gélule, petite capsule) : ce sont deux formes différentes.",
+      "Ne modifie jamais une quantité ou une forme sur une ordonnance : seul le prescripteur peut le faire."
+    ],
+    "lies": [
+      "gloss-per-os"
+    ]
+  },
+  {
+    "id": "gloss-transaminases",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "sigle",
+      "biologie"
+    ],
+    "terme": "Transaminases",
+    "categorie": "sigles",
+    "definitionSimple": "Enzymes mesurées dans une prise de sang, notamment pour surveiller le foie.",
+    "definitionExamen": "Enzymes dosées dans le sang lors d’un bilan hépatique : ALAT (alanine aminotransférase) et ASAT (aspartate aminotransférase), autrefois appelées SGPT et SGOT. Leur interprétation relève du médecin.",
+    "decomposition": [
+      {
+        "morceau": "trans",
+        "sens": "à travers, transfert",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "amin",
+        "sens": "groupement amine",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ases",
+        "sens": "enzyme",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le laboratoire transmet un bilan où « ALAT » et « ASAT » sont signalées en gras : tu ne commentes pas le résultat au patient et tu déposes le bilan dans les résultats à voir par le médecin.",
+    "abreviation": "ALAT, ASAT",
+    "synonymes": [],
+    "pieges": [
+      "ALAT (alanine) ≠ ASAT (aspartate) : une seule lettre change, recopie-les avec soin."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-accident-de-la-voie-publique",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "urgence"
+    ],
+    "terme": "Accident de la voie publique",
+    "categorie": "sigles",
+    "definitionSimple": "Accident survenu sur la route ou dans la rue (voiture, deux-roues, piéton).",
+    "definitionExamen": "Accident de la circulation (véhicule, deux-roues, piéton) ; la mention « AVP » figure dans les observations des urgences et peut avoir des suites administratives (tiers responsable, assurance).",
+    "decomposition": [],
+    "exemple": "Lors de l’admission d’un patient noté « AVP », tu demandes si un tiers est responsable de l’accident, car l’information est utile au service des admissions.",
+    "abreviation": "AVP",
+    "synonymes": [],
+    "pieges": [
+      "AVP (accident de la voie publique) ≠ AVC (accident vasculaire cérébral) : une seule lettre change, le sens n’a rien à voir."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-perte-de-connaissance",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "urgence"
+    ],
+    "terme": "Perte de connaissance",
+    "categorie": "sigles",
+    "definitionSimple": "Moment où la personne s’évanouit et ne répond plus.",
+    "definitionExamen": "Suspension plus ou moins brève de la conscience (évanouissement, syncope) ; la mention « PC » ou « PCI » (perte de connaissance initiale) apparaît notamment dans les observations après une chute ou un traumatisme crânien.",
+    "decomposition": [],
+    "exemple": "Un homme appelle le cabinet : son épouse vient de perdre connaissance. Tu lui demandes d’appeler immédiatement le 15, puis tu préviens le médecin.",
+    "abreviation": "PC",
+    "synonymes": [],
+    "pieges": [
+      "En pédiatrie, « PC » signifie souvent « périmètre crânien » (le tour de tête du bébé) : c’est le contexte qui décide."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-echelle-visuelle-analogique",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "douleur"
+    ],
+    "terme": "Échelle visuelle analogique",
+    "categorie": "sigles",
+    "definitionSimple": "Réglette qui permet au patient d’indiquer l’intensité de sa douleur.",
+    "definitionExamen": "Outil d’auto-évaluation de la douleur : le patient déplace un curseur sur une réglette, de « pas de douleur » à « douleur maximale imaginable », et le soignant lit la valeur au dos. Elle est notée « EVA » dans le dossier.",
+    "decomposition": [],
+    "exemple": "Dans la fiche de surveillance post-opératoire que tu numérises, tu repères la ligne « EVA » remplie par l’infirmière : tu archives la fiche sans rien modifier.",
+    "abreviation": "EVA",
+    "synonymes": [],
+    "pieges": [
+      "EVA (réglette avec curseur) ≠ EN (échelle numérique, où le patient donne une note)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-histoire-de-la-maladie",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "compte rendu"
+    ],
+    "terme": "Histoire de la maladie",
+    "categorie": "sigles",
+    "definitionSimple": "Récit de l’apparition et de l’évolution des troubles qui amènent le patient à consulter.",
+    "definitionExamen": "Partie de l’observation médicale qui décrit, dans l’ordre chronologique, le début et l’évolution des troubles ayant motivé la consultation ou l’hospitalisation. Abrégée « HDM ».",
+    "decomposition": [],
+    "exemple": "En mettant en forme un compte rendu d’hospitalisation, tu respectes les rubriques dictées par le médecin : motif, ATCD, HDM, examen clinique, conclusion.",
+    "abreviation": "HDM",
+    "synonymes": [
+      "anamnèse"
+    ],
+    "pieges": [
+      "HDM (histoire de la maladie actuelle) ≠ ATCD (antécédents, ce qui s’est passé avant)."
+    ],
+    "lies": [
+      "gloss-antecedents",
+      "gloss-compte-rendu-d-hospitalisation"
+    ]
+  },
+  {
+    "id": "gloss-contre-indication",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "sécurité"
+    ],
+    "terme": "Contre-indication",
+    "categorie": "sigles",
+    "definitionSimple": "Situation dans laquelle un médicament, un examen ou un acte ne doit pas être réalisé.",
+    "definitionExamen": "Circonstance (maladie, allergie, grossesse, dispositif implanté…) qui interdit l’utilisation d’un médicament ou la réalisation d’un examen ou d’un acte, en raison du risque pour le patient. Elle peut être absolue ou relative. Abrégée « CI ».",
+    "decomposition": [
+      {
+        "morceau": "contre",
+        "sens": "opposé à",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "indication",
+        "sens": "raison de prescrire",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Un patient qui prend rendez-vous pour une IRM signale qu’il porte un stimulateur cardiaque : tu ne confirmes pas seule le rendez-vous, tu transmets l’information au radiologue, qui vérifie s’il existe une contre-indication.",
+    "abreviation": "CI",
+    "synonymes": [],
+    "pieges": [
+      "Contre-indication (il ne faut pas) ≠ indication (raison pour laquelle on prescrit).",
+      "CI (contre-indication) ≠ CNI (carte nationale d’identité)."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-quantite-suffisante-pour",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "ordonnance"
+    ],
+    "terme": "Quantité suffisante pour",
+    "categorie": "sigles",
+    "definitionSimple": "Mention de l’ordonnance qui indique la durée de traitement couverte par la prescription.",
+    "definitionExamen": "Mention portée sur une ordonnance (ex. « QSP 3 mois ») qui indique la durée de traitement couverte ; le pharmacien délivre la quantité nécessaire pour cette durée, en général par périodes successives.",
+    "decomposition": [],
+    "exemple": "Un patient revient avec une ordonnance « QSP 3 mois » et demande pourquoi la pharmacie ne lui a remis qu’une partie du traitement : tu l’invites à poser la question au pharmacien, qui connaît les règles de délivrance.",
+    "abreviation": "QSP",
+    "synonymes": [],
+    "pieges": [
+      "QSP ne donne pas la posologie : la mention indique seulement la durée couverte par l’ordonnance."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-semaine-d-amenorrhee",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 3,
+    "tags": [
+      "sigle",
+      "grossesse"
+    ],
+    "terme": "Semaine d’aménorrhée",
+    "categorie": "sigles",
+    "definitionSimple": "Unité qui sert à dater une grossesse à partir du premier jour des dernières règles.",
+    "definitionExamen": "Unité de datation de la grossesse, comptée à partir du premier jour des dernières règles ; c’est la référence des professionnels (ex. « échographie à 12 SA »). Elle dépasse d’environ deux semaines l’âge de la grossesse compté depuis la conception (semaines de grossesse, SG).",
+    "decomposition": [],
+    "exemple": "La sage-femme te demande de programmer une échographie de suivi : tu notes le terme en SA qu’elle t’indique et tu places l’examen dans la période qu’elle a fixée, sans faire de calcul toi-même.",
+    "abreviation": "SA",
+    "synonymes": [],
+    "pieges": [
+      "SA (semaines d’aménorrhée) ≠ SG (semaines de grossesse) : il y a environ deux semaines d’écart.",
+      "a- (absence) + mén(o)- (règles) + -rrhée (écoulement) : l’aménorrhée est l’absence de règles."
+    ],
+    "lies": [
+      "gloss-date-des-dernieres-regles"
+    ]
+  },
+  {
+    "id": "gloss-date-des-dernieres-regles",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "grossesse"
+    ],
+    "terme": "Date des dernières règles",
+    "categorie": "sigles",
+    "definitionSimple": "Date du premier jour des dernières règles, qui sert à calculer le terme d’une grossesse.",
+    "definitionExamen": "Date du premier jour des dernières menstruations ; elle sert à dater la grossesse en semaines d’aménorrhée et à estimer la date d’accouchement, ensuite confirmée par l’échographie.",
+    "decomposition": [],
+    "exemple": "Lors de la prise de rendez-vous d’une patiente enceinte, le formulaire du cabinet demande la DDR : tu la notes telle que la patiente la donne, sans calculer toi-même le terme.",
+    "abreviation": "DDR",
+    "synonymes": [],
+    "pieges": [
+      "DDR (date des dernières règles) ≠ DPA (date prévue d’accouchement)."
+    ],
+    "lies": [
+      "gloss-semaine-d-amenorrhee"
+    ]
+  },
+  {
+    "id": "gloss-oeil-droit-oeil-gauche",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "ophtalmologie",
+      "latéralité"
+    ],
+    "terme": "Œil droit, œil gauche",
+    "categorie": "sigles",
+    "definitionSimple": "Abréviations utilisées en ophtalmologie pour préciser l’œil concerné.",
+    "definitionExamen": "Abréviations des ordonnances et des comptes rendus d’ophtalmologie et d’orthoptie : OD (œil droit), OG (œil gauche), ODG (les deux yeux).",
+    "decomposition": [],
+    "exemple": "Une patiente prend rendez-vous pour un examen prescrit « OG » : tu inscris « œil gauche » en toutes lettres dans le motif du rendez-vous.",
+    "abreviation": "OD / OG",
+    "synonymes": [],
+    "pieges": [
+      "Sur une ordonnance de lunettes rédigée en anglais, l’œil gauche est noté OS (oculus sinister) et non OG.",
+      "OD / OG (les yeux) ≠ D / G (les autres parties du corps)."
+    ],
+    "lies": [
+      "gloss-droit-gauche"
+    ]
+  },
+  {
+    "id": "gloss-membre-superieur-membre-inferieur",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "anatomie",
+      "latéralité"
+    ],
+    "terme": "Membre supérieur, membre inférieur",
+    "categorie": "sigles",
+    "definitionSimple": "MS désigne le bras entier (de l’épaule à la main), MI la jambe entière (de la hanche au pied).",
+    "definitionExamen": "Abréviations anatomiques courantes dans les comptes rendus : membre supérieur (épaule, bras, avant-bras, poignet, main) et membre inférieur (hanche, cuisse, genou, jambe, cheville, pied). On y ajoute souvent le côté : « MSD » (membre supérieur droit), « MIG » (membre inférieur gauche).",
+    "decomposition": [],
+    "exemple": "Le Dr Dupuis dicte « fracture du MIG » : dans le courrier, tu écris « membre inférieur gauche » si la charte du service demande de développer les abréviations.",
+    "abreviation": "MS / MI",
+    "synonymes": [],
+    "pieges": [
+      "En anatomie, la « jambe » ne va que du genou à la cheville : le membre inférieur comprend aussi la cuisse et le pied."
+    ],
+    "lies": [
+      "gloss-droit-gauche"
+    ]
+  },
+  {
+    "id": "gloss-prise-en-charge",
+    "competences": [
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-de-base-du-vocabulaire-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "sigle",
+      "dossier"
+    ],
+    "terme": "Prise en charge",
+    "categorie": "sigles",
+    "definitionSimple": "Ensemble des soins et de l’accompagnement organisés pour un patient.",
+    "definitionExamen": "Dans le langage médical, organisation des soins d’un patient (« PEC aux urgences », « PEC kiné ») ; dans le langage administratif, la même expression désigne le financement des soins par l’Assurance maladie ou la complémentaire.",
+    "decomposition": [],
+    "exemple": "Le médecin note « PEC en HDJ à prévoir » : tu comprends qu’il faut organiser une prise en charge en hôpital de jour et tu lui demandes les éléments nécessaires pour la programmer.",
+    "abreviation": "PEC",
+    "synonymes": [],
+    "pieges": [
+      "PEC médicale (les soins) ≠ prise en charge financière (le remboursement) : le contexte du document permet de trancher."
+    ],
+    "lies": []
+  }
+]

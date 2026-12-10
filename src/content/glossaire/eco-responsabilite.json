@@ -1,0 +1,425 @@
+[
+  {
+    "id": "gloss-dematerialisation",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables",
+      "cle:numeriser-des-documents"
+    ],
+    "niveau": 1,
+    "tags": [
+      "éco-responsabilité",
+      "numérique",
+      "papier"
+    ],
+    "terme": "Dématérialisation",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Remplacement des documents et des démarches sur papier par des fichiers et des échanges numériques.",
+    "definitionExamen": "Passage d’un support papier à un support numérique pour les documents (factures, comptes rendus, courriers) et les procédures (feuilles de soins électroniques, ordonnance numérique, messagerie sécurisée). Elle réduit la consommation de papier et facilite le partage, mais consomme aussi de l’énergie : elle doit s’accompagner de sobriété numérique, de sécurité et d’un classement rigoureux.",
+    "decomposition": [],
+    "exemple": "À la MSP, tu numérises les courriers reçus et tu les rattaches au dossier du patient dans DPI Horizon, puis tu traites l’original papier selon la procédure de la structure, au lieu de tenir un dossier papier en double.",
+    "synonymes": [],
+    "pieges": [
+      "Dématérialiser n’est pas automatiquement écologique : stocker des doublons, envoyer de grosses pièces jointes et garder des fichiers inutiles consomme de l’énergie."
+    ],
+    "lies": [
+      "gloss-sobriete-numerique",
+      "gloss-impression-raisonnee",
+      "gloss-numerisation"
+    ]
+  },
+  {
+    "id": "gloss-impression-raisonnee",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 1,
+    "tags": [
+      "éco-responsabilité",
+      "impression",
+      "papier"
+    ],
+    "terme": "Impression raisonnée",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Habitude de n’imprimer que ce qui est utile, et de la façon la plus économe.",
+    "definitionExamen": "Ensemble de réflexes pour limiter les impressions : se demander si l’impression est nécessaire, imprimer en recto verso et en noir et blanc, utiliser l’aperçu avant impression, imprimer plusieurs pages par feuille pour un document de travail, réutiliser en brouillon le papier imprimé d’un seul côté (jamais s’il contient des données de patients) et recycler le papier.",
+    "decomposition": [],
+    "exemple": "Avant d’imprimer le planning de la semaine, tu vérifies l’aperçu pour qu’il tienne sur une seule page, en noir et blanc et en recto verso.",
+    "synonymes": [],
+    "pieges": [
+      "Un document confidentiel ne sert jamais de brouillon : il se détruit (broyeur ou bac de destruction sécurisée)."
+    ],
+    "lies": [
+      "gloss-dematerialisation",
+      "gloss-tri-des-dechets"
+    ],
+    "source": {
+      "libelle": "ADEME — Agence de la transition écologique",
+      "url": "https://www.ademe.fr"
+    }
+  },
+  {
+    "id": "gloss-tri-des-dechets",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 1,
+    "tags": [
+      "éco-responsabilité",
+      "déchets",
+      "recyclage"
+    ],
+    "terme": "Tri des déchets",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Séparation des déchets selon leur type pour qu’ils soient recyclés ou éliminés dans la bonne filière.",
+    "definitionExamen": "Geste qui consiste à déposer chaque déchet dans le contenant prévu : papier et carton, emballages, déchets ménagers, déchets d’équipements électriques et électroniques, cartouches d’encre, piles et, dans les lieux de soins, déchets d’activités de soins à risques infectieux (DASRI) dans des emballages spécifiques. Les documents confidentiels suivent une filière de destruction sécurisée.",
+    "decomposition": [],
+    "exemple": "En fin de journée, tu mets les enveloppes vides au recyclage, les cartouches d’encre usagées dans le carton de collecte et les documents comportant des noms de patients dans le bac de destruction sécurisée.",
+    "synonymes": [
+      "tri sélectif"
+    ],
+    "pieges": [
+      "Un document avec des données de patients ne va jamais dans la poubelle à papier ordinaire, même pour être recyclé."
+    ],
+    "lies": [
+      "gloss-dasri",
+      "gloss-deee"
+    ],
+    "source": {
+      "libelle": "ADEME — Agence de la transition écologique",
+      "url": "https://www.ademe.fr"
+    }
+  },
+  {
+    "id": "gloss-dasri",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "déchets",
+      "hygiène",
+      "DASRI"
+    ],
+    "terme": "Déchets d’activités de soins à risques infectieux",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Déchets produits lors des soins qui peuvent transmettre une infection, comme les aiguilles ou les compresses souillées.",
+    "definitionExamen": "Déchets issus des activités de diagnostic, de suivi et de traitement qui présentent un risque infectieux (contact avec du sang ou des liquides biologiques), ainsi que les objets piquants, coupants ou tranchants (OPCT), même non contaminés. Ils sont éliminés dans des emballages spécifiques (souvent jaunes) et par une filière dédiée, sous la responsabilité de l’établissement ou du professionnel qui les produit.",
+    "decomposition": [],
+    "exemple": "Un patient dépose à l’accueil une bouteille contenant ses aiguilles usagées : tu ne la manipules pas, tu ne la jettes pas dans une poubelle ordinaire et tu demandes à un soignant de la prendre en charge selon la procédure.",
+    "abreviation": "DASRI",
+    "synonymes": [],
+    "pieges": [
+      "La secrétaire n’ouvre jamais un conteneur à DASRI et ne trie pas ces déchets : c’est le rôle des soignants formés.",
+      "Un déchet ordinaire ne va pas dans un emballage DASRI : cette filière est plus coûteuse et plus polluante."
+    ],
+    "lies": [
+      "gloss-tri-des-dechets"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, articles R1335-1 et suivants (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-deee",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 2,
+    "tags": [
+      "déchets",
+      "informatique",
+      "recyclage"
+    ],
+    "terme": "Déchets d’équipements électriques et électroniques",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Appareils électriques ou électroniques usagés (ordinateurs, imprimantes, téléphones…) qui doivent être collectés dans une filière spéciale.",
+    "definitionExamen": "Équipements fonctionnant à l’électricité ou avec des piles arrivés en fin de vie (ordinateurs, écrans, imprimantes, téléphones…). Ils contiennent des matières recyclables et des substances polluantes : ils ne vont jamais à la poubelle et sont repris par des filières de collecte dédiées. Avant leur départ, les supports de stockage doivent être effacés de façon sécurisée ou détruits.",
+    "decomposition": [],
+    "exemple": "L’ancien ordinateur de l’accueil va être remplacé : tu rappelles à ta responsable qu’il contient des données de patients ; son disque doit être effacé de façon sécurisée avant son départ dans la filière de recyclage.",
+    "abreviation": "DEEE",
+    "synonymes": [],
+    "pieges": [
+      "Mettre un ordinateur au recyclage sans effacer son disque peut entraîner une fuite de données de santé."
+    ],
+    "lies": [
+      "gloss-tri-des-dechets",
+      "gloss-sobriete-numerique"
+    ],
+    "source": {
+      "libelle": "ADEME — Agence de la transition écologique",
+      "url": "https://www.ademe.fr"
+    }
+  },
+  {
+    "id": "gloss-mise-en-veille",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 1,
+    "tags": [
+      "énergie",
+      "informatique",
+      "éco-responsabilité"
+    ],
+    "terme": "Mise en veille",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Mode d’économie d’énergie d’un appareil qui reste allumé mais consomme moins quand on ne s’en sert pas.",
+    "definitionExamen": "État de consommation réduite d’un ordinateur, d’un écran ou d’une imprimante, activé automatiquement après une période d’inactivité ou manuellement. Pour économiser l’énergie, on règle une mise en veille rapide, on éteint les écrans et les appareils en fin de journée et on évite les veilles inutiles la nuit et le week-end (multiprise à interrupteur), en respectant les consignes du service informatique.",
+    "decomposition": [],
+    "exemple": "Quand tu pars en pause déjeuner, tu verrouilles ta session ; le soir, tu éteins ton écran et l’imprimante de l’accueil, sauf consigne contraire du service informatique (mises à jour programmées la nuit).",
+    "synonymes": [],
+    "pieges": [
+      "Mise en veille (économie d’énergie) ≠ verrouillage de session (sécurité) : en quittant ton poste, tu verrouilles la session ; la veille seule ne protège pas toujours les données."
+    ],
+    "lies": [
+      "gloss-sobriete-numerique",
+      "gloss-verrouillage-session"
+    ],
+    "source": {
+      "libelle": "ADEME — Agence de la transition écologique",
+      "url": "https://www.ademe.fr"
+    }
+  },
+  {
+    "id": "gloss-sobriete-numerique",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 2,
+    "tags": [
+      "numérique responsable",
+      "éco-responsabilité"
+    ],
+    "terme": "Sobriété numérique",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Démarche qui consiste à utiliser le numérique de façon raisonnable pour réduire son impact sur l’environnement.",
+    "definitionExamen": "Démarche qui vise à réduire l’empreinte environnementale du numérique, dont une grande partie vient de la fabrication des équipements : garder et réparer ses appareils plus longtemps, limiter les envois de fichiers lourds (préférer un lien de partage sécurisé), supprimer les fichiers et courriels inutiles, éviter la vidéo quand l’audio suffit, éteindre les appareils inutilisés.",
+    "decomposition": [],
+    "exemple": "Pour une réunion d’équipe à distance, tu proposes une conférence téléphonique au lieu d’une visioconférence, et tu partages l’ordre du jour par un lien vers le dossier commun plutôt qu’en pièce jointe à chacun.",
+    "synonymes": [],
+    "pieges": [
+      "Le plus gros impact du numérique vient de la fabrication des appareils : prolonger leur durée de vie est un geste très efficace."
+    ],
+    "lies": [
+      "gloss-nettoyage-boite-mail",
+      "gloss-mise-en-veille",
+      "gloss-dematerialisation"
+    ],
+    "source": {
+      "libelle": "ADEME — Agence de la transition écologique",
+      "url": "https://www.ademe.fr"
+    }
+  },
+  {
+    "id": "gloss-nettoyage-boite-mail",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 1,
+    "tags": [
+      "messagerie",
+      "numérique responsable"
+    ],
+    "terme": "Nettoyage de la boîte mail",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Habitude de trier et de supprimer régulièrement les courriels inutiles et les pièces jointes en double.",
+    "definitionExamen": "Gestion régulière de la messagerie : se désabonner des listes inutiles, supprimer les courriels sans intérêt et les doublons, vider la corbeille et les courriers indésirables, classer dans des dossiers, enregistrer les pièces jointes utiles au bon endroit (dossier patient) plutôt que de les laisser dans la messagerie, en respectant les règles de conservation de la structure.",
+    "decomposition": [],
+    "exemple": "Chaque vendredi, tu enregistres dans DPI Horizon les comptes rendus reçus par MessSanté Pro, tu supprimes les publicités et tu te désabonnes des lettres d’information que personne ne lit.",
+    "synonymes": [
+      "gestion des courriels"
+    ],
+    "pieges": [
+      "Ne supprime pas un message qui doit être conservé (trace d’un échange avec un patient ou un professionnel) : vérifie d’abord qu’il est enregistré au bon endroit."
+    ],
+    "lies": [
+      "gloss-sobriete-numerique",
+      "gloss-dematerialisation"
+    ]
+  },
+  {
+    "id": "gloss-gestes-eco-responsables",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail",
+      "cle:mettre-en-pratique-des-gestes-eco-responsables"
+    ],
+    "niveau": 1,
+    "tags": [
+      "éco-responsabilité",
+      "environnement de travail"
+    ],
+    "terme": "Gestes éco-responsables",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Petites actions quotidiennes au travail qui réduisent la consommation d’énergie et de papier et la production de déchets.",
+    "definitionExamen": "Ensemble des comportements qui limitent l’impact environnemental du poste de travail : impression raisonnée, tri des déchets, extinction des appareils et des lumières, réglage raisonnable du chauffage et de la climatisation, sobriété numérique, réutilisation des fournitures, choix de produits durables, déplacements doux ou partagés.",
+    "decomposition": [],
+    "exemple": "En ouvrant le secrétariat, tu n’allumes que les lumières nécessaires, tu fermes la fenêtre quand le chauffage fonctionne et tu réutilises les chemises cartonnées des dossiers archivés.",
+    "synonymes": [],
+    "pieges": [],
+    "lies": [
+      "gloss-impression-raisonnee",
+      "gloss-tri-des-dechets",
+      "gloss-developpement-durable"
+    ],
+    "source": {
+      "libelle": "ADEME — Agence de la transition écologique",
+      "url": "https://www.ademe.fr"
+    }
+  },
+  {
+    "id": "gloss-developpement-durable",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail"
+    ],
+    "niveau": 2,
+    "tags": [
+      "développement durable",
+      "environnement"
+    ],
+    "terme": "Développement durable",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Développement qui répond aux besoins d’aujourd’hui sans empêcher les générations futures de répondre aux leurs.",
+    "definitionExamen": "Mode de développement « qui répond aux besoins du présent sans compromettre la capacité des générations futures de répondre aux leurs » (rapport Brundtland, 1987). Il concilie trois dimensions : environnementale, sociale et économique. Les établissements de santé l’intègrent dans leur politique (achats, énergie, déchets, transports).",
+    "decomposition": [],
+    "exemple": "L’hôpital lance un plan de développement durable : au secrétariat, tu y participes en réduisant les impressions, en triant les déchets et en proposant d’envoyer les convocations par voie électronique aux patients qui l’acceptent.",
+    "synonymes": [],
+    "pieges": [
+      "Le développement durable n’est pas seulement écologique : il comprend aussi une dimension sociale et une dimension économique."
+    ],
+    "lies": [
+      "gloss-rse",
+      "gloss-gestes-eco-responsables"
+    ],
+    "source": {
+      "libelle": "Ministère de la Transition écologique",
+      "url": "https://www.ecologie.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-rse",
+    "competences": [
+      "CP2",
+      "CP4",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-gestes-eco-responsables-dans-l-environnement-de-travail",
+      "cle:connaissance-des-gestes-eco-responsables-dans-son-environnement-de-travail"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RSE",
+      "développement durable",
+      "organisation"
+    ],
+    "terme": "Responsabilité sociétale des entreprises",
+    "categorie": "eco-responsabilite",
+    "definitionSimple": "Engagement d’une entreprise ou d’une organisation à prendre en compte l’environnement et les personnes dans ses activités, au-delà de ses obligations.",
+    "definitionExamen": "Intégration volontaire, par une organisation, des préoccupations sociales, environnementales et économiques dans ses activités et dans ses relations avec ses parties prenantes (salariés, patients, fournisseurs, territoire). C’est l’application du développement durable à l’échelle de l’organisation.",
+    "decomposition": [],
+    "exemple": "Dans le cadre de sa démarche RSE, la clinique choisit des fournitures recyclées, encourage le covoiturage du personnel et forme les secrétaires à l’accueil des personnes handicapées.",
+    "abreviation": "RSE",
+    "synonymes": [
+      "responsabilité sociétale des organisations (RSO)"
+    ],
+    "pieges": [
+      "Le « S » de RSE veut dire « sociétale » (impact sur toute la société), et pas seulement « sociale »."
+    ],
+    "lies": [
+      "gloss-developpement-durable",
+      "gloss-gestes-eco-responsables"
+    ],
+    "source": {
+      "libelle": "Ministère de l’Économie — Responsabilité sociétale des entreprises",
+      "url": "https://www.economie.gouv.fr"
+    }
+  }
+]

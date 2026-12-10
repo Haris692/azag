@@ -1,0 +1,1111 @@
+[
+  {
+    "id": "gloss-agence-regionale-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ARS",
+      "État",
+      "région"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Agence régionale de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Établissement public de l’État qui pilote la politique de santé dans chaque région.",
+    "definitionExamen": "Créées par la loi Hôpital, patients, santé et territoires (HPST) de 2009, les ARS mettent en œuvre la politique de santé dans la région : organisation de l’offre de soins (autorisations, financements), prévention, veille et sécurité sanitaires, accompagnement du secteur médico-social. Elles sont placées sous la tutelle des ministres chargés de la santé et des affaires sociales.",
+    "decomposition": [],
+    "exemple": "La MSP des Tilleuls a obtenu un financement de l’ARS Auvergne-Rhône-Alpes pour son projet de santé : tu classes la convention dans le dossier administratif de la structure.",
+    "abreviation": "ARS",
+    "synonymes": [],
+    "pieges": [
+      "ARS (État, échelon régional) ≠ CPAM (Assurance maladie, échelon local)."
+    ],
+    "lies": [
+      "gloss-loi-hopital-patients-sante-et-territoires",
+      "gloss-ministere-charge-de-la-sante"
+    ]
+  },
+  {
+    "id": "gloss-caisse-nationale-de-l-assurance-maladie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-regimes-principaux-et-des-regimes-speciaux-de-prise-en-charge",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "CNAM",
+      "Assurance maladie"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Caisse nationale de l’Assurance maladie",
+    "categorie": "organisation",
+    "definitionSimple": "Tête de réseau nationale de l’Assurance maladie du régime général.",
+    "definitionExamen": "Établissement public national qui pilote le réseau des CPAM et définit les orientations de l’Assurance maladie du régime général. Avec les autres régimes, réunis dans l’Union nationale des caisses d’assurance maladie (UNCAM), elle négocie les conventions avec les professionnels de santé.",
+    "decomposition": [],
+    "exemple": "Le site ameli.fr, édité par l’Assurance maladie, publie les tarifs conventionnels : c’est une source fiable quand tu dois vérifier un tarif.",
+    "abreviation": "CNAM",
+    "synonymes": [
+      "Assurance maladie (tête de réseau)"
+    ],
+    "pieges": [
+      "CNAM (Caisse nationale de l’Assurance maladie) ≠ Cnam (Conservatoire national des arts et métiers).",
+      "CNAM (nationale) ≠ CPAM (locale)."
+    ],
+    "lies": [
+      "gloss-cpam",
+      "gloss-convention-medicale"
+    ]
+  },
+  {
+    "id": "gloss-haute-autorite-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "HAS",
+      "qualité"
+    ],
+    "source": {
+      "libelle": "Haute Autorité de santé — has-sante.fr",
+      "url": "https://www.has-sante.fr"
+    },
+    "terme": "Haute Autorité de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Autorité publique indépendante qui évalue les soins et certifie la qualité des établissements de santé.",
+    "definitionExamen": "Autorité publique indépendante à caractère scientifique, créée en 2004. Elle évalue les médicaments, dispositifs médicaux et actes en vue de leur remboursement, élabore des recommandations de bonne pratique et certifie les établissements de santé.",
+    "decomposition": [],
+    "exemple": "Le CH des Quatre-Vents prépare la visite de certification de la HAS : tu vérifies que les procédures d’identitovigilance de ton secrétariat sont à jour et appliquées.",
+    "abreviation": "HAS",
+    "synonymes": [],
+    "pieges": [
+      "HAS (évaluation, recommandations, certification) ≠ ANSM (sécurité des médicaments et produits de santé)."
+    ],
+    "lies": [
+      "gloss-agence-nationale-de-securite-du-medicament",
+      "gloss-agence-regionale-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-agence-nationale-de-securite-du-medicament",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ANSM",
+      "médicament",
+      "vigilances"
+    ],
+    "source": {
+      "libelle": "ANSM — ansm.sante.fr",
+      "url": "https://ansm.sante.fr"
+    },
+    "terme": "Agence nationale de sécurité du médicament et des produits de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Agence de l’État qui contrôle la sécurité des médicaments et des produits de santé.",
+    "definitionExamen": "Établissement public créé en 2012, qui a succédé à l’Afssaps. Elle autorise la mise sur le marché de nombreux produits de santé, surveille leurs effets indésirables (pharmacovigilance, matériovigilance…) et peut suspendre ou retirer un produit, ou diffuser des alertes.",
+    "decomposition": [],
+    "exemple": "Une alerte de l’ANSM concerne un lot de dispositifs médicaux utilisé à la MSP : tu transmets immédiatement l’information au médecin référent, qui décide de la conduite à tenir.",
+    "abreviation": "ANSM",
+    "synonymes": [],
+    "pieges": [
+      "ANSM (sécurité des produits) ≠ HAS (évaluation pour le remboursement et qualité des soins)."
+    ],
+    "lies": [
+      "gloss-haute-autorite-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-commission-nationale-de-l-informatique-et-des-libertes",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "CNIL",
+      "données personnelles"
+    ],
+    "source": {
+      "libelle": "CNIL — cnil.fr",
+      "url": "https://www.cnil.fr"
+    },
+    "terme": "Commission nationale de l’informatique et des libertés",
+    "categorie": "organisation",
+    "definitionSimple": "Autorité indépendante qui veille à la protection des données personnelles.",
+    "definitionExamen": "Autorité administrative indépendante créée en 1978. Elle informe et conseille sur la protection des données personnelles, contrôle l’application du RGPD et de la loi Informatique et libertés, reçoit les plaintes et peut sanctionner les organismes, y compris les structures de santé.",
+    "decomposition": [],
+    "exemple": "Un patient menace de « saisir la CNIL » parce qu’on lui demande sa date de naissance : tu restes calme, tu expliques que cette donnée sert à l’identifier sans erreur et tu informes ta responsable.",
+    "abreviation": "CNIL",
+    "synonymes": [],
+    "pieges": [
+      "CNIL (protection des données personnelles) ≠ Ordre des médecins (déontologie médicale)."
+    ],
+    "lies": [
+      "gloss-ordre-des-medecins"
+    ]
+  },
+  {
+    "id": "gloss-ministere-charge-de-la-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "État",
+      "ministère"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Ministère chargé de la santé",
+    "categorie": "organisation",
+    "definitionSimple": "Ministère qui prépare et met en œuvre la politique de santé du Gouvernement.",
+    "definitionExamen": "Administration centrale de l’État qui définit la politique nationale de santé, prépare les lois et les règlements (code de la santé publique), fixe certains tarifs et forfaits par arrêté et exerce la tutelle des ARS et de plusieurs agences. Son intitulé exact change selon les gouvernements.",
+    "decomposition": [],
+    "exemple": "Un arrêté ministériel modifie le montant du forfait journalier : ta responsable met à jour l’affichage du bureau des admissions et le paramétrage du logiciel.",
+    "synonymes": [
+      "ministère de la Santé"
+    ],
+    "pieges": [
+      "Le ministère fixe des règles ; ce sont les caisses d’assurance maladie qui remboursent."
+    ],
+    "lies": [
+      "gloss-agence-regionale-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-groupement-hospitalier-de-territoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "GHT",
+      "hôpital public"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Groupement hospitalier de territoire",
+    "categorie": "organisation",
+    "definitionSimple": "Regroupement obligatoire des hôpitaux publics d’un même territoire pour mieux coordonner leurs soins.",
+    "definitionExamen": "Dispositif créé par la loi de modernisation de notre système de santé de 2016 : les établissements publics de santé d’un territoire élaborent un projet médical partagé et mutualisent certaines fonctions (achats, information médicale, système d’information…) autour d’un établissement support.",
+    "decomposition": [],
+    "exemple": "Le CH des Quatre-Vents fait partie d’un GHT : un patient peut être transféré vers l’établissement support du groupement pour une prise en charge plus spécialisée.",
+    "abreviation": "GHT",
+    "synonymes": [],
+    "pieges": [
+      "GHT (hôpitaux publics) ≠ CPTS (professionnels de ville)."
+    ],
+    "lies": [
+      "gloss-communaute-professionnelle-territoriale-de-sante",
+      "gloss-etablissement-public-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-communaute-professionnelle-territoriale-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "CPTS",
+      "ville",
+      "coordination"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — ameli.fr",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Communauté professionnelle territoriale de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Réseau de professionnels de santé d’un même territoire qui s’organisent ensemble pour mieux soigner la population.",
+    "definitionExamen": "Organisation créée à l’initiative des professionnels de santé d’un territoire (médecins, infirmiers, pharmaciens, kinésithérapeutes…, avec parfois des établissements) pour remplir des missions de santé publique : faciliter l’accès à un médecin traitant, organiser les soins non programmés, fluidifier les parcours, développer la prévention.",
+    "decomposition": [],
+    "exemple": "Un nouvel habitant cherche un médecin traitant mais les médecins de la MSP ne prennent plus de nouveaux patients : tu lui donnes les coordonnées de la CPTS du secteur.",
+    "abreviation": "CPTS",
+    "synonymes": [],
+    "pieges": [
+      "CPTS (réseau de professionnels sur un territoire) ≠ MSP (lieu d’exercice regroupé)."
+    ],
+    "lies": [
+      "gloss-maison-de-sante-pluriprofessionnelle",
+      "gloss-medecine-de-ville"
+    ]
+  },
+  {
+    "id": "gloss-maison-de-sante-pluriprofessionnelle",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "MSP",
+      "ville",
+      "exercice coordonné"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Maison de santé pluriprofessionnelle",
+    "categorie": "organisation",
+    "definitionSimple": "Structure où travaillent ensemble des médecins et d’autres professionnels de santé, le plus souvent libéraux, autour d’un projet de santé commun.",
+    "definitionExamen": "Structure d’exercice coordonné qui regroupe des médecins généralistes et des professionnels paramédicaux (parfois des spécialistes ou des pharmaciens), le plus souvent libéraux. Ils élaborent un projet de santé commun et partagent des moyens (secrétariat, locaux, système d’information).",
+    "decomposition": [],
+    "exemple": "À la MSP des Tilleuls, tu assures l’accueil commun des médecins, de la sage-femme, de l’infirmière et du kinésithérapeute.",
+    "abreviation": "MSP",
+    "synonymes": [
+      "maison de santé"
+    ],
+    "pieges": [
+      "MSP (professionnels le plus souvent libéraux) ≠ centre de santé (professionnels salariés)."
+    ],
+    "lies": [
+      "gloss-centre-de-sante",
+      "gloss-communaute-professionnelle-territoriale-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-centre-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ville",
+      "salariés"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Centre de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Structure de soins de proximité où les professionnels de santé sont salariés.",
+    "definitionExamen": "Structure sanitaire de proximité, gérée par exemple par une collectivité, une association, une mutuelle ou un établissement de santé, dans laquelle les professionnels sont salariés. Elle assure des soins de premier recours et souvent des actions de prévention, et pratique le tiers payant.",
+    "decomposition": [],
+    "exemple": "Un patient demande la différence entre la MSP et le centre de santé municipal voisin : tu expliques que, là-bas, les médecins sont salariés de la commune.",
+    "synonymes": [],
+    "pieges": [
+      "Centre de santé (soins de ville) ≠ centre hospitalier (hôpital)."
+    ],
+    "lies": [
+      "gloss-maison-de-sante-pluriprofessionnelle",
+      "gloss-medecine-de-ville"
+    ]
+  },
+  {
+    "id": "gloss-permanence-d-acces-aux-soins-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-permanences-d-acces-aux-soins-de-sante",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "PASS",
+      "précarité",
+      "orientation"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Permanence d’accès aux soins de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Service d’un hôpital qui accueille et soigne les personnes en situation de précarité, même sans couverture santé.",
+    "definitionExamen": "Dispositif hospitalier issu de la loi de lutte contre les exclusions de 1998. Il offre aux personnes démunies un accès aux soins (consultations, examens, médicaments) et un accompagnement social pour ouvrir ou faire valoir leurs droits (PUMa, C2S, AME). Il existe des PASS généralistes et des PASS spécialisées (dentaires, psychiatriques…).",
+    "decomposition": [],
+    "exemple": "Un homme sans couverture sociale se présente à la MSP pour une douleur dentaire, sans urgence vitale : tu le reçois avec respect et tu l’orientes vers la PASS de l’hôpital le plus proche, où il pourra être soigné et aidé dans ses démarches.",
+    "abreviation": "PASS",
+    "synonymes": [],
+    "pieges": [
+      "PASS (accès aux soins des personnes en précarité) ≠ PDSA (médecins de garde le soir et le week-end)."
+    ],
+    "lies": [
+      "gloss-permanence-des-soins-ambulatoires",
+      "gloss-aide-medicale-de-l-etat",
+      "gloss-complementaire-sante-solidaire"
+    ]
+  },
+  {
+    "id": "gloss-etablissement-public-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "hôpital public",
+      "statuts"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Établissement public de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Hôpital public, c’est-à-dire établissement de santé géré par une personne publique.",
+    "definitionExamen": "Personne morale de droit public dotée de l’autonomie administrative et financière (centre hospitalier, centre hospitalier universitaire, centre hospitalier spécialisé…). Il assure le service public hospitalier : accueil de tous, permanence des soins, absence de dépassement d’honoraires dans ce cadre. Il est dirigé par un directeur, avec un directoire et un conseil de surveillance.",
+    "decomposition": [],
+    "exemple": "Le CH des Quatre-Vents est un établissement public de santé : son service des urgences accueille tout patient, à toute heure.",
+    "synonymes": [
+      "hôpital public"
+    ],
+    "pieges": [
+      "Trois statuts à distinguer : public, privé d’intérêt collectif (ESPIC), privé à but lucratif (clinique)."
+    ],
+    "lies": [
+      "gloss-etablissement-de-sante-prive-d-interet-collectif",
+      "gloss-clinique",
+      "gloss-centre-hospitalier-universitaire"
+    ]
+  },
+  {
+    "id": "gloss-etablissement-de-sante-prive-d-interet-collectif",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ESPIC",
+      "statuts"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Établissement de santé privé d’intérêt collectif",
+    "categorie": "organisation",
+    "definitionSimple": "Établissement de santé privé à but non lucratif qui participe au service public hospitalier.",
+    "definitionExamen": "Établissement privé non lucratif (géré par une association, une fondation, une mutuelle…), par exemple un centre de lutte contre le cancer. Il assure le service public hospitalier dans les mêmes conditions que l’hôpital public, notamment sans dépassement d’honoraires.",
+    "decomposition": [],
+    "exemple": "Une patiente est adressée dans un centre de lutte contre le cancer : tu lui précises, si elle le demande, qu’il s’agit d’un établissement privé à but non lucratif.",
+    "abreviation": "ESPIC",
+    "synonymes": [
+      "établissement privé à but non lucratif"
+    ],
+    "pieges": [
+      "ESPIC = privé mais non lucratif ; une clinique est en général privée à but lucratif."
+    ],
+    "lies": [
+      "gloss-etablissement-public-de-sante",
+      "gloss-clinique"
+    ]
+  },
+  {
+    "id": "gloss-clinique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "privé",
+      "statuts"
+    ],
+    "terme": "Clinique",
+    "categorie": "organisation",
+    "definitionSimple": "Établissement de santé privé, le plus souvent à but lucratif.",
+    "definitionExamen": "Nom courant d’un établissement de santé privé à but lucratif, géré par une société commerciale. Les soins y sont remboursés par l’Assurance maladie sur la base des tarifs de la Sécurité sociale ; les médecins libéraux qui y exercent peuvent pratiquer des dépassements d’honoraires selon leur secteur.",
+    "decomposition": [],
+    "exemple": "Un patient hésite entre une intervention au CH des Quatre-Vents et dans une clinique : sans le conseiller sur le choix, tu l’invites à se renseigner sur les éventuels dépassements d’honoraires.",
+    "synonymes": [
+      "établissement de santé privé à but lucratif",
+      "établissement privé commercial"
+    ],
+    "pieges": [
+      "À l’hôpital, « clinique » qualifie aussi ce qui concerne l’examen direct du patient (« examen clinique », « service clinique ») : le sens dépend du contexte."
+    ],
+    "lies": [
+      "gloss-etablissement-public-de-sante",
+      "gloss-etablissement-de-sante-prive-d-interet-collectif"
+    ]
+  },
+  {
+    "id": "gloss-centre-hospitalier-universitaire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "CHU",
+      "hôpital public"
+    ],
+    "terme": "Centre hospitalier universitaire",
+    "categorie": "organisation",
+    "definitionSimple": "Grand hôpital public lié à une université, qui soigne, forme les futurs médecins et fait de la recherche.",
+    "definitionExamen": "Centre hospitalier régional lié par convention à une université (faculté de médecine, de pharmacie…). Il assure les soins, y compris les plus spécialisés, l’enseignement et la recherche.",
+    "decomposition": [],
+    "exemple": "Le Dr Vidal adresse un patient au CHU pour un avis très spécialisé : tu transmets son courrier et les comptes rendus par messagerie sécurisée.",
+    "abreviation": "CHU",
+    "synonymes": [],
+    "pieges": [
+      "CH (centre hospitalier) ≠ CHU (avec des missions d’enseignement et de recherche)."
+    ],
+    "lies": [
+      "gloss-etablissement-public-de-sante",
+      "gloss-groupement-hospitalier-de-territoire"
+    ]
+  },
+  {
+    "id": "gloss-numero-d-appel-du-samu",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:evaluer-le-degre-d-urgence-d-une-situation",
+      "cle:gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "SAMU",
+      "15",
+      "urgence"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Numéro d’appel du SAMU",
+    "categorie": "organisation",
+    "definitionSimple": "Numéro gratuit à composer en France pour toute urgence médicale : il aboutit au SAMU.",
+    "definitionExamen": "Numéro national gratuit, joignable jour et nuit, qui aboutit au centre de régulation du SAMU : un médecin régulateur évalue la situation et décide de la réponse adaptée (conseil, médecin de garde, ambulance, équipe mobile d’urgence, orientation vers les urgences). Selon les territoires, il donne aussi accès à la permanence des soins.",
+    "decomposition": [],
+    "exemple": "Un patient fait un malaise dans la salle d’attente de la MSP : tu préviens immédiatement un médecin et tu composes le 15, comme le prévoit la procédure d’accueil.",
+    "abreviation": "15",
+    "synonymes": [
+      "le 15",
+      "centre 15"
+    ],
+    "pieges": [
+      "15 (SAMU, urgence médicale) ≠ 18 (pompiers) ≠ 17 (police) ≠ 112 (numéro d’urgence européen).",
+      "Le secrétariat ne pose pas de diagnostic : en cas de doute sur la gravité, il oriente vers le 15 et prévient un médecin."
+    ],
+    "lies": [
+      "gloss-numero-d-appel-d-urgence-europeen",
+      "gloss-permanence-des-soins-ambulatoires"
+    ]
+  },
+  {
+    "id": "gloss-numero-d-appel-d-urgence-europeen",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:evaluer-le-degre-d-urgence-d-une-situation",
+      "cle:gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-de-base-du-vocabulaire-anglais-de-l-accueil"
+    ],
+    "niveau": 1,
+    "tags": [
+      "112",
+      "urgence",
+      "anglais"
+    ],
+    "terme": "Numéro d’appel d’urgence européen",
+    "categorie": "organisation",
+    "definitionSimple": "Numéro gratuit pour appeler les secours dans tous les pays de l’Union européenne.",
+    "definitionExamen": "Numéro d’urgence unique et gratuit, joignable depuis un téléphone fixe ou mobile dans tous les pays de l’Union européenne. En France, l’appel est dirigé vers un centre de traitement des appels d’urgence (pompiers ou SAMU), qui se coordonnent.",
+    "decomposition": [],
+    "exemple": "Une touriste anglaise demande quel numéro appeler en cas d’urgence : tu lui indiques le 112, valable dans toute l’Union européenne.",
+    "abreviation": "112",
+    "anglais": {
+      "terme": "emergency number",
+      "exemple": "In an emergency, dial 112."
+    },
+    "synonymes": [
+      "112"
+    ],
+    "pieges": [
+      "Pour une urgence médicale en France, le 15 reste le numéro direct du SAMU."
+    ],
+    "lies": [
+      "gloss-numero-d-appel-du-samu",
+      "gloss-numero-d-urgence-pour-les-personnes-sourdes-ou-malentendantes"
+    ]
+  },
+  {
+    "id": "gloss-numero-d-urgence-pour-les-personnes-sourdes-ou-malentendantes",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:evaluer-le-degre-d-urgence-d-une-situation",
+      "cle:gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-de-l-accessibilite-universelle-pour-tous"
+    ],
+    "niveau": 1,
+    "tags": [
+      "114",
+      "urgence",
+      "handicap"
+    ],
+    "terme": "Numéro d’urgence pour les personnes sourdes ou malentendantes",
+    "categorie": "organisation",
+    "definitionSimple": "Numéro d’urgence joignable par SMS, visio ou tchat pour les personnes qui ne peuvent pas téléphoner.",
+    "definitionExamen": "Numéro national d’urgence, gratuit, destiné aux personnes sourdes, malentendantes, aphasiques ou ayant des difficultés à parler. Il est joignable par SMS, visiophonie ou tchat et transmet l’alerte au service compétent (SAMU, police, pompiers). Il peut aussi être utilisé par une personne qui ne peut pas parler sans se mettre en danger.",
+    "decomposition": [],
+    "exemple": "Un patient sourd de la MSP te demande comment joindre les secours la nuit : tu lui indiques le 114, joignable par SMS ou en visio.",
+    "abreviation": "114",
+    "synonymes": [
+      "114"
+    ],
+    "pieges": [
+      "Le 114 n’est pas un numéro « moins urgent » : il donne accès aux mêmes services que le 15, le 17 ou le 18."
+    ],
+    "lies": [
+      "gloss-numero-d-appel-d-urgence-europeen",
+      "gloss-numero-d-appel-du-samu"
+    ]
+  },
+  {
+    "id": "gloss-permanence-des-soins-ambulatoires",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:evaluer-le-degre-d-urgence-d-une-situation",
+      "cle:gerer-une-situation-d-urgence-dans-la-limite-de-ses-responsabilites",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "PDSA",
+      "garde",
+      "soins non programmés"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier le numéro d’accès à la permanence des soins dans la région de la structure (15 ou 116 117 selon les territoires).",
+    "terme": "Permanence des soins ambulatoires",
+    "categorie": "organisation",
+    "definitionSimple": "Organisation des médecins de garde le soir, la nuit, le week-end et les jours fériés, quand les cabinets sont fermés.",
+    "definitionExamen": "Mission de service public organisée par l’ARS : en dehors des heures d’ouverture des cabinets, des médecins libéraux assurent des gardes, accessibles après régulation médicale par le 15 ou par le numéro national de permanence des soins (116 117) là où il est déployé.",
+    "decomposition": [],
+    "exemple": "Sur le répondeur de la MSP, tu enregistres le numéro de la permanence des soins du territoire et tu rappelles qu’en cas d’urgence vitale il faut composer le 15.",
+    "abreviation": "PDSA",
+    "synonymes": [
+      "garde médicale"
+    ],
+    "pieges": [
+      "PDSA (médecins de garde de ville) ≠ PASS (accès aux soins des personnes en précarité) ≠ service des urgences de l’hôpital."
+    ],
+    "lies": [
+      "gloss-numero-d-appel-du-samu",
+      "gloss-permanence-d-acces-aux-soins-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-medecine-de-ville",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ville",
+      "ambulatoire"
+    ],
+    "terme": "Médecine de ville",
+    "categorie": "organisation",
+    "definitionSimple": "Ensemble des soins donnés en dehors de l’hôpital, dans les cabinets, maisons ou centres de santé.",
+    "definitionExamen": "Soins de premier recours et de spécialité délivrés en ambulatoire par des professionnels libéraux ou salariés (cabinets, MSP, centres de santé), par opposition à la médecine hospitalière. Elle est financée principalement à l’acte, selon les conventions avec l’Assurance maladie.",
+    "decomposition": [],
+    "exemple": "Après son hospitalisation, M. Lefort est suivi en médecine de ville par son médecin traitant de la MSP : tu enregistres dans son dossier la lettre de liaison reçue du CH.",
+    "synonymes": [
+      "soins de ville",
+      "médecine ambulatoire"
+    ],
+    "pieges": [
+      "« De ville » ne veut pas dire « en ville » : un cabinet rural fait aussi partie de la médecine de ville."
+    ],
+    "lies": [
+      "gloss-maison-de-sante-pluriprofessionnelle",
+      "gloss-centre-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-ordre-des-medecins",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "ordre",
+      "déontologie"
+    ],
+    "terme": "Ordre des médecins",
+    "categorie": "organisation",
+    "definitionSimple": "Organisme professionnel auquel tout médecin doit être inscrit pour exercer en France.",
+    "definitionExamen": "Ordre professionnel composé d’un conseil national et de conseils régionaux et départementaux. Il tient le tableau des médecins autorisés à exercer, veille au respect du code de déontologie médicale et exerce une juridiction disciplinaire. D’autres professions ont leur propre ordre (infirmiers, masseurs-kinésithérapeutes, sages-femmes, pharmaciens…).",
+    "decomposition": [],
+    "exemple": "Une patiente veut se plaindre du comportement d’un praticien : tu l’écoutes, tu informes ta responsable et, si elle le souhaite, tu lui indiques qu’elle peut aussi s’adresser au conseil départemental de l’ordre.",
+    "synonymes": [
+      "Conseil de l’ordre des médecins"
+    ],
+    "pieges": [
+      "L’Ordre veille à la déontologie ; il ne fixe pas les tarifs (c’est la convention avec l’Assurance maladie)."
+    ],
+    "lies": [
+      "gloss-repertoire-partage-des-professionnels-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-repertoire-partage-des-professionnels-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RPPS",
+      "identification"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé — esante.gouv.fr",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Répertoire partagé des professionnels de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Fichier national qui identifie chaque professionnel de santé par un numéro unique.",
+    "definitionExamen": "Répertoire de référence des professionnels de santé, alimenté notamment par les ordres. Chaque professionnel y reçoit un identifiant de 11 chiffres, utilisé sur les ordonnances, les cartes CPS et dans les échanges électroniques. Il remplace progressivement l’ancien répertoire ADELI pour les professions qui y étaient enregistrées.",
+    "decomposition": [],
+    "exemple": "En préparant un courrier d’adressage, tu vérifies que le numéro RPPS du Dr Girard figure bien dans l’en-tête.",
+    "abreviation": "RPPS",
+    "synonymes": [
+      "numéro RPPS"
+    ],
+    "pieges": [
+      "Numéro RPPS (professionnel) ≠ numéro FINESS (établissement) ≠ NIR (patient)."
+    ],
+    "lies": [
+      "gloss-fichier-national-des-etablissements-sanitaires-et-sociaux",
+      "gloss-ordre-des-medecins"
+    ]
+  },
+  {
+    "id": "gloss-fichier-national-des-etablissements-sanitaires-et-sociaux",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "FINESS",
+      "identification"
+    ],
+    "source": {
+      "libelle": "Ministère chargé de la santé — sante.gouv.fr",
+      "url": "https://sante.gouv.fr"
+    },
+    "terme": "Fichier national des établissements sanitaires et sociaux",
+    "categorie": "organisation",
+    "definitionSimple": "Fichier national qui attribue un numéro à chaque établissement sanitaire, social ou médico-social.",
+    "definitionExamen": "Répertoire national tenu par le ministère chargé de la santé, qui recense les établissements et structures sanitaires, sociaux et médico-sociaux (hôpitaux, cliniques, EHPAD, centres de santé…) et leur attribue un numéro FINESS, utilisé notamment pour la facturation et les échanges.",
+    "decomposition": [],
+    "exemple": "Sur les factures du CH des Quatre-Vents, le numéro FINESS identifie l’établissement auprès de l’Assurance maladie.",
+    "abreviation": "FINESS",
+    "synonymes": [
+      "numéro FINESS"
+    ],
+    "pieges": [
+      "Un même organisme peut avoir un FINESS juridique (l’entité) et un ou plusieurs FINESS géographiques (ses sites)."
+    ],
+    "lies": [
+      "gloss-repertoire-partage-des-professionnels-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-etablissement-d-hebergement-pour-personnes-agees-dependantes",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "EHPAD",
+      "médico-social"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Établissement d’hébergement pour personnes âgées dépendantes",
+    "categorie": "organisation",
+    "definitionSimple": "Maison de retraite médicalisée qui accueille des personnes âgées ayant perdu de l’autonomie.",
+    "definitionExamen": "Établissement médico-social qui héberge des personnes âgées dépendantes et leur assure des soins et un accompagnement quotidiens. Il dispose d’un médecin coordonnateur et d’une équipe soignante ; il est autorisé et financé conjointement par l’ARS et le conseil départemental.",
+    "decomposition": [],
+    "exemple": "L’EHPAD voisin appelle pour un rendez-vous d’une résidente chez le Dr Morel : tu notes le nom de l’infirmière référente et tu demandes qui accompagnera la patiente.",
+    "abreviation": "EHPAD",
+    "synonymes": [
+      "maison de retraite médicalisée"
+    ],
+    "pieges": [
+      "EHPAD (médico-social, hébergement durable) ≠ SMR (sanitaire, séjour de réadaptation)."
+    ],
+    "lies": [
+      "gloss-soins-medicaux-et-de-readaptation"
+    ]
+  },
+  {
+    "id": "gloss-centre-medico-psychologique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "CMP",
+      "santé mentale"
+    ],
+    "terme": "Centre médico-psychologique",
+    "categorie": "organisation",
+    "definitionSimple": "Lieu public de consultations en santé mentale, rattaché à un hôpital, pour les enfants ou les adultes.",
+    "definitionExamen": "Structure de soins ambulatoires du secteur de psychiatrie publique, rattachée à un établissement de santé. Elle propose des consultations, un suivi et des actions de prévention, sans avance de frais pour le patient.",
+    "decomposition": [],
+    "exemple": "Un parent cherche une consultation en santé mentale pour son adolescent : selon la consigne du médecin, tu lui donnes les coordonnées du CMP de son secteur.",
+    "abreviation": "CMP",
+    "synonymes": [],
+    "pieges": [
+      "CMP (santé mentale, sanitaire public) ≠ CMPP (centre médico-psycho-pédagogique, médico-social)."
+    ],
+    "lies": [
+      "gloss-etablissement-public-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-protection-maternelle-et-infantile",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "PMI",
+      "prévention",
+      "enfants"
+    ],
+    "source": {
+      "libelle": "Service-Public.fr",
+      "url": "https://www.service-public.gouv.fr"
+    },
+    "terme": "Protection maternelle et infantile",
+    "categorie": "organisation",
+    "definitionSimple": "Service du département qui suit gratuitement les futurs parents, les femmes enceintes et les jeunes enfants.",
+    "definitionExamen": "Service départemental de prévention et de promotion de la santé : consultations prénatales et postnatales, suivi médical préventif et vaccinations des jeunes enfants, planification familiale, agrément des assistants maternels.",
+    "decomposition": [],
+    "exemple": "Une jeune maman demande où faire vacciner son bébé : en plus de la pédiatre de la MSP, tu peux lui indiquer le centre de PMI de son quartier.",
+    "abreviation": "PMI",
+    "synonymes": [],
+    "pieges": [
+      "La PMI dépend du conseil départemental, ni de l’hôpital ni de l’Assurance maladie."
+    ],
+    "lies": [
+      "gloss-medecine-de-ville"
+    ]
+  },
+  {
+    "id": "gloss-loi-hopital-patients-sante-et-territoires",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "lois",
+      "HPST"
+    ],
+    "source": {
+      "libelle": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "terme": "Loi Hôpital, patients, santé et territoires",
+    "categorie": "organisation",
+    "definitionSimple": "Loi de 2009 qui a réorganisé l’hôpital et créé les agences régionales de santé.",
+    "definitionExamen": "Loi du 21 juillet 2009 portant réforme de l’hôpital et relative aux patients, à la santé et aux territoires. Elle a créé les ARS, modifié la gouvernance des hôpitaux publics (directeur, directoire, conseil de surveillance), encouragé les coopérations entre établissements et organisé l’accès aux soins de premier recours.",
+    "decomposition": [],
+    "exemple": "En révisant pour l’examen, tu relies la création de l’ARS qui finance les projets de la MSP à la loi HPST de 2009.",
+    "abreviation": "HPST",
+    "synonymes": [
+      "loi Bachelot"
+    ],
+    "pieges": [
+      "Loi HPST (2009, organisation du système de santé) ≠ loi du 4 mars 2002 (droits des malades)."
+    ],
+    "lies": [
+      "gloss-agence-regionale-de-sante",
+      "gloss-loi-de-modernisation-de-notre-systeme-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-loi-de-modernisation-de-notre-systeme-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP5"
+    ],
+    "couvre": [
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "lois"
+    ],
+    "source": {
+      "libelle": "Légifrance",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "terme": "Loi de modernisation de notre système de santé",
+    "categorie": "organisation",
+    "definitionSimple": "Loi de 2016 qui a notamment créé les GHT et les CPTS.",
+    "definitionExamen": "Loi du 26 janvier 2016 qui a notamment créé les groupements hospitaliers de territoire (GHT) et les communautés professionnelles territoriales de santé (CPTS), redéfini le service public hospitalier et renforcé l’information transmise à la sortie d’hospitalisation (lettre de liaison).",
+    "decomposition": [],
+    "exemple": "Quand le CH des Quatre-Vents évoque son « projet médical partagé » avec les autres hôpitaux du GHT, tu sais que ce dispositif vient de la loi de 2016.",
+    "synonymes": [
+      "loi de santé de 2016",
+      "loi Touraine"
+    ],
+    "pieges": [
+      "Ne pas confondre avec la loi HPST de 2009, qui a créé les ARS."
+    ],
+    "lies": [
+      "gloss-groupement-hospitalier-de-territoire",
+      "gloss-communaute-professionnelle-territoriale-de-sante",
+      "gloss-loi-hopital-patients-sante-et-territoires"
+    ]
+  }
+]

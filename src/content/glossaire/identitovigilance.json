@@ -1,0 +1,1017 @@
+[
+  {
+    "id": "gloss-identitovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "identitovigilance",
+      "sécurité des soins"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Identitovigilance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Ensemble des règles et des gestes qui garantissent que l’on identifie le bon patient à chaque étape de sa prise en charge.",
+    "definitionExamen": "Organisation et moyens mis en œuvre pour fiabiliser l’identification de l’usager et sécuriser ses données de santé, à toutes les étapes de sa prise en charge. Elle repose sur le référentiel national d’identitovigilance (RNIV) : recueil des traits d’identité sur pièce justificative, questions ouvertes, utilisation de l’INS, gestion des doublons et des erreurs.",
+    "decomposition": [],
+    "exemple": "Au téléphone, tu demandes : « Pouvez-vous me donner votre nom de naissance, votre premier prénom et votre date de naissance ? » plutôt que « Vous êtes bien Mme Chevalier ? ».",
+    "synonymes": [
+      "identito-vigilance"
+    ],
+    "pieges": [
+      "Toujours des questions ouvertes : une question fermée (« Vous êtes bien… ? ») pousse le patient à répondre oui sans vérifier."
+    ],
+    "lies": [
+      "gloss-referentiel-national-d-identitovigilance",
+      "gloss-identite-nationale-de-sante",
+      "gloss-traits-stricts"
+    ]
+  },
+  {
+    "id": "gloss-identite-nationale-de-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "INS",
+      "identitovigilance"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Identité nationale de santé",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Identité unique et officielle de chaque patient, utilisée pour référencer ses données de santé.",
+    "definitionExamen": "Identité composée du matricule INS (NIR ou NIA propre à la personne), de cinq traits de référence (nom de naissance, prénom(s) de naissance, date de naissance, sexe, lieu de naissance) et d’un identifiant technique (OID). Récupérée ou vérifiée par le téléservice INSi, elle est obligatoire depuis 2021 pour référencer les données de santé, lorsque l’identité est qualifiée.",
+    "decomposition": [],
+    "exemple": "Lors de la première venue de M. Belkacem, DPI Horizon interroge le téléservice INSi à partir de sa carte Vitale ; tu contrôles sa carte d’identité pour pouvoir qualifier son INS.",
+    "abreviation": "INS",
+    "synonymes": [],
+    "pieges": [
+      "INS ≠ carte Vitale : l’INS est l’identité de la personne, la carte Vitale sert à ses droits.",
+      "Le matricule INS est propre au patient, même s’il est ayant droit de ses parents."
+    ],
+    "lies": [
+      "gloss-matricule-ins",
+      "gloss-teleservice-insi",
+      "gloss-identite-qualifiee"
+    ]
+  },
+  {
+    "id": "gloss-matricule-ins",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "INS",
+      "NIR"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Matricule INS",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Numéro de l’identité nationale de santé : c’est le numéro de sécurité sociale propre au patient.",
+    "definitionExamen": "Identifiant de l’INS, qui correspond au NIR de la personne (ou à son numéro d’identification d’attente, NIA, tant qu’un NIR n’a pas été attribué). Il est associé à un OID qui précise la nature du numéro. Il est enregistré à partir du retour du téléservice INSi, jamais saisi à la main.",
+    "decomposition": [],
+    "exemple": "Pour Lina, 6 ans, le matricule INS renvoyé par INSi est son propre NIR, différent du numéro lu sur la carte Vitale de son père.",
+    "synonymes": [],
+    "pieges": [
+      "Ne recopie jamais le numéro de la carte Vitale comme matricule INS : ce peut être le numéro de l’assuré ouvrant droit."
+    ],
+    "lies": [
+      "gloss-identite-nationale-de-sante",
+      "gloss-numero-d-inscription-au-repertoire",
+      "gloss-ayant-droit"
+    ]
+  },
+  {
+    "id": "gloss-traits-stricts",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "traits d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Traits stricts",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Informations d’identité officielles et stables, qui servent à identifier le patient avec certitude.",
+    "definitionExamen": "Traits d’identité issus de l’état civil et vérifiables sur une pièce d’identité : nom de naissance, prénom(s) de naissance dont le premier prénom de naissance, date de naissance, sexe et lieu de naissance (code INSEE). Ils sont prioritaires pour identifier un usager et ne se modifient que sur justificatif.",
+    "decomposition": [],
+    "exemple": "Pour créer le dossier de Mme Kerjean dans DPI Horizon, tu recopies ses traits stricts exactement comme sur sa carte nationale d’identité, sans abréviation.",
+    "synonymes": [
+      "traits d’identité stricts"
+    ],
+    "pieges": [
+      "Traits stricts (état civil : nom de naissance, premier prénom de naissance…) ≠ traits complémentaires (nom utilisé, prénom utilisé…)."
+    ],
+    "lies": [
+      "gloss-traits-complementaires",
+      "gloss-nom-de-naissance",
+      "gloss-premier-prenom-de-naissance"
+    ]
+  },
+  {
+    "id": "gloss-traits-complementaires",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "traits d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier dans le RNIV la liste exacte des traits complémentaires et le classement des autres informations (adresse, téléphone).",
+    "terme": "Traits complémentaires",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Informations d’identité utiles au quotidien, comme le nom ou le prénom utilisés, qui ne suffisent pas à identifier le patient.",
+    "definitionExamen": "Traits qui facilitent la recherche du dossier et la communication avec l’usager sans servir à l’identifier formellement : nom utilisé, prénom utilisé ; d’autres informations comme l’adresse ou le téléphone aident aussi à la recherche. Ils peuvent changer sans justificatif d’état civil.",
+    "decomposition": [],
+    "exemple": "Mme Kerjean se fait appeler par son nom d’épouse, Duval : tu le saisis en nom utilisé, sans toucher à son nom de naissance.",
+    "synonymes": [],
+    "pieges": [
+      "Un trait complémentaire ne remplace jamais un trait strict pour identifier un patient."
+    ],
+    "lies": [
+      "gloss-traits-stricts",
+      "gloss-nom-utilise",
+      "gloss-prenom-utilise"
+    ]
+  },
+  {
+    "id": "gloss-nom-de-naissance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:demander-et-epeler-en-anglais-puis-transcrire-les-informations-necessaires-a-l-identification-du-patient"
+    ],
+    "niveau": 1,
+    "tags": [
+      "traits stricts",
+      "anglais"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Nom de naissance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Nom de famille inscrit sur l’acte de naissance.",
+    "definitionExamen": "Trait strict d’identité : nom figurant sur l’acte de naissance (autrefois appelé « nom patronymique »). Il ne change pas avec le mariage. Il est saisi en entier, tel qu’il figure sur la pièce d’identité, y compris pour un nom composé.",
+    "decomposition": [],
+    "exemple": "Mme Duval, née Kerjean, se présente sous son nom d’épouse : dans le dossier, le nom de naissance reste « Kerjean ».",
+    "anglais": {
+      "terme": "surname at birth (birth name)",
+      "exemple": "Could you spell your surname at birth, please?"
+    },
+    "synonymes": [
+      "nom de famille"
+    ],
+    "pieges": [
+      "Nom de naissance ≠ nom d’usage (nom d’épouse ou d’époux), qui est un nom utilisé."
+    ],
+    "lies": [
+      "gloss-nom-utilise",
+      "gloss-traits-stricts"
+    ]
+  },
+  {
+    "id": "gloss-premier-prenom-de-naissance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "traits stricts"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Premier prénom de naissance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Premier prénom inscrit sur l’acte de naissance ; ce n’est pas toujours celui que la personne utilise.",
+    "definitionExamen": "Trait strict d’identité : premier prénom de la liste des prénoms de l’état civil. Un prénom composé avec trait d’union (par exemple Marie-Claire) forme un seul prénom. Si la personne se fait appeler autrement, ce prénom est enregistré comme prénom utilisé.",
+    "decomposition": [],
+    "exemple": "Sur la carte d’identité de M. Vasseur figurent « Jean, Thierry, Paul » ; il se fait appeler Thierry : tu saisis « Jean » comme premier prénom de naissance et « Thierry » comme prénom utilisé.",
+    "synonymes": [],
+    "pieges": [
+      "« Marie Claire » (deux prénoms) ≠ « Marie-Claire » (un prénom composé) : recopie exactement la pièce d’identité."
+    ],
+    "lies": [
+      "gloss-prenom-utilise",
+      "gloss-traits-stricts"
+    ]
+  },
+  {
+    "id": "gloss-nom-utilise",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "traits complémentaires"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Nom utilisé",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Nom sous lequel la personne se fait appeler au quotidien, par exemple son nom d’épouse.",
+    "definitionExamen": "Trait complémentaire : nom d’usage déclaré par la personne (nom d’époux ou d’épouse, nom du second parent accolé…). Il facilite l’accueil et la communication mais ne sert pas à identifier formellement le patient.",
+    "decomposition": [],
+    "exemple": "Dans AgendaSanté, le rendez-vous de « Mme Duval » est bien rattaché au dossier de Mme Kerjean (nom de naissance) : les deux noms s’affichent pour éviter une erreur.",
+    "synonymes": [
+      "nom d’usage"
+    ],
+    "pieges": [
+      "Ne crée pas un nouveau dossier parce que la patiente donne son nom d’épouse : recherche-la aussi par son nom de naissance."
+    ],
+    "lies": [
+      "gloss-nom-de-naissance",
+      "gloss-doublon"
+    ]
+  },
+  {
+    "id": "gloss-prenom-utilise",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "traits complémentaires"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Prénom utilisé",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Prénom par lequel la personne se fait appeler, s’il est différent de son premier prénom de naissance.",
+    "definitionExamen": "Trait complémentaire qui permet de s’adresser au patient par le prénom qu’il utilise (deuxième prénom, diminutif, prénom d’usage), sans modifier son premier prénom de naissance.",
+    "decomposition": [],
+    "exemple": "M. Vasseur se présente comme « Thierry » : tu t’adresses à lui ainsi, mais tu le recherches dans DPI Horizon avec son premier prénom de naissance, « Jean ».",
+    "synonymes": [
+      "prénom d’usage"
+    ],
+    "pieges": [
+      "Prénom utilisé ≠ premier prénom de naissance : ce dernier ne se modifie que sur justificatif d’état civil."
+    ],
+    "lies": [
+      "gloss-premier-prenom-de-naissance",
+      "gloss-traits-complementaires"
+    ]
+  },
+  {
+    "id": "gloss-lieu-de-naissance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "traits stricts",
+      "code INSEE"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Lieu de naissance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Commune ou pays de naissance, enregistré sous la forme d’un code officiel de l’INSEE.",
+    "definitionExamen": "Trait strict d’identité, saisi sous la forme du code officiel géographique (code INSEE) de la commune de naissance pour une personne née en France, ou du code du pays de naissance pour une personne née à l’étranger. Il est différent du code postal.",
+    "decomposition": [],
+    "exemple": "Mme Kerjean est née à Brest : tu sélectionnes la commune dans la liste du logiciel, qui enregistre son code INSEE, et non son code postal.",
+    "synonymes": [
+      "code INSEE du lieu de naissance"
+    ],
+    "pieges": [
+      "Code INSEE ≠ code postal : plusieurs communes peuvent partager un code postal, mais chaque commune a son propre code INSEE."
+    ],
+    "lies": [
+      "gloss-traits-stricts"
+    ]
+  },
+  {
+    "id": "gloss-identite-provisoire",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "statuts d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Identité provisoire",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Statut d’une identité qui n’a été ni vérifiée sur une pièce d’identité, ni confirmée par le téléservice INSi.",
+    "definitionExamen": "Statut attribué par défaut à une identité créée sur simple déclaration ou à partir d’un document à faible niveau de confiance, sans récupération de l’INS. L’INS ne peut pas être utilisé pour référencer ou échanger les données de santé.",
+    "decomposition": [],
+    "exemple": "Un patient arrive sans papiers pour un soin non programmé : tu crées son dossier en identité provisoire et tu lui demandes d’apporter une pièce d’identité lors de sa prochaine venue.",
+    "synonymes": [],
+    "pieges": [
+      "Provisoire ≠ fictive : une identité provisoire est la vraie identité déclarée, pas encore vérifiée."
+    ],
+    "lies": [
+      "gloss-identite-recuperee",
+      "gloss-identite-validee",
+      "gloss-identite-qualifiee"
+    ]
+  },
+  {
+    "id": "gloss-identite-recuperee",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 3,
+    "tags": [
+      "statuts d’identité",
+      "INSi"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Identité récupérée",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Statut d’une identité dont l’INS a été obtenu par le téléservice INSi, mais sans contrôle d’une pièce d’identité.",
+    "definitionExamen": "Statut d’une identité pour laquelle l’INS a été récupéré ou vérifié par appel au téléservice INSi, sans que les traits aient été contrôlés sur un dispositif d’identité à haut niveau de confiance. L’INS ne peut pas encore être utilisé pour échanger ou partager les données.",
+    "decomposition": [],
+    "exemple": "Au téléphone, tu crées le dossier de Mme Kerjean et le logiciel récupère son INS par INSi : l’identité est « récupérée » ; tu contrôleras sa pièce d’identité à son arrivée pour la qualifier.",
+    "synonymes": [],
+    "pieges": [
+      "Récupérée (INSi sans pièce d’identité) ≠ validée (pièce d’identité sans INSi) : il faut les deux pour une identité qualifiée."
+    ],
+    "lies": [
+      "gloss-identite-validee",
+      "gloss-identite-qualifiee",
+      "gloss-teleservice-insi"
+    ]
+  },
+  {
+    "id": "gloss-identite-validee",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 3,
+    "tags": [
+      "statuts d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Identité validée",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Statut d’une identité vérifiée sur une pièce d’identité, mais sans INS récupéré par le téléservice INSi.",
+    "definitionExamen": "Statut d’une identité dont les traits ont été contrôlés sur un dispositif d’identité à haut niveau de confiance (carte nationale d’identité, passeport, titre de séjour…), mais pour laquelle l’INS n’a pas été récupéré ou vérifié (téléservice indisponible, personne sans NIR…).",
+    "decomposition": [],
+    "exemple": "Le téléservice INSi est indisponible ce matin : tu contrôles la carte d’identité de M. Belkacem, son identité passe en statut « validée » ; l’appel INSi sera relancé plus tard.",
+    "synonymes": [],
+    "pieges": [
+      "Une identité validée n’est pas qualifiée : l’INS ne peut pas encore être utilisé dans les échanges."
+    ],
+    "lies": [
+      "gloss-identite-recuperee",
+      "gloss-identite-qualifiee",
+      "gloss-piece-d-identite-a-haut-niveau-de-confiance"
+    ]
+  },
+  {
+    "id": "gloss-identite-qualifiee",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "statuts d’identité",
+      "INS"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Identité qualifiée",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Statut le plus fiable : l’INS a été obtenu par INSi et l’identité a été vérifiée sur une pièce d’identité.",
+    "definitionExamen": "Statut d’une identité dont l’INS a été récupéré ou vérifié par le téléservice INSi et dont les traits ont été contrôlés sur un dispositif d’identité à haut niveau de confiance. Seule une identité qualifiée permet d’utiliser l’INS pour référencer et échanger les données de santé.",
+    "decomposition": [],
+    "exemple": "Après contrôle de la carte d’identité de Mme Kerjean et récupération de son INS, son identité est qualifiée : le compte rendu de son échographie pourra être transmis avec son INS.",
+    "synonymes": [],
+    "pieges": [
+      "Seule l’identité qualifiée autorise l’utilisation de l’INS dans les échanges et le partage."
+    ],
+    "lies": [
+      "gloss-identite-recuperee",
+      "gloss-identite-validee",
+      "gloss-identite-nationale-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-attribut-d-identite",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 3,
+    "tags": [
+      "identitovigilance",
+      "attributs"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier la liste des attributs d’identité (homonyme, douteuse, fictive) et leurs cas d’usage dans la version en vigueur du RNIV.",
+    "terme": "Attribut d’identité",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Mention ajoutée à une identité pour signaler une situation particulière : homonyme, douteuse ou fictive.",
+    "definitionExamen": "Information associée à une identité, indépendante de son statut : « identité homonyme » (risque de confusion avec un autre usager), « identité douteuse » (suspicion d’erreur ou d’usurpation), « identité fictive » (identité d’emprunt utilisée volontairement, dans des situations prévues par la réglementation, comme certaines demandes d’anonymat).",
+    "decomposition": [],
+    "exemple": "Deux patients nommés Martin Dubreuil sont suivis au CH des Quatre-Vents : tu vérifies que l’attribut « identité homonyme » est bien positionné sur leurs deux dossiers.",
+    "synonymes": [],
+    "pieges": [
+      "Attribut (situation particulière) ≠ statut (niveau de confiance : provisoire, récupérée, validée, qualifiée)."
+    ],
+    "lies": [
+      "gloss-homonymie",
+      "gloss-identite-provisoire"
+    ]
+  },
+  {
+    "id": "gloss-teleservice-insi",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "INSi",
+      "téléservice"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Téléservice INSi",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Service en ligne de l’Assurance maladie qui permet de récupérer ou de vérifier l’INS d’un patient.",
+    "definitionExamen": "Téléservice national, intégré aux logiciels, qui permet, à partir de la carte Vitale ou des traits d’identité, de rechercher l’INS d’un usager ou de vérifier une INS déjà enregistrée. Il renvoie les traits de référence et le matricule INS, que le logiciel enregistre sans ressaisie. L’appel nécessite une authentification du professionnel ou de la structure.",
+    "decomposition": [],
+    "exemple": "Dans DPI Horizon, tu lances l’appel INSi après lecture de la carte Vitale de Mme Kerjean : les traits renvoyés sont identiques à ceux de sa carte d’identité.",
+    "synonymes": [
+      "INSi"
+    ],
+    "pieges": [
+      "Si les traits renvoyés par INSi diffèrent de la pièce d’identité, n’enregistre pas l’INS : signale l’anomalie selon la procédure."
+    ],
+    "lies": [
+      "gloss-identite-nationale-de-sante",
+      "gloss-identite-recuperee"
+    ]
+  },
+  {
+    "id": "gloss-piece-d-identite-a-haut-niveau-de-confiance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:verifier-la-validite-des-documents-administratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "pièce d’identité",
+      "documents"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Vérifier dans le RNIV la liste exacte des dispositifs à haut niveau de confiance (titres de séjour, identité numérique) et les règles pour les mineurs ; confirmer le statut du permis de conduire.",
+    "terme": "Pièce d’identité à haut niveau de confiance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Document officiel avec photo qui permet de vérifier de façon fiable l’identité d’un patient.",
+    "definitionExamen": "Dispositif reconnu par le RNIV pour valider une identité : passeport, carte nationale d’identité, titre de séjour… La carte Vitale, le permis de conduire ou une carte de complémentaire ne sont pas des pièces à haut niveau de confiance. Pour un mineur, des règles particulières s’appliquent (livret de famille ou acte de naissance, avec la pièce d’identité d’un parent…).",
+    "decomposition": [],
+    "exemple": "M. Belkacem présente son permis de conduire et sa carte Vitale : tu lui expliques poliment que, pour valider son identité, il faut une carte d’identité, un passeport ou un titre de séjour.",
+    "synonymes": [
+      "dispositif d’identité à haut niveau de confiance"
+    ],
+    "pieges": [
+      "La carte Vitale n’est pas une pièce d’identité."
+    ],
+    "lies": [
+      "gloss-identite-validee",
+      "gloss-carte-vitale"
+    ]
+  },
+  {
+    "id": "gloss-doublon",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "erreurs d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Doublon",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Situation où un même patient possède deux dossiers différents dans le même logiciel.",
+    "definitionExamen": "Erreur d’identification où une même personne est enregistrée sous plusieurs identités (dossiers) dans un même système d’information, souvent à la suite d’une faute de saisie ou d’une recherche insuffisante. Les informations médicales sont alors dispersées, ce qui expose à des erreurs de prise en charge.",
+    "decomposition": [],
+    "exemple": "En cherchant « Kerjean » dans DPI Horizon, tu trouves deux dossiers avec la même date de naissance, dont l’un orthographié « Kerjan » : tu signales le doublon au lieu de créer un troisième dossier.",
+    "synonymes": [],
+    "pieges": [
+      "Doublon (un patient, deux dossiers) ≠ collision (deux patients, un seul dossier)."
+    ],
+    "lies": [
+      "gloss-collision",
+      "gloss-fusion-de-dossiers"
+    ]
+  },
+  {
+    "id": "gloss-collision",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "erreurs d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Collision",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Situation où les informations de deux patients différents sont mélangées dans un même dossier.",
+    "definitionExamen": "Erreur d’identification où deux personnes distinctes partagent un même dossier ou un même identifiant : des données de l’une sont enregistrées chez l’autre. C’est l’erreur la plus dangereuse, car elle peut conduire à soigner un patient avec les informations d’un autre.",
+    "decomposition": [],
+    "exemple": "Un résultat au nom de Mme Odile Martin est classé dans le dossier de Mme Odette Martin, née la même année : tu bloques le document et tu alertes immédiatement la cellule d’identitovigilance.",
+    "synonymes": [],
+    "pieges": [
+      "Collision (deux patients, un dossier) : plus dangereuse que le doublon (un patient, deux dossiers)."
+    ],
+    "lies": [
+      "gloss-doublon",
+      "gloss-cellule-d-identitovigilance"
+    ]
+  },
+  {
+    "id": "gloss-fusion-de-dossiers",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 2,
+    "tags": [
+      "erreurs d’identité",
+      "correction"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Fusion de dossiers",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Regroupement en un seul des deux dossiers d’un même patient, après vérification.",
+    "definitionExamen": "Opération de correction d’un doublon : après vérification de l’identité, les dossiers sont réunis sous une seule identité en conservant les données des deux. Elle est réalisée par des personnes habilitées (cellule d’identitovigilance), car une fusion à tort crée une collision.",
+    "decomposition": [],
+    "exemple": "Tu as repéré un doublon dans DPI Horizon : tu ne fusionnes pas les dossiers toi-même, tu fais une demande de fusion à la cellule d’identitovigilance selon la procédure.",
+    "synonymes": [
+      "fusion"
+    ],
+    "pieges": [
+      "Fusionner les dossiers de deux patients différents crée une collision : jamais de fusion sans vérification."
+    ],
+    "lies": [
+      "gloss-doublon",
+      "gloss-cellule-d-identitovigilance"
+    ]
+  },
+  {
+    "id": "gloss-referentiel-national-d-identitovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical",
+      "cle:connaissance-des-lois-en-vigueur-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient",
+      "cle:connaissance-des-lois-regissant-le-systeme-de-sante-et-la-prise-en-charge-du-patient"
+    ],
+    "niveau": 2,
+    "tags": [
+      "RNIV",
+      "réglementation"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Référentiel national d’identitovigilance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Document officiel qui fixe les règles d’identification des patients pour tous les acteurs de santé.",
+    "definitionExamen": "Ensemble de règles, rendu opposable par arrêté, qui s’impose à tous les professionnels et structures de santé (établissements, cabinets, centres de santé, structures médico-sociales…) : recueil et vérification de l’identité, statuts, utilisation de l’INS, gestion des risques d’erreur. Il est organisé en plusieurs volets selon le type de structure.",
+    "decomposition": [],
+    "exemple": "La procédure d’accueil de la MSP des Tilleuls reprend les exigences du RNIV : identité déclinée par le patient avec des questions ouvertes, contrôle d’une pièce d’identité à la première venue.",
+    "abreviation": "RNIV",
+    "synonymes": [],
+    "pieges": [
+      "Le RNIV ne concerne pas que l’hôpital : il s’applique aussi en ville (cabinets, MSP, centres d’imagerie)."
+    ],
+    "lies": [
+      "gloss-identitovigilance",
+      "gloss-identite-nationale-de-sante"
+    ]
+  },
+  {
+    "id": "gloss-erreur-d-identification",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "erreurs d’identité",
+      "signalement"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Erreur d’identification",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Erreur qui consiste à confondre un patient avec un autre ou à enregistrer de mauvaises données d’identité.",
+    "definitionExamen": "Événement indésirable lié à l’identité : saisie erronée, mauvais patient appelé, document classé dans le mauvais dossier, étiquette erronée… Il peut avoir des conséquences graves (mauvais examen, mauvais traitement, atteinte au secret). Toute erreur détectée est corrigée et signalée selon la procédure, pour en analyser les causes.",
+    "decomposition": [],
+    "exemple": "Tu t’aperçois que tu as envoyé la convocation d’un patient à son homonyme : tu le signales immédiatement à ta responsable et tu remplis une déclaration d’événement indésirable.",
+    "synonymes": [
+      "erreur d’identité"
+    ],
+    "pieges": [
+      "Signaler une erreur n’est pas une faute : c’est indispensable pour éviter qu’elle se reproduise."
+    ],
+    "lies": [
+      "gloss-collision",
+      "gloss-doublon",
+      "gloss-homonymie"
+    ]
+  },
+  {
+    "id": "gloss-homonymie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance"
+    ],
+    "niveau": 1,
+    "tags": [
+      "erreurs d’identité"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Homonymie",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Situation où deux patients différents portent le même nom et le même prénom.",
+    "definitionExamen": "Ressemblance entre les identités de deux usagers distincts (mêmes nom et prénom, parfois même date de naissance) qui expose à un risque de confusion. Elle impose une vigilance renforcée : vérification de tous les traits stricts (date et lieu de naissance notamment), attribut « identité homonyme », alerte dans le logiciel.",
+    "decomposition": [],
+    "exemple": "Deux patients appelés Martin Dubreuil sont convoqués le même jour en radiologie : tu vérifies la date et le lieu de naissance de chacun avant de leur remettre leurs documents.",
+    "synonymes": [
+      "homonymes"
+    ],
+    "pieges": [
+      "Homonymes ≠ doublon : ce sont deux personnes différentes, chacune avec son propre dossier."
+    ],
+    "lies": [
+      "gloss-attribut-d-identite",
+      "gloss-erreur-d-identification"
+    ]
+  },
+  {
+    "id": "gloss-cellule-d-identitovigilance",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:connaissance-de-l-organisation-et-du-fonctionnement-interne-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "organisation",
+      "identitovigilance"
+    ],
+    "source": {
+      "libelle": "Référentiel national d’identitovigilance (RNIV) — Agence du numérique en santé",
+      "url": "https://esante.gouv.fr"
+    },
+    "terme": "Cellule d’identitovigilance",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Équipe d’un établissement chargée de surveiller et de corriger les problèmes d’identité des patients.",
+    "definitionExamen": "Structure opérationnelle qui met en œuvre la politique d’identitovigilance d’un établissement ou d’un groupement : traitement des doublons et des collisions (fusions, séparations de dossiers), analyse des signalements, formation des professionnels, suivi d’indicateurs.",
+    "decomposition": [],
+    "exemple": "Tu as un doute sur deux dossiers presque identiques : tu contactes la cellule d’identitovigilance du CH des Quatre-Vents au lieu de corriger toi-même.",
+    "abreviation": "CIV",
+    "synonymes": [],
+    "pieges": [
+      "La cellule corrige les anomalies ; chaque professionnel reste responsable de bien identifier le patient à son poste."
+    ],
+    "lies": [
+      "gloss-fusion-de-dossiers",
+      "gloss-collision"
+    ]
+  },
+  {
+    "id": "gloss-identifiant-permanent-du-patient",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-d-identitovigilance",
+      "cle:appliquer-les-regles-d-identitovigilance",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "IPP",
+      "identifiants"
+    ],
+    "terme": "Identifiant permanent du patient",
+    "categorie": "identitovigilance",
+    "definitionSimple": "Numéro attribué par un établissement à chaque patient, qui reste le même à chacune de ses venues.",
+    "definitionExamen": "Identifiant local, propre à un établissement ou à un système d’information, attribué une seule fois à chaque usager pour relier tous ses séjours et documents. À ne pas confondre avec le numéro de séjour (ou de venue), différent à chaque hospitalisation, ni avec le matricule INS, identifiant national.",
+    "decomposition": [],
+    "exemple": "Sur l’étiquette de Mme Marchetti, tu repères son IPP, identique à chaque venue au CH des Quatre-Vents, et son numéro de séjour, propre à cette hospitalisation.",
+    "abreviation": "IPP",
+    "synonymes": [],
+    "pieges": [
+      "IPP (local, permanent) ≠ numéro de séjour (local, une seule hospitalisation) ≠ matricule INS (national)."
+    ],
+    "lies": [
+      "gloss-matricule-ins",
+      "gloss-dossier-patient-informatise"
+    ]
+  }
+]

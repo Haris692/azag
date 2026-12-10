@@ -1,0 +1,2031 @@
+[
+  {
+    "id": "gloss-cardiologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "cœur"
+    ],
+    "terme": "Cardiologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale du cœur et des vaisseaux sanguins ; le médecin est le cardiologue.",
+    "definitionExamen": "Spécialité médicale qui étudie, diagnostique et traite les maladies du cœur et des vaisseaux (cardiologie et maladies vasculaires). Le cardiologue réalise aussi des examens comme l’électrocardiogramme ou l’échocardiographie.",
+    "decomposition": [
+      {
+        "morceau": "cardi",
+        "sens": "cœur",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Belkacem appelle pour un premier rendez-vous de cardiologie avec le Dr Girard : tu lui demandes s’il est adressé par son médecin traitant et tu lui rappelles d’apporter le courrier et ses derniers examens.",
+    "anglais": {
+      "terme": "cardiology / cardiologist",
+      "exemple": "The cardiologist, Dr Girard, will see you in room 4, at the end of the corridor."
+    },
+    "synonymes": [],
+    "pieges": [
+      "-logie désigne la spécialité, -logue le médecin : la cardiologie, le cardiologue.",
+      "Cardiologue (traitement médical du cœur) ≠ chirurgien cardiaque (opère le cœur)."
+    ],
+    "lies": [
+      "gloss-medecin-specialiste",
+      "gloss-medecin-traitant"
+    ]
+  },
+  {
+    "id": "gloss-dermatologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "peau"
+    ],
+    "terme": "Dermatologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale de la peau, des cheveux et des ongles ; le médecin est le dermatologue.",
+    "definitionExamen": "Spécialité médicale (dermatologie et vénéréologie) qui diagnostique et traite les maladies de la peau, des muqueuses, des cheveux et des ongles. Le dermatologue réalise aussi de petits actes : biopsie cutanée, ablation d’une lésion, cryothérapie.",
+    "decomposition": [
+      {
+        "morceau": "dermat",
+        "sens": "peau",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Ferrand demande un rendez-vous pour faire retirer un grain de beauté : tu lui proposes un créneau de petit acte avec le Dr Fontaine, le vendredi après-midi, comme le prévoit l’organisation du cabinet.",
+    "anglais": {
+      "terme": "dermatology / dermatologist",
+      "exemple": "Dr Fontaine is a dermatologist; please wait in the waiting room on the right."
+    },
+    "synonymes": [],
+    "pieges": [
+      "derm(at)- = peau : on le retrouve dans « hypodermique » (sous la peau) et « épiderme »."
+    ],
+    "lies": [
+      "gloss-medecin-specialiste"
+    ]
+  },
+  {
+    "id": "gloss-pediatrie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "enfant"
+    ],
+    "terme": "Pédiatrie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale qui soigne les enfants, de la naissance à l’adolescence ; le médecin est le pédiatre.",
+    "definitionExamen": "Spécialité médicale consacrée à la santé de l’enfant et de l’adolescent : suivi de la croissance et du développement, vaccinations, prise en charge des maladies de l’enfant.",
+    "decomposition": [
+      {
+        "morceau": "péd",
+        "sens": "enfant",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iatrie",
+        "sens": "soin médical, médecine",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une maman appelle pour le vaccin de son bébé : tu prends rendez-vous avec le Dr Lambert, pédiatre, et tu lui rappelles d’apporter le carnet de santé de l’enfant.",
+    "anglais": {
+      "terme": "paediatrics / paediatrician (US: pediatrics / pediatrician)",
+      "exemple": "The paediatrician’s office is the third door on the left."
+    },
+    "synonymes": [],
+    "pieges": [
+      "péd- (enfant, grec) ≠ pédi- (pied, latin) : le pédiatre soigne les enfants, le pédicure-podologue soigne les pieds.",
+      "-iatrie = soin médical : pédiatrie, gériatrie, psychiatrie."
+    ],
+    "lies": [
+      "gloss-pedicure-podologue",
+      "gloss-geriatrie"
+    ]
+  },
+  {
+    "id": "gloss-gynecologie-obstetrique",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "femme",
+      "grossesse"
+    ],
+    "terme": "Gynécologie-obstétrique",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale et chirurgicale de la santé de la femme, de la grossesse et de l’accouchement.",
+    "definitionExamen": "Spécialité médico-chirurgicale qui regroupe la gynécologie (appareil génital féminin, contraception, dépistage, ménopause) et l’obstétrique (suivi de la grossesse et accouchement). Il existe aussi une spécialité de gynécologie médicale, sans chirurgie ni accouchement.",
+    "decomposition": [
+      {
+        "morceau": "gynéc",
+        "sens": "femme",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "obstétrique",
+        "sens": "art des accouchements",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Mme Diallo, enceinte, demande qui peut assurer son suivi de grossesse : tu lui expliques qu’à la maison de santé, la sage-femme peut la suivre et qu’un gynécologue-obstétricien prend le relais si un professionnel le juge nécessaire.",
+    "anglais": {
+      "terme": "obstetrics and gynaecology / obstetrician-gynaecologist (OB-GYN)",
+      "exemple": "The gynaecology clinic is on the second floor, next to the maternity ward."
+    },
+    "synonymes": [
+      "gynéco-obstétrique"
+    ],
+    "pieges": [
+      "Gynécologue-obstétricien (médecin) ≠ sage-femme (profession médicale distincte, qui suit les grossesses sans complication).",
+      "gyn(éc)- = femme : gynécologie, gynécomastie."
+    ],
+    "lies": [
+      "gloss-sage-femme"
+    ]
+  },
+  {
+    "id": "gloss-ophtalmologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "œil"
+    ],
+    "terme": "Ophtalmologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des yeux et de la vision ; le médecin est l’ophtalmologiste (ou ophtalmologue).",
+    "definitionExamen": "Spécialité médico-chirurgicale qui diagnostique et traite les maladies de l’œil et les troubles de la vision, prescrit les corrections optiques et opère (cataracte, par exemple).",
+    "decomposition": [
+      {
+        "morceau": "ophtalm",
+        "sens": "œil",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Le Goff demande un rendez-vous pour renouveler ses lunettes : tu consultes l’agenda de l’ophtalmologiste et, si le cabinet fonctionne ainsi, tu prévois d’abord un passage chez l’orthoptiste pour les mesures.",
+    "anglais": {
+      "terme": "ophthalmology / ophthalmologist (eye doctor)",
+      "exemple": "The eye clinic is on the ground floor; please follow the blue signs."
+    },
+    "synonymes": [
+      "ophtalmo (familier)"
+    ],
+    "pieges": [
+      "Orthographe : « ophtalmologie » s’écrit avec « ph » puis « t » seul ; l’anglais écrit « ophthalmology », avec « th ».",
+      "Ophtalmologiste (médecin) ≠ orthoptiste (examens et rééducation de la vision) ≠ opticien (vend et ajuste les lunettes)."
+    ],
+    "lies": [
+      "gloss-orthoptiste"
+    ]
+  },
+  {
+    "id": "gloss-oto-rhino-laryngologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "ORL"
+    ],
+    "terme": "Oto-rhino-laryngologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des oreilles, du nez et de la gorge ; le médecin est appelé l’ORL.",
+    "definitionExamen": "Spécialité médico-chirurgicale (oto-rhino-laryngologie et chirurgie cervico-faciale) qui prend en charge les maladies des oreilles, du nez, des sinus, de la gorge, du larynx et du cou.",
+    "decomposition": [
+      {
+        "morceau": "ot",
+        "sens": "oreille",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "rhin",
+        "sens": "nez",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "laryng",
+        "sens": "larynx, gorge",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un père appelle pour son fils qui fait souvent des otites : le médecin traitant l’adresse à un ORL ; tu inscris « consultation ORL » sur le rendez-vous et tu lui demandes d’apporter le courrier d’adressage.",
+    "abreviation": "ORL",
+    "anglais": {
+      "terme": "ENT (ear, nose and throat) / ENT specialist",
+      "exemple": "You have an appointment with the ENT specialist, the ear, nose and throat doctor."
+    },
+    "synonymes": [],
+    "pieges": [
+      "otite (oreille) ≠ rhinite (nez) ≠ laryngite (larynx) : chaque racine désigne un organe.",
+      "En anglais, on ne dit pas « ORL » mais « ENT »."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-gastro-enterologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "digestif"
+    ],
+    "terme": "Gastro-entérologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale de l’appareil digestif ; le médecin est le gastro-entérologue.",
+    "definitionExamen": "Spécialité médicale (hépato-gastro-entérologie) qui prend en charge les maladies du tube digestif (œsophage, estomac, intestins), du foie et du pancréas. Le gastro-entérologue réalise des endoscopies digestives.",
+    "decomposition": [
+      {
+        "morceau": "gastr",
+        "sens": "estomac",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "entér",
+        "sens": "intestin",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Roussel doit passer une coloscopie prescrite par le gastro-entérologue : tu fixes la date avec le service et tu lui remets la fiche de préparation, sans commenter le motif de l’examen.",
+    "anglais": {
+      "terme": "gastroenterology / gastroenterologist",
+      "exemple": "The gastroenterology department is in building B, on the first floor."
+    },
+    "synonymes": [
+      "hépato-gastro-entérologie",
+      "gastro (familier)"
+    ],
+    "pieges": [
+      "La gastro-entérite (inflammation de l’estomac et de l’intestin) est une maladie ; la gastro-entérologie est une spécialité."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-pneumologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "respiration"
+    ],
+    "terme": "Pneumologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des poumons et de la respiration ; le médecin est le pneumologue.",
+    "definitionExamen": "Spécialité médicale qui prend en charge les maladies de l’appareil respiratoire (bronches, poumons, plèvre) : asthme, bronchopneumopathie chronique obstructive, troubles respiratoires du sommeil… Le pneumologue réalise notamment des explorations fonctionnelles respiratoires.",
+    "decomposition": [
+      {
+        "morceau": "pneum",
+        "sens": "poumon, souffle",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un courrier du pneumologue arrive pour un patient de la MSP : tu l’enregistres dans son dossier et tu le signales au médecin traitant, sans en commenter le contenu.",
+    "anglais": {
+      "terme": "pulmonology / pulmonologist (UK: respiratory medicine / chest physician)",
+      "exemple": "The respiratory department is on the third floor; take the lift on your right."
+    },
+    "synonymes": [],
+    "pieges": [
+      "pneum(o)- = poumon ≠ neur(o)- = nerf : pneumologue ≠ neurologue."
+    ],
+    "lies": [
+      "gloss-neurologie"
+    ]
+  },
+  {
+    "id": "gloss-nephrologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "rein"
+    ],
+    "terme": "Néphrologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des reins ; le médecin est le néphrologue.",
+    "definitionExamen": "Spécialité médicale qui prend en charge les maladies des reins (insuffisance rénale, hypertension d’origine rénale…) ; elle organise notamment la dialyse et le suivi des personnes greffées du rein.",
+    "decomposition": [
+      {
+        "morceau": "néphr",
+        "sens": "rein",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient dialysé appelle pour décaler sa séance : tu ne déplaces rien toi-même, tu transmets sa demande au service de néphrologie, qui gère le planning de dialyse.",
+    "anglais": {
+      "terme": "nephrology / nephrologist (kidney specialist)",
+      "exemple": "The kidney unit is on the second floor; please follow the yellow line."
+    },
+    "synonymes": [],
+    "pieges": [
+      "néphr- (rein, grec) et rén- (rein, latin) désignent le même organe : néphrologie, insuffisance rénale.",
+      "Néphrologue (médecin des maladies des reins) ≠ urologue (chirurgien des voies urinaires)."
+    ],
+    "lies": [
+      "gloss-urologie"
+    ]
+  },
+  {
+    "id": "gloss-neurologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "système nerveux"
+    ],
+    "terme": "Neurologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale du cerveau, de la moelle épinière et des nerfs ; le médecin est le neurologue.",
+    "definitionExamen": "Spécialité médicale qui prend en charge les maladies du système nerveux central (cerveau, moelle épinière) et périphérique (nerfs, muscles) : épilepsie, migraine, maladie de Parkinson, accident vasculaire cérébral…",
+    "decomposition": [
+      {
+        "morceau": "neur",
+        "sens": "nerf",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient demande un rendez-vous de neurologie : tu vérifies s’il a un courrier de son médecin traitant et tu lui proposes le premier créneau disponible.",
+    "anglais": {
+      "terme": "neurology / neurologist",
+      "exemple": "The neurologist will see you shortly; please have a seat."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Neurologue (maladies du système nerveux) ≠ psychiatre (troubles psychiques) ≠ neurochirurgien (opère le cerveau et la colonne).",
+      "neur(o)- (nerf) ≠ pneum(o)- (poumon)."
+    ],
+    "lies": [
+      "gloss-psychiatrie",
+      "gloss-pneumologie"
+    ]
+  },
+  {
+    "id": "gloss-psychiatrie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "santé mentale"
+    ],
+    "terme": "Psychiatrie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des troubles psychiques ; le médecin est le psychiatre.",
+    "definitionExamen": "Spécialité médicale qui diagnostique et soigne les troubles psychiques (dépression, troubles anxieux, troubles bipolaires, schizophrénie…). Le psychiatre est médecin : il peut prescrire des médicaments.",
+    "decomposition": [
+      {
+        "morceau": "psych",
+        "sens": "esprit",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iatrie",
+        "sens": "soin médical, médecine",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente en pleurs demande un rendez-vous de psychiatrie : tu l’accueilles avec calme et discrétion, tu notes sa demande et, si elle exprime une détresse grave, tu préviens immédiatement un médecin de la structure.",
+    "anglais": {
+      "terme": "psychiatry / psychiatrist",
+      "exemple": "You can wait here, in this quiet room; the psychiatrist will come and get you."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Psychiatre (médecin, prescrit des médicaments) ≠ psychologue (non médecin, ne prescrit pas de médicaments).",
+      "psych- = esprit ; -iatrie = soin médical."
+    ],
+    "lies": [
+      "gloss-psychologue",
+      "gloss-neurologie"
+    ]
+  },
+  {
+    "id": "gloss-rhumatologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "articulations"
+    ],
+    "terme": "Rhumatologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des os, des articulations, des muscles et des tendons ; le médecin est le rhumatologue.",
+    "definitionExamen": "Spécialité médicale qui prend en charge, sans les opérer, les maladies de l’appareil locomoteur : arthrose, polyarthrite rhumatoïde, ostéoporose, lombalgies, tendinites…",
+    "decomposition": [
+      {
+        "morceau": "rhumat",
+        "sens": "flux, rhumatisme",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le Dr Vidal, rhumatologue, présente des dossiers en réunion de concertation pluridisciplinaire : tu prépares la liste des patients et tu envoies les documents demandés aux participants par MessSanté Pro.",
+    "anglais": {
+      "terme": "rheumatology / rheumatologist",
+      "exemple": "Dr Vidal, the rheumatologist, is in room 12, on the left."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Rhumatologue (traitement médical) ≠ chirurgien orthopédiste (traitement chirurgical) : ils soignent pourtant les mêmes os et articulations."
+    ],
+    "lies": [
+      "gloss-orthopedie"
+    ]
+  },
+  {
+    "id": "gloss-endocrinologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "hormones",
+      "diabète"
+    ],
+    "terme": "Endocrinologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des hormones et des glandes qui les fabriquent ; le médecin est l’endocrinologue.",
+    "definitionExamen": "Spécialité médicale (endocrinologie, diabétologie et nutrition) qui prend en charge les maladies des glandes endocrines (thyroïde, surrénales, hypophyse…), le diabète, l’obésité et les troubles métaboliques.",
+    "decomposition": [
+      {
+        "morceau": "endo",
+        "sens": "dedans, à l’intérieur",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "crin",
+        "sens": "sécréter",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente diabétique demande à quel spécialiste s’adresser : tu ne la conseilles pas sur son traitement, tu lui indiques que son médecin traitant peut l’adresser à un endocrinologue s’il le juge utile.",
+    "anglais": {
+      "terme": "endocrinology / endocrinologist",
+      "exemple": "The endocrinology and diabetes clinic is on the fourth floor."
+    },
+    "synonymes": [
+      "endocrinologie-diabétologie-nutrition",
+      "endocrino (familier)"
+    ],
+    "pieges": [
+      "endo- (dedans) ≠ exo- (dehors) : les glandes endocrines libèrent leurs hormones dans le sang, les glandes exocrines déversent leurs sécrétions vers l’extérieur (salive, sueur)."
+    ],
+    "lies": [
+      "gloss-antidiabetique"
+    ]
+  },
+  {
+    "id": "gloss-orthopedie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "chirurgie",
+      "os"
+    ],
+    "terme": "Orthopédie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité chirurgicale des os, des articulations, des muscles et des tendons ; le médecin est le chirurgien orthopédiste.",
+    "definitionExamen": "Chirurgie orthopédique et traumatologique : spécialité chirurgicale qui traite les maladies et les traumatismes de l’appareil locomoteur (fractures, prothèses de hanche ou de genou, ligaments, colonne vertébrale).",
+    "decomposition": [
+      {
+        "morceau": "orth",
+        "sens": "droit",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "pédie",
+        "sens": "enfant (à l’origine : redresser les enfants)",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Après la pose d’un plâtre aux urgences, M. Santos doit revoir le chirurgien orthopédiste : tu lui donnes un rendez-vous de consultation avec le Dr Dupuis et, si le médecin l’a demandé, un passage en salle de plâtre.",
+    "anglais": {
+      "terme": "orthopaedics / orthopaedic surgeon (US: orthopedics)",
+      "exemple": "The orthopaedic clinic is on the ground floor, next to the plaster room."
+    },
+    "synonymes": [
+      "chirurgie orthopédique et traumatologique",
+      "ortho (familier)"
+    ],
+    "pieges": [
+      "Dans « orthopédie », « péd » vient d’« enfant » et non de « pied » : le mot désignait l’art de redresser le corps des enfants.",
+      "Orthopédiste (os) ≠ orthoptiste (vision) ≠ orthophoniste (langage)."
+    ],
+    "lies": [
+      "gloss-rhumatologie",
+      "gloss-orthoptiste",
+      "gloss-orthophoniste"
+    ]
+  },
+  {
+    "id": "gloss-radiologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 1,
+    "tags": [
+      "spécialité",
+      "imagerie"
+    ],
+    "terme": "Radiologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale de l’imagerie (radiographie, échographie, scanner, IRM) ; le médecin est le radiologue.",
+    "definitionExamen": "Spécialité médicale qui réalise et interprète les examens d’imagerie (radiographie, échographie, scanner, IRM, mammographie) et pratique des actes de radiologie interventionnelle. Le radiologue rédige le compte rendu de l’examen.",
+    "decomposition": [
+      {
+        "morceau": "radi",
+        "sens": "rayon",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "À l’accueil d’Imagerie Rhône Horizon, une patiente te demande ce que montrent ses images : tu ne les commentes pas ; c’est le radiologue qui rédige le compte rendu, et c’est un médecin qui lui en explique le contenu.",
+    "anglais": {
+      "terme": "radiology / radiologist",
+      "exemple": "The X-ray department is at the end of the corridor; please follow the green signs."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Radiologue (médecin qui interprète) ≠ manipulateur en électroradiologie médicale (réalise les clichés).",
+      "Radiologie (la spécialité) ≠ radiographie (un examen) ≠ radiothérapie (un traitement des cancers par les rayons)."
+    ],
+    "lies": [
+      "gloss-manipulateur-en-electroradiologie-medicale",
+      "gloss-oncologie"
+    ]
+  },
+  {
+    "id": "gloss-anesthesie-reanimation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "bloc opératoire"
+    ],
+    "terme": "Anesthésie-réanimation",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale qui endort ou insensibilise le patient pour une intervention et qui soigne les patients en état grave ; le médecin est l’anesthésiste-réanimateur.",
+    "definitionExamen": "Spécialité médicale qui pratique l’anesthésie (générale ou locorégionale), surveille le patient pendant et après l’intervention et prend en charge les défaillances vitales en réanimation. Toute intervention programmée sous anesthésie est précédée d’une consultation pré-anesthésique, plusieurs jours avant.",
+    "decomposition": [
+      {
+        "morceau": "an",
+        "sens": "absence de",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "esthésie",
+        "sens": "sensibilité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ré",
+        "sens": "de nouveau",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "animation",
+        "sens": "vie, souffle",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "M. Lefèvre doit être opéré dans dix jours au CH des Quatre-Vents : tu vérifies qu’il a bien un rendez-vous de consultation pré-anesthésique avec le Dr Lemaire avant la date de l’intervention.",
+    "anglais": {
+      "terme": "anaesthesiology and intensive care / anaesthetist (US: anesthesiologist)",
+      "exemple": "Before your surgery, you will see the anaesthetist in the consultation room next door."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Consultation pré-anesthésique (rendez-vous plusieurs jours avant l’intervention) ≠ visite pré-anesthésique (juste avant l’intervention, à l’hôpital).",
+      "an- = absence de : anesthésie (absence de sensibilité), anémie, anurie."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-geriatrie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "personne âgée"
+    ],
+    "terme": "Gériatrie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des personnes âgées ; le médecin est le gériatre.",
+    "definitionExamen": "Spécialité médicale qui prend en charge les maladies des personnes âgées et leurs conséquences sur l’autonomie (chutes, troubles de la mémoire, dénutrition, nombreux médicaments), en lien avec l’entourage et les aidants.",
+    "decomposition": [
+      {
+        "morceau": "gér",
+        "sens": "vieillard",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iatrie",
+        "sens": "soin médical, médecine",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Mme Toussaint accompagne son père, qui accepte qu’elle parle pour lui, et demande un bilan de ses troubles de mémoire : tu notes la demande pour le médecin traitant, qui peut l’adresser à une consultation de gériatrie.",
+    "anglais": {
+      "terme": "geriatrics / geriatrician",
+      "exemple": "The geriatric day hospital is on the ground floor, near the main entrance."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Gériatrie (médecine des personnes âgées) ≠ gérontologie (étude du vieillissement sous tous ses aspects, pas seulement médicaux)."
+    ],
+    "lies": [
+      "gloss-pediatrie"
+    ]
+  },
+  {
+    "id": "gloss-oncologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "cancer"
+    ],
+    "terme": "Oncologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des cancers ; le médecin est l’oncologue (ou cancérologue).",
+    "definitionExamen": "Spécialité médicale qui diagnostique et traite les cancers : chimiothérapie, immunothérapie et thérapies ciblées (oncologue médical), radiothérapie (oncologue radiothérapeute). Les décisions de traitement sont prises en réunion de concertation pluridisciplinaire.",
+    "decomposition": [
+      {
+        "morceau": "onc",
+        "sens": "tumeur, masse",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Tu prépares la réunion de concertation pluridisciplinaire d’oncologie : tu inscris les dossiers des patients, tu rassembles les comptes rendus demandés et tu envoies l’ordre du jour aux médecins participants.",
+    "anglais": {
+      "terme": "oncology / oncologist (cancer specialist)",
+      "exemple": "The oncology day unit is on the first floor; the nurse will call your name."
+    },
+    "synonymes": [
+      "cancérologie"
+    ],
+    "pieges": [
+      "onc(o)- = tumeur ≠ onych(o)- = ongle."
+    ],
+    "lies": [
+      "gloss-radiologie"
+    ]
+  },
+  {
+    "id": "gloss-urologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "urinaire"
+    ],
+    "terme": "Urologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité chirurgicale des voies urinaires et de l’appareil génital masculin ; le médecin est l’urologue.",
+    "definitionExamen": "Spécialité médico-chirurgicale qui prend en charge les maladies des voies urinaires (reins, uretères, vessie, urètre), chez la femme comme chez l’homme, et celles de l’appareil génital masculin (prostate, testicules).",
+    "decomposition": [
+      {
+        "morceau": "ur",
+        "sens": "urine",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente s’étonne d’être adressée à un urologue, « un médecin pour les hommes » : tu lui expliques simplement que l’urologue soigne les voies urinaires des femmes comme des hommes.",
+    "anglais": {
+      "terme": "urology / urologist",
+      "exemple": "The urology clinic is on the second floor, room 210."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Urologue (chirurgien des voies urinaires) ≠ néphrologue (médecin des maladies des reins).",
+      "Uretère (du rein à la vessie) ≠ urètre (de la vessie vers l’extérieur)."
+    ],
+    "lies": [
+      "gloss-nephrologie"
+    ]
+  },
+  {
+    "id": "gloss-hematologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "sang"
+    ],
+    "terme": "Hématologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale du sang et des organes qui le fabriquent ; le médecin est l’hématologue.",
+    "definitionExamen": "Spécialité médicale qui prend en charge les maladies du sang, de la moelle osseuse et des ganglions : anémies, troubles de la coagulation, leucémies, lymphomes.",
+    "decomposition": [
+      {
+        "morceau": "hémat",
+        "sens": "sang",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le laboratoire transmet un résultat signalé urgent pour un patient suivi en hématologie : tu le remets sans délai au médecin, sans le commenter au patient.",
+    "anglais": {
+      "terme": "haematology / haematologist (US: hematology)",
+      "exemple": "The haematology clinic is on the third floor; please register at the desk first."
+    },
+    "synonymes": [],
+    "pieges": [
+      "hémat(o)- et hém(o)- = sang (hématome, hémorragie) ≠ hépat(o)- = foie."
+    ],
+    "lies": []
+  },
+  {
+    "id": "gloss-stomatologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "bouche"
+    ],
+    "terme": "Stomatologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale et chirurgicale de la bouche, des dents et des mâchoires ; le médecin est le stomatologue.",
+    "definitionExamen": "Spécialité médico-chirurgicale de la bouche, des dents et des mâchoires (extraction de dents de sagesse, kystes, chirurgie des mâchoires), proche de la chirurgie maxillo-faciale. Le stomatologue est médecin, contrairement au chirurgien-dentiste.",
+    "decomposition": [
+      {
+        "morceau": "stomat",
+        "sens": "bouche",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient appelle pour l’extraction de ses dents de sagesse : tu vérifies à qui le courrier de son dentiste l’adresse (stomatologue ou chirurgien maxillo-facial) et tu proposes le rendez-vous correspondant.",
+    "anglais": {
+      "terme": "stomatology / oral surgeon",
+      "exemple": "The oral surgeon will see you in the dental clinic, room 5."
+    },
+    "synonymes": [],
+    "pieges": [
+      "stomat(o)- = bouche, alors que l’estomac se dit gastr(o)-.",
+      "Stomatologue (médecin) ≠ chirurgien-dentiste (non médecin, profession médicale à part entière)."
+    ],
+    "lies": [
+      "gloss-chirurgien-dentiste"
+    ]
+  },
+  {
+    "id": "gloss-allergologie",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais"
+    ],
+    "niveau": 2,
+    "tags": [
+      "spécialité",
+      "allergie"
+    ],
+    "terme": "Allergologie",
+    "categorie": "specialites",
+    "definitionSimple": "Spécialité médicale des allergies ; le médecin est l’allergologue.",
+    "definitionExamen": "Spécialité médicale qui recherche et prend en charge les allergies (respiratoires, alimentaires, médicamenteuses, cutanées, aux venins) : tests cutanés, bilans, désensibilisation.",
+    "decomposition": [
+      {
+        "morceau": "allerg",
+        "sens": "allergie (réaction autre, anormale)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logie",
+        "sens": "étude, science",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Avant un scanner avec injection, une patiente signale une allergie : tu ne minimises pas, tu notes l’information dans le dossier et tu préviens le radiologue avant l’examen.",
+    "anglais": {
+      "terme": "allergology / allergist",
+      "exemple": "The allergist will do some skin tests; please read this information sheet first."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Allergie ≠ intolérance : seul le médecin fait la différence ; la secrétaire note ce que dit le patient, sans le requalifier."
+    ],
+    "lies": [
+      "gloss-antihistaminique"
+    ]
+  },
+  {
+    "id": "gloss-medecin-generaliste",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médecin",
+      "premier recours"
+    ],
+    "terme": "Médecin généraliste",
+    "categorie": "specialites",
+    "definitionSimple": "Médecin qui soigne tous les patients pour les problèmes de santé courants ; c’est le plus souvent lui le médecin traitant.",
+    "definitionExamen": "Médecin spécialiste en médecine générale qui assure les soins de premier recours : diagnostic, traitement, prévention, suivi des maladies chroniques et coordination du parcours de soins. Il est le plus souvent déclaré comme médecin traitant.",
+    "decomposition": [],
+    "exemple": "Un nouveau patient se présente à la MSP des Tilleuls : tu lui proposes une première consultation avec le Dr Morel ou le Dr Benali, médecins généralistes, selon leurs disponibilités.",
+    "anglais": {
+      "terme": "general practitioner (GP) / family doctor",
+      "exemple": "The GPs’ consulting rooms are on the left; please take a seat in the waiting room."
+    },
+    "synonymes": [
+      "médecin de famille",
+      "omnipraticien"
+    ],
+    "pieges": [
+      "Médecin généraliste (une spécialité) ≠ médecin traitant (le médecin déclaré par le patient, généraliste ou non)."
+    ],
+    "lies": [
+      "gloss-medecin-traitant",
+      "gloss-medecin-specialiste"
+    ]
+  },
+  {
+    "id": "gloss-medecin-traitant",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "médecin",
+      "parcours de soins"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — médecin traitant et parcours de soins coordonnés",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Médecin traitant",
+    "categorie": "specialites",
+    "definitionSimple": "Médecin que le patient a choisi et déclaré à l’Assurance maladie pour coordonner son suivi.",
+    "definitionExamen": "Médecin (généraliste le plus souvent, ou spécialiste) déclaré par le patient auprès de l’Assurance maladie. Il assure le suivi régulier, oriente vers les spécialistes et coordonne le parcours de soins ; consulter un spécialiste sans être orienté par lui, hors accès direct autorisé, diminue le remboursement.",
+    "decomposition": [],
+    "exemple": "Une patiente souhaite que le Dr Benali devienne son médecin traitant : tu vérifies auprès de lui qu’il accepte, puis la déclaration est faite en ligne par le médecin lors d’une consultation.",
+    "abreviation": "MT",
+    "anglais": {
+      "terme": "regular doctor / registered GP",
+      "exemple": "Who is your regular doctor? We need the name of your GP."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Le médecin traitant n’est pas forcément un généraliste : un spécialiste peut être déclaré.",
+      "Dans un courrier, « MT » signifie le plus souvent « médecin traitant » ; en cas de doute, écris le mot en entier."
+    ],
+    "lies": [
+      "gloss-medecin-generaliste",
+      "gloss-medecin-specialiste"
+    ]
+  },
+  {
+    "id": "gloss-medecin-specialiste",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "médecin",
+      "parcours de soins"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — médecin traitant et parcours de soins coordonnés",
+      "url": "https://www.ameli.fr"
+    },
+    "terme": "Médecin spécialiste",
+    "categorie": "specialites",
+    "definitionSimple": "Médecin formé dans un domaine précis (cœur, peau, yeux…), qu’on consulte en général sur orientation du médecin traitant.",
+    "definitionExamen": "Médecin titulaire d’un diplôme d’études spécialisées dans une discipline (cardiologie, dermatologie…). Dans le parcours de soins coordonnés, le patient le consulte sur orientation de son médecin traitant, sauf pour les spécialités en accès direct (par exemple la gynécologie et l’ophtalmologie, pour certains actes).",
+    "decomposition": [],
+    "exemple": "Un patient demande un rendez-vous chez le cardiologue sans courrier : tu lui demandes s’il a été orienté par son médecin traitant, car cela compte pour son remboursement dans le parcours de soins.",
+    "anglais": {
+      "terme": "specialist",
+      "exemple": "You need a referral letter from your GP to see the specialist."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Accès direct : certaines spécialités peuvent être consultées sans passer par le médecin traitant ; vérifie la règle avant de renseigner le patient."
+    ],
+    "lies": [
+      "gloss-medecin-traitant",
+      "gloss-medecin-generaliste"
+    ]
+  },
+  {
+    "id": "gloss-chirurgien-dentiste",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "profession médicale",
+      "dents"
+    ],
+    "terme": "Chirurgien-dentiste",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui soigne les dents, les gencives et la bouche.",
+    "definitionExamen": "Profession médicale, distincte de celle de médecin, qui prévient, diagnostique et traite les maladies des dents, des gencives et de la bouche ; il prescrit dans son domaine. Il peut se spécialiser en orthopédie dento-faciale (orthodontie), en chirurgie orale ou en médecine bucco-dentaire.",
+    "decomposition": [
+      {
+        "morceau": "chir",
+        "sens": "main",
+        "nature": "racine"
+      },
+      {
+        "morceau": "urg",
+        "sens": "travail, œuvre",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ien",
+        "sens": "celui qui exerce",
+        "nature": "suffixe"
+      },
+      {
+        "morceau": "dent",
+        "sens": "dent",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iste",
+        "sens": "professionnel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient appelle la MSP pour une rage de dents : la maison de santé n’accueillant pas de dentiste, tu lui indiques de contacter son chirurgien-dentiste et tu proposes, s’il le souhaite, d’en informer son médecin traitant.",
+    "anglais": {
+      "terme": "dentist / dental surgeon",
+      "exemple": "The dental surgery is on the ground floor, next to the pharmacy."
+    },
+    "synonymes": [
+      "dentiste"
+    ],
+    "pieges": [
+      "Le chirurgien-dentiste n’est pas médecin, mais exerce une profession médicale, comme le médecin et la sage-femme.",
+      "chir- = main : la chirurgie est, à l’origine, le travail fait avec la main."
+    ],
+    "lies": [
+      "gloss-stomatologie"
+    ]
+  },
+  {
+    "id": "gloss-sage-femme",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "profession médicale",
+      "grossesse"
+    ],
+    "terme": "Sage-femme",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui suit la grossesse, l’accouchement et la santé gynécologique des femmes en bonne santé.",
+    "definitionExamen": "Profession médicale, exercée par des femmes et par des hommes, qui assure le suivi de la grossesse sans complication, l’accouchement, les soins après la naissance, la préparation à la naissance et à la parentalité, ainsi que le suivi gynécologique de prévention et la contraception. Elle oriente vers un médecin en cas de pathologie.",
+    "decomposition": [],
+    "exemple": "Mme Nowak, enceinte, souhaite des séances de préparation à la naissance : tu lui proposes des rendez-vous avec Mme Roux, sage-femme de la MSP, le mardi, le mercredi ou le vendredi.",
+    "anglais": {
+      "terme": "midwife",
+      "exemple": "The midwife, Mrs Roux, will see you for your antenatal class on Tuesday."
+    },
+    "synonymes": [
+      "maïeuticien (parfois, pour un homme)"
+    ],
+    "pieges": [
+      "Pluriel : des sages-femmes ; le titre s’emploie aussi pour un homme.",
+      "Sage-femme (profession médicale) ≠ auxiliaire de puériculture ou infirmière."
+    ],
+    "lies": [
+      "gloss-gynecologie-obstetrique"
+    ]
+  },
+  {
+    "id": "gloss-infirmier-diplome-d-etat",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "paramédical",
+      "soins"
+    ],
+    "terme": "Infirmier diplômé d’État",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui réalise les soins infirmiers (pansements, injections, prises de sang…) et surveille l’état des patients.",
+    "definitionExamen": "Auxiliaire médical titulaire du diplôme d’État d’infirmier : il réalise les soins prescrits par le médecin (injections, perfusions, prélèvements…) et les soins de son rôle propre (hygiène, surveillance, éducation du patient), en établissement de santé, en structure de soins ou à domicile (infirmier libéral).",
+    "decomposition": [],
+    "exemple": "Un patient appelle pour une prise de sang à jeun : tu lui proposes un créneau de prélèvement tôt le matin avec Mme Haddad, IDE de la MSP, et tu lui demandes d’apporter son ordonnance.",
+    "abreviation": "IDE",
+    "anglais": {
+      "terme": "registered nurse (RN)",
+      "exemple": "The nurse will take your blood sample in the treatment room, first door on the right."
+    },
+    "synonymes": [
+      "infirmière diplômée d’État",
+      "infirmier"
+    ],
+    "pieges": [
+      "IDE (infirmier diplômé d’État) ≠ IADE (infirmier anesthésiste) ≠ IBODE (infirmier de bloc opératoire) ≠ IPA (infirmier en pratique avancée).",
+      "IDE ≠ AS : l’aide-soignant travaille en collaboration avec l’infirmier et sous sa responsabilité."
+    ],
+    "lies": [
+      "gloss-aide-soignant"
+    ]
+  },
+  {
+    "id": "gloss-masseur-kinesitherapeute",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "paramédical",
+      "rééducation"
+    ],
+    "terme": "Masseur-kinésithérapeute",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui rééduque le corps par le mouvement, les exercices et le massage.",
+    "definitionExamen": "Auxiliaire médical qui pratique la rééducation des fonctions motrices et respiratoires (après une fracture, une opération ou une entorse, pour le dos, la respiration…) par des exercices, des techniques manuelles et des massages, le plus souvent sur prescription médicale.",
+    "decomposition": [
+      {
+        "morceau": "masseur",
+        "sens": "qui masse",
+        "nature": "racine"
+      },
+      {
+        "morceau": "kinési",
+        "sens": "mouvement",
+        "nature": "racine"
+      },
+      {
+        "morceau": "thérapeute",
+        "sens": "qui soigne",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "M. Marchetti apporte une prescription de séances de kinésithérapie après son entorse : tu planifies ses séances avec M. Perrin et tu lui rappelles d’apporter l’ordonnance à la première séance.",
+    "anglais": {
+      "terme": "physiotherapist (US: physical therapist)",
+      "exemple": "Your physiotherapy session is in the gym room at the end of the corridor."
+    },
+    "synonymes": [
+      "kinésithérapeute",
+      "kiné (familier)"
+    ],
+    "pieges": [
+      "kinési- = mouvement : la kinésithérapie est le soin par le mouvement.",
+      "Kinésithérapeute ≠ ostéopathe ≠ ergothérapeute : trois métiers différents."
+    ],
+    "lies": [
+      "gloss-ergotherapeute"
+    ]
+  },
+  {
+    "id": "gloss-orthophoniste",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "paramédical",
+      "langage"
+    ],
+    "terme": "Orthophoniste",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui rééduque la voix, la parole, le langage oral et écrit et la déglutition.",
+    "definitionExamen": "Auxiliaire médical qui prévient, évalue et traite les troubles de la communication (voix, parole, langage oral et écrit, bégaiement), de la déglutition et certains troubles cognitifs, chez l’enfant comme chez l’adulte.",
+    "decomposition": [
+      {
+        "morceau": "orth",
+        "sens": "droit, correct",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "phon",
+        "sens": "voix, son",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iste",
+        "sens": "professionnel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une maman demande un bilan pour son fils qui a des difficultés de lecture : tu lui indiques que le bilan orthophonique se fait le plus souvent sur prescription médicale et tu lui proposes un rendez-vous avec le médecin.",
+    "anglais": {
+      "terme": "speech therapist (speech and language therapist)",
+      "exemple": "The speech therapist will see your son on Wednesday afternoon."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthophoniste (langage) ≠ orthoptiste (vision) ≠ orthodontiste (alignement des dents)."
+    ],
+    "lies": [
+      "gloss-orthoptiste"
+    ]
+  },
+  {
+    "id": "gloss-orthoptiste",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "paramédical",
+      "vision"
+    ],
+    "terme": "Orthoptiste",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui rééduque la vision et réalise des examens de la vue, souvent avec l’ophtalmologiste.",
+    "definitionExamen": "Auxiliaire médical qui dépiste, rééduque et réadapte les troubles de la vision (strabisme, fatigue visuelle, basse vision) et réalise des examens de mesure de la vision, souvent en collaboration avec l’ophtalmologiste.",
+    "decomposition": [
+      {
+        "morceau": "orth",
+        "sens": "droit",
+        "nature": "racine"
+      },
+      {
+        "morceau": "opt",
+        "sens": "vision, œil",
+        "nature": "racine"
+      },
+      {
+        "morceau": "iste",
+        "sens": "professionnel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Dans un cabinet d’ophtalmologie, tu organises l’agenda pour que le patient passe d’abord chez l’orthoptiste pour les mesures, puis chez l’ophtalmologiste pour la consultation.",
+    "anglais": {
+      "terme": "orthoptist",
+      "exemple": "First, the orthoptist will check your eyes, then you will see the ophthalmologist."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Orthoptiste (examens et rééducation de la vue) ≠ opticien (vend et ajuste les lunettes) ≠ ophtalmologiste (médecin)."
+    ],
+    "lies": [
+      "gloss-ophtalmologie",
+      "gloss-orthophoniste"
+    ]
+  },
+  {
+    "id": "gloss-pharmacien",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "pharmacie",
+      "médicament"
+    ],
+    "terme": "Pharmacien",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui délivre les médicaments, vérifie les ordonnances et informe les patients sur leur traitement.",
+    "definitionExamen": "Professionnel de santé (profession de la pharmacie) qui dispense les médicaments en analysant l’ordonnance, peut substituer un générique au médicament prescrit, et exerce en officine, en pharmacie hospitalière (pharmacie à usage intérieur) ou en laboratoire de biologie médicale.",
+    "decomposition": [
+      {
+        "morceau": "pharmac",
+        "sens": "médicament, remède",
+        "nature": "racine"
+      },
+      {
+        "morceau": "ien",
+        "sens": "professionnel",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Le pharmacien appelle le cabinet car il ne parvient pas à lire une ligne de l’ordonnance : tu ne la déchiffres pas à la place du médecin, tu lui passes le médecin ou tu notes sa question pour qu’il le rappelle.",
+    "anglais": {
+      "terme": "pharmacist (UK also: chemist)",
+      "exemple": "You can get your medicines at the pharmacy across the street."
+    },
+    "synonymes": [],
+    "pieges": [
+      "C’est le pharmacien ou le médecin, jamais la secrétaire, qui donne des explications sur un médicament.",
+      "pharmac(o)- = médicament : pharmacie, pharmacologie."
+    ],
+    "lies": [
+      "gloss-medicament-generique"
+    ]
+  },
+  {
+    "id": "gloss-manipulateur-en-electroradiologie-medicale",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 2,
+    "tags": [
+      "paramédical",
+      "imagerie"
+    ],
+    "terme": "Manipulateur en électroradiologie médicale",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui réalise les examens d’imagerie (radiographie, scanner, IRM) et les séances de radiothérapie.",
+    "definitionExamen": "Auxiliaire médical qui, sur prescription et sous la responsabilité d’un médecin, réalise les examens d’imagerie médicale (radiographie, scanner, IRM), des actes de médecine nucléaire et les séances de radiothérapie. Il accueille et installe le patient et applique les règles de radioprotection.",
+    "decomposition": [],
+    "exemple": "Un patient arrive pour une radiographie du genou : tu vérifies son identité et son ordonnance, puis tu préviens les manipulateurs radio qu’il est installé en salle d’attente.",
+    "abreviation": "MERM",
+    "anglais": {
+      "terme": "radiographer (US: radiologic technologist)",
+      "exemple": "The radiographer will call you when the X-ray room is ready."
+    },
+    "synonymes": [
+      "manipulateur radio",
+      "manip radio (familier)"
+    ],
+    "pieges": [
+      "Le manipulateur réalise l’examen ; c’est le radiologue (médecin) qui l’interprète et rédige le compte rendu."
+    ],
+    "lies": [
+      "gloss-radiologie"
+    ]
+  },
+  {
+    "id": "gloss-aide-soignant",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale",
+      "cle:connaissance-des-sigles-et-des-abreviations-utilises-en-medical"
+    ],
+    "niveau": 1,
+    "tags": [
+      "soins",
+      "hôpital"
+    ],
+    "terme": "Aide-soignant",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel qui aide le patient dans les gestes de la vie quotidienne (toilette, repas, déplacements) et participe aux soins avec l’infirmier.",
+    "definitionExamen": "Professionnel titulaire du diplôme d’État d’aide-soignant qui réalise des soins d’hygiène et de confort, aide à la mobilisation et aux repas et participe à la surveillance du patient, en collaboration avec l’infirmier et sous sa responsabilité.",
+    "decomposition": [],
+    "exemple": "Au secrétariat du service, tu transmets chaque soir à l’équipe soignante, infirmiers et aides-soignants, la liste des examens et des entrées prévus le lendemain.",
+    "abreviation": "AS",
+    "anglais": {
+      "terme": "nursing assistant / healthcare assistant",
+      "exemple": "A healthcare assistant will take you to your room."
+    },
+    "synonymes": [
+      "aide-soignante"
+    ],
+    "pieges": [
+      "AS (aide-soignant, soins d’hygiène et de confort) ≠ ASH (agent des services hospitaliers, entretien et hôtellerie) ≠ IDE (infirmier)."
+    ],
+    "lies": [
+      "gloss-infirmier-diplome-d-etat",
+      "gloss-agent-des-services-hospitaliers"
+    ]
+  },
+  {
+    "id": "gloss-psychologue",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "santé mentale"
+    ],
+    "terme": "Psychologue",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel qui évalue et accompagne les difficultés psychologiques par des entretiens, sans prescrire de médicaments.",
+    "definitionExamen": "Professionnel titulaire d’un diplôme de master en psychologie (titre protégé) qui évalue le fonctionnement psychique (bilans, tests) et accompagne les personnes par des entretiens et des psychothérapies. Il n’est pas médecin et ne prescrit pas de médicaments.",
+    "decomposition": [
+      {
+        "morceau": "psych",
+        "sens": "esprit",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logue",
+        "sens": "spécialiste, qui étudie",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Un patient demande un rendez-vous avec la psychologue de la maison de santé : tu lui donnes les créneaux disponibles et tu restes discrète sur le motif, même si la salle d’attente est pleine.",
+    "anglais": {
+      "terme": "psychologist",
+      "exemple": "The psychologist’s office is on the first floor; it is a quiet room."
+    },
+    "synonymes": [],
+    "pieges": [
+      "Psychologue (non médecin) ≠ psychiatre (médecin) : seul le psychiatre prescrit des médicaments."
+    ],
+    "lies": [
+      "gloss-psychiatrie"
+    ]
+  },
+  {
+    "id": "gloss-dieteticien",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "paramédical",
+      "alimentation"
+    ],
+    "terme": "Diététicien",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé de l’alimentation qui établit des conseils et des programmes alimentaires adaptés.",
+    "definitionExamen": "Auxiliaire médical qui, le plus souvent sur prescription médicale, réalise des bilans et des conseils nutritionnels et participe à l’éducation alimentaire des patients (diabète, surpoids, dénutrition, allergies alimentaires…).",
+    "decomposition": [],
+    "exemple": "Un médecin adresse une patiente à la diététicienne du service : tu fixes le rendez-vous et tu joins le courrier du médecin au dossier de la patiente.",
+    "anglais": {
+      "terme": "dietitian",
+      "exemple": "The dietitian will see you about your diet plan in room 8."
+    },
+    "synonymes": [
+      "diététicienne"
+    ],
+    "pieges": [
+      "Diététicien (paramédical) ≠ médecin nutritionniste (médecin spécialisé en nutrition)."
+    ],
+    "lies": [
+      "gloss-endocrinologie"
+    ]
+  },
+  {
+    "id": "gloss-pedicure-podologue",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "paramédical",
+      "pied"
+    ],
+    "terme": "Pédicure-podologue",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui soigne les pieds et réalise des semelles orthopédiques.",
+    "definitionExamen": "Auxiliaire médical qui traite les affections de la peau et des ongles du pied et réalise des orthèses plantaires (semelles) ; il participe notamment à la prévention des plaies du pied chez les personnes diabétiques.",
+    "decomposition": [
+      {
+        "morceau": "pédi",
+        "sens": "pied (latin)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "cure",
+        "sens": "soin",
+        "nature": "racine"
+      },
+      {
+        "morceau": "pod",
+        "sens": "pied (grec)",
+        "nature": "racine"
+      },
+      {
+        "morceau": "o",
+        "sens": "voyelle de liaison",
+        "nature": "voyelle-de-liaison"
+      },
+      {
+        "morceau": "logue",
+        "sens": "spécialiste",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Une patiente diabétique demande qui peut soigner ses pieds : tu lui donnes les coordonnées des pédicures-podologues du secteur et tu lui rappelles d’apporter sa prescription si elle en a une.",
+    "anglais": {
+      "terme": "podiatrist (UK also: chiropodist)",
+      "exemple": "The podiatrist’s office is on the ground floor, room 3."
+    },
+    "synonymes": [
+      "podologue"
+    ],
+    "pieges": [
+      "pédi- (pied, latin) et pod- (pied, grec) ≠ péd- (enfant, grec) : pédicure ≠ pédiatre."
+    ],
+    "lies": [
+      "gloss-pediatrie"
+    ]
+  },
+  {
+    "id": "gloss-ergotherapeute",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6"
+    ],
+    "couvre": [
+      "cle:connaissance-de-base-du-vocabulaire-medical",
+      "cle:connaissance-de-base-de-la-terminologie-medicale-en-anglais",
+      "cle:connaissance-de-l-environnement-de-la-structure-medicale"
+    ],
+    "niveau": 2,
+    "tags": [
+      "paramédical",
+      "autonomie"
+    ],
+    "terme": "Ergothérapeute",
+    "categorie": "specialites",
+    "definitionSimple": "Professionnel de santé qui aide les personnes à rester autonomes dans leurs activités quotidiennes.",
+    "definitionExamen": "Auxiliaire médical qui évalue les capacités de la personne et favorise son autonomie et sa participation aux activités (toilette, repas, travail, déplacements) par la rééducation, des aides techniques et l’aménagement du domicile ou du poste de travail.",
+    "decomposition": [
+      {
+        "morceau": "ergo",
+        "sens": "travail, activité",
+        "nature": "racine"
+      },
+      {
+        "morceau": "thérapeute",
+        "sens": "qui soigne",
+        "nature": "suffixe"
+      }
+    ],
+    "exemple": "Après la chute de son père, une patiente demande de l’aide pour aménager son logement : tu transmets la demande au médecin, qui peut prescrire une évaluation par un ergothérapeute.",
+    "anglais": {
+      "terme": "occupational therapist (OT)",
+      "exemple": "The occupational therapist will visit your home to check the bathroom."
+    },
+    "synonymes": [
+      "ergo (familier)"
+    ],
+    "pieges": [
+      "Ergothérapeute (autonomie, aménagement, aides techniques) ≠ kinésithérapeute (rééducation par le mouvement)."
+    ],
+    "lies": [
+      "gloss-masseur-kinesitherapeute"
+    ]
+  }
+]

@@ -1,0 +1,638 @@
+[
+  {
+    "id": "gloss-dossier-medical-partage",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-du-decret-n-2021-1048-du-4-aout-relatif-a-la-mise-en-uvre-de-l-espace-numerique-de-sante",
+      "cle:connaissance-du-decret-n-2024-468-du-24-mai-2024-relatif-a-la-mise-en-uvre-de-l-espace-numerique-de-sante",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "DMP",
+      "Mon espace santé",
+      "dossier"
+    ],
+    "terme": "Dossier médical partagé",
+    "categorie": "numerique",
+    "definitionSimple": "Carnet de santé numérique du patient, accessible dans Mon espace santé, où sont rangés ses documents de santé.",
+    "definitionExamen": "Dossier numérique et sécurisé qui conserve les informations de santé du patient (comptes rendus, résultats d’examens, traitements, vaccinations, historique des remboursements, directives anticipées…) ; il constitue le volet « dossier médical » de Mon espace santé. Le patient le consulte et peut masquer certains documents ; les professionnels autorisés y accèdent et l’alimentent dans le respect de ses droits.",
+    "decomposition": [],
+    "exemple": "Le Dr Benali te demande d’ajouter le compte rendu de consultation au DMP de M. Lopez depuis DPI Horizon : tu vérifies d’abord l’identité du patient (INS) avant l’envoi.",
+    "abreviation": "DMP",
+    "anglais": {
+      "terme": "shared medical record"
+    },
+    "synonymes": [],
+    "pieges": [
+      "DMP (dossier médical partagé, national) ≠ DPI (dossier patient informatisé, propre à un établissement ou à un cabinet).",
+      "Le « P » de DMP veut dire « partagé », et non plus « personnel » comme à sa création."
+    ],
+    "lies": [
+      "gloss-mon-espace-sante",
+      "gloss-messagerie-securisee-sante",
+      "gloss-dossier-patient-informatise"
+    ],
+    "source": {
+      "libelle": "Mon espace santé (Assurance maladie et ministère chargé de la santé)",
+      "url": "https://www.monespacesante.fr"
+    }
+  },
+  {
+    "id": "gloss-mon-espace-sante",
+    "competences": [
+      "CP1",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-du-decret-n-2021-1048-du-4-aout-relatif-a-la-mise-en-uvre-de-l-espace-numerique-de-sante",
+      "cle:connaissance-du-decret-n-2024-468-du-24-mai-2024-relatif-a-la-mise-en-uvre-de-l-espace-numerique-de-sante",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "Mon espace santé",
+      "espace numérique de santé"
+    ],
+    "terme": "Mon espace santé",
+    "categorie": "numerique",
+    "definitionSimple": "Service public numérique qui permet à chacun de stocker ses documents de santé et d’échanger avec ses professionnels de santé.",
+    "definitionExamen": "Espace numérique de santé créé par la loi du 24 juillet 2019 relative à l’organisation et à la transformation du système de santé, et généralisé en 2022. Il réunit notamment le dossier médical (DMP), un profil médical, une messagerie sécurisée pour recevoir les messages des professionnels de santé et un catalogue de services numériques référencés. Il est créé pour chaque usager, qui peut s’y opposer ou le fermer. Ses conditions de mise en œuvre sont fixées par le décret n° 2021-1048 du 4 août 2021 et le décret n° 2024-468 du 24 mai 2024.",
+    "decomposition": [],
+    "exemple": "Une patiente ne trouve pas son compte rendu de radiologie dans Mon espace santé : tu vérifies auprès du cabinet qu’il a bien été envoyé et tu lui rappelles qu’elle peut aussi demander un exemplaire papier.",
+    "synonymes": [
+      "espace numérique de santé (ENS)"
+    ],
+    "pieges": [
+      "Mon espace santé (dossier et messagerie de santé) ≠ compte ameli (démarches et remboursements auprès de l’Assurance maladie)."
+    ],
+    "lies": [
+      "gloss-dossier-medical-partage",
+      "gloss-messagerie-securisee-sante"
+    ],
+    "source": {
+      "libelle": "Mon espace santé",
+      "url": "https://www.monespacesante.fr"
+    }
+  },
+  {
+    "id": "gloss-messagerie-securisee-sante",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:utiliser-le-courriel-securise-pour-informer-demander-et-transmettre",
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 2,
+    "tags": [
+      "MSSanté",
+      "messagerie",
+      "sécurité"
+    ],
+    "terme": "Messagerie sécurisée de santé",
+    "categorie": "numerique",
+    "definitionSimple": "Messagerie électronique protégée qui permet aux professionnels de santé d’échanger des données de santé en toute sécurité.",
+    "definitionExamen": "Espace de confiance de messageries électroniques sécurisées, encadré par l’Agence du numérique en santé et réservé aux professionnels et aux structures habilités. Il permet d’échanger des données de santé (comptes rendus, résultats, lettres de liaison) de façon chiffrée et traçable, y compris avec les patients par la messagerie de Mon espace santé. Une messagerie grand public ne doit jamais servir à transmettre des données de santé.",
+    "decomposition": [],
+    "exemple": "Tu dois adresser le compte rendu opératoire de Mme Caron à son médecin traitant : tu l’envoies depuis MessSanté Pro vers son adresse MSSanté, et non vers son adresse de messagerie personnelle.",
+    "abreviation": "MSSanté",
+    "synonymes": [],
+    "pieges": [
+      "Une messagerie « classique », même professionnelle, n’est pas une messagerie sécurisée de santé."
+    ],
+    "lies": [
+      "gloss-mon-espace-sante",
+      "gloss-dossier-medical-partage",
+      "gloss-interoperabilite"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé (esante.gouv.fr)",
+      "url": "https://esante.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-ordonnance-numerique",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-d-un-logiciel-metier"
+    ],
+    "niveau": 2,
+    "tags": [
+      "e-prescription",
+      "ordonnance",
+      "numérique"
+    ],
+    "terme": "Ordonnance numérique",
+    "categorie": "numerique",
+    "definitionSimple": "Ordonnance créée dans le logiciel du prescripteur et enregistrée dans une base sécurisée de l’Assurance maladie, que le pharmacien retrouve grâce à un QR code.",
+    "definitionExamen": "Dispositif d’e-prescription : le prescripteur établit l’ordonnance dans son logiciel, qui l’enregistre dans une base de données sécurisée de l’Assurance maladie ; le patient reçoit un exemplaire (papier ou numérique) portant un QR code unique que le pharmacien, ou un autre professionnel, scanne pour récupérer la prescription. Elle sécurise la délivrance et limite les erreurs et les falsifications.",
+    "decomposition": [],
+    "exemple": "M. Morin a perdu l’exemplaire de son ordonnance : tu ne la réimprimes pas de ta propre initiative, tu transmets sa demande au médecin, qui décide de la suite.",
+    "synonymes": [
+      "e-prescription",
+      "e-ordonnance"
+    ],
+    "pieges": [
+      "Ordonnance numérique ≠ ordonnance scannée : une photo ou un scan d’ordonnance papier n’est pas une e-prescription."
+    ],
+    "lies": [
+      "gloss-ordonnance",
+      "gloss-logiciel-metier"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — L’ordonnance numérique",
+      "url": "https://www.ameli.fr"
+    }
+  },
+  {
+    "id": "gloss-telemedecine",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "télémédecine",
+      "téléconsultation",
+      "téléexpertise"
+    ],
+    "terme": "Télémédecine",
+    "categorie": "numerique",
+    "definitionSimple": "Pratique médicale à distance grâce aux technologies de l’information et de la communication.",
+    "definitionExamen": "Forme de pratique médicale à distance utilisant les technologies de l’information et de la communication (article L6316-1 du Code de la santé publique). Elle regroupe la téléconsultation, la téléexpertise, la télésurveillance médicale, la téléassistance médicale et la réponse médicale apportée dans le cadre de la régulation médicale.",
+    "decomposition": [
+      {
+        "morceau": "télé",
+        "sens": "à distance",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "médecine",
+        "sens": "médecine",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Lambert propose un suivi à distance à une famille qui habite loin de la MSP : tu programmes une téléconsultation dans AgendaSanté et tu envoies le lien de connexion aux parents.",
+    "anglais": {
+      "terme": "telemedicine"
+    },
+    "synonymes": [],
+    "pieges": [
+      "Télémédecine (actes médicaux à distance) ≠ télésoin (activités à distance des pharmaciens et des auxiliaires médicaux)."
+    ],
+    "lies": [
+      "gloss-teleconsultation",
+      "gloss-teleexpertise",
+      "gloss-plateforme-teleconsultation"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, articles L6316-1 et R6316-1 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-plateforme-teleconsultation",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:utiliser-un-logiciel-de-gestion-de-rendez-vous",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous",
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 2,
+    "tags": [
+      "téléconsultation",
+      "vidéo",
+      "agenda"
+    ],
+    "terme": "Plateforme de téléconsultation",
+    "categorie": "numerique",
+    "definitionSimple": "Outil numérique sécurisé qui permet de réaliser une consultation en vidéo entre un patient et un médecin.",
+    "definitionExamen": "Solution de vidéotransmission sécurisée, souvent intégrée au logiciel d’agenda ou au dossier patient, qui permet la téléconsultation : envoi d’un lien de connexion au patient, salle d’attente virtuelle, échange de documents, puis transmission de l’ordonnance et des comptes rendus par voie sécurisée. Elle doit garantir la confidentialité des échanges et l’identification du patient ; la vidéo est en principe la règle.",
+    "decomposition": [],
+    "exemple": "Avant la téléconsultation de Mme Simon, tu vérifies son adresse e-mail et son numéro de téléphone, tu lui envoies le lien de connexion et tu lui proposes de tester sa caméra et son micro la veille.",
+    "anglais": {
+      "terme": "video consultation platform",
+      "exemple": "Your video consultation is on Tuesday at 10 a.m.; you will receive a link by email."
+    },
+    "synonymes": [
+      "solution de vidéotransmission"
+    ],
+    "pieges": [
+      "Une application de visioconférence grand public n’est pas une plateforme sécurisée adaptée à la téléconsultation.",
+      "Le lien de connexion est personnel : on ne le transfère pas à une autre personne que le patient (ou son représentant)."
+    ],
+    "lies": [
+      "gloss-teleconsultation",
+      "gloss-telemedecine",
+      "gloss-agenda-en-ligne"
+    ],
+    "source": {
+      "libelle": "Assurance maladie — La téléconsultation",
+      "url": "https://www.ameli.fr"
+    }
+  },
+  {
+    "id": "gloss-teleexpertise",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:communiquer-avec-les-professionnels-de-sante"
+    ],
+    "niveau": 2,
+    "tags": [
+      "télémédecine",
+      "avis",
+      "coordination"
+    ],
+    "terme": "Téléexpertise",
+    "categorie": "numerique",
+    "definitionSimple": "Demande d’avis à distance : un professionnel de santé sollicite l’avis d’un confrère sur le dossier d’un patient.",
+    "definitionExamen": "Acte de télémédecine par lequel un professionnel de santé sollicite à distance l’avis d’un ou de plusieurs professionnels médicaux, en raison de leur formation ou de leurs compétences particulières, à partir des informations liées à la prise en charge d’un patient, sans que celui-ci soit nécessairement présent.",
+    "decomposition": [
+      {
+        "morceau": "télé",
+        "sens": "à distance",
+        "nature": "prefixe"
+      },
+      {
+        "morceau": "expertise",
+        "sens": "avis d’expert",
+        "nature": "racine"
+      }
+    ],
+    "exemple": "Le Dr Morel souhaite l’avis de la dermatologue de la MSP sur la photo d’une lésion : tu prépares la demande de téléexpertise dans DPI Horizon en rattachant la photo au bon dossier patient.",
+    "synonymes": [],
+    "pieges": [
+      "Téléexpertise (entre professionnels, patient souvent absent) ≠ téléconsultation (médecin et patient en vidéo)."
+    ],
+    "lies": [
+      "gloss-telemedecine",
+      "gloss-teleconsultation"
+    ],
+    "source": {
+      "libelle": "Code de la santé publique, article R6316-1 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-hebergeur-donnees-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-obligations-en-matiere-de-protection-des-donnees-personnelles",
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:connaissance-des-mesures-de-securite-et-de-confidentialite-pour-l-acces-au-dossier-patient-informatise"
+    ],
+    "niveau": 3,
+    "tags": [
+      "HDS",
+      "hébergement",
+      "sécurité"
+    ],
+    "terme": "Hébergeur de données de santé",
+    "categorie": "numerique",
+    "definitionSimple": "Prestataire certifié pour stocker des données de santé pour le compte d’un cabinet, d’un hôpital ou d’un éditeur de logiciel.",
+    "definitionExamen": "Toute personne qui héberge des données de santé à caractère personnel pour le compte d’un professionnel, d’un établissement ou du patient lui-même doit être certifiée « hébergeur de données de santé » (article L1111-8 du Code de la santé publique). Cette certification, délivrée par un organisme certificateur accrédité, garantit la sécurité, la confidentialité et la disponibilité des données.",
+    "decomposition": [],
+    "exemple": "La MSP change de prestataire informatique : la responsable vérifie que les données seront stockées chez un hébergeur certifié HDS. De ton côté, tu n’enregistres jamais de dossier patient sur une clé USB ou un espace de stockage personnel.",
+    "abreviation": "HDS",
+    "synonymes": [],
+    "pieges": [
+      "Un service de stockage en ligne grand public n’est pas un hébergeur certifié pour les données de santé."
+    ],
+    "lies": [
+      "gloss-interoperabilite",
+      "gloss-logiciel-metier",
+      "gloss-donnee-de-sante"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé (esante.gouv.fr)",
+      "url": "https://esante.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-interoperabilite",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-d-un-logiciel-metier",
+      "cle:utiliser-les-logiciels-metiers"
+    ],
+    "niveau": 3,
+    "tags": [
+      "logiciels",
+      "échanges",
+      "normes"
+    ],
+    "terme": "Interopérabilité",
+    "categorie": "numerique",
+    "definitionSimple": "Capacité de logiciels différents à échanger des informations et à les utiliser sans ressaisie.",
+    "definitionExamen": "Capacité de systèmes d’information différents à échanger des données et à les exploiter de façon fiable, grâce à des formats et à des règles communs. En santé, l’Agence du numérique en santé publie un cadre d’interopérabilité (CI-SIS) pour que les logiciels des professionnels, le DMP et la messagerie sécurisée se comprennent.",
+    "decomposition": [],
+    "exemple": "Le compte rendu envoyé par Imagerie Rhône Horizon s’intègre automatiquement dans DPI Horizon à la MSP : grâce à l’interopérabilité, tu n’as rien à ressaisir, mais tu vérifies qu’il est rattaché au bon patient.",
+    "synonymes": [],
+    "pieges": [
+      "Interopérabilité ne veut pas dire absence de contrôle : tu vérifies toujours l’identité du patient sur les documents reçus."
+    ],
+    "lies": [
+      "gloss-logiciel-metier",
+      "gloss-messagerie-securisee-sante"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé (esante.gouv.fr)",
+      "url": "https://esante.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-logiciel-metier",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-d-un-logiciel-metier",
+      "cle:utiliser-les-logiciels-metiers",
+      "cle:s-adapter-aux-evolutions-des-outils-numeriques"
+    ],
+    "niveau": 1,
+    "tags": [
+      "logiciels",
+      "outils"
+    ],
+    "terme": "Logiciel métier",
+    "categorie": "numerique",
+    "definitionSimple": "Logiciel conçu pour une profession précise, par exemple pour gérer les dossiers patients, les rendez-vous ou la facturation.",
+    "definitionExamen": "Application spécialisée qui répond aux besoins d’un métier : dossier patient informatisé, gestion des rendez-vous, facturation et télétransmission, transcription, gestion des admissions. Elle fonctionne avec des droits d’accès personnels et évolue régulièrement (mises à jour, nouvelles fonctions), ce qui demande à la secrétaire de s’adapter.",
+    "decomposition": [],
+    "exemple": "À la MSP des Tilleuls, tu utilises AgendaSanté pour les rendez-vous, DPI Horizon pour les dossiers, FactuVital pour la facturation et MessSanté Pro pour la messagerie sécurisée : ce sont quatre logiciels métier.",
+    "synonymes": [],
+    "pieges": [
+      "Logiciel métier (propre à une profession) ≠ logiciel bureautique (traitement de texte, tableur, utilisables partout)."
+    ],
+    "lies": [
+      "gloss-progiciel-gestion-integre",
+      "gloss-interoperabilite",
+      "gloss-agenda-en-ligne"
+    ]
+  },
+  {
+    "id": "gloss-progiciel-gestion-integre",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-d-un-logiciel-metier",
+      "cle:utiliser-les-logiciels-metiers"
+    ],
+    "niveau": 3,
+    "tags": [
+      "ERP",
+      "logiciels",
+      "hôpital"
+    ],
+    "terme": "Progiciel de gestion intégré",
+    "categorie": "numerique",
+    "definitionSimple": "Grand logiciel qui réunit plusieurs fonctions de gestion (patients, facturation, stocks, personnel…) dans un seul outil partagé.",
+    "definitionExamen": "Logiciel composé de modules (admissions, dossier patient, facturation, gestion des lits, ressources humaines, achats…) qui partagent une base de données unique : une information saisie une seule fois est disponible pour tous les services autorisés. En anglais : Enterprise Resource Planning (ERP).",
+    "decomposition": [],
+    "exemple": "Au CH des Quatre-Vents, l’adresse que tu corriges au bureau des admissions est aussitôt mise à jour pour la facturation et pour le service de soins : c’est le principe d’un progiciel de gestion intégré.",
+    "abreviation": "PGI",
+    "anglais": {
+      "terme": "Enterprise Resource Planning (ERP)"
+    },
+    "synonymes": [
+      "ERP (Enterprise Resource Planning)"
+    ],
+    "pieges": [
+      "ERP (progiciel de gestion intégré) ≠ ERP (établissement recevant du public) : même sigle, deux sens."
+    ],
+    "lies": [
+      "gloss-logiciel-metier",
+      "gloss-etablissement-recevant-du-public"
+    ]
+  },
+  {
+    "id": "gloss-agenda-en-ligne",
+    "competences": [
+      "CP2",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-d-un-logiciel-de-gestion-de-rendez-vous",
+      "cle:utiliser-un-logiciel-de-gestion-de-rendez-vous",
+      "cle:appliquer-les-procedures-de-prise-de-rendez-vous",
+      "cle:s-adapter-aux-evolutions-des-outils-de-gestion-des-activites-et-de-planification"
+    ],
+    "niveau": 1,
+    "tags": [
+      "agenda",
+      "rendez-vous",
+      "en ligne"
+    ],
+    "terme": "Agenda en ligne",
+    "categorie": "numerique",
+    "definitionSimple": "Agenda informatique accessible par internet, qui permet notamment aux patients de réserver eux-mêmes un rendez-vous.",
+    "definitionExamen": "Outil de gestion des rendez-vous partagé entre le secrétariat et les praticiens, avec une interface de réservation pour les patients. La secrétaire paramètre les motifs, les durées et les créneaux ouverts en ligne, surveille les réservations, gère les annulations et les rappels automatiques par SMS ou par e-mail.",
+    "decomposition": [],
+    "exemple": "Un nouveau patient a réservé en ligne une consultation de suivi : tu le rappelles pour la transformer en « première consultation », comme le prévoient les consignes de planification de la MSP.",
+    "synonymes": [
+      "prise de rendez-vous en ligne"
+    ],
+    "pieges": [
+      "Ouvrir tous les créneaux en ligne peut supprimer les créneaux réservés aux urgences du jour : le paramétrage suit les consignes des praticiens."
+    ],
+    "lies": [
+      "gloss-ordonnance",
+      "gloss-logiciel-metier"
+    ]
+  },
+  {
+    "id": "gloss-pro-sante-connect",
+    "competences": [
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-des-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques",
+      "cle:appliquer-les-regles-elementaires-de-securite-informatique-et-de-protection-des-donnees-numeriques"
+    ],
+    "niveau": 3,
+    "tags": [
+      "authentification",
+      "carte CPS",
+      "e-CPS"
+    ],
+    "terme": "Pro Santé Connect",
+    "categorie": "numerique",
+    "definitionSimple": "Service national qui permet aux professionnels de santé de se connecter de façon sécurisée aux services numériques de santé avec leur carte CPS ou l’application e-CPS.",
+    "definitionExamen": "Service d’authentification opéré par l’Agence du numérique en santé : il permet aux professionnels de se connecter à de nombreux services numériques de santé grâce à leur carte de professionnel de santé (CPS) ou à sa version mobile, l’e-CPS, avec un niveau de sécurité élevé (authentification forte).",
+    "decomposition": [],
+    "exemple": "Le Dr Girard n’arrive pas à se connecter à un service en ligne de l’Assurance maladie : tu lui rappelles d’utiliser sa carte CPS ou son application e-CPS via Pro Santé Connect ; tu ne te connectes jamais avec ses identifiants.",
+    "synonymes": [],
+    "pieges": [
+      "La carte CPS et les identifiants sont strictement personnels : on ne les prête pas, même pour gagner du temps."
+    ],
+    "lies": [
+      "gloss-carte-de-professionnel-de-sante",
+      "gloss-carte-de-professionnel-de-sante-dematerialisee",
+      "gloss-authentification-deux-facteurs"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé (esante.gouv.fr)",
+      "url": "https://esante.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-agence-numerique-sante",
+    "competences": [
+      "CP1",
+      "CP2",
+      "CP3",
+      "CP4",
+      "CP5",
+      "CP6",
+      "CP7"
+    ],
+    "couvre": [
+      "cle:connaissance-des-outils-numeriques-et-collaboratifs",
+      "cle:connaissance-des-outils-numeriques-bureautiques-et-collaboratifs"
+    ],
+    "niveau": 2,
+    "tags": [
+      "ANS",
+      "institution",
+      "numérique en santé"
+    ],
+    "terme": "Agence du numérique en santé",
+    "categorie": "numerique",
+    "definitionSimple": "Agence publique qui organise le numérique en santé en France : sécurité, messagerie sécurisée, interopérabilité, annuaires.",
+    "definitionExamen": "Agence de l’État, anciennement ASIP Santé, chargée d’accompagner la transformation numérique du système de santé : elle définit des référentiels (sécurité, interopérabilité, identité nationale de santé), opère des services socles (MSSanté, Pro Santé Connect, cartes CPS, annuaire santé) et publie ses informations sur le site esante.gouv.fr.",
+    "decomposition": [],
+    "exemple": "Pour savoir si la messagerie de ton cabinet fait bien partie de l’espace de confiance MSSanté, tu consultes les informations publiées par l’Agence du numérique en santé.",
+    "abreviation": "ANS",
+    "synonymes": [],
+    "pieges": [
+      "ANS (Agence du numérique en santé) ≠ ANSM (Agence nationale de sécurité du médicament et des produits de santé)."
+    ],
+    "lies": [
+      "gloss-messagerie-securisee-sante",
+      "gloss-pro-sante-connect",
+      "gloss-agence-nationale-de-securite-du-medicament"
+    ],
+    "source": {
+      "libelle": "Agence du numérique en santé (esante.gouv.fr)",
+      "url": "https://esante.gouv.fr"
+    }
+  },
+  {
+    "id": "gloss-dictee-numerique",
+    "competences": [
+      "CP6",
+      "CT3"
+    ],
+    "couvre": [
+      "cle:connaissance-d-un-logiciel-de-transcription-numerique",
+      "cle:utiliser-un-kit-de-transcription-medicale"
+    ],
+    "niveau": 1,
+    "tags": [
+      "transcription",
+      "dictée",
+      "compte rendu"
+    ],
+    "terme": "Dictée numérique",
+    "categorie": "numerique",
+    "definitionSimple": "Enregistrement audio dans lequel le médecin dicte un courrier ou un compte rendu, que la secrétaire tape ensuite.",
+    "definitionExamen": "Fichier audio enregistré par le praticien (dictaphone numérique, application ou logiciel) et transmis au secrétariat par le réseau. La secrétaire le transcrit avec un logiciel de transcription et un kit (casque, pédale pour lire, arrêter, avancer ou revenir en arrière), parfois à partir d’un texte issu de la reconnaissance vocale qu’elle relit et corrige.",
+    "decomposition": [],
+    "exemple": "Le Dr Dupuis a dicté trois comptes rendus de consultation : tu les traites par ordre de priorité dans la liste des dictées, tu transcris avec la pédale et le casque, puis tu les soumets à sa relecture et à sa validation avant l’envoi.",
+    "synonymes": [],
+    "pieges": [
+      "La reconnaissance vocale ne dispense pas de relire : un mot mal reconnu peut changer le sens d’un compte rendu (« hypo » / « hyper »)."
+    ],
+    "lies": [
+      "gloss-logiciel-metier",
+      "gloss-traitement-de-texte"
+    ]
+  }
+]

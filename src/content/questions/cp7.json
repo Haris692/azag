@@ -1,0 +1,1231 @@
+[
+  {
+    "id": "q-cp7-001",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV4", "CP7.SAV2", "CP7.SFR6"],
+    "niveau": 1,
+    "tags": ["loi du 4 mars 2002", "droit d’accès", "droits des patients"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1111-7",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-unique",
+    "enonce": "Depuis la loi du 4 mars 2002 relative aux droits des malades et à la qualité du système de santé, comment un patient peut-il accéder à son dossier médical ?",
+    "choix": [
+      { "id": "a", "texte": "Directement, ou par l’intermédiaire d’un médecin qu’il désigne librement" },
+      { "id": "b", "texte": "Uniquement par l’intermédiaire de son médecin traitant" },
+      { "id": "c", "texte": "Uniquement après l’accord écrit du médecin qui a rédigé le dossier" },
+      { "id": "d", "texte": "Uniquement sur décision de l’Agence régionale de santé (ARS)" }
+    ],
+    "reponse": "a",
+    "explication": "La loi du 4 mars 2002 (dite loi Kouchner) a créé le droit d’accès direct : le patient peut consulter lui-même son dossier, sans passer par un médecin. S’il le préfère, il peut choisir un médecin qui en prendra connaissance pour lui. Avant cette loi, l’accès passait obligatoirement par un médecin. Ce droit est inscrit à l’article L1111-7 du Code de la santé publique : le médecin qui a rédigé le dossier n’a pas à donner son accord et l’ARS n’intervient pas.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-002",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV7", "CP7.SFO1"],
+    "niveau": 1,
+    "tags": ["délais", "accès au dossier"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1111-7",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Juliette Carvalho, opérée au CH des Quatre-Vents il y a six mois, demande par écrit la copie de son dossier médical. Sa demande est complète. Dans quel délai maximal le dossier doit-il lui être communiqué ?",
+    "choix": [
+      { "id": "a", "texte": "Au plus tard {{reg:acces-dossier.delai-max}} après la réception de sa demande" },
+      { "id": "b", "texte": "Au plus tard {{reg:acces-dossier.delai-max-ancien}} après la réception de sa demande" },
+      { "id": "c", "texte": "Dans les {{reg:acces-dossier.delai-reflexion}} qui suivent la réception de sa demande" },
+      { "id": "d", "texte": "Aucun délai n’est fixé : le service répond quand il le peut" }
+    ],
+    "reponse": "a",
+    "explication": "Les informations de Mme Carvalho datent de moins de {{reg:acces-dossier.seuil-anciennete}} : le délai maximal est donc de {{reg:acces-dossier.delai-max}} (article L1111-7 du Code de la santé publique). Les {{reg:acces-dossier.delai-reflexion}} sont un minimum (le délai de réflexion), pas un maximum. Le délai de {{reg:acces-dossier.delai-max-ancien}} ne concerne que les informations de plus de {{reg:acces-dossier.seuil-anciennete}}. Réflexe : date chaque demande dès sa réception pour suivre l’échéance.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-003",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV7", "CP7.SAV2", "CP7.SFO1"],
+    "niveau": 2,
+    "tags": ["délais", "dossier ancien"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1111-7",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-unique",
+    "enonce": "M. Bernard Lefort demande la copie du compte rendu de l’intervention qu’il a eue au CH des Quatre-Vents il y a une douzaine d’années ; il n’est pas revenu depuis. Quel délai maximal lui indiques-tu ?",
+    "choix": [
+      { "id": "a", "texte": "{{reg:acces-dossier.delai-max-ancien}} à compter de la réception de sa demande" },
+      { "id": "b", "texte": "{{reg:acces-dossier.delai-max}} à compter de la réception de sa demande" },
+      { "id": "c", "texte": "Aucun : des informations de plus de {{reg:acces-dossier.seuil-anciennete}} ne sont plus communicables" },
+      { "id": "d", "texte": "Le délai que fixera le chirurgien qui l’a opéré" }
+    ],
+    "reponse": "a",
+    "explication": "Quand les informations médicales datent de plus de {{reg:acces-dossier.seuil-anciennete}}, le délai maximal passe de {{reg:acces-dossier.delai-max}} à {{reg:acces-dossier.delai-max-ancien}}. Un dossier ancien reste communicable tant qu’il est conservé. Le délai est fixé par la loi (article L1111-7 du Code de la santé publique), pas par le médecin. Annonce ce délai au demandeur dès sa demande, pour éviter qu’il ne relance inutilement.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-004",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFR1", "CP7.SFR2", "CP7.SFR5", "CP7.SAV7"],
+    "niveau": 2,
+    "tags": ["accueil", "posture", "délai de réflexion"],
+    "type": "choix-unique",
+    "enonce": "Au guichet du secrétariat d’orthopédie du CH des Quatre-Vents, M. Kévin Tran, pressé, te dit : « Donnez-moi tout de suite la copie de mon dossier, c’est mon droit ! » Quelle réponse est la plus adaptée ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "« C’est bien votre droit. Il faut faire une demande écrite à la direction, avec la copie de votre pièce d’identité. La loi prévoit un délai de réflexion d’au moins {{reg:acces-dossier.delai-reflexion}}, et vous aurez votre dossier au plus tard {{reg:acces-dossier.delai-max}} après votre demande. Je vous explique comment faire. »"
+      },
+      { "id": "b", "texte": "« Je vous l’imprime tout de suite depuis DPI Horizon, puisque c’est votre dossier. »" },
+      { "id": "c", "texte": "« Ce n’est pas possible : seul votre médecin traitant peut demander votre dossier. »" },
+      { "id": "d", "texte": "« Je ne peux rien pour vous, voyez cela avec un avocat. »" }
+    ],
+    "reponse": "a",
+    "explication": "Tu reconnais son droit (posture calme et bienveillante, sans te braquer), puis tu expliques simplement la procédure, les pièces et les délais. Tu n’imprimes rien toi-même : au CH des Quatre-Vents, la demande écrite est enregistrée à réception puis transmise au service des relations avec les usagers, et le secrétariat ne communique aucune information médicale lui-même. La loi impose aussi un délai de réflexion de {{reg:acces-dossier.delai-reflexion}} avant toute communication. Le patient n’a besoin ni de son médecin traitant ni d’un avocat.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-005",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV1", "CP7.SAV2"],
+    "niveau": 1,
+    "tags": ["procédure", "organisation", "relations avec les usagers"],
+    "source": { "libelle": "Code de la santé publique, art. R1111-1 (Légifrance)", "url": "https://www.legifrance.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "Dans un établissement de santé comme le CH des Quatre-Vents, à qui la demande d’accès au dossier médical est-elle adressée ?",
+    "choix": [
+      { "id": "a", "texte": "Au directeur de l’établissement, ou à la personne qu’il a désignée (ici, le service des relations avec les usagers)" },
+      { "id": "b", "texte": "À la caisse primaire d’assurance maladie (CPAM) du patient" },
+      { "id": "c", "texte": "À l’Agence régionale de santé (ARS)" },
+      { "id": "d", "texte": "Au médecin traitant du patient, qui la transmet à l’hôpital" }
+    ],
+    "reponse": "a",
+    "explication": "Dans un établissement de santé, la demande est adressée au responsable de l’établissement (le directeur) ou à la personne qu’il a désignée. Au CH des Quatre-Vents, toute demande écrite est enregistrée à réception puis transmise au service des relations avec les usagers, qui travaille avec les archives médicales. Chez un professionnel libéral (par exemple à la MSP des Tilleuls), la demande est adressée au professionnel de santé qui détient le dossier. Ni la CPAM ni l’ARS ne détiennent le dossier médical : connaître l’organisation de ta structure te permet d’orienter sans erreur.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-006",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SAV13", "CP7.SFR6"],
+    "niveau": 2,
+    "tags": ["ayant droit", "décès", "secret médical"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1110-4",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-unique",
+    "enonce": "La fille de M. Robert Vasseur, décédé dans le service il y a un mois, téléphone : elle veut « tout le dossier de son père ». Que lui expliques-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Elle peut obtenir les informations nécessaires pour connaître les causes de la mort, défendre la mémoire de son père ou faire valoir ses droits, sauf si son père s’y était opposé de son vivant ; elle fait une demande écrite qui précise son motif et justifie de sa qualité d’ayant droit."
+      },
+      { "id": "b", "texte": "En tant qu’héritière, elle a accès à la totalité du dossier, sans condition." },
+      { "id": "c", "texte": "Aucun accès n’est possible : le secret médical interdit toute communication après le décès." },
+      { "id": "d", "texte": "Elle doit d’abord obtenir l’accord de la CPAM de son père." }
+    ],
+    "reponse": "a",
+    "explication": "Le secret médical continue après le décès, mais la loi (article L1110-4 du Code de la santé publique) permet aux ayants droit, au concubin et au partenaire de PACS d’obtenir les informations nécessaires pour l’un de ces trois motifs : connaître les causes de la mort, défendre la mémoire du défunt, faire valoir leurs droits. Ils n’ont donc pas accès à « tout le dossier », seulement à ce qui sert le motif indiqué, et rien n’est communiqué si le défunt s’y était opposé. La CPAM n’intervient pas. Au téléphone, tu expliques la démarche sans donner aucune information médicale.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CT1.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-007",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SFR6"],
+    "niveau": 2,
+    "tags": ["mineur", "autorité parentale", "MSP"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1111-7 et L1111-5",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Aïcha Benhamou demande la copie du dossier de son fils Yanis, 9 ans, suivi par le Dr Sophie Lambert, pédiatre à la MSP des Tilleuls. Que lui indiques-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "En tant que titulaire de l’autorité parentale, elle peut exercer le droit d’accès pour Yanis : elle joint sa pièce d’identité et un justificatif de l’autorité parentale (livret de famille, par exemple)."
+      },
+      { "id": "b", "texte": "Seul Yanis pourra demander son dossier, à sa majorité." },
+      { "id": "c", "texte": "Elle doit d’abord obtenir l’autorisation d’un juge." },
+      { "id": "d", "texte": "Elle peut repartir tout de suite avec le dossier, sans demande écrite, puisqu’elle est sa mère." }
+    ],
+    "reponse": "a",
+    "explication": "Pour un patient mineur, le droit d’accès est exercé par le ou les titulaires de l’autorité parentale (article L1111-7 du Code de la santé publique) ; aucun juge n’intervient. Deux nuances à connaître : à la demande du mineur, l’accès peut se faire par l’intermédiaire d’un médecin ; et si le mineur s’est opposé à ce que ses parents soient informés de certains soins (article L1111-5), ces informations ne leur sont pas communiquées. Les délais et la procédure habituels s’appliquent : pas de remise immédiate. C’est le Dr Lambert qui décide des pièces communiquées.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-008",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SFR6"],
+    "niveau": 2,
+    "tags": ["tuteur", "majeur protégé", "pièces justificatives"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "aVerifier": true,
+    "noteVerification": "Confirmer les conditions d’accès du tuteur depuis la réforme des mesures de protection des majeurs (mesure avec représentation relative à la personne, art. L1111-7 CSP) et la conduite à tenir pour un curateur.",
+    "type": "choix-unique",
+    "enonce": "Le CH des Quatre-Vents reçoit une demande de copie du dossier de M. Gérard Poulain, majeur placé sous tutelle. Elle est signée par son tuteur. Quelle pièce est indispensable, en plus de la pièce d’identité du tuteur ?",
+    "choix": [
+      { "id": "a", "texte": "La copie du jugement qui le désigne comme tuteur" },
+      { "id": "b", "texte": "Un certificat médical de M. Poulain" },
+      { "id": "c", "texte": "L’accord écrit du chirurgien qui a opéré M. Poulain" },
+      { "id": "d", "texte": "Une attestation de la complémentaire santé de M. Poulain" }
+    ],
+    "reponse": "a",
+    "explication": "Le tuteur qui représente un majeur protégé peut exercer le droit d’accès à sa place. Comme pour tout demandeur qui n’est pas le patient, on vérifie son identité et sa qualité : c’est le jugement de tutelle qui prouve qu’il a le droit d’agir. Le certificat médical, l’accord du chirurgien ou l’attestation de complémentaire ne prouvent rien sur ce point. Si une pièce manque, tu le signales rapidement au demandeur pour ne pas retarder le traitement.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-009",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SFR7", "CP7.SAV13", "CP7.SFR1"],
+    "niveau": 2,
+    "tags": ["employeur", "secret professionnel", "téléphone"],
+    "type": "choix-unique",
+    "enonce": "La responsable des ressources humaines de l’entreprise de M. Didier Fournier appelle le secrétariat : « Il est absent depuis lundi. Pouvez-vous me confirmer qu’il a été opéré chez vous et m’envoyer son compte rendu ? » Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu refuses poliment : tu ne confirmes ni ne démens sa présence dans le service, et tu indiques que c’est à M. Fournier lui-même de fournir, s’il le souhaite, les justificatifs à son employeur."
+      },
+      { "id": "b", "texte": "Tu confirmes l’hospitalisation, sans donner de détail médical." },
+      { "id": "c", "texte": "Tu envoies le compte rendu par messagerie sécurisée, puisque c’est un canal protégé." },
+      { "id": "d", "texte": "Tu lui demandes d’écrire à la direction pour obtenir le dossier." }
+    ],
+    "reponse": "a",
+    "explication": "L’employeur n’a aucun droit d’accès au dossier médical d’un salarié. Le secret professionnel couvre toutes les informations, y compris le simple fait qu’une personne est hospitalisée : confirmer sa présence est déjà une violation. Un canal sécurisé ne règle rien, car c’est le destinataire qui n’a pas le droit de savoir. Lui conseiller d’écrire à la direction lui laisserait croire que sa demande est recevable. Garde un ton courtois et neutre, sans te justifier longuement.",
+    "glossaire": [],
+    "criteres": ["CP7.CR4", "CT1.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-010",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV13", "CP7.SFR7", "CP7.SFR4"],
+    "niveau": 1,
+    "tags": ["assurance", "secret médical", "tiers"],
+    "type": "choix-unique",
+    "enonce": "Une compagnie d’assurance écrit au CH des Quatre-Vents : elle demande la copie du dossier médical de Mme Fatou Diallo pour étudier sa demande de prêt immobilier. Quelle est la bonne réponse ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Le CH ne transmet rien à l’assureur, qui n’a aucun droit d’accès au dossier ; tu remets le courrier à ta hiérarchie selon la procédure."
+      },
+      { "id": "b", "texte": "Le CH envoie la copie, puisque le contrat de prêt l’exige." },
+      { "id": "c", "texte": "Le CH envoie seulement le compte rendu de sortie, qui n’est pas confidentiel." },
+      { "id": "d", "texte": "Le CH envoie le dossier si l’assureur paie les frais de reproduction." }
+    ],
+    "reponse": "a",
+    "explication": "Un assureur est un tiers : le secret médical lui est opposable. Seuls le patient et les personnes prévues par la loi peuvent accéder au dossier ; c’est ensuite à Mme Diallo de décider ce qu’elle communique elle-même. Toutes les pièces du dossier sont couvertes par le secret, y compris le compte rendu de sortie, et payer les frais ne crée aucun droit. Tu ne réponds pas seule : tu transmets le courrier à ta hiérarchie (ou au service des relations avec les usagers), qui répondra.",
+    "glossaire": [],
+    "criteres": ["CP7.CR4", "CT1.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-011",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SFR6"],
+    "niveau": 2,
+    "tags": ["frais", "copies", "consultation sur place"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1111-7",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-unique",
+    "enonce": "Mme Élodie Mercier demande si elle devra payer pour obtenir son dossier médical. Quelle information est exacte ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "La consultation sur place est gratuite ; si elle demande des copies, les frais de reproduction et, le cas échéant, d’envoi peuvent être à sa charge, sans dépasser leur coût."
+      },
+      { "id": "b", "texte": "Tout est gratuit, y compris les copies et l’envoi." },
+      { "id": "c", "texte": "Elle doit payer une consultation au médecin qui relit le dossier avant l’envoi." },
+      { "id": "d", "texte": "Les copies lui seront remboursées par l’Assurance maladie sur présentation de la facture." }
+    ],
+    "reponse": "a",
+    "explication": "La loi distingue la consultation sur place, toujours gratuite, et la délivrance de copies (papier ou numériques) : les frais laissés à la charge du demandeur ne peuvent pas dépasser le coût de la reproduction et, s’il y a lieu, de l’envoi. Il n’y a ni honoraires de relecture ni remboursement par l’Assurance maladie. Le tarif est fixé par la structure : ne donne jamais un montant au hasard, renvoie vers le tarif affiché ou le service compétent.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-012",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT13", "CP7.SFT11", "CP7.SAV2", "CP7.SFR3"],
+    "niveau": 3,
+    "tags": ["informations communicables", "tiers", "préparation des copies"],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1111-7 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "choix-unique",
+    "enonce": "En préparant, à la demande du Dr Marc Dupuis, les copies du dossier de M. Alain Perret, tu remarques une note rapportant des propos d’une voisine du patient, qui n’intervient pas dans ses soins. Que prévoit la loi pour ce type d’information ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Elle n’est pas communicable : les informations recueillies auprès de tiers qui n’interviennent pas dans la prise en charge, ou qui concernent ces tiers, sont exclues. Tu la signales au Dr Dupuis, qui décide."
+      },
+      { "id": "b", "texte": "Elle est communiquée comme le reste : le patient a accès à tout son dossier sans exception." },
+      { "id": "c", "texte": "Tu la détruis pour qu’elle ne figure plus dans le dossier." },
+      { "id": "d", "texte": "Tu la communiques en masquant seulement le nom de la voisine." }
+    ],
+    "reponse": "a",
+    "explication": "L’article L1111-7 du Code de la santé publique exclut du droit d’accès les informations recueillies auprès de tiers n’intervenant pas dans la prise en charge thérapeutique, ou concernant ces tiers. Masquer le nom ne suffit pas : c’est l’information elle-même qui est exclue. Tu ne détruis jamais une pièce du dossier, qui doit rester intègre. La sélection des pièces se fait sous la responsabilité du médecin : ton rôle est de repérer et de signaler.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-013",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV5", "CP7.SAV6"],
+    "niveau": 1,
+    "tags": ["Mon espace santé", "espace numérique de santé", "décrets"],
+    "source": { "libelle": "Légifrance — décrets n° 2021-1048 et n° 2024-468", "url": "https://www.legifrance.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "Ton référentiel cite le décret n° 2021-1048 du 4 août 2021 et le décret n° 2024-468 du 24 mai 2024. Sur quoi portent-ils ?",
+    "choix": [
+      { "id": "a", "texte": "La mise en œuvre de l’espace numérique de santé, c’est-à-dire Mon espace santé" },
+      { "id": "b", "texte": "Les tarifs de reproduction des dossiers médicaux" },
+      { "id": "c", "texte": "Le secret professionnel des secrétaires médicales" },
+      { "id": "d", "texte": "La durée de conservation des dossiers papier" }
+    ],
+    "reponse": "a",
+    "explication": "Ces deux décrets sont « relatifs à la mise en œuvre de l’espace numérique de santé », appelé Mon espace santé. Ce service public est ouvert pour chaque usager, sauf s’il s’y oppose ; il contient notamment le dossier médical partagé (DMP) et une messagerie sécurisée de santé. L’usager en garde la maîtrise : il peut par exemple masquer un document ou bloquer l’accès d’un professionnel. Mon espace santé complète le dossier détenu par chaque professionnel ou établissement, sans le remplacer.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-014",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFR4", "CP7.SFO1", "CP7.SFO3", "CP7.SAV1"],
+    "niveau": 2,
+    "tags": ["hiérarchie", "délais", "alerte"],
+    "type": "choix-unique",
+    "enonce": "La demande complète de M. Alain Perret a été reçue il y a six jours au CH des Quatre-Vents. Le Dr Dupuis, qui doit valider les copies, est en congé, et la fin du délai de {{reg:acces-dossier.delai-max}} approche. Que fais-tu ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu alertes par écrit ta responsable et le service des relations avec les usagers, pour qu’un autre médecin valide la transmission, et tu notes cette alerte dans le suivi de la demande."
+      },
+      { "id": "b", "texte": "Tu envoies les copies sans validation médicale pour respecter le délai." },
+      { "id": "c", "texte": "Tu attends le retour du Dr Dupuis : le délai sera dépassé, mais ce n’est pas de ta faute." },
+      { "id": "d", "texte": "Tu appelles M. Perret pour lui demander de refaire sa demande le mois prochain." }
+    ],
+    "reponse": "a",
+    "explication": "Le respect du délai légal engage l’établissement : ton rôle est d’anticiper et d’alerter à temps la hiérarchie, qui organise une solution. Une alerte écrite et notée dans le suivi garde la trace de ce qui a été fait. Envoyer sans validation contourne la responsabilité médicale ; attendre sans rien dire, c’est laisser filer un délai légal. Demander au patient de refaire sa demande n’a aucun fondement.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-015",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT6", "CP7.SAV8", "CP7.SFT12"],
+    "niveau": 2,
+    "tags": ["identitovigilance", "homonymie", "DPI"],
+    "source": { "libelle": "Référentiel national d’identitovigilance (RNIV)", "url": "https://esante.gouv.fr" },
+    "type": "choix-unique",
+    "enonce": "Dans DPI Horizon, tu trouves deux dossiers au nom de « Martin Durand ». Avant de préparer les copies demandées par l’un d’eux, comment t’assures-tu d’ouvrir le bon dossier ?",
+    "choix": [
+      {
+        "id": "a",
+        "texte": "Tu compares les traits stricts (nom de naissance, premier prénom de naissance, date de naissance, sexe, lieu de naissance) avec la pièce d’identité jointe à la demande."
+      },
+      { "id": "b", "texte": "Tu prends le dossier mis à jour le plus récemment." },
+      { "id": "c", "texte": "Tu compares seulement l’adresse postale indiquée sur la demande." },
+      { "id": "d", "texte": "Tu appelles le numéro du premier dossier pour demander s’il s’agit de la bonne personne." }
+    ],
+    "reponse": "a",
+    "explication": "Le référentiel national d’identitovigilance (RNIV) impose de s’appuyer sur les traits stricts, vérifiés sur une pièce d’identité, et sur l’identité nationale de santé (INS) quand elle est qualifiée. L’adresse ou le téléphone sont des traits complémentaires, qui changent souvent : ils ne suffisent pas. Appeler au hasard pourrait révéler une information à la mauvaise personne. Envoyer le dossier d’un homonyme serait à la fois une erreur grave et une violation du secret.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-016",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SAV4", "CP7.SFR6"],
+    "niveau": 2,
+    "tags": ["demandeurs", "droit d’accès"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-multiple",
+    "enonce": "Parmi ces personnes, lesquelles peuvent demander l’accès au dossier médical d’un patient, dans les conditions prévues par la loi ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Le patient majeur lui-même" },
+      { "id": "b", "texte": "Un médecin désigné par le patient" },
+      { "id": "c", "texte": "Le ou les titulaires de l’autorité parentale d’un patient mineur" },
+      { "id": "d", "texte": "L’ayant droit d’un patient décédé, pour un motif prévu par la loi" },
+      { "id": "e", "texte": "L’employeur du patient" },
+      { "id": "f", "texte": "L’assureur du patient" }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "Le patient accède à son dossier directement ou par un médecin qu’il désigne. Pour un mineur, ce sont les titulaires de l’autorité parentale (sous réserve de l’opposition du mineur pour certains soins). Après un décès, les ayants droit, le concubin ou le partenaire de PACS peuvent obtenir les informations nécessaires à l’un des motifs légaux. L’employeur et l’assureur sont des tiers : le secret médical leur est opposable, aucune information ne leur est transmise.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-017",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SAV13"],
+    "niveau": 2,
+    "tags": ["ayant droit", "pièces justificatives"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "choix-multiple",
+    "enonce": "Le fils d’une patiente décédée au CH des Quatre-Vents souhaite connaître les causes de la mort de sa mère. Quels éléments sa demande écrite doit-elle comporter ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Une copie de sa pièce d’identité" },
+      { "id": "b", "texte": "Un justificatif de sa qualité d’ayant droit (acte de notoriété, livret de famille…)" },
+      { "id": "c", "texte": "Le motif de sa demande (ici : connaître les causes de la mort)" },
+      { "id": "d", "texte": "L’accord écrit de tous les médecins qui ont soigné sa mère" },
+      { "id": "e", "texte": "Une attestation de son employeur" },
+      { "id": "f", "texte": "Une attestation de la CPAM de sa mère" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "L’établissement doit vérifier l’identité du demandeur et sa qualité d’ayant droit, puis s’assurer que sa demande correspond à l’un des trois motifs légaux (causes de la mort, défense de la mémoire du défunt, faire valoir ses droits) : seules les informations utiles à ce motif lui seront communiquées. L’accord des médecins n’est pas une condition. Les attestations de l’employeur ou de la CPAM ne prouvent rien sur sa qualité d’ayant droit. Si une pièce manque, demande-la vite pour ne pas retarder le traitement.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CT1.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-018",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT7", "CP7.SAV9", "CP7.SAV14"],
+    "niveau": 2,
+    "tags": ["RGPD", "données de santé", "confidentialité"],
+    "source": { "libelle": "CNIL — protection des données personnelles", "url": "https://www.cnil.fr" },
+    "type": "choix-multiple",
+    "enonce": "Tu traites une demande d’accès au dossier médical. Quelles pratiques respectent les obligations de protection des données personnelles (RGPD) ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Ne transmettre que les documents qui correspondent à la demande" },
+      { "id": "b", "texte": "Envoyer les copies par un moyen sécurisé, à la bonne personne" },
+      { "id": "c", "texte": "Ranger la copie de la pièce d’identité du demandeur avec sa demande, sans en garder d’autres copies" },
+      { "id": "d", "texte": "Afficher la liste des demandes en cours sur le panneau du secrétariat, visible des patients" },
+      { "id": "e", "texte": "Copier le dossier sur ta clé USB personnelle pour finir le travail chez toi" },
+      { "id": "f", "texte": "Envoyer le dossier par courriel classique, c’est plus rapide" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Les données de santé sont des données sensibles au sens du RGPD : elles demandent une protection renforcée. Tu appliques la minimisation (seulement ce qui est demandé), la sécurité des envois et la limitation des copies de pièces personnelles. Un affichage visible du public, une clé USB personnelle ou un courriel classique exposent ces données à des personnes non autorisées. En cas de doute, demande l’avis de ta hiérarchie ou du délégué à la protection des données.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-019",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT8", "CP7.SAV10", "CP7.SAV3", "CP7.SFT2", "CP7.SAV11"],
+    "niveau": 1,
+    "tags": ["sécurité informatique", "DPI", "mot de passe"],
+    "source": { "libelle": "CNIL — sécurité des données de santé", "url": "https://www.cnil.fr" },
+    "type": "choix-multiple",
+    "enonce": "Tu prépares des copies dans DPI Horizon. Quels gestes protègent l’accès au dossier patient informatisé ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Verrouiller ta session dès que tu quittes ton poste, même quelques minutes" },
+      { "id": "b", "texte": "Utiliser uniquement tes propres identifiants (ou ta carte professionnelle), sans jamais les prêter" },
+      { "id": "c", "texte": "N’ouvrir que les dossiers nécessaires à ta mission" },
+      { "id": "d", "texte": "Noter ton mot de passe sur un post-it collé sous le clavier" },
+      { "id": "e", "texte": "Utiliser la session d’une collègue restée ouverte pour gagner du temps" },
+      { "id": "f", "texte": "Laisser les fichiers exportés sur le bureau de l’ordinateur après l’envoi" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Chaque accès au DPI est tracé et rattaché à un utilisateur : tes identifiants sont personnels, et ce qui est fait avec eux t’est attribué. Les droits d’accès dépendent de ton profil, et tu n’ouvres que les dossiers utiles à ta mission. Un mot de passe affiché ou une session prêtée détruisent la traçabilité. Les fichiers exportés sont supprimés selon la procédure dès qu’ils ne servent plus.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-020",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SFT13", "CP7.SFT6", "CP7.SAV8", "CP7.SFO1"],
+    "niveau": 2,
+    "tags": ["conformité", "contrôle avant envoi", "identitovigilance"],
+    "type": "choix-multiple",
+    "enonce": "Avant de transmettre les copies préparées pour M. Kévin Tran, que vérifies-tu ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Que chaque page porte bien l’identité de M. Tran (nom de naissance, prénom, date de naissance)" },
+      { "id": "b", "texte": "Que les documents correspondent à ceux demandés et validés par le médecin" },
+      { "id": "c", "texte": "Que toutes les pages sont présentes et lisibles" },
+      { "id": "d", "texte": "Que l’adresse d’envoi correspond à celle indiquée dans la demande" },
+      { "id": "e", "texte": "Que les résultats inquiétants ont été retirés pour ne pas l’alarmer" },
+      { "id": "f", "texte": "Que tu as ajouté une note expliquant ses résultats" }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "Le contrôle final porte sur l’identité (une page d’un homonyme serait une erreur grave et une violation du secret), la conformité à la demande validée, la qualité des copies et le bon destinataire. Tu ne retires jamais une information pour « protéger » le patient : seul le médecin peut, par exemple, recommander un accompagnement. Tu n’ajoutes aucune explication médicale : une secrétaire n’interprète pas les résultats.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CP7.CR3", "CT1.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-021",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT9", "CP7.SAV17", "CP7.SAV14"],
+    "niveau": 1,
+    "tags": ["éco-responsabilité", "impression", "destruction confidentielle"],
+    "type": "choix-multiple",
+    "enonce": "Pendant la préparation des copies, quels gestes sont à la fois éco-responsables et respectueux de la confidentialité ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Proposer une copie numérique transmise de façon sécurisée, si le demandeur l’accepte" },
+      { "id": "b", "texte": "Imprimer en recto-verso lorsque des copies papier sont demandées" },
+      { "id": "c", "texte": "Déposer les copies ratées dans le bac de destruction confidentielle, ensuite recyclé" },
+      { "id": "d", "texte": "Jeter les copies ratées dans la corbeille à papier du bureau" },
+      { "id": "e", "texte": "Imprimer tout le dossier « au cas où », même les pièces non demandées" },
+      { "id": "f", "texte": "Imprimer chaque courriel de suivi pour l’archiver" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "La loi permet la délivrance de copies sur tout support : le numérique sécurisé évite papier et envoi postal, si le demandeur est d’accord. Le recto-verso réduit la consommation de papier. Un document de santé raté ne va jamais dans une corbeille ordinaire : il passe par la destruction confidentielle, puis par le recyclage. Imprimer « au cas où » gaspille et multiplie les copies de données sensibles.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-022",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFO3", "CP7.SFO1", "CP7.SFT1", "CP7.SAV18", "CP7.SFT7"],
+    "niveau": 3,
+    "tags": ["traçabilité", "tableau de suivi", "outils collaboratifs"],
+    "type": "choix-multiple",
+    "enonce": "Le service des relations avec les usagers et le secrétariat partagent un tableau de suivi des demandes d’accès, enregistré sur l’espace réseau sécurisé du CH. Quelles informations y notes-tu pour assurer la traçabilité ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "La date de réception de la demande" },
+      { "id": "b", "texte": "L’identité et la qualité du demandeur (patient, ayant droit, tuteur…)" },
+      { "id": "c", "texte": "Les pièces justificatives reçues ou manquantes" },
+      { "id": "d", "texte": "La date et le mode de communication (envoi des copies ou consultation sur place)" },
+      { "id": "e", "texte": "Le diagnostic du patient, pour aller plus vite" },
+      { "id": "f", "texte": "Ton avis personnel sur le demandeur" }
+    ],
+    "reponses": ["a", "b", "c", "d"],
+    "explication": "Le tableau de suivi permet de prouver que les délais ont été respectés et de retrouver où en est chaque demande, même en ton absence. Il ne contient que les informations utiles au suivi (principe de minimisation) : le diagnostic n’y a pas sa place. Il reste neutre et professionnel : aucun jugement sur les personnes. Un outil partagé est stocké sur un espace sécurisé, accessible aux seules personnes habilitées.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-023",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT10", "CP7.SFT12", "CP7.SAV7"],
+    "niveau": 1,
+    "tags": ["sources fiables", "veille réglementaire"],
+    "type": "choix-multiple",
+    "enonce": "Tu veux vérifier les délais légaux de communication du dossier médical avant de répondre à un patient. Quelles sources sont fiables ? (plusieurs réponses)",
+    "choix": [
+      { "id": "a", "texte": "Le site officiel service-public.gouv.fr" },
+      { "id": "b", "texte": "Le Code de la santé publique sur legifrance.gouv.fr" },
+      { "id": "c", "texte": "La procédure interne à jour, validée par ta direction" },
+      { "id": "d", "texte": "Un forum de discussion entre patients" },
+      { "id": "e", "texte": "Une publication partagée sur un réseau social" },
+      { "id": "f", "texte": "Un vieux classeur de procédures rédigé avant la loi du 4 mars 2002" }
+    ],
+    "reponses": ["a", "b", "c"],
+    "explication": "Les sites publics officiels (service-public.gouv.fr, legifrance.gouv.fr) et la procédure interne validée et à jour sont des sources fiables. Un forum ou un réseau social peut contenir des erreurs ou des informations périmées. Un document antérieur à la loi du 4 mars 2002 décrit des règles qui ont changé (accès direct du patient). Réflexe : vérifie la date de mise à jour de toute source.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-024",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFR6", "CP7.SAV2"],
+    "niveau": 1,
+    "tags": ["droits des patients", "motif"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "vrai-faux",
+    "enonce": "Un patient qui demande son propre dossier médical doit expliquer pourquoi il le demande.",
+    "reponse": false,
+    "explication": "Faux. Le patient n’a pas à motiver sa demande : l’accès à son dossier est un droit. Ne lui demande donc jamais « pourquoi ». En revanche, l’ayant droit d’un patient décédé doit indiquer son motif (causes de la mort, défense de la mémoire du défunt, faire valoir ses droits), car seules les informations utiles à ce motif lui sont communiquées.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-025",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV13", "CP7.SFR7"],
+    "niveau": 1,
+    "tags": ["secret professionnel", "secrétaire médicale"],
+    "source": { "libelle": "Code de la santé publique, art. L1110-4 ; Code pénal, art. 226-13 (Légifrance)", "url": "https://www.legifrance.gouv.fr" },
+    "type": "vrai-faux",
+    "enonce": "En tant que secrétaire médicale, tu es tenue au secret professionnel, comme les médecins et les soignants.",
+    "reponse": true,
+    "explication": "Vrai. Le secret s’impose à tous les professionnels qui interviennent dans le système de santé et à toute personne en relation, par ses activités, avec la structure (article L1110-4 du Code de la santé publique). Sa violation est punie par l’article 226-13 du Code pénal. Il couvre tout ce que tu vois, entends ou comprends dans ton travail, y compris le simple fait qu’une personne est suivie dans la structure.",
+    "glossaire": [],
+    "criteres": ["CP7.CR4", "CT1.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-026",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SAV4"],
+    "niveau": 3,
+    "tags": ["accompagnement", "tierce personne", "modalités"],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1111-7 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "vrai-faux",
+    "enonce": "Lorsque le médecin recommande la présence d’une tierce personne pour la consultation de certaines informations, et que le patient refuse cette recommandation, le dossier ne peut pas lui être communiqué.",
+    "reponse": false,
+    "explication": "Faux. Le médecin peut recommander la présence d’une tierce personne quand la lecture de certaines informations sans accompagnement ferait courir un risque au patient, mais le refus du patient ne fait pas obstacle à la communication (article L1111-7 du Code de la santé publique). C’est une recommandation, pas une condition. Des règles particulières existent toutefois pour certaines hospitalisations psychiatriques sans consentement.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-027",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SAV13", "CP7.SFR6"],
+    "niveau": 2,
+    "tags": ["PACS", "décès", "secret médical"],
+    "source": { "libelle": "Code de la santé publique, art. L1110-4 (Légifrance)", "url": "https://www.legifrance.gouv.fr" },
+    "type": "vrai-faux",
+    "enonce": "Le partenaire de PACS d’une patiente décédée peut, comme ses ayants droit, obtenir les informations nécessaires pour connaître les causes de la mort, défendre la mémoire de la défunte ou faire valoir ses droits, sauf si elle s’y était opposée de son vivant.",
+    "reponse": true,
+    "explication": "Vrai. L’article L1110-4 du Code de la santé publique vise les ayants droit, le concubin et le partenaire lié par un PACS. Ils ne reçoivent que les informations nécessaires au motif qu’ils indiquent, et rien si la personne avait exprimé son opposition avant son décès. Tu vérifies donc la qualité du demandeur (justificatif du PACS ou du concubinage) et la présence du motif.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CT1.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-028",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT4", "CP7.SAV14", "CP7.SFT8"],
+    "niveau": 1,
+    "tags": ["courriel", "envoi sécurisé", "confidentialité"],
+    "type": "vrai-faux",
+    "enonce": "Pour gagner du temps, tu peux envoyer les copies du dossier à un patient par courriel classique depuis la boîte du secrétariat.",
+    "reponse": false,
+    "explication": "Faux. Un courriel classique n’est pas sécurisé : il peut être intercepté, mal adressé ou lu par un tiers. Les copies partent par un moyen sécurisé prévu par la procédure (courrier sous pli confidentiel, remise en main propre contre signature, messagerie sécurisée de santé lorsqu’elle est utilisable). La rapidité ne justifie jamais de prendre un risque sur des données de santé.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-029",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV12", "CP7.SFO2"],
+    "niveau": 2,
+    "tags": ["conservation", "archivage"],
+    "source": {
+      "libelle": "Code de la santé publique, art. R1112-7 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006072665"
+    },
+    "aVerifier": true,
+    "noteVerification": "La valeur conservation.dossier-medical-etablissement est elle-même à vérifier (R1112-7) ; faire préciser les règles particulières (patient mineur, décès) par la formatrice.",
+    "type": "vrai-faux",
+    "enonce": "Au CH des Quatre-Vents, le dossier médical est conservé pendant {{reg:conservation.dossier-medical-etablissement}} à compter du dernier séjour ou de la dernière consultation externe du patient ; des règles particulières peuvent allonger cette durée (patient mineur, décès).",
+    "reponse": true,
+    "explication": "Vrai. Dans un établissement de santé, le dossier est conservé {{reg:conservation.dossier-medical-etablissement}} à compter de la date du dernier séjour ou de la dernière consultation externe (article R1112-7 du Code de la santé publique), avec des règles particulières pour les mineurs et en cas de décès. Pendant toute cette durée, il reste communicable. Un bon classement et un archivage tracé permettent de le retrouver dans les délais.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-030",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SFT3", "CP7.SFR7", "CP7.SAV14"],
+    "niveau": 2,
+    "tags": ["messagerie vocale", "répondeur", "confidentialité"],
+    "type": "vrai-faux",
+    "enonce": "M. Kévin Tran ne répond pas au téléphone. Tu peux lui laisser ce message sur son répondeur : « Les copies de votre compte rendu opératoire et de vos résultats d’IRM sont prêtes au secrétariat d’orthopédie. »",
+    "reponse": false,
+    "explication": "Faux. Un répondeur peut être écouté par l’entourage : ce message révèle une opération et des examens. Laisse un message neutre (ton prénom, la structure, un numéro où rappeler), sans aucune information médicale et sans préciser le service. Tu donneras les détails quand tu auras vérifié l’identité de ton interlocuteur.",
+    "glossaire": [],
+    "criteres": ["CP7.CR4", "CT1.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-031",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV12", "CP7.SFO2"],
+    "niveau": 1,
+    "tags": ["original", "copies", "archives"],
+    "type": "vrai-faux",
+    "enonce": "Lorsqu’un patient demande son dossier, on lui remet l’original et l’établissement en garde une copie.",
+    "reponse": false,
+    "explication": "Faux. L’établissement doit conserver le dossier : l’original reste aux archives, classé et tracé. Le patient le consulte sur place ou reçoit des copies (papier ou numériques). Si un original sort des archives pour une consultation sur place, sa sortie et son retour sont notés.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-032",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV5", "CP7.SAV6", "CP7.SFR2"],
+    "niveau": 1,
+    "tags": ["Mon espace santé", "DMP"],
+    "type": "vrai-faux",
+    "enonce": "Comme Mme Juliette Carvalho utilise Mon espace santé, elle y trouve forcément l’intégralité de son dossier hospitalier : elle n’a donc plus besoin de faire une demande d’accès.",
+    "reponse": false,
+    "explication": "Faux. Mon espace santé contient les documents que les professionnels y ont déposés et ceux que la patiente ajoute elle-même ; il ne reprend pas forcément tout le dossier détenu par l’hôpital. Le droit d’accès au dossier (article L1111-7 du Code de la santé publique) reste entier. Explique-lui simplement la différence entre les deux, sans jargon.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-033",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SFR6", "CP7.SAV13"],
+    "niveau": 2,
+    "tags": ["demandeurs", "recevabilité", "pièces justificatives"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "appariement",
+    "enonce": "Associe chaque demandeur à la réponse adaptée.",
+    "paires": [
+      { "gauche": "Le patient majeur, pour son propre dossier", "droite": "Recevable : copie de sa pièce d’identité, sans avoir à motiver sa demande" },
+      { "gauche": "Le médecin désigné par le patient", "droite": "Recevable : désignation écrite et signée du patient" },
+      { "gauche": "La fille d’un patient décédé", "droite": "Recevable pour un motif légal : justificatif de sa qualité d’ayant droit et motif écrit" },
+      { "gauche": "La mère d’un enfant de 8 ans", "droite": "Recevable : justificatif de l’autorité parentale (livret de famille…)" },
+      { "gauche": "L’employeur du patient", "droite": "Non recevable : aucune information, pas même la présence du patient" },
+      { "gauche": "L’assureur du patient", "droite": "Non recevable : le secret médical lui est opposable" }
+    ],
+    "explication": "Pour chaque demande, tu vérifies l’identité et la qualité du demandeur. Le patient n’a pas à se justifier ; le médecin agit sur désignation du patient ; l’ayant droit doit indiquer un motif légal ; le parent prouve son autorité parentale. Employeur et assureur sont des tiers : tu ne confirmes même pas que la personne est suivie dans la structure.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CP7.CR4", "CT1.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-034",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT5", "CP7.SFR5", "CP7.SAV8", "CP7.SFO3"],
+    "niveau": 1,
+    "tags": ["vocabulaire", "terminologie"],
+    "type": "appariement",
+    "enonce": "Associe chaque terme professionnel à sa définition.",
+    "paires": [
+      { "gauche": "Ayant droit", "droite": "Personne qui tient ses droits d’une autre, notamment l’héritier d’un patient décédé" },
+      { "gauche": "Délai de réflexion", "droite": "Temps minimal de {{reg:acces-dossier.delai-reflexion}} avant toute communication du dossier" },
+      { "gauche": "Identitovigilance", "droite": "Prévention des erreurs d’identification des patients" },
+      { "gauche": "Traçabilité", "droite": "Possibilité de retrouver qui a fait quoi, quand et comment" },
+      { "gauche": "Secret partagé", "droite": "Échange d’informations entre professionnels d’une équipe de soins, limité au nécessaire" }
+    ],
+    "explication": "Utiliser le bon terme rend tes explications plus précises, avec les professionnels comme avec les demandeurs. Avec un patient, traduis-les simplement : « ayant droit » devient par exemple « héritier ou proche reconnu par la loi ». Le secret partagé ne concerne que les professionnels qui participent à la prise en charge, et seulement pour les informations utiles.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-035",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SAV7", "CP7.SFR2"],
+    "niveau": 3,
+    "tags": ["modalités", "consultation sur place", "copies"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1111-7",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "appariement",
+    "enonce": "Associe chaque situation à la modalité d’accès ou à la règle qui s’applique.",
+    "paires": [
+      { "gauche": "Mme Mercier veut lire son dossier sans frais", "droite": "Consultation sur place, gratuite" },
+      { "gauche": "M. Lefort habite à Bordeaux et veut recevoir ses documents chez lui", "droite": "Envoi de copies, frais de reproduction et d’envoi à sa charge" },
+      { "gauche": "Mme Diallo préfère qu’un médecin de son choix prenne connaissance de son dossier", "droite": "Accès par l’intermédiaire d’un médecin qu’elle désigne" },
+      { "gauche": "Le médecin estime risqué de lire certaines informations sans accompagnement", "droite": "Présence d’une tierce personne recommandée, que le patient peut refuser" },
+      { "gauche": "Les informations demandées datent de plus de {{reg:acces-dossier.seuil-anciennete}}", "droite": "Délai maximal porté à {{reg:acces-dossier.delai-max-ancien}}" }
+    ],
+    "explication": "Le demandeur choisit la modalité : consultation sur place (gratuite), envoi de copies (frais de reproduction et d’envoi à sa charge, sans dépasser leur coût) ou accès par un médecin qu’il désigne. L’accompagnement par une tierce personne n’est qu’une recommandation du médecin. Le délai dépend de l’ancienneté des informations. Présente ces options clairement pour que le demandeur choisisse en connaissance de cause.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-036",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SAV4", "CP7.SAV7"],
+    "niveau": 2,
+    "tags": ["loi du 4 mars 2002", "procédure", "délais"],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1111-7 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "type": "texte-a-trous",
+    "enonce": "Complète ce rappel de la procédure d’accès au dossier médical.",
+    "texte": "Depuis la loi du 4 mars 2002, toute personne accède aux informations concernant sa santé [[t1]] ou par l’intermédiaire d’un [[t2]] qu’elle désigne. Le dossier est communiqué au plus tôt après un délai de [[t3]] de {{reg:acces-dossier.delai-reflexion}}, et au plus tard {{reg:acces-dossier.delai-max}} après la demande. La consultation sur place est [[t4]] ; les frais de [[t5]] et d’envoi des copies restent à la charge du demandeur.",
+    "trous": [
+      { "id": "t1", "reponses": ["directement"], "choix": ["directement", "uniquement", "exceptionnellement"] },
+      { "id": "t2", "reponses": ["médecin"], "choix": ["médecin", "avocat", "notaire"] },
+      { "id": "t3", "reponses": ["réflexion"], "choix": ["réflexion", "carence", "prescription"] },
+      { "id": "t4", "reponses": ["gratuite"], "choix": ["gratuite", "payante", "interdite"] },
+      { "id": "t5", "reponses": ["reproduction"], "choix": ["reproduction", "consultation", "traitement"] }
+    ],
+    "explication": "Ces règles viennent de l’article L1111-7 du Code de la santé publique, issu de la loi du 4 mars 2002 : accès direct ou par un médecin désigné, délai de réflexion minimal de {{reg:acces-dossier.delai-reflexion}}, délai maximal de {{reg:acces-dossier.delai-max}} (ou {{reg:acces-dossier.delai-max-ancien}} pour des informations de plus de {{reg:acces-dossier.seuil-anciennete}}). La consultation sur place est gratuite ; seuls les frais de reproduction et d’envoi peuvent être demandés.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-037",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV9", "CP7.SAV13", "CP7.SAV3", "CP7.SFT7"],
+    "niveau": 2,
+    "tags": ["secret professionnel", "RGPD", "CNIL", "DPO"],
+    "source": { "libelle": "CNIL — RGPD et données de santé", "url": "https://www.cnil.fr" },
+    "type": "texte-a-trous",
+    "enonce": "Complète ce rappel sur le secret et la protection des données.",
+    "texte": "Révéler une information à caractère secret est puni par l’article [[t1]] du Code pénal. Au sens du RGPD, les données de santé sont des données [[t2]]. Dans un établissement public comme le CH des Quatre-Vents, un [[t3]] veille au respect de ces règles. En France, l’autorité qui contrôle la protection des données personnelles est la [[t4]].",
+    "trous": [
+      { "id": "t1", "reponses": ["226-13"], "choix": ["226-13", "L1111-7", "R1112-7"] },
+      { "id": "t2", "reponses": ["sensibles"], "choix": ["sensibles", "publiques", "anonymes"] },
+      {
+        "id": "t3",
+        "reponses": ["délégué à la protection des données"],
+        "choix": ["délégué à la protection des données", "directeur des soins", "médecin du travail"]
+      },
+      { "id": "t4", "reponses": ["CNIL"], "choix": ["CNIL", "CPAM", "HAS"] }
+    ],
+    "explication": "L’article 226-13 du Code pénal sanctionne la violation du secret professionnel. Le RGPD classe les données de santé parmi les données sensibles, qui demandent une protection renforcée. Un organisme public doit désigner un délégué à la protection des données (DPO), ton interlocuteur en cas de doute. La CNIL contrôle l’application de ces règles et publie des recommandations sur la sécurité des dossiers patients informatisés.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3", "CP7.CR4", "CT1.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-038",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV2", "CP7.SFO1", "CP7.SFO2", "CP7.SFO3", "CP7.SAV1"],
+    "niveau": 2,
+    "tags": ["procédure", "traitement de la demande"],
+    "type": "ordre",
+    "enonce": "Remets dans l’ordre les étapes du traitement d’une demande d’accès au dossier médical au CH des Quatre-Vents.",
+    "elements": [
+      "Réceptionner la demande écrite et noter sa date d’arrivée",
+      "Vérifier l’identité et la qualité du demandeur (pièces justificatives)",
+      "Enregistrer la demande dans le tableau de suivi et la transmettre au service des relations avec les usagers",
+      "Constituer les copies des documents validés par le médecin",
+      "Transmettre les copies de façon sécurisée, dans le délai légal",
+      "Archiver la demande, les justificatifs et la preuve d’envoi"
+    ],
+    "explication": "La date de réception déclenche le délai : elle est notée tout de suite. On vérifie ensuite qui demande et à quel titre, avant tout travail sur le dossier. L’enregistrement et la transmission au service compétent assurent le suivi. Les copies ne sont faites qu’à partir des pièces validées par le médecin, puis envoyées de façon sécurisée. L’archivage final garde la preuve que la loi a été respectée.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-039",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT12", "CP7.SFT11", "CP7.SFT13", "CP7.SFR3", "CP7.SFT2", "CP7.SAV11", "CP7.SFT6"],
+    "niveau": 3,
+    "tags": ["préparation des copies", "DPI", "autres services"],
+    "type": "ordre",
+    "enonce": "Le Dr Inès Ferreira te demande de préparer les éléments communicables du dossier de Mme Odile Ferrand. Remets les étapes dans l’ordre.",
+    "elements": [
+      "Retrouver la patiente dans DPI Horizon en contrôlant ses traits d’identité",
+      "Rechercher toutes les pièces concernées, y compris aux archives et dans les autres services (imagerie…)",
+      "Sélectionner les documents qui correspondent à la demande",
+      "Soumettre la sélection au Dr Ferreira pour validation",
+      "Copier ou numériser les pièces validées et contrôler chaque page",
+      "Rédiger le bordereau d’envoi qui liste les pièces jointes"
+    ],
+    "explication": "Tout commence par la bonne identité : sans elle, le reste est faux. Tu rassembles ensuite toutes les pièces, en sollicitant si besoin les archives ou d’autres services, puis tu sélectionnes ce qui correspond à la demande. La validation par le médecin intervient avant toute copie : c’est lui qui décide de ce qui est communicable. Le contrôle page par page et le bordereau garantissent un envoi complet et traçable.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-040",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT3", "CP7.SFR2", "CP7.SFR5", "CP7.SFR1", "CP7.SFO3"],
+    "niveau": 2,
+    "tags": ["téléphone", "communication", "posture"],
+    "type": "ordre",
+    "enonce": "Une personne appelle le secrétariat de la MSP des Tilleuls pour savoir comment obtenir un dossier médical. Remets dans l’ordre les étapes de ta réponse.",
+    "elements": [
+      "Te présenter et écouter la demande jusqu’au bout",
+      "Reformuler pour t’assurer d’avoir bien compris ce qui est demandé",
+      "Identifier qui appelle et à quel titre, sans donner aucune information médicale",
+      "Expliquer la procédure : demande écrite, pièces à joindre, délais, frais",
+      "Vérifier que la personne a bien compris à qui adresser sa demande",
+      "Noter l’appel dans le suivi du secrétariat"
+    ],
+    "explication": "Écouter puis reformuler évite les malentendus. Savoir qui appelle (patient, parent, proche…) permet de donner la bonne procédure, sans jamais livrer d’information médicale au téléphone. Tu expliques ensuite les démarches avec des mots simples et tu vérifies la compréhension. Noter l’appel assure la traçabilité si la personne rappelle.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CP7.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-041",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFO1", "CP7.SAV14"],
+    "niveau": 2,
+    "tags": ["envoi", "courrier", "confidentialité"],
+    "type": "canal",
+    "enonce": "Par quel canal envoies-tu ces copies ?",
+    "information": "Copies du dossier de M. Bernard Lefort (comptes rendus et résultats), validées par le médecin, à adresser à son domicile à Bordeaux, comme il l’a demandé par écrit.",
+    "canauxProposes": ["courrier", "email", "telephone", "note-interne"],
+    "reponses": ["courrier"],
+    "explication": "M. Lefort a demandé un envoi à domicile : le courrier postal, sous pli confidentiel, est adapté. Un envoi en recommandé avec avis de réception est souvent prévu par les procédures, car il prouve la date d’envoi et de réception. Le courriel classique n’est pas sécurisé, le téléphone ne permet pas de transmettre des documents, et une note interne ne sort pas de la structure.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-042",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SFT4", "CP7.SFR3"],
+    "niveau": 2,
+    "tags": ["messagerie sécurisée", "médecin désigné", "MSSanté"],
+    "type": "canal",
+    "enonce": "Par quel(s) canal(aux) transmets-tu ces copies ?",
+    "information": "Copies du dossier de Mme Odile Ferrand, qui a désigné par écrit le Dr Étienne Morvan, médecin généraliste à Annecy, pour en prendre connaissance.",
+    "canauxProposes": ["messagerie-securisee", "email", "telephone", "courrier"],
+    "reponses": ["messagerie-securisee", "courrier"],
+    "explication": "Entre professionnels de santé, la messagerie sécurisée de santé (MessSanté Pro, dans l’espace de confiance MSSanté) est à privilégier : elle protège les données et trace l’envoi. Le courrier postal sous pli confidentiel reste possible. Le courriel classique n’est pas sécurisé, et le téléphone ne permet pas de transmettre un dossier. Vérifie l’adresse de messagerie du Dr Morvan avant l’envoi.",
+    "glossaire": [],
+    "criteres": ["CP7.CR3"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-043",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV7", "CP7.SFO1"],
+    "niveau": 1,
+    "tags": ["calcul de délai", "délai maximal"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "calcul",
+    "enonce": "La demande complète de Mme Juliette Carvalho, qui porte sur son séjour de l’an dernier, est arrivée au CH des Quatre-Vents il y a {{var:joursEcoules}} jours. Combien de jours reste-t-il, au maximum, pour lui communiquer son dossier ?",
+    "variables": { "joursEcoules": 5 },
+    "formule": "reg:acces-dossier.delai-max - joursEcoules",
+    "unite": "jours",
+    "etapes": [
+      "Les informations datent de moins de {{reg:acces-dossier.seuil-anciennete}} : le délai maximal est de {{reg:acces-dossier.delai-max}}.",
+      "Jours déjà écoulés depuis la réception de la demande : {{var:joursEcoules}}.",
+      "Jours restants : {{reg:acces-dossier.delai-max}} − {{var:joursEcoules}}."
+    ],
+    "explication": "Le délai court à partir de la réception de la demande : c’est pour cela qu’on la date dès son arrivée. On retranche les jours déjà écoulés du délai maximal applicable. Si l’échéance est proche, préviens ta hiérarchie sans attendre.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"]
+  },
+  {
+    "id": "q-cp7-044",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV7", "CP7.SFO1"],
+    "niveau": 2,
+    "tags": ["calcul de délai", "délai de réflexion"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "calcul",
+    "enonce": "La demande complète de M. Kévin Tran, opéré il y a trois mois, arrive ce matin. Le service doit attendre la fin du délai de réflexion de {{reg:acces-dossier.delai-reflexion}} avant tout envoi, puis respecter le délai maximal. Sur combien de jours s’étend la période pendant laquelle les copies peuvent lui être envoyées ?",
+    "variables": {},
+    "formule": "reg:acces-dossier.delai-max - reg:acces-dossier.delai-reflexion / 24",
+    "unite": "jours",
+    "etapes": [
+      "Délai de réflexion converti en jours : {{reg:acces-dossier.delai-reflexion}} ÷ 24.",
+      "Les informations datent de moins de {{reg:acces-dossier.seuil-anciennete}} : délai maximal de {{reg:acces-dossier.delai-max}}.",
+      "Période possible d’envoi : délai maximal − délai de réflexion (en jours)."
+    ],
+    "explication": "Le dossier ne peut pas être communiqué avant la fin du délai de réflexion, ni après le délai maximal : l’envoi se fait entre les deux. Convertis d’abord les heures en jours (une journée = 24 heures), puis fais la différence. Connaître cette fenêtre t’aide à planifier la préparation des copies et la validation médicale.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"]
+  },
+  {
+    "id": "q-cp7-045",
+    "competences": ["CP7"],
+    "couvre": ["CP7.SAV7", "CP7.SFO1", "CP7.SFT11"],
+    "niveau": 3,
+    "tags": ["calcul de délai", "ancienneté du dossier"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210)",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "calcul",
+    "enonce": "Mme Odile Ferrand demande les comptes rendus d’un séjour qui a eu lieu il y a {{var:ancienneteMois}} mois. Sa demande complète a été reçue il y a {{var:joursEcoules}} jours. Combien de jours reste-t-il, au maximum, pour lui communiquer ces documents ?",
+    "variables": { "ancienneteMois": 54, "joursEcoules": 3 },
+    "formule": "reg:acces-dossier.delai-max - joursEcoules",
+    "unite": "jours",
+    "etapes": [
+      "Ancienneté des informations : {{var:ancienneteMois}} mois ÷ 12, soit moins de {{reg:acces-dossier.seuil-anciennete}}.",
+      "Le délai applicable est donc le délai normal de {{reg:acces-dossier.delai-max}} (et non {{reg:acces-dossier.delai-max-ancien}}).",
+      "Jours restants : {{reg:acces-dossier.delai-max}} − {{var:joursEcoules}}."
+    ],
+    "explication": "Le piège : un séjour ancien de plusieurs années ne dépasse pas forcément le seuil de {{reg:acces-dossier.seuil-anciennete}}. Convertis l’ancienneté en années avant de choisir le délai. Ici, le délai de {{reg:acces-dossier.delai-max-ancien}} ne s’applique pas : il reste le délai normal, moins les jours déjà écoulés.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1"]
+  },
+  {
+    "id": "q-cp7-046",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SAV13", "CP7.SFR1", "CP7.SFR6", "CP7.SFR2"],
+    "niveau": 2,
+    "tags": ["ayant droit", "décès", "posture"],
+    "source": {
+      "libelle": "Service-Public.fr — Dossier médical (F12210) ; Code de la santé publique, art. L1110-4",
+      "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F12210"
+    },
+    "type": "mini-cas",
+    "enonce": "Lis la situation, puis réponds aux questions.",
+    "contexte": "M. Lucien Marchetti est décédé il y a trois semaines dans le service de chirurgie orthopédique du CH des Quatre-Vents. Son fils, Fabrice Marchetti, se présente au secrétariat, ému et en colère : « Je veux tout le dossier de mon père. Je veux comprendre ce qui s’est passé. »",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Quelle est ta première réponse ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "« Je comprends que ce soit très difficile. En tant que fils, vous pouvez obtenir les informations nécessaires pour comprendre les causes du décès. Il faut faire une demande écrite à la direction ; je vous explique la démarche. »"
+          },
+          { "id": "b", "texte": "« Désolée, le secret médical interdit de communiquer quoi que ce soit après un décès. »" },
+          { "id": "c", "texte": "« Je vous imprime le dossier tout de suite, vous êtes son fils. »" },
+          { "id": "d", "texte": "« Adressez-vous à la CPAM, c’est elle qui détient le dossier. »" }
+        ],
+        "reponse": "a",
+        "explication": "Tu accueilles d’abord l’émotion avec empathie, sans te justifier ni commenter les soins. Puis tu donnes la bonne information : l’ayant droit peut obtenir les informations utiles à un motif légal, par une demande écrite adressée à la direction. Tu ne remets jamais un dossier sur-le-champ.",
+        "glossaire": [],
+        "criteres": ["CP7.CR1", "CP7.CR2"],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "choix-multiple",
+        "enonce": "Quels éléments M. Fabrice Marchetti doit-il joindre ou préciser dans sa demande ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "Une copie de sa pièce d’identité" },
+          { "id": "b", "texte": "Un justificatif de sa qualité d’ayant droit" },
+          { "id": "c", "texte": "Le motif de sa demande" },
+          { "id": "d", "texte": "Une lettre de son avocat" },
+          { "id": "e", "texte": "L’accord écrit du chirurgien" }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "Identité, qualité d’ayant droit et motif suffisent à instruire la demande. Ni un avocat ni l’accord du chirurgien ne sont nécessaires. Le motif permet de déterminer les informations à communiquer.",
+        "glossaire": [],
+        "criteres": ["CP7.CR2"],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "Si M. Lucien Marchetti avait exprimé de son vivant son opposition à la communication de ces informations, son fils ne pourrait pas les obtenir.",
+        "reponse": true,
+        "explication": "Vrai. L’article L1110-4 du Code de la santé publique réserve le cas où la personne a exprimé une volonté contraire avant son décès. Cette volonté s’impose aux ayants droit.",
+        "glossaire": [],
+        "criteres": ["CP7.CR2"],
+        "variables": {}
+      }
+    ],
+    "explication": "Face à un proche endeuillé, ta posture compte autant que l’exactitude de l’information : empathie, calme, neutralité. Les ayants droit, le concubin et le partenaire de PACS n’ont pas accès à « tout le dossier », mais aux informations nécessaires à l’un des trois motifs légaux, sauf opposition exprimée par le défunt.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CP7.CR2", "CT1.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-047",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SFR6", "CP7.SFR3", "CP7.SFR7", "CP7.SAV13"],
+    "niveau": 3,
+    "tags": ["mineur", "opposition", "autorité parentale", "MSP"],
+    "source": {
+      "libelle": "Code de la santé publique, art. L1111-5 et L1111-7 (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr"
+    },
+    "aVerifier": true,
+    "noteVerification": "Faire confirmer l’articulation des articles L1111-5 et L1111-7 du Code de la santé publique (opposition du mineur, accès des titulaires de l’autorité parentale) et la conduite à tenir quand la demande des parents porte sur des soins couverts par cette opposition.",
+    "type": "mini-cas",
+    "enonce": "Lis la situation, puis réponds aux questions.",
+    "contexte": "À la MSP des Tilleuls, Mme Sandrine Giraud demande par courrier la copie du dossier médical de sa fille Manon, 16 ans, suivie par le Dr Karim Benali. En enregistrant la demande, tu vois dans DPI Horizon une mention du Dr Benali : lors d’une consultation, Manon s’est expressément opposée à ce que ses parents soient informés des soins reçus ce jour-là.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Qui exerce le droit d’accès au dossier de Manon ?",
+        "choix": [
+          { "id": "a", "texte": "Ses parents, titulaires de l’autorité parentale, sous réserve de l’opposition de Manon pour certains soins" },
+          { "id": "b", "texte": "Manon seule, puisqu’elle a plus de 15 ans" },
+          { "id": "c", "texte": "Personne avant la majorité de Manon" },
+          { "id": "d", "texte": "Le Dr Benali seul, qui en dispose librement" }
+        ],
+        "reponse": "a",
+        "explication": "Pour un mineur, le droit d’accès est exercé par les titulaires de l’autorité parentale, sous réserve de l’opposition prévue par la loi (article L1111-5). Il n’existe pas d’âge à partir duquel le mineur exercerait seul ce droit. À sa demande, l’accès peut aussi se faire par l’intermédiaire d’un médecin.",
+        "glossaire": [],
+        "criteres": ["CP7.CR2"],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "vrai-faux",
+        "enonce": "Les informations sur les soins pour lesquels Manon s’est opposée à l’information de ses parents peuvent quand même être communiquées à sa mère, puisqu’elle exerce l’autorité parentale.",
+        "reponse": false,
+        "explication": "Faux. L’opposition du mineur, notée par le médecin, protège ces informations : elles ne sont pas communiquées aux parents. Le reste du dossier suit la procédure habituelle.",
+        "glossaire": [],
+        "criteres": ["CP7.CR4"],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "choix-unique",
+        "enonce": "Que fais-tu ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu enregistres la demande, tu la transmets au Dr Benali en lui signalant la mention d’opposition, et tu ne dis rien à Mme Giraud de ces soins."
+          },
+          { "id": "b", "texte": "Tu appelles Mme Giraud pour lui expliquer que sa fille a consulté seule." },
+          { "id": "c", "texte": "Tu retires toi-même les pages concernées et tu envoies le reste sans en parler au médecin." },
+          { "id": "d", "texte": "Tu refuses la demande par téléphone, sans l’enregistrer." }
+        ],
+        "reponse": "a",
+        "explication": "Tu suis la procédure (enregistrement, transmission au médecin) et tu signales le point sensible au Dr Benali, qui décide. Révéler l’existence de la consultation violerait le secret. Trier seule ou refuser sans trace sort de ton rôle.",
+        "glossaire": [],
+        "criteres": ["CP7.CR4"],
+        "variables": {}
+      }
+    ],
+    "explication": "Le secret professionnel protège aussi le mineur vis-à-vis de ses parents lorsqu’il s’est opposé à ce qu’ils soient informés de certains soins. Ton rôle : repérer, signaler au médecin, ne rien révéler, et laisser le professionnel de santé décider des pièces communicables.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CP7.CR4", "CT1.CR4"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-048",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV15", "CP7.SAV16", "CP7.SFR2", "CP7.SFR1", "CP7.SFR5"],
+    "niveau": 2,
+    "tags": ["handicap", "accessibilité", "communication adaptée"],
+    "type": "mini-cas",
+    "enonce": "Lis la situation, puis réponds aux questions.",
+    "contexte": "M. Hervé Collin, malvoyant, appelle Imagerie Rhône Horizon. Il souhaite obtenir les comptes rendus de ses examens de l’an dernier, mais il ne peut pas lire un document imprimé en petits caractères et ne sait pas comment rédiger sa demande.",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "À quel type de handicap correspond la situation de M. Collin ?",
+        "choix": [
+          { "id": "a", "texte": "Un handicap sensoriel (visuel)" },
+          { "id": "b", "texte": "Un handicap moteur" },
+          { "id": "c", "texte": "Un handicap psychique" },
+          { "id": "d", "texte": "Un handicap mental (intellectuel)" }
+        ],
+        "reponse": "a",
+        "explication": "Les handicaps sensoriels touchent la vue ou l’audition. Le handicap moteur concerne les mouvements, le handicap psychique les troubles de la santé mentale, le handicap mental les capacités intellectuelles.",
+        "glossaire": [],
+        "criteres": [],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "choix-multiple",
+        "enonce": "Quelles adaptations peux-tu proposer, dans le respect de la procédure ? (plusieurs réponses)",
+        "choix": [
+          { "id": "a", "texte": "Lui expliquer la démarche oralement, clairement, en vérifiant qu’il a bien compris" },
+          { "id": "b", "texte": "Lui indiquer qu’une personne de son choix peut l’aider à rédiger sa demande" },
+          { "id": "c", "texte": "Proposer, si la structure le permet, des copies adaptées (gros caractères ou fichier lisible par son logiciel de lecture d’écran)" },
+          { "id": "d", "texte": "Lui lire ses comptes rendus au téléphone pour lui éviter la démarche" },
+          { "id": "e", "texte": "Lui dire qu’en raison de son handicap, c’est son médecin traitant qui doit faire la demande" }
+        ],
+        "reponses": ["a", "b", "c"],
+        "explication": "Tu adaptes la communication et le support, sans changer ses droits : il reste le titulaire de la demande. Lire des comptes rendus au téléphone exposerait des données de santé sans vérification d’identité, et ce n’est pas ton rôle de les commenter. Son handicap ne lui retire en rien son droit d’accès direct.",
+        "glossaire": [],
+        "criteres": ["CP7.CR1", "CP7.CR4"],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "vrai-faux",
+        "enonce": "L’accessibilité universelle vise à rendre les lieux, les services et les documents utilisables par tous, quelle que soit la situation de chacun (handicap, âge, maîtrise de la langue…).",
+        "reponse": true,
+        "explication": "Vrai. L’accessibilité universelle pense dès le départ à tous les publics, ce qui limite les adaptations au cas par cas. Des documents clairs, bien contrastés et disponibles en format numérique accessible servent à tout le monde.",
+        "glossaire": [],
+        "criteres": [],
+        "variables": {}
+      }
+    ],
+    "explication": "Un handicap ne réduit pas les droits du patient : c’est à la structure d’adapter sa communication et ses supports. Écoute, explications claires, vérification de la compréhension et formats adaptés permettent à M. Collin d’exercer son droit d’accès comme tout patient.",
+    "glossaire": [],
+    "criteres": ["CP7.CR1", "CT1.CR1"],
+    "variables": {}
+  },
+  {
+    "id": "q-cp7-049",
+    "competences": ["CP7", "CT1"],
+    "couvre": ["CP7.SAV2", "CP7.SFR4", "CP7.SFR7", "CP7.SFT3"],
+    "niveau": 3,
+    "tags": ["avocat", "mandat", "secret professionnel"],
+    "aVerifier": true,
+    "noteVerification": "Faire confirmer si une demande présentée par un avocat muni d’un mandat exprès du patient est recevable, et quelles pièces exiger (mandat signé, pièce d’identité du patient).",
+    "type": "mini-cas",
+    "enonce": "Lis la situation, puis réponds aux questions.",
+    "contexte": "Me Clément Rocher, avocat, téléphone au secrétariat d’orthopédie du CH des Quatre-Vents. Il défend Mme Odile Ferrand dans un litige et demande qu’on lui envoie « dès aujourd’hui » la copie du compte rendu opératoire de sa cliente, en affirmant qu’il a « un mandat ».",
+    "questions": [
+      {
+        "id": "s1",
+        "type": "choix-unique",
+        "enonce": "Que réponds-tu au téléphone ?",
+        "choix": [
+          {
+            "id": "a",
+            "texte": "Tu ne confirmes aucune information sur Mme Ferrand et tu indiques la procédure : une demande écrite adressée à la direction, qui vérifiera la qualité du demandeur et les pièces ; Mme Ferrand peut aussi faire la demande elle-même."
+          },
+          { "id": "b", "texte": "Tu envoies le compte rendu par courriel, puisqu’un avocat est lui aussi tenu au secret professionnel." },
+          { "id": "c", "texte": "Tu confirmes que Mme Ferrand a bien été opérée, sans plus de détails." },
+          { "id": "d", "texte": "Tu lui lis le compte rendu au téléphone pour qu’il prenne des notes." }
+        ],
+        "reponse": "a",
+        "explication": "Au téléphone, tu ne peux vérifier ni l’identité ni la qualité de ton interlocuteur : tu ne confirmes rien. Tu l’orientes vers la procédure écrite, qui permettra de vérifier le mandat. Le secret professionnel de l’avocat ne lui donne aucun droit propre d’accès au dossier.",
+        "glossaire": [],
+        "criteres": ["CP7.CR2", "CP7.CR4"],
+        "variables": {}
+      },
+      {
+        "id": "s2",
+        "type": "vrai-faux",
+        "enonce": "Du seul fait de sa profession, un avocat a un droit d’accès direct au dossier médical de ses clients.",
+        "reponse": false,
+        "explication": "Faux. Le droit d’accès appartient au patient (et aux personnes prévues par la loi). Un avocat n’a aucun droit propre : s’il agit pour sa cliente, la direction vérifie le mandat ; le plus simple reste que la patiente fasse la demande elle-même.",
+        "glossaire": [],
+        "criteres": ["CP7.CR2"],
+        "variables": {}
+      },
+      {
+        "id": "s3",
+        "type": "canal",
+        "enonce": "La demande écrite de Me Rocher arrive le lendemain par courrier. Par quel(s) canal(aux) la transmets-tu au service des relations avec les usagers, comme le prévoit la procédure du CH ?",
+        "information": "Demande écrite de Me Rocher et pièces jointes, à transmettre en interne au service des relations avec les usagers.",
+        "canauxProposes": ["note-interne", "messagerie-securisee", "telephone", "mon-espace-sante"],
+        "reponses": ["note-interne", "messagerie-securisee"],
+        "explication": "Une transmission interne écrite (note ou courrier interne, ou messagerie sécurisée) garde la trace de la date et du contenu. Le téléphone ne transmet pas les pièces, et Mon espace santé est l’espace du patient, pas un outil de circulation interne.",
+        "glossaire": [],
+        "criteres": ["CP7.CR3"],
+        "variables": {}
+      }
+    ],
+    "explication": "Une demande pressante d’un professionnel du droit ne change pas les règles : pas d’information au téléphone, demande écrite, vérification de la qualité du demandeur par le service compétent. En cas de doute, tu remontes la demande à ta hiérarchie plutôt que de trancher seule.",
+    "glossaire": [],
+    "criteres": ["CP7.CR2", "CP7.CR4", "CT1.CR3"],
+    "variables": {}
+  }
+]
